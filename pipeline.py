@@ -39,6 +39,19 @@ def run(inp, out, backend="rules", model=None, host=None, key_csv=None, reuse_ll
     baza, profile_list, surowe, wszystkie_korekty, wszystkie_flagi = [], [], {}, [], []
     agg = collections.defaultdict(lambda: [0, 0, 0, 0])   # nazwa -> [przed_ok, przed_n, po_ok, po_n]
     wykryte_przed = 0
+    futs = {}
+    if backend in ("ollama", "nim"):   # wstępne, równoległe zapytania do modelu (NIM_WORKERS kandydatów naraz; limity 429 obsługuje nim_chat)
+        from concurrent.futures import ThreadPoolExecutor
+        from llm_extract import extract_with_llm
+        def _pobierz(cid):
+            tx = {d: read_pdf(os.path.join(inp, fn))[0] for d, fn in zestawy[cid].items()}
+            for proba_pol in range(40):
+                try: return extract_with_llm(tx, backend=backend, model=model, host=host)
+                except requests.exceptions.ConnectionError:
+                    print(f"   [{backend}] brak połączenia z {host}, ponowna próba za 30 s ({proba_pol + 1}/40)", flush=True); time.sleep(int(os.environ.get("OLLAMA_WAIT","30")))
+            print(f"   [{backend}] serwer modelu nadal niedostępny – przerywam (uruchom skrypt ponownie z --reuse-llm)", flush=True); os._exit(3)
+        pool = ThreadPoolExecutor(max_workers=int(os.environ.get("NIM_WORKERS", "6" if backend == "nim" else "1")))
+        futs = {cid: pool.submit(_pobierz, cid) for cid in ids if cid not in cache}
     for cid in ids:
       try:
         texts, stats = {}, {}
@@ -52,13 +65,7 @@ def run(inp, out, backend="rules", model=None, host=None, key_csv=None, reuse_ll
             from llm_extract import extract_with_llm, merge_llm
             try:
                 if cid not in cache:
-                    for proba_pol in range(40):   # Ollama chwilowo niedostępna (restart, uśpienie) – czekamy do 20 min zamiast zapisywać błędne wyniki
-                        try:
-                            cache[cid] = extract_with_llm(texts, backend=backend, model=model, host=host); break
-                        except requests.exceptions.ConnectionError:
-                            print(f"   [{backend}] brak połączenia z {host}, ponowna próba za 30 s ({proba_pol + 1}/40)", flush=True); time.sleep(int(os.environ.get("OLLAMA_WAIT","30")))
-                    else:
-                        print(f"   [{backend}] serwer modelu nadal niedostępny – przerywam (uruchom skrypt ponownie z --reuse-llm)", flush=True); sys.exit(3)
+                    cache[cid] = futs[cid].result()
                     json.dump(cache, open(cache_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)   # surowe odpowiedzi modelu (do ponownego przeliczenia bez modelu: --reuse-llm)
                 raw = merge_llm(raw, cache[cid])
             except Exception as e:   # model nie podał poprawnej odpowiedzi – dla tego kandydata zostają wyniki ekstrakcji regułowej

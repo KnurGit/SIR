@@ -65,7 +65,7 @@ def ollama_chat(user, schema, model="qwen2.5:7b", host="http://localhost:11434",
         user += f"\n\nPoprzednia odpowiedź była niepoprawna ({last}). Popraw i zwróć poprawny JSON."
     raise RuntimeError(last)
 
-NIM_HOST = "https://integrate.api.nvidia.com/v1"; NIM_MODEL = "meta/llama-3.3-70b-instruct"
+NIM_HOST = "https://integrate.api.nvidia.com/v1"; NIM_MODEL = "nvidia/nemotron-3.5-lightning-30b-a3b"
 _nim_bez_guided = set()   # modele, które odrzuciły nvext.guided_json – dla nich schemat trafia do promptu (tryb json_object)
 
 def nim_api_key():
@@ -80,6 +80,44 @@ def nim_api_key():
             if m and m.group(2).strip("\"'"): return m.group(2).strip("\"'")
     return None
 
+def napraw_wg_schematu(v, sch):
+    """Łagodna naprawa odpowiedzi modelu: usuwa nadmiarowe pola, rzutuje typy, ucina zakresy, nieznane wartości enum -> null (gdy dozwolone)."""
+    if not isinstance(sch, dict): return v
+    if "enum" in sch:
+        if v in sch["enum"]: return v
+        return None if None in sch["enum"] else v
+    t = sch.get("type"); ts = t if isinstance(t, list) else [t]
+    if v is None: return v
+    if "object" in ts and isinstance(v, dict):
+        pr = sch.get("properties", {})
+        return {k: napraw_wg_schematu(x, pr[k]) for k, x in v.items() if k in pr or sch.get("additionalProperties", True) is not False}
+    if "array" in ts:
+        if not isinstance(v, list): v = [v] if v not in ("", None) else []
+        v = [napraw_wg_schematu(x, sch.get("items", {})) for x in v]
+        return v[:sch["maxItems"]] if "maxItems" in sch else v
+    if "string" in ts and not isinstance(v, str):
+        if isinstance(v, list): return " ".join(str(x) for x in v)
+        if isinstance(v, (int, float)) and not isinstance(v, bool): return str(v)
+    if isinstance(v, str) and "maxLength" in sch and len(v) > sch["maxLength"]:
+        c = v[:sch["maxLength"]]; k = max(c.rfind(". "), c.rfind("; "))
+        v = (c[:k + 1] if k > sch["maxLength"] * 0.5 else c.rstrip()).strip()
+    if isinstance(v, list) and "maxItems" in sch: v = v[:sch["maxItems"]]
+    if ("number" in ts or "integer" in ts) and isinstance(v, (int, float)) and not isinstance(v, bool):
+        if "minimum" in sch: v = max(v, sch["minimum"])
+        if "maximum" in sch: v = min(v, sch["maximum"])
+        if "integer" in ts and "number" not in ts: v = int(round(v))
+    return v
+
+import threading, time as _time
+_rl_lock = threading.Lock(); _rl_next = [0.0]
+def _rate_limit():
+    """Globalny ogranicznik zapytań do NIM (NIM_RPM na minutę, domyślnie 40) – wspólny dla wszystkich wątków."""
+    import os
+    odstep = 60.0 / float(os.environ.get("NIM_RPM", "40"))
+    with _rl_lock:
+        t = max(_time.time(), _rl_next[0]); _rl_next[0] = t + odstep
+    if t > _time.time(): _time.sleep(t - _time.time())
+
 def nim_chat(user, schema, model=NIM_MODEL, host=NIM_HOST, retries=1, timeout=300):
     """Jedno wywołanie NVIDIA NIM (API zgodne z OpenAI: /chat/completions) z wymuszonym schematem (nvext.guided_json);
     gdy model nie obsługuje guided_json – tryb json_object ze schematem w prompcie. Walidacja odpowiedzi i ponowienie przy błędzie."""
@@ -91,12 +129,13 @@ def nim_chat(user, schema, model=NIM_MODEL, host=NIM_HOST, retries=1, timeout=30
     while proba <= retries:
         guided = model not in _nim_bez_guided
         sys_msg = SYSTEM if guided else SYSTEM + "\nSchemat JSON odpowiedzi:\n" + json.dumps(schema, ensure_ascii=False)
-        body = {"model": model, "stream": False, "temperature": 0 if proba == 0 else 0.3, "max_tokens": 4096,
+        body = {"model": model, "stream": False, "temperature": 0 if proba == 0 else 0.3, "max_tokens": 6000, "chat_template_kwargs": {"enable_thinking": False},
                 "messages": [{"role": "system", "content": sys_msg}, {"role": "user", "content": user}]}
         body.update({"nvext": {"guided_json": schema}} if guided else {"response_format": {"type": "json_object"}})
+        _rate_limit()
         r = requests.post(url, timeout=timeout, json=body, headers={"Authorization": "Bearer " + key, "Accept": "application/json"})
-        if r.status_code in (429, 500, 502, 503, 504) and limity < 8:   # limit zapytań / chwilowy błąd serwera – czekamy i ponawiamy bez zużywania prób
-            limity += 1; czek = min(int(r.headers.get("Retry-After", 0) or 0) or 5 * limity, 60)
+        if r.status_code in (429, 500, 502, 503, 504) and limity < 30:   # limit zapytań / chwilowy błąd serwera – czekamy i ponawiamy bez zużywania prób
+            limity += 1; czek = min(int(r.headers.get("Retry-After", 0) or 0) or 5 + 2 * limity, 30)
             print(f"   [nim] HTTP {r.status_code}, ponowna próba za {czek} s", flush=True); time.sleep(czek); continue
         if r.status_code in (400, 422) and guided:
             _nim_bez_guided.add(model); print("   [nim] model nie przyjął guided_json – przechodzę na tryb json_object", flush=True); continue
@@ -107,6 +146,7 @@ def nim_chat(user, schema, model=NIM_MODEL, host=NIM_HOST, retries=1, timeout=30
             tresc = r.json()["choices"][0]["message"]["content"] or ""
             m = re.search(r"\{.*\}", tresc, re.S)   # niektóre modele otaczają JSON znacznikami ```json
             out = json.loads(m.group(0) if m else tresc); err = next(iter(val.iter_errors(out)), None)
+            if err is not None: out = napraw_wg_schematu(out, schema); err = next(iter(val.iter_errors(out)), None)
             if err is None:
                 print(f"   [nim] odpowiedź w {time.time()-t0:.0f} s", flush=True); return out
             last = f"niezgodność ze schematem: {err.message}"
@@ -122,12 +162,17 @@ def nim_chat(user, schema, model=NIM_MODEL, host=NIM_HOST, retries=1, timeout=30
 
 def extract_with_llm(texts, backend="ollama", **kw):
     ollama_chat = nim_chat if backend == "nim" else globals()["ollama_chat"]
-    kand = ollama_chat("DOKUMENTY KANDYDATA\n=== CV ===\n" + texts["CV"].replace("\t", " ") + "\n=== LIST MOTYWACYJNY ===\n" + texts["LM"] +
-                       "\n\nWypełnij profil (7 kategorii cech) i listę technologii z poziomami.", schema_kandydata(), **kw)
-    ops = {}
-    for k in sorted(x for x in texts if re.fullmatch(r"O\d", x)):
-        ops[k] = ollama_chat("OPINIA O KANDYDACIE:\n" + texts[k] + "\n\nOceń wydźwięk (sentyment). Dla opinii negatywnej wypisz DOSŁOWNIE zdania krytykujące kompetencje kandydata "
-                             "i podaj krótkie wnioski; dla pozostałych zdania_krytyczne=[].", SCHEMA_OPINII, **kw)
+    from concurrent.futures import ThreadPoolExecutor
+    keys = sorted(x for x in texts if re.fullmatch(r"O\d", x))
+    def _op(k):
+        return ollama_chat("OPINIA O KANDYDACIE:\n" + texts[k] + "\n\nOceń wydźwięk (sentyment). Dla opinii negatywnej wypisz DOSŁOWNIE zdania krytykujące kompetencje kandydata "
+                           "i podaj krótkie wnioski; dla pozostałych zdania_krytyczne=[].", SCHEMA_OPINII, **kw)
+    def _kand():
+        return ollama_chat("DOKUMENTY KANDYDATA\n=== CV ===\n" + texts["CV"].replace("\t", " ") + "\n=== LIST MOTYWACYJNY ===\n" + texts["LM"] +
+                           "\n\nWypełnij profil (7 kategorii cech) i listę technologii z poziomami.", schema_kandydata(), **kw)
+    with ThreadPoolExecutor(max_workers=len(keys) + 1) as ex:   # profil i wszystkie opinie jednocześnie
+        fk = ex.submit(_kand); fo = {k: ex.submit(_op, k) for k in keys}
+        kand = fk.result(); ops = {k: f.result() for k, f in fo.items()}
     return {"kandydat": kand, "opinie": ops}
 
 def merge_llm(raw, llm):
