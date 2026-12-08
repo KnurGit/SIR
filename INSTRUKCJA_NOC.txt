@@ -1,0 +1,11 @@
+Nocny przebieg dla wszystkich kandydatow (Lab 3, lokalnie, qwen2.5:3b)
+
+1. Raz: pip install jsonschema requests pdfplumber rapidfuzz   oraz   ollama pull qwen2.5:3b
+2. Rozpakuj te paczke do NOWEGO folderu (nie na stary).
+3. Jesli folder z PDF-ami nie jest w C:\Users\mbuja\Desktop\SIR\Kandydaci, zmien sciezke na poczatku pliku noc.ps1 (parametr InputDir).
+4. Podlacz laptop do zasilania, nie zamykaj klapy i okna. Uruchom noc.bat (dwuklik).
+   Skrypt sam: blokuje usypianie, uruchamia Ollame jesli nie dziala, wznawia po bledzie, ponawia kandydatow bez odpowiedzi modelu.
+5. Rano: wyniki w wyniki_wszyscy\ (baza_kandydatow.json, raport_jakosci.json, korekty.csv, flagi.csv, llm_odpowiedzi.json),
+   log w wyniki_wszyscy\log_nocny.txt (ostatnie linie pokaza, czy sie skonczylo).
+Gdy cos poszlo nie tak: wyslij log_nocny.txt (ostatnie ~50 linii).
+Po przerwaniu (Ctrl+C, restart) wystarczy ponownie uruchomic noc.bat - gotowi kandydaci nie sa liczeni od nowa.

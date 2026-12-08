@@ -1,0 +1,16 @@
+Uruchomienie z modelem w chmurze NVIDIA NIM – Lab 3
+
+1. Załóż konto na https://build.nvidia.com i wygeneruj klucz API (zaczyna się od nvapi-).
+2. Podaj klucz na jeden z dwóch sposobów:
+     a) plik .env obok pipeline.py (wzór: .env.example) z wierszem  NVIDIA_API_KEY=nvapi-...
+     b) zmienna środowiskowa NVIDIA_API_KEY (PowerShell:  setx NVIDIA_API_KEY "nvapi-..."  i otwórz nowe okno terminala)
+3. Uruchom:
+     python pipeline.py --input Kandydaci --out wyniki_nim --backend nim --key klucz_usterek.csv
+   Domyślny model: meta/llama-3.3-70b-instruct. Inny model z katalogu NVIDIA: --model <nazwa>.
+   Własny (lokalny) kontener NIM: --host http://localhost:8000/v1
+4. Schemat wyjściowy jest wymuszany parametrem nvext.guided_json; jeżeli model go nie obsługuje, kod sam przechodzi
+   na tryb json_object ze schematem w prompcie. Odpowiedź jest zawsze walidowana schematem i w razie błędu ponawiana.
+   Przy limicie zapytań (HTTP 429) kod czeka i ponawia.
+5. Surowe odpowiedzi są w <out>/llm_odpowiedzi.json; przeliczenie bez pytania modelu: dodaj --reuse-llm.
+   Uwaga: używaj osobnego folderu --out dla Ollamy i dla NIM, bo --reuse-llm bierze odpowiedzi z folderu wyników.
+Uwaga: treść dokumentów kandydatów jest wysyłana do serwerów NVIDIA.

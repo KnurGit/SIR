@@ -1,0 +1,127 @@
+﻿kandydat;plik;typ;opis_typu;tekst_w_dokumencie;poprawna_forma_lub_opis
+040401;040401_CV.pdf;T1;Literówki w nazwach technologii;Pytom;Python
+040401;040401_CV.pdf;T1;Literówki w nazwach technologii;Linuxx;Linux
+040401;040401_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12 listopada 2026 r.;format daty listu motywacyjnego (różny od formatu w opiniach i CV)
+040401;040401_LM.pdf;T4;Błędy semantyczne i synonimy;Robot Operating System;ROS 2
+040401;040401_LM.pdf;T4;Błędy semantyczne i synonimy;CPP;C++17
+040401;040401_LM.pdf;T2;Błędy ortograficzne/interpunkcyjne/brak polskich znaków;Szczegolnie cenie sobie prace w malych, interdyscyplinarnych zespolach, w ktorych programista rozmawia z mechanikiem i elektronikiem przy jednym stole. Chetnie wezme udzial w testach poligonowych i wyjazdach terenowych, poniewaz wlasnie tam najszybciej widac, czy napisany kod naprawde dziala.;Szczególnie cenię sobie pracę w małych, interdyscyplinarnych zespołach, w których programista rozmawia z mechanikiem i elektronikiem przy jednym stole. Chętnie wezmę udział w testach poligonowych i wyjazdach terenowych, ponieważ właśnie tam najszybciej widać, czy napisany kod naprawdę działa.
+040401;040401_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;601-234-567;+48 601 234 567
+040401;040401_O1.pdf;T3;Niejednolite zapisy dat i numerów telefonów;2026-11-12;format daty opinii (różny od innych dokumentów kandydata)
+040401;040401_O2.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12/11/2026;format daty opinii (różny od innych dokumentów kandydata)
+040401;040401_O2.pdf;T5;Sprzeczność logiczna CV–opinia;miał poważne braki w podstawach C++, nie rozumiał zarządzania pamięcią i często prosił o pomoc przy prostych błędach;Sprzeczność z CV: kandydat deklaruje poziom ekspercki C++17
+040401;040401_O3.pdf;T3;Niejednolite zapisy dat i numerów telefonów;listopad 2026;format daty opinii (różny od innych dokumentów kandydata)
+040402;040402_CV.pdf;T1;Literówki w nazwach technologii;Dockker;Docker
+040402;040402_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;2026-11-12;format daty listu motywacyjnego (różny od formatu w opiniach i CV)
+040402;040402_LM.pdf;T4;Błędy semantyczne i synonimy;ROS;ROS 2
+040402;040402_LM.pdf;T4;Błędy semantyczne i synonimy;C plus plus;C++
+040402;040402_LM.pdf;T2;Błędy ortograficzne/interpunkcyjne/brak polskich znaków;Zalezy mi na pracy w zespole, w ktorym otwarcie rozmawia sie o bledach i uczy sie na nich. Jestem gotowy na wyjazdy testowe oraz na prace w trybie hybrydowym.;Zalezy mi na pracy w zespole, w ktorym otwarcie rozmawia sie o bledach i uczy sie na nich. Jestem gotowy na wyjazdy testowe oraz na prace w trybie hybrydowym.
+040402;040402_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;(515) 777-080;515 777 080
+040402;040402_O1.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12/11/2026;format daty opinii (różny od innych dokumentów kandydata)
+040402;040402_O2.pdf;T3;Niejednolite zapisy dat i numerów telefonów;listopad 2026;format daty opinii (różny od innych dokumentów kandydata)
+040402;040402_O2.pdf;T5;Sprzeczność logiczna CV–opinia;bardzo często zmieniał ustalone rozwiązania bez informowania innych, a o awariach dowiadywaliśmy się dopiero na demonstracji;Sprzeczność z CV/LM: kandydat deklaruje dbałość o dokumentację i jasne interfejsy
+040402;040402_O3.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.26;format daty opinii (różny od innych dokumentów kandydata)
+040403;040403_CV.pdf;T1;Literówki w nazwach technologii;Solidwroks;SolidWorks
+040403;040403_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12/11/2026;format daty listu motywacyjnego (różny od formatu w opiniach i CV)
+040403;040403_LM.pdf;T4;Błędy semantyczne i synonimy;CAD;SolidWorks
+040403;040403_LM.pdf;T4;Błędy semantyczne i synonimy;FEM;MES
+040403;040403_LM.pdf;T2;Błędy ortograficzne/interpunkcyjne/brak polskich znaków;Lubie widziec swoj projekt w terenie, dlatego chetnie biore udzial w testach na poligonie i w poprawkach wynikajacych z uwag testerow.;Lubie widziec swoj projekt w terenie, dlatego chetnie biore udzial w testach na poligonie i w poprawkach wynikajacych z uwag testerow.
+040403;040403_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;0048502118934;+48 502 118 934
+040403;040403_O1.pdf;T3;Niejednolite zapisy dat i numerów telefonów;listopad 2026;format daty opinii (różny od innych dokumentów kandydata)
+040403;040403_O2.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.26;format daty opinii (różny od innych dokumentów kandydata)
+040403;040403_O2.pdf;T5;Sprzeczność logiczna CV–opinia;miał kłopot z obsługą programu SolidWorks i często prosił o pomoc przy podstawowych modelach, nie znał też podstaw analizy MES;Sprzeczność z CV: kandydat deklaruje zaawansowany SolidWorks i MES
+040403;040403_O3.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.2026;format daty opinii (różny od innych dokumentów kandydata)
+040404;040404_CV.pdf;T1;Literówki w nazwach technologii;Ansis;Ansys
+040404;040404_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;listopad 2026;format daty listu motywacyjnego (różny od formatu w opiniach i CV)
+040404;040404_LM.pdf;T4;Błędy semantyczne i synonimy;FEM;MES
+040404;040404_LM.pdf;T4;Błędy semantyczne i synonimy;Catia V5;CATIA
+040404;040404_LM.pdf;T2;Błędy ortograficzne/interpunkcyjne/brak polskich znaków;,;.
+040404;040404_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;+48-696-330-412;696 330 412
+040404;040404_O1.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.26;format daty opinii (różny od innych dokumentów kandydata)
+040404;040404_O2.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.2026;format daty opinii (różny od innych dokumentów kandydata)
+040404;040404_O2.pdf;T5;Sprzeczność logiczna CV–opinia;Nie potrafiła obsługiwać programu CATIA, pracowała tylko w SolidWorks i regularnie prosiła innych o konwersję plików, mimo że w CV deklaruje biegłość w CATIA;Sprzeczność z CV: kandydatka deklaruje CAD: Catia
+040404;040404_O3.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12 listopada 2026 r.;format daty opinii (różny od innych dokumentów kandydata)
+040405;040405_CV.pdf;T1;Literówki w nazwach technologii;Doors;DOORS
+040405;040405_CV.pdf;T1;Literówki w nazwach technologii;Pytohn;Python
+040405;040405_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.26;format daty listu motywacyjnego (różny od formatu w opiniach i CV)
+040405;040405_LM.pdf;T4;Błędy semantyczne i synonimy;norma ISO26262;ISO 26262
+040405;040405_LM.pdf;T2;Błędy ortograficzne/interpunkcyjne/brak polskich znaków;Najbardziej zalezy mi na tym, aby bezpieczenstwo bylo uwzgledniane od poczatku projektu, a nie dopisywane na koncu. Chetnie wezme udzial w testach poligonowych jako osoba odpowiedzialna za scenariusze awaryjne.;Najbardziej zalezy mi na tym, aby bezpieczenstwo bylo uwzgledniane od poczatku projektu, a nie dopisywane na koncu. Chetnie wezme udzial w testach poligonowych jako osoba odpowiedzialna za scenariusze awaryjne.
+040405;040405_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;733090215;+48 733 090 215
+040405;040405_O1.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.2026;format daty opinii (różny od innych dokumentów kandydata)
+040405;040405_O2.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12 listopada 2026 r.;format daty opinii (różny od innych dokumentów kandydata)
+040405;040405_O2.pdf;T5;Sprzeczność logiczna CV–opinia;zdarzało mu się przeoczać podstawowe wymagania normy ISO 26262 i nie znał procedury klasyfikacji ASIL, co wychodziło dopiero na audycie wewnętrznym;Sprzeczność z CV: kandydat deklaruje poziom ekspercki ISO 26262
+040405;040405_O3.pdf;T3;Niejednolite zapisy dat i numerów telefonów;2026-11-12;format daty opinii (różny od innych dokumentów kandydata)
+040406;040406_CV.pdf;T1;Literówki w nazwach technologii;Excell;Excel
+040406;040406_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.2026;format daty listu motywacyjnego (różny od formatu w opiniach i CV)
+040406;040406_LM.pdf;T4;Błędy semantyczne i synonimy;Failure Mode and Effects Analysis;FMEA
+040406;040406_LM.pdf;T2;Błędy ortograficzne/interpunkcyjne/brak polskich znaków;.;,
+040406;040406_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;1 stycznia 2027;01.01.2027
+040406;040406_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;+48 (888) 410-292;888 410 292
+040406;040406_O1.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12 listopada 2026 r.;format daty opinii (różny od innych dokumentów kandydata)
+040406;040406_O2.pdf;T3;Niejednolite zapisy dat i numerów telefonów;2026-11-12;format daty opinii (różny od innych dokumentów kandydata)
+040406;040406_O2.pdf;T5;Sprzeczność logiczna CV–opinia;w CV deklaruje wieloletnie doświadczenie w FMEA, podczas gdy w praktyce nie potrafiła samodzielnie przeprowadzić analizy FMEA i zawsze potrzebowała wzoru gotowego dokumentu;Sprzeczność z CV: FMEA – poziom dobry
+040406;040406_O3.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12/11/2026;format daty opinii (różny od innych dokumentów kandydata)
+040407;040407_CV.pdf;T1;Literówki w nazwach technologii;Pythn;Python
+040407;040407_CV.pdf;T1;Literówki w nazwach technologii;Gitt;Git
+040407;040407_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12 listopada 2026 r.;format daty listu motywacyjnego (różny od formatu w opiniach i CV)
+040407;040407_LM.pdf;T4;Błędy semantyczne i synonimy;ROS;ROS 2
+040407;040407_LM.pdf;T2;Błędy ortograficzne/interpunkcyjne/brak polskich znaków;Nie boje sie pracy w trudnych warunkach, w deszczu, mrozie czy upale, bo wiem, ze wlasnie wtedy wychodza prawdziwe problemy systemu. Mam prawo jazdy kategorii B i C, wiec moge samodzielnie prowadzic pojazd z laweta.;Nie boje sie pracy w trudnych warunkach, w deszczu, mrozie czy upale, bo wiem, ze wlasnie wtedy wychodza prawdziwe problemy systemu. Mam prawo jazdy kategorii B i C, wiec moge samodzielnie prowadzic pojazd z lawetą.
+040407;040407_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;600771305;+48 600 771 305
+040407;040407_O1.pdf;T3;Niejednolite zapisy dat i numerów telefonów;2026-11-12;format daty opinii (różny od innych dokumentów kandydata)
+040407;040407_O2.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12/11/2026;format daty opinii (różny od innych dokumentów kandydata)
+040407;040407_O2.pdf;T5;Sprzeczność logiczna CV–opinia;w CV pisze o poziomie eksperckim integracji sprzętu i oprogramowania, a w praktyce często nie potrafił samodzielnie uruchomić lidara ani skonfigurować sieci między komputerem pokładowym a sensorami;Sprzeczność z CV: integracja – poziom ekspercki
+040407;040407_O3.pdf;T3;Niejednolite zapisy dat i numerów telefonów;listopad 2026;format daty opinii (różny od innych dokumentów kandydata)
+040408;040408_CV.pdf;T1;Literówki w nazwach technologii;Pyton;Python
+040408;040408_CV.pdf;T1;Literówki w nazwach technologii;Jirra;Jira
+040408;040408_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;2026-11-12;format daty listu motywacyjnego (różny od formatu w opiniach i CV)
+040408;040408_LM.pdf;T4;Błędy semantyczne i synonimy;LabView;LabVIEW
+040408;040408_LM.pdf;T4;Błędy semantyczne i synonimy;Controller Area Network;CAN
+040408;040408_LM.pdf;T2;Błędy ortograficzne/interpunkcyjne/brak polskich znaków;Chetnie zostane na poligonie wiecej niz jeden dzien, jezeli wymaga tego harmonogram testow. Cenie dobra organizacje pracy i jasne cele wyjazdu.;Chetnie zostane na poligonie wiecej niz jeden dzien, jezeli wymaga tego harmonogram testow. Cenie dobra organizacje pracy i jasne cele wyjazdu.
+040408;040408_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;(+48)500-202-118;500 202 118
+040408;040408_O1.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12/11/2026;format daty opinii (różny od innych dokumentów kandydata)
+040408;040408_O2.pdf;T3;Niejednolite zapisy dat i numerów telefonów;listopad 2026;format daty opinii (różny od innych dokumentów kandydata)
+040408;040408_O2.pdf;T5;Sprzeczność logiczna CV–opinia;sama nie potrafiła prowadzić testów terenowych, nigdy nie była na poligonie i raporty z wyjazdów spisywała na podstawie moich notatek, mimo że w CV pisze o dwunastu wyjazdach;Sprzeczność z CV: kandydatka deklaruje 12 wyjazdów poligonowych
+040408;040408_O3.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.26;format daty opinii (różny od innych dokumentów kandydata)
+040409;040409_CV.pdf;T1;Literówki w nazwach technologii;Tenserflow;TensorFlow
+040409;040409_CV.pdf;T1;Literówki w nazwach technologii;OpenVC;OpenCV
+040409;040409_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12/11/2026;format daty listu motywacyjnego (różny od formatu w opiniach i CV)
+040409;040409_LM.pdf;T4;Błędy semantyczne i synonimy;Py;Python
+040409;040409_LM.pdf;T4;Błędy semantyczne i synonimy;LiDAR;lidar
+040409;040409_LM.pdf;T2;Błędy ortograficzne/interpunkcyjne/brak polskich znaków;Zalezy mi na pracy z prawdziwymi danymi z terenu, dlatego chetnie bede jezdzil na testy i zbieral nagrania. Interesuje mnie rowniez weryfikacja modeli pod katem bezpieczenstwa.;Zalezy mi na pracy z prawdziwymi danymi z terenu, dlatego chetnie bede jezdzil na testy i zbieral nagrania. Interesuje mnie rowniez weryfikacja modeli pod katem bezpieczenstwa.
+040409;040409_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;721-664-003;+48 721 664 003
+040409;040409_O1.pdf;T3;Niejednolite zapisy dat i numerów telefonów;listopad 2026;format daty opinii (różny od innych dokumentów kandydata)
+040409;040409_O2.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.26;format daty opinii (różny od innych dokumentów kandydata)
+040409;040409_O2.pdf;T5;Sprzeczność logiczna CV–opinia;w CV deklaruje poziom ekspercki w Pythonie, a w praktyce miał trudności z podstawami języka, pisał kod bez testów i nie rozumiał, jak działają generatory ani zarządzanie środowiskiem;Sprzeczność z CV: Python – poziom ekspercki
+040409;040409_O3.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.2026;format daty opinii (różny od innych dokumentów kandydata)
+040410;040410_CV.pdf;T1;Literówki w nazwach technologii;Pytorh;PyTorch
+040410;040410_CV.pdf;T1;Literówki w nazwach technologii;Linuks;Linux
+040410;040410_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;listopad 2026;format daty listu motywacyjnego (różny od formatu w opiniach i CV)
+040410;040410_LM.pdf;T4;Błędy semantyczne i synonimy;skanerem laserowym;lidar
+040410;040410_LM.pdf;T4;Błędy semantyczne i synonimy;Robot Operating System;ROS 2
+040410;040410_LM.pdf;T2;Błędy ortograficzne/interpunkcyjne/brak polskich znaków;Chetnie wezme udzial w testach terenowych, poniewaz uwazam, ze dane z rzeczywistych sytuacji sa niezbedne do oceny algorytmow.;Chetnie wezme udzial w testach terenowych, poniewaz uwazam, ze dane z rzeczywistych sytuacji sa niezbedne do oceny algorytmow.
+040410;040410_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;+48-602-119-874;602 119 874
+040410;040410_O1.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.26;format daty opinii (różny od innych dokumentów kandydata)
+040410;040410_O2.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.2026;format daty opinii (różny od innych dokumentów kandydata)
+040410;040410_O2.pdf;T5;Sprzeczność logiczna CV–opinia;wbrew deklaracji w CV o dobrej znajomości C++ nie potrafiła samodzielnie napisać modułu w tym języku i wszystko przenosiła do Pythona, przez co nie spełniał on wymagań czasu rzeczywistego;Sprzeczność z CV: C++ – dobry
+040410;040410_O3.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12 listopada 2026 r.;format daty opinii (różny od innych dokumentów kandydata)
+040411;040411_CV.pdf;T1;Literówki w nazwach technologii;Altuim;Altium
+040411;040411_CV.pdf;T1;Literówki w nazwach technologii;FreeRTOSS;FreeRTOS
+040411;040411_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.26;format daty listu motywacyjnego (różny od formatu w opiniach i CV)
+040411;040411_LM.pdf;T4;Błędy semantyczne i synonimy;mikrokontrolerach ST;STM32
+040411;040411_LM.pdf;T4;Błędy semantyczne i synonimy;języku C;C
+040411;040411_LM.pdf;T2;Błędy ortograficzne/interpunkcyjne/brak polskich znaków;Interesuje mnie praca przy robocie autonomicznym, poniewaz laczy elektronike mocy, sterowanie i bezpieczenstwo. Jestem gotow do wyjazdow testowych i do pracy w laboratorium w razie potrzeby.;Interesuje mnie praca przy robocie autonomicznym, poniewaz laczy elektronike mocy, sterowanie i bezpieczenstwo. Jestem gotow do wyjazdow testowych i do pracy w laboratorium w razie potrzeby.
+040411;040411_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;668215740;+48 668 215 740
+040411;040411_O1.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.2026;format daty opinii (różny od innych dokumentów kandydata)
+040411;040411_O2.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12 listopada 2026 r.;format daty opinii (różny od innych dokumentów kandydata)
+040411;040411_O2.pdf;T5;Sprzeczność logiczna CV–opinia;wbrew CV nie potrafił samodzielnie programować mikrokontrolerów STM32 i wymagał pomocy przy konfiguracji zegarów i przerwań, nie znał też podstaw języka C;Sprzeczność z CV: STM32, C – poziom ekspercki
+040411;040411_O3.pdf;T3;Niejednolite zapisy dat i numerów telefonów;2026-11-12;format daty opinii (różny od innych dokumentów kandydata)
+040412;040412_CV.pdf;T1;Literówki w nazwach technologii;KiCadd;KiCad
+040412;040412_CV.pdf;T1;Literówki w nazwach technologii;Zepyhr;Zephyr
+040412;040412_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12.11.2026;format daty listu motywacyjnego (różny od formatu w opiniach i CV)
+040412;040412_LM.pdf;T4;Błędy semantyczne i synonimy;CPP;C++
+040412;040412_LM.pdf;T4;Błędy semantyczne i synonimy;Zephyr RTOS;Zephyr
+040412;040412_LM.pdf;T2;Błędy ortograficzne/interpunkcyjne/brak polskich znaków;Lubie prace na styku sprzetu i oprogramowania i chetnie przejde przez caly proces: od schematu, przez plytke, do uruchomienia na robocie w terenie.;Lubie prace na styku sprzetu i oprogramowania i chetnie przejde przez caly proces: od schematu, przez plytke, do uruchomienia na robocie w terenie.
+040412;040412_LM.pdf;T3;Niejednolite zapisy dat i numerów telefonów;+48 790-501-332;790 501 332
+040412;040412_O1.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12 listopada 2026 r.;format daty opinii (różny od innych dokumentów kandydata)
+040412;040412_O2.pdf;T3;Niejednolite zapisy dat i numerów telefonów;2026-11-12;format daty opinii (różny od innych dokumentów kandydata)
+040412;040412_O2.pdf;T5;Sprzeczność logiczna CV–opinia;w CV deklaruje dobrą znajomość C/C++ dla mikrokontrolerów, a w naszym projekcie nie potrafiła samodzielnie napisać sterownika magistrali I2C i prosiła mnie o gotowy kod, nie znając podstaw języka;Sprzeczność z CV: C/C++ – dobry
+040412;040412_O3.pdf;T3;Niejednolite zapisy dat i numerów telefonów;12/11/2026;format daty opinii (różny od innych dokumentów kandydata)

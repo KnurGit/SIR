@@ -1,0 +1,361 @@
+{
+ "opis": "Słownik wzorcowy technologii, narzędzi, norm i pojęć dziedzinowych (nie zawiera listy literówek – te są wykrywane miarami odległości).",
+ "terminy": {
+  "Python": {
+   "kategoria": "jezyk",
+   "pole_profilu": "python"
+  },
+  "C++": {
+   "kategoria": "jezyk",
+   "pole_profilu": "cpp"
+  },
+  "C": {
+   "kategoria": "jezyk",
+   "pole_profilu": null
+  },
+  "MATLAB": {
+   "kategoria": "narzedzie",
+   "pole_profilu": null
+  },
+  "Simulink": {
+   "kategoria": "narzedzie",
+   "pole_profilu": null
+  },
+  "LabVIEW": {
+   "kategoria": "narzedzie",
+   "pole_profilu": null
+  },
+  "Git": {
+   "kategoria": "narzedzie",
+   "pole_profilu": null
+  },
+  "GitLab CI": {
+   "kategoria": "narzedzie",
+   "pole_profilu": null
+  },
+  "Linux": {
+   "kategoria": "system",
+   "pole_profilu": null
+  },
+  "Docker": {
+   "kategoria": "narzedzie",
+   "pole_profilu": null
+  },
+  "SSH": {
+   "kategoria": "narzedzie",
+   "pole_profilu": null
+  },
+  "Excel": {
+   "kategoria": "narzedzie",
+   "pole_profilu": null
+  },
+  "Jira": {
+   "kategoria": "narzedzie",
+   "pole_profilu": null
+  },
+  "Confluence": {
+   "kategoria": "narzedzie",
+   "pole_profilu": null
+  },
+  "Polarion": {
+   "kategoria": "narzedzie",
+   "pole_profilu": null
+  },
+  "DOORS": {
+   "kategoria": "narzedzie",
+   "pole_profilu": null
+  },
+  "TIA Portal": {
+   "kategoria": "narzedzie",
+   "pole_profilu": null
+  },
+  "PLC Siemens": {
+   "kategoria": "narzedzie",
+   "pole_profilu": null
+  },
+  "CI": {
+   "kategoria": "pojecie",
+   "pole_profilu": null
+  },
+  "ROS": {
+   "kategoria": "robotyka",
+   "pole_profilu": "ros2"
+  },
+  "ROS 2": {
+   "kategoria": "robotyka",
+   "pole_profilu": "ros2"
+  },
+  "Gazebo": {
+   "kategoria": "robotyka",
+   "pole_profilu": null
+  },
+  "RViz": {
+   "kategoria": "robotyka",
+   "pole_profilu": null
+  },
+  "rosbag": {
+   "kategoria": "robotyka",
+   "pole_profilu": null
+  },
+  "MoveIt 2": {
+   "kategoria": "robotyka",
+   "pole_profilu": null
+  },
+  "Nav2": {
+   "kategoria": "robotyka",
+   "pole_profilu": null
+  },
+  "SLAM": {
+   "kategoria": "robotyka",
+   "pole_profilu": null
+  },
+  "ORB-SLAM3": {
+   "kategoria": "robotyka",
+   "pole_profilu": null
+  },
+  "PCL": {
+   "kategoria": "robotyka",
+   "pole_profilu": null
+  },
+  "Open3D": {
+   "kategoria": "robotyka",
+   "pole_profilu": null
+  },
+  "OpenCV": {
+   "kategoria": "ai",
+   "pole_profilu": null
+  },
+  "PyTorch": {
+   "kategoria": "ai",
+   "pole_profilu": null
+  },
+  "TensorFlow": {
+   "kategoria": "ai",
+   "pole_profilu": null
+  },
+  "TensorRT": {
+   "kategoria": "ai",
+   "pole_profilu": null
+  },
+  "YOLO": {
+   "kategoria": "ai",
+   "pole_profilu": null
+  },
+  "Jetson": {
+   "kategoria": "ai",
+   "pole_profilu": null
+  },
+  "SolidWorks": {
+   "kategoria": "cad",
+   "pole_profilu": "cad_3d"
+  },
+  "CATIA": {
+   "kategoria": "cad",
+   "pole_profilu": "cad_3d"
+  },
+  "AutoCAD": {
+   "kategoria": "cad",
+   "pole_profilu": "cad_3d"
+  },
+  "Inventor": {
+   "kategoria": "cad",
+   "pole_profilu": "cad_3d"
+  },
+  "CAD": {
+   "kategoria": "cad",
+   "pole_profilu": "cad_3d"
+  },
+  "Ansys": {
+   "kategoria": "mes",
+   "pole_profilu": "mes_wytrzymalosc"
+  },
+  "MES": {
+   "kategoria": "mes",
+   "pole_profilu": "mes_wytrzymalosc"
+  },
+  "GD&T": {
+   "kategoria": "pojecie",
+   "pole_profilu": null
+  },
+  "BOM": {
+   "kategoria": "pojecie",
+   "pole_profilu": null
+  },
+  "STM32": {
+   "kategoria": "embedded",
+   "pole_profilu": "systemy_wbudowane"
+  },
+  "ESP32": {
+   "kategoria": "embedded",
+   "pole_profilu": "systemy_wbudowane"
+  },
+  "FreeRTOS": {
+   "kategoria": "embedded",
+   "pole_profilu": "systemy_wbudowane"
+  },
+  "Zephyr": {
+   "kategoria": "embedded",
+   "pole_profilu": "systemy_wbudowane"
+  },
+  "Altium": {
+   "kategoria": "elektronika",
+   "pole_profilu": null
+  },
+  "KiCad": {
+   "kategoria": "elektronika",
+   "pole_profilu": null
+  },
+  "CAN": {
+   "kategoria": "magistrala",
+   "pole_profilu": null
+  },
+  "SPI": {
+   "kategoria": "magistrala",
+   "pole_profilu": null
+  },
+  "I2C": {
+   "kategoria": "magistrala",
+   "pole_profilu": null
+  },
+  "UART": {
+   "kategoria": "magistrala",
+   "pole_profilu": null
+  },
+  "BLDC": {
+   "kategoria": "pojecie",
+   "pole_profilu": null
+  },
+  "PCB": {
+   "kategoria": "pojecie",
+   "pole_profilu": null
+  },
+  "BMS": {
+   "kategoria": "pojecie",
+   "pole_profilu": null
+  },
+  "EMC": {
+   "kategoria": "pojecie",
+   "pole_profilu": null
+  },
+  "HIL": {
+   "kategoria": "pojecie",
+   "pole_profilu": null
+  },
+  "ISO 26262": {
+   "kategoria": "norma",
+   "pole_profilu": "fmea_hara_iso26262"
+  },
+  "IEC 61508": {
+   "kategoria": "norma",
+   "pole_profilu": null
+  },
+  "ISO 13849": {
+   "kategoria": "norma",
+   "pole_profilu": null
+  },
+  "ISO 12100": {
+   "kategoria": "norma",
+   "pole_profilu": null
+  },
+  "FMEA": {
+   "kategoria": "safety",
+   "pole_profilu": "fmea_hara_iso26262"
+  },
+  "FTA": {
+   "kategoria": "safety",
+   "pole_profilu": "fmea_hara_iso26262"
+  },
+  "HARA": {
+   "kategoria": "safety",
+   "pole_profilu": "fmea_hara_iso26262"
+  },
+  "ASIL": {
+   "kategoria": "safety",
+   "pole_profilu": null
+  },
+  "lidar": {
+   "kategoria": "sensor",
+   "pole_profilu": null
+  },
+  "IMU": {
+   "kategoria": "sensor",
+   "pole_profilu": null
+  },
+  "GPS RTK": {
+   "kategoria": "sensor",
+   "pole_profilu": null
+  },
+  "mikrokontroler": {
+   "kategoria": "embedded",
+   "pole_profilu": "systemy_wbudowane"
+  }
+ },
+ "synonimy": {
+  "CPP": "C++",
+  "C plus plus": "C++",
+  "Robot Operating System": "ROS 2",
+  "ROS2": "ROS 2",
+  "FEM": "MES",
+  "metoda elementów skończonych": "MES",
+  "skaner laserowy": "lidar",
+  "LiDAR": "lidar",
+  "mikrokontrolery ST": "STM32",
+  "Zephyr RTOS": "Zephyr",
+  "język C": "C",
+  "norma ISO26262": "ISO 26262",
+  "ISO26262": "ISO 26262",
+  "Failure Mode and Effects Analysis": "FMEA",
+  "Controller Area Network": "CAN",
+  "Catia V5": "CATIA",
+  "Py": "Python",
+  "magistrala CAN": "CAN",
+  "mikrokontrolery": "mikrokontroler",
+  "mikrokontrolerów": "mikrokontroler"
+ },
+ "literowki_reczne": {
+  "Pytom": "Python",
+  "RROS2": "ROS 2",
+  "Linuxx": "Linux",
+  "Solidwroks": "SolidWorks"
+ },
+ "pojecia_dziedzinowe": {
+  "testy terenowe": [
+   "poligon",
+   "wyjazd",
+   "w terenie",
+   "testach terenowych"
+  ],
+  "dokumentacja": [
+   "dokumentacj",
+   "interfejs"
+  ],
+  "integracja sprzętu i oprogramowania": [
+   "integracj",
+   "uruchomi"
+  ]
+ },
+ "poziomy": {
+  "ekspercki": 5,
+  "bardzo dobry": 4,
+  "zaawansowany": 4,
+  "dobry": 3,
+  "średniozaawansowany": 3,
+  "średnio-zaawansowany": 3,
+  "podstawowy": 2
+ },
+ "role": {
+  "Inżynier ROS": "inzynier_ros",
+  "Konstruktor Mechanik": "konstruktor_mechanik",
+  "Inżynier Safety / ISO 26262": "inzynier_safety_iso26262",
+  "Inżynier Integracji i Testów Poligonowych": "inzynier_integracji_i_testow_poligonowych",
+  "Inżynier Percepcji / AI": "inzynier_percepcji_ai",
+  "Inżynier Elektronik / Embedded": "inzynier_elektronik_embedded"
+ },
+ "kierunki": {
+  "automatyka i robotyka": "automatyka_i_robotyka",
+  "mechatronika": "mechatronika",
+  "informatyka": "informatyka",
+  "mechanika i budowa maszyn": "mechanika_i_budowa_maszyn",
+  "elektronika": "elektronika"
+ }
+}

@@ -1,0 +1,18 @@
+Uruchomienie z lokalnym modelem (Ollama) – Lab 3
+
+1. Zainstaluj Ollamę (https://ollama.com) i pobierz model:
+     ollama pull qwen2.5:7b
+2. Zainstaluj biblioteki Pythona:
+     pip install pdfplumber jsonschema requests
+     pip install rapidfuzz        (opcjonalnie; bez niego działa własna implementacja miar podobieństwa)
+   Do odczytu czcionek bez mapowania Unicode przydaje się też narzędzie pdftotext (pakiet poppler).
+3. Rozpakuj paczkę, folder z PDF-ami nazwij Kandydaci i uruchom:
+     python pipeline.py --input Kandydaci --out wyniki --backend ollama --model qwen2.5:7b
+   Inny model: --model llama3.1:8b. Serwer Ollamy musi działać (domyślnie http://localhost:11434).
+4. Wyniki: wyniki/baza_kandydatow.json (baza główna), baza_profili.json, korekty.csv, flagi.csv, raport_jakosci.json.
+   Liczby z raport_jakosci.json wpisz do sprawozdania zamiast wartości z ekstraktora regułowego.
+Uwaga: przetwarzanie ok. 300 kandydatów modelem 7B na CPU może trwać wiele godzin; do testu wskaż folder z kilkoma kandydatami.
+
+Po przebiegu z modelem surowe odpowiedzi są zapisane w wyniki/llm_odpowiedzi.json. Czyszczenie, walidację i raport można przeliczyć bez ponownego pytania modelu:
+     python pipeline.py --input Kandydaci --out wyniki --backend ollama --reuse-llm --key klucz_usterek.csv
+Przy niezgodności sentymentu modelu i reguł obowiązuje wynik reguł; wynik modelu jest zapisany w polu sentyment_llm.
