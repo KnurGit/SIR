@@ -1,0 +1,16 @@
+Szymon Kaczmarek pracuje w naszej firmie od maja 2025 roku jako programista
+C++ w wymiarze około 20 godzin tygodniowo, a od listopada 2025 w zespole
+robotyki. Przez pierwsze miesiące zajmował się stosunkowo prostymi zadaniami:
+narzędziami pomocniczymi, testami jednostkowymi i drobnymi poprawkami w
+bibliotekach. Wykonywał je poprawnie, a jego kod był czytelny, choć rzadko pisał
+testy bez przypomnienia.
+Po przejściu do zespołu robotyki szybko odnalazł się w ekosystemie ROS 2, jednak
+jego praca przy większych funkcjach wymagała jeszcze sporej opieki starszych
+programistów, zwłaszcza w kwestiach architektury i przeglądu kodu. W zespole jest
+lubiany i zwykle dotrzymuje terminów, a w okresach egzaminacyjnych uprzedza z
+wyprzedzeniem o mniejszej dostępności. Nie mam danych o jego osiągnięciach w
+konkursach robotycznych poza tym, co sam o nich opowiadał, i nie miałam okazji
+oceniać jego pracy w zespole studenckim. Oceniam go neutralnie: obiecujący,
+pracowity junior, który z czasem może stać się samodzielnym inżynierem.
+Mgr inż. Renata Dudek, opiekun praktyk i kierownik zespołu robotyki, AeroSoft Sp. z
+o.o., 2026.11.12

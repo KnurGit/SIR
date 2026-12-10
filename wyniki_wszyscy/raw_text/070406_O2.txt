@@ -1,0 +1,17 @@
+Opinia – R. Kamiński (projekt AutoCart)
+22.10.2026
+W projekcie AutoCart byłem liderem zespołu oprogramowania. Robert był naszym kierownikiem
+projektu przez cztery lata. Opinia, o którą mnie poproszono, nie będzie jednoznacznie pozytywna.
+Robert dobrze radzi sobie z klientem i zarządem, ale w zespole bywa konfliktowy. Pod presją terminu
+podejmował decyzje techniczne bez konsultacji z zespołem (np. zmiana platformy obliczeniowej trzy
+miesiące przed pilotażem), a sprzeciw traktował jako brak lojalności. Z sześciu programistów czterech
+odeszło z projektu w ciągu roku. Atmosfera na spotkaniach była napięta.
+Formalnie podlegało mu 8 osób z działu R&D – pozostali członkowie zespołu, o których mowa w CV, byli
+podwykonawcami lub pracownikami innych działów w niepełnym wymiarze. Budżet projektu został
+przekroczony o ok. 15%, co zostało zaakceptowane przez zarząd jako aneks.
+Jego wiedza o ROS i C++ jest bardzo ogólna i nie pozwala mu oceniać rozwiązań software'owych.
+Uważam, że w projekcie z dużym udziałem oprogramowania potrzebowałby silnego lidera
+technicznego obok siebie.
+Sebastian Rogalski
+Lead Software Engineer
+MechaTron Solutions

@@ -1,0 +1,56 @@
+Functional Safety Manager | ISO 26262 | ASIL D
+Grzegorz Wojciechowski
+Adres: 31-526 Kraków, ul. Grzegórzecka 77 — Telefon: +48 501 090 412 — E-mail: g.wojciechowski@fusa-
+consulting.eu — Data urodzenia: 1980-04-19
+Streszczenie
+Ekspert bezpieczeństwa funkcjonalnego z 13-letnim doświadczeniem w automotive (układy
+hamulcowe, układy kierownicze, ADAS). Kierowałem analizami HARA, FMEA, FTA i DFA
+dla systemów do ASIL D. Certyfikowany TÜV Functional Safety Expert. Wieloletnie
+doświadczenie w zarządzaniu wymaganiami (IBM DOORS, Polarion) i w audytach procesów
+zgodnie z ISO26262:2018 oraz ASPICE.
+1 Doświadczenie
+Functional Safety Manager (B2B) 2020.06 – obecnie
+FuSa Consulting Wojciechowski (jednoosobowa działalność), projekty dla Tier-1 w DE i PL
+prowadzenie Safety Case dla elektrycznego układu kierowniczego (ASIL D)
+moderowanie warsztatów HARA i wyznaczanie Safety Goals
+przeglądy FMEA/FTA, analizy DFA, metryki SPFM/LFM
+audyty i assesmenty procesów, szkolenia dla zespołów
+Senior Safety Engineer → Team Leader
+BrakeTech Automotive Poland sp. z o.o., Kraków
+koncepcje bezpieczeństwa dla ABS/ESC
+zarządzanie wymaganiami w IBM DOORS, traceability
+kierowanie zespołem 6 inżynierów safety
+Inżynier jakości / niezawodności
+Elektromotor Kraków S.A.
+analizy FMEA procesowe i konstrukcyjne
+8D, Ishikawa, PPAP
+2013.02 – 2020.05
+2005.09 – 2013.01
+2 Wykształcenie
+Elektronika i Telekomunikacja, mgr inż.
+AGH w Krakowie
+Studia podyplomowe: Zarządzanie jakością
+Uniwersytet Ekonomiczny w Krakowie
+1999 – 2004
+2010 – 2011
+3 Kompetencje
+Safety: ISO 26262 (wszystkie części), ISO 21448 SOTIF, IEC 61508, HARA, FMEA, FMEDA,
+FTA, DFA
+Wymagania: IBM DOORs, Polarian ALM, Jama – podstawy, SysML (czytanie)
+Procesy: ASPICE (CL2/CL3), IATF 16949, 8D
+Narzędzia: medini analyze, APIS IQ-FMEA, Isograph Reliability Workbench
+4 Certyfikaty
+TÜV SÜD – Functional Safety Expert (ISO 26262) – 2019
+TÜV SÜD – Functional Safety Engineer (ISO 26262) – 2016
+Intacs ASPICE Provisional Assessor (2018)
+Prawo jazdy kat. B
+5 Języki obce
+niemiecki – C1
+angielski – C1
+polski – ojczysty
+6 Dodatkowe informacje
+Współpraca B2B, preferowana praca hybrydowa
+Gotowość do delegacji: ok. 4 dni/mies.
+Dostępność: od 01.2027 (wypowiedzenie umowy z klientem – 6 tyg.)
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z
+Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO).

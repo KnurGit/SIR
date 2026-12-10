@@ -1,0 +1,31 @@
+PROFILE / ENGINEERING
+IGA SZYMAŃSKA
+Młodsza inżynierka firmware | STM32, RTOS i testy
+Rzeszów / iga.szymanska@example.com / +48 000 001 009
+Specjalistka w obszarze: elektronikę wbudowaną. Doświadczenie łączy prace przy projekcie „Rejestrator zasilania
+AMR” oraz zadania związane z „Płytka pomiarowa CAN”. W praktyce koncentruje się na obserwowalnych
+wynikach, przekazywaniu informacji między zespołami i weryfikacji decyzji na rzeczywistych stanowiskach.
+Współpracownicy wskazują, że jest dociekliwa i dokładnie opisuje krok po kroku warunki wystąpienia błędu.
+HISTORIA ZAWODOWA
+Junior embedded developer | CircuitNest Robotics (firma fikcyjna)
+07.2025–2026/10
+Odpowiedzialność za rejestrator zasilania amr: zapis zdarzeń spadków napięcia i odtwarzanie dziennika po restarcie
+mikrokontrolera. W swoim opisie zakresu prac podaję: samodzielnie uruchomiłam całą sieć CAN. Wynik:
+przygotowała powtarzalne testy restartu, które ujawniły błąd zapisu do pamięci (wewnętrzny pomiar projektowy).
+Członkini zespołu prototypowego | Studenckie Koło Elektroniki (podmiot fikcyjny)
+2022–2025
+Udział w zadaniach związanych z płytka pomiarowa can: uruchomienie prototypu z magistralą komunikacyjną w
+laboratorium uczelnianym. Dokumentowanie przypadków testowych i kontakt z innymi specjalizacjami.
+PROJEKTY TECHNICZNE
+Rejestrator zasilania AMR: zapis zdarzeń spadków napięcia i odtwarzanie dziennika po restarcie mikrokontrolera
+Płytka pomiarowa CAN: uruchomienie prototypu z magistralą komunikacyjną w laboratorium uczelnianym
+KOMPETENCJE
+• STM32, podstawy FreeRTOS, C/C++, UART, SPI, debugowanie JTAG i oscyloskop; FreeRTOOS (zapis w
+notatkach kandydata)
+• C plus plus / STM32; analiza działań i raportowanie
+• Kompetencje obszarowe: mikrokontroler, bufor, diagnostyka; praca w zespole projektowym
+• Język angielski B2; komunikacja projektowa; gotowość do współpracy przy integracji
+EDUKACJA / LICENCJE
+Politechnika Rzeszowska, inż. elektronika (2025); projekt studencki STM32.
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

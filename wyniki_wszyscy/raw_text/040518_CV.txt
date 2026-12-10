@@ -1,0 +1,44 @@
+Ewa Sikora
+Studentka informatyki · Linux · homelab · CI/CD
+Rzeszów • tel. 0048-511-307-922 • ewa.sikora.it@example.pl • ur. 2006.02.14 • github.com/esikora-lab
+PROFIL
+Studentka II roku informatyki, pasjonatka Linuksa i administracji systemami. W domu utrzymuję homelab
+(Proxmox, kontenery, self-hosting). Chcę rozwijać się jako DevOps w projekcie, który ma realny sprzęt i
+dane.
+WYKSZTAŁCENIE
+Informatyka, I stopień (inż.)
+Politechnika Rzeszowska | X.2025 – obecnie
+średnia 4,02
+Technikum Informatyczne – technik informatyk
+Rzeszów | IX.2021 – IV.2025
+kwalifikacje INF.02 i INF.03
+DOŚWIADCZENIE
+Członkini sekcji IT, Koło Naukowe Pojazdów Autonomicznych „Torus” (od 03/2026)
+– pipeline CI w GitLab CI dla repozytorium dokumentacji
+– porządkowanie serwera plików koła
+Pomoc IT (staż wakacyjny), Szkoła Podstawowa nr 12 (lato 2025)
+– konfiguracja pracowni komputerowej, sieć, drukarki
+PROJEKTY
+Homelab – Proxmox, Docker, Nginx reverse proxy, Nextcloud, kopie zapasowe – od 2023
+Skrypty Bash do backupu – automatyczne kopie zapasowe z rotacją, open source
+Bot do monitoringu serwera – Python + Telegram, powiadomienia o awariach
+UMIEJĘTNOŚCI
+(cid:127) Linux (Debian, Arch) / Linnux – 4/5
+(cid:127) Bash – 4/5
+(cid:127) Git – 4/5
+(cid:127) CI/CD – GitLab CI, Jenkins – zaawansowany
+(cid:127) Docker – 3/5
+(cid:127) Python – 3/5
+(cid:127) Proxmox – 3/5
+(cid:127) Sieci komputerowe – 3/5
+(cid:127) ROS 2 – 1/5
+JĘZYKI OBCE
+(cid:127) angielski – B2
+UPRAWNIENIA I CERTYFIKATY
+(cid:127) Kwalifikacje zawodowe INF.02 i INF.03
+(cid:127) Prawo jazdy kat. B
+INFORMACJE DODATKOWE
+(cid:127) 20 h tygodniowo, także weekendy, wakacje i sesja
+(cid:127) chętnie jeżdżę na zawody
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem
+Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).

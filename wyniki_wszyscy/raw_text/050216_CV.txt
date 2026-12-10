@@ -1,0 +1,54 @@
+Curriculum Vitae
+INFORMACJE
+OSOBISTE
+Imię i nazwisko Kamil Grabowski
+Miejsce zamieszkania Katowice
+Telefon 602 117 493
+E-mail kamil.grabowski.fusa@example.com
+Profil Inżynier bezpieczeństwa funkcjonalnego z doświadczeniem w analizach
+HARA i FMEA dla branży motoryzacyjnej oraz w ocenie ryzyka maszyn.
+DOŚWIADCZENIE
+ZAWODOWE
+V 2023 – do dziś Safety Engineer
+SafeDrive Consulting sp. z o.o., Katowice
+▪ przygotowywanie analiz HARA i FMEA dla klientów automotive
+▪ tworzenie wymagań bezpieczeństwa funkcjonalnego
+▪ wspieranie przygotowania safety case
+IX 2021 – IV 2023 Inżynier automatyk
+FlowLogic Automation sp. z o.o., Katowice
+▪ programowanie sterowników PLC
+▪ przeprowadzanie oceny ryzyka maszyn wg ISO 12100
+WYKSZTAŁCENIE I
+SZKOLENIA
+marzec 2020 – lipiec 2021 Automatyka i Robotyka (mgr inż.)
+Politechnika Śląska, Wydział Automatyki, Elektroniki i Informatyki
+Praca dyplomowa: Analiza HARA dla układu automatycznego parkowania
+październik 2016 – luty Automatyka i Robotyka (inż.)
+2020 Politechnika Śląska, Wydział Automatyki, Elektroniki i Informatyki
+UMIEJĘTNOŚCI
+OSOBISTE
+Języki obce
+Język
+angielski
+Rozumienie
+B2
+Mówienie
+B2
+Pisanie
+B2
+Bezpieczeństwo ISO 26262 – certyfikowany inżynier, HARA, FMEA, FTA, ISO 13849, ISO
+12100
+Narzędzia APIS IQ-FMEA, medini analize, Excel VBA
+Automatyka PLC Siemens, EPLAN
+PROJEKTY
+HARA dla systemu praca magisterska oraz projekt dla klienta
+parkowania
+FMEA układu hamulcowego dla dostawcy Tier 2, ponad 200 trybów awarii
+Ocena ryzyka maszyn dyrektywa maszynowa, ISO 13849
+DODATKOWE
+INFORMACJE
+Certyfikaty, uprawnienia ▪ ISO 26262 – certyfikowany inżynier bezpieczeństwa funkcjonalnego (2023)
+▪ Prawo jazdy kat. B
+Zainteresowania piłka nożna, gry strategiczne
+Wyrażam zgodę na przetwarzanie danych osobowych zawartych w niniejszym dokumencie do realizacji procesu rekrutacji zgodnie z
+Rozporządzeniem (UE) 2016/679 z 27.04.2016 r.

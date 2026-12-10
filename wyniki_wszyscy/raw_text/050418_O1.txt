@@ -1,0 +1,17 @@
+Od
+Rola
+Data
+Temat
+mgr inż. Bogdan Frelek
+Kierownik firmware, Ferryt
+7 lipca 2026
+Notatka o Pawle Górskim
+Prowadzę firmware, w którym Paweł Górski trzyma rozruch i CAN. Nie zaglądam na jego GitHub i
+nie potwierdzam wpisu o otwartym kodzie. Opisuję moduł, który jest w naszym repozytorium.
+Watchdog i bootloader, które utrzymuje, zachowują się przewidywalnie. Jak obraz jest zły, aplikacja
+nie startuje. Na przeglądzie mówi krótko, czasem za krótko dla osoby, która nie siedzi w rejestrze.
+Poprawki schodzą wolniej, niż chciałby sprint, i zwykle są kompletne. Z młodszymi bywa szorstki. Z
+diagnostyką rozmawia licznikiem, nie opisem nastroju.
+Nie składam rekomendacji ani odmowy. Do roli przy rozruchu fragment, który znam, jest twardy i
+używalny. Czy angielski jest B2 i czy konto, o którym pisze, żyje, niech sprawdzi ktoś innym
+narzędziem niż przegląd naszego gita. Ja podpisuję się pod timeoutem, nie pod profilem.

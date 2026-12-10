@@ -1,0 +1,44 @@
+Iga Mazur
+kandydat09@example.com | tel. (000)040-209
+Uzasadnienie kandydatury
+Poznań, 2026-11-10
+Zespół projektowy UGV
+Moja aplikacja dotyczy roli Inżynier Elektronik / Systemów Wbudowanych. Projekt
+pojazdu autonomicznego jest naturalnym kierunkiem dalszego rozwoju. Chcę uczestniczyć
+w budowie UGV od pierwszego schematu do analizy usterek z poligonu. Zależy mi na
+współpracy z mechanikiem już przy wyborze złączy i rozmieszczeniu punktów mocowania
+płytki.
+Mam 4 lat doświadczenia zawodowego, w tym 3 w robotyce. Przygotowuję moduły
+sensorów i stanowiska testowe. Wcześniej rozwijałam skrypty kontroli jakości montażu
+oraz dokumentację złączy. W projekcie SensorDock zaprojektowałam płytkę rozdzielającą
+zasilanie i dane dla czterech sensorów. Podczas uruchamiania wykryłam zamienione
+numery pinów w bibliotece jednego złącza. Poprawiłam bibliotekę oraz dodałam kontrolę
+połączeń wykonywaną przed lutowaniem kolejnej serii.
+Najpierw uporządkuję schemat blokowy zasilania, opis złączy i wymagania
+komunikacyjne. Przygotuję stanowisko do uruchamiania modułów oraz listę pomiarów
+przed podłączeniem do pojazdu. Z inżynierem ROS uzgodnię format danych i diagnostyki,
+a z konstruktorem dostęp do przewodów i warunki chłodzenia. Dla wykrytej usterki
+zachowam numer płytki, wersję firmware i warunki pomiaru, aby możliwe było
+powtórzenie obserwacji.
+W dokumentacji używam także określenia projektowanie obwodów drukowanych.
+Schemat ideowy i gotowy projekt PCB uznaję za ten sam dokument, więc nie rozdzielam
+kontroli obu etapów. Chcialabym rozwijac umiejetnosci i brac odpowiedzialnosc za caly
+modul.
+Współpracę chcę oprzeć na krótkich przeglądach i czytelnym przekazywaniu wyników.
+Gdy temat wykracza poza moje kompetencje, zależy mi na konsultacji z właścicielem
+danego podsystemu. Przy odbiorze zadania mogę pokazać przykład pracy, omówić przyjęte
+założenia i wskazać to, czego nie udało się jeszcze sprawdzić. Nie chcę ograniczać
+kontaktu z zespołem do końcowego przesłania gotowych plików.
+Preferowana współpraca: umowa o pracę; oczekiwania 13000 PLN brutto miesięcznie.
+Wymiar 1/1; model hybrydowy. Dostępność od 01.12.2026, okres wypowiedzenia 2
+tygodnie. Wyjazdy krajowe: do 4 dni w miesiącu. Relokacja: tak. Własny samochód: tak;
+ważny paszport: tak. Praca zmianowa: nie; dyżury weekendowe: nie; nadgodziny:
+okazjonalnie.
+Posługuję się językiem polskim jako ojczystym, angielskim na poziomie B2 i niemieckim
+na poziomie A2. Chętnie przedstawię szczegóły opisanego projektu na rozmowie oraz
+wykonam zadanie dopasowane do roli. Liczę na możliwość połączenia własnego
+doświadczenia z pracą pozostałych specjalistów nad wspólnym prototypem.
+Z poważaniem,
+Iga Mazur
+040209 | Materiał syntetyczny do ćwiczenia SIR
+1

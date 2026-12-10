@@ -1,0 +1,27 @@
+Od:
+Firma:
+Data:
+Temat:
+Iwona Szczepańska, Kierownik zespołu inżynierii danych
+CloudKern Sp. z o.o.
+4 listopada 2026
+Opinia o pracy Eweliny Borkowskiej
+Ewelina Borkowska pracowała w moim zespole w CloudKern Sp. z o.o. od lipca 2021 do kwietnia 2024
+roku jako inrzynier danych. Przyszła do nas zaraz po studiach magisterskich na UAM i przez prawie
+trzy lata budowała potoki danych dla klientów z branży produkcyjnej.
+Najlepiej pamiętam projekt dla producenta opakowań, dla którego budowaliśmy hurtownię danych w
+PostgreSQL. Ewelina napisała większość potoków ETL w Pythonie i Sparku, które co noc ściągały
+dane z dwunastu linii produkcyjnych. Sama dodała kontrole jakości danych na wejściu: duplikaty,
+brakujące znaczniki czasu, wartości spoza zakresu czujnika. Po kilku tygodniach wyszło, że jedna z linii
+od miesięcy wysyłała zdublowane rekordy i zawyrzała wskaźnik wydajności o kilka procent.
+Pythona i Sparka zna bardzo dobrze, a jej kod byl jednym z najczytelniejszych w zespole.
+Przygotowywala tez pulpity w Grafanie dla kierownikow zmian i umiala rozmawiac z nimi bez zargonu.
+W 2022 roku zdala egzamin Google Professional Data Engineer.
+Ewelina łatwo nawiązuje kontakty i często to ona dowiadywała się od innych zespołów, że ktoś już
+rozwiązał nasz problem. Dokumentację zostawiała na później i trzeba się było o nią upominać. Kontrole
+jakości danych, które wtedy dopisała klient od opakowań ma u siebie do dziś.
+Iwona Szczepańska
+Kierownik zespołu inżynierii danych
+CloudKern Sp. z o.o.
+ul. Głogowska 210, 60-104 Poznań
+Poznań

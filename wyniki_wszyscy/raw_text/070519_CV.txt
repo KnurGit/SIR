@@ -1,0 +1,42 @@
+´
+MAGDALENA ZIELINSKA
+Inz˙ynier Elektroniki i Uk(cid:32)lado´w Sterowania
+PODSUMOWANIE PROFILU
+DANE
+Inz˙ynier elektroniki oraz ukl(cid:32)ady sterowania z blisko 4-letnim staz˙em
+w projektowaniu pl(cid:32)yt drukowanych PCB i oprogramowania ukl(cid:32)adowego.
+Data ur.: 05-03-1996
+Specjalizuje sie w projektowaniu system´ow zasilania, sterownik´ow naped´ow
+Tel: +48-505-999-888
+oraz integracji czujnik´ow w robotach autonomicznych. Posiadam praktyczna
+Tel alt: 505999888
+znajomo´s´c jezyk´ow C++, CPP, C plus plus oraz C++17 pod systemy czasu
+E-mail: m.zielinska.ee@gmail.com
+rzeczywistego RTOS i ´srodowisko ROS (Robot Operating System).
+Rzesz´ow, Polska
+´
+DOSWIADCZENIE ZAWODOWE
+SKILLS
+Inz˙ynier Elektronik 02.2021 – 10.2024
+ElectroBot Sp. z o.o., Rzesz´ow
+(cid:136) Projektowanie PCB (Altium)
+(cid:136) Projektowanie wielowarstwowych pl(cid:32)yt PCB w programie Altium Designer.
+(cid:136) STM32, ARM, RTOS
+(cid:136) Programowanie ukl(cid:32)ad´ow mikrokontroler´ow STM32 w jezyku C++17 i
+(cid:136) C++, CPP, C plus plus
+skryptach Pytom.
+(cid:136) Pytom, Python (skrypty)
+(cid:136) Implementacja zabezpieczen´ przeciwpradowych oraz norm bezpieczen´stwa
+ISO 26262. (cid:136)
+Linuxx, ROS
+M(cid:32)lodszy Elektronik 06/2019 – 01/2021 (cid:136)
+Znajomo´s´c ISO 26262
+CircuitLab, Rzesz´ow
+(cid:136) Brak nadwraz˙liwo´sci
+(cid:136) Montaz˙ element´ow SMD/THT oraz uruchamianie p(cid:32)lyt sterujacych pod
+Linuxx.
+WYKSZTAL(cid:32) CENIE
+Politechnika Rzeszowska
+Wydzial(cid:32) Elektrotechniki i Informatyki
+Kierunek: Elektronika i Telekomunikacja (Inz˙ynier)
+2015 – 2019

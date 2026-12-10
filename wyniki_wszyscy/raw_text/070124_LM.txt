@@ -1,0 +1,32 @@
+Aleksandra Pawlak | Kraków | 512 774 390 | ola.pawlak.robotics@outlook-mail.com
+Kraków, 6.11.2026
+Projekt R&D – Autonomiczna Platforma Mobilna
+Dział HR
+Zgłoszenie na stanowisko: In˙zynier Nawigacji i AI
+Szanowni Pan´stwo,
+chciałabym zgłosi´c swoja˛ kandydatur˛e na stanowisko In˙zyniera Nawigacji i AI w zespole
+projektuja˛cym nowa˛ platform˛e AMR. Nawigacja autonomiczna fascynuje mnie od pocza˛tku
+studiów – w kole naukowym budowali´smy łazik na zawody University Rover Challenge, a ja
+odpowiadałam za moduł autonomicznej jazdy. To wtedy napisałam swój pierwszy system SLAM
+i od tamtej pory wiem, ˙ze chc˛e si˛e tym zajmowa´c zawodowo.
+Obecnie pracuj˛e w firmie Krakbot jako młodsza in˙zynier robotyki. Konfiguruj˛e stos
+nawigacyjny Nav2 dla robota inspekcyjnego, przygotowuje mapy hali testowej i analizuj˛e
+jako´s´c lokalizacji. Pisz˛e du˙zo narz˛edzi w Pythonie do analizy logów, porównywania trajektorii i
+automatyzacji testów w symulatorze Gazebo. Znam dobrze Robot Operating System 2 – tworz˛e
+własne w˛ezły, pliki launch i konfiguracje parametrów. Mam za soba˛ udział we wdro˙zeniach
+robotów u klientów, gdzie sprawdzałam działanie nawigacji w rzeczywistych warunkach.
+Uwa˙zam si˛e za ekspertk˛e w dziedzinie SLAM, bo nie tylko korzystam z gotowych narz˛edzi,
+ale rozumiem jak działaja˛ od ´srodka – w pracy in˙zynierskiej zaimplementowałam algorytm od
+podstaw i oceniłam jego dokładno´s´c. Interesuj˛e si˛e te˙z wizja˛komputerowa˛i uczeniem gł˛ebokim,
+obecnie robi˛e kurs z detekcji obiektów i chciałabym wykorzysta´c t˛e wiedz˛e w Pan´stwa projekcie.
+Jestem bardzo zmotywowana i dyspozycyjna. Mog˛e pracowa´c w laboratorium cztery dni w
+tygodniu, jestem gotowa na wyjazdy do klientów nawet połow˛e czasu i nie mam problemu z
+dojazdem samochodem do zakładów poza miastem. Ch˛etnie bior˛e te˙z dy˙zury weekendowe i
+zostaj˛e po godzinach, gdy projekt tego wymaga. Mog˛e rozpocza˛´c prac˛e od zaraz.
+Wiem, ˙ze mam jeszcze wiele do nauczenia, ale szybko si˛e ucz˛e i lubi˛e trudne problemy.
+Szczególnie zale˙zy mi na pracy w zespole, w którym b˛ed˛e mogła uczy´c si˛e od do´swiadczonych
+in˙zynierów nawigacji i bra´c udział w testach na prawdziwym robocie. B˛ed˛e wdzi˛eczna za
+mo˙zliwo´s´c rozmowy. Z powa˙zaniem i nadzieja˛na kontakt!
+Pozdrawiam
+Aleksandra (Ola) Pawlak
+tel. 512774390

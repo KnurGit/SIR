@@ -1,0 +1,19 @@
+Poczta
+Odp: opinia o Krzysztofie D.
+Od: Łukasz Waligóra <l.waligora@robofab.pl>
+Wysłano: 30.10.2026 o 17:22
+Do: rekrutacja.amr@rnd-amr.pl
+Dzień dobry,
+pracuję z Krzyśkiem przy robocie RF-2 – ja integruję elektronikę i software, on robi mechanikę. Konstrukcje są
+ok, ale chciałbym zwrócić uwagę na kilka rzeczy.
+Krzysiek mieszka daleko (ok. 2,5 h jazdy) i przyjeżdża do nas do Krakowa średnio raz na tydzień, czasem
+rzadziej. Gdy na integracji wychodzi problem z mechaniką, czekamy kilka dni na jego przyjazd albo
+poprawiamy sami. Przy odbiorach w szpitalu był tylko jeden dzień, resztę robiliśmy bez niego. Wyjazdów
+dłuższych nie bierze w ogóle.
+Druga sprawa: mocowania czujników w pierwszej wersji nadwozia nie uwzględniały pola widzenia lidaru i
+kabli – Krzysiek nie zna ROS-a ani tego, jak działają czujniki, więc nie przewidział problemu. To nie zarzut do
+konstruktora, ale w CV pisze o znajomości ROS, a tego u nas nie było widać. Do pracy zdalnej nad modelem –
+OK. Do pracy przy prototypie na co dzień – raczej nie.
+Pozdrawiam
+Łukasz Waligóra
+Inżynier integracji, RoboFab Kraków

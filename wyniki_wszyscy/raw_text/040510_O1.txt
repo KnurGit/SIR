@@ -1,0 +1,18 @@
+WYDZIAŁ ELEKTROTECHNIKI I INFORMATYKI, POLITECHNIKA LUBELSKA
+Lublin, 23.10.2026
+Opinia
+Pani Zofia Michalak jest członkinią koła pojazdów autonomicznych od stycznia 2024 roku i jest
+jedną z najbardziej wartościowych osób w dziale symulacji. Zbudowała od podstaw środowisko
+testowe w CARLA oraz system automatycznych testów symulacyjnych, który znacząco podniósł
+jakość oprogramowania koła.
+Pani Zofia wyróżnia się samodzielnością i inżynierskim podejściem do narzędzi – nie tylko
+korzysta z gotowych rozwiązań, ale tworzy narzędzia, z których korzystają inni, także spoza naszej
+uczelni. Jej generator torów jest dziś standardem w kilku zespołach studenckich.
+Doceniam również jej umiejętność analitycznego myślenia i dociekliwość. Rekomenduję Panią
+Zofię na stanowisko związane z symulacją i infrastrukturą testową.
+Pani Zofia brała również udział w zawodach w 2025 roku, gdzie odpowiadała za przygotowanie
+środowiska testowego na miejscu. Wywiązała się z tego zadania bardzo dobrze.
+dr inż. Grzegorz Pastuszak
+opiekun koła naukowego
+Wydział Elektrotechniki i Informatyki,
+Politechnika Lubelska

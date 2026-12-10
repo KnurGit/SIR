@@ -1,0 +1,29 @@
+NOTATKA SŁUŻBOWA
+Dotyczy: opinia o pracowniku/kandydacie Magdalena Wrona
+Od: mgr Adam Nowicki
+Data: 31-10-26
+Zostałem poproszony o opinię o osobie: Magdalena Wrona, z którą pracowałem od
+stycznia 2026 r . do chwili obecnej w firmie NaviTech S.A. jako starszy inżynier
+pracujący na tym samym projekcie. Postaram się opisać swoje doświadczenia rzeczowo,
+choć muszę uprzedzić że nie wszystkie były pozytywne.
+Z tego co wiem, w swoim CV Magdalena określa sie jako ekspert w zakresie:
+diagnostyki CAN, tymczasem w praktyce nie potrafiła odczytać ramki ani użyć
+analizatora magistrali, więc każdą usterkę zgłaszano programistom jako błąd
+oprogramowania. Trudno mi pogodzić tę deklarację z tym co widziałem na co dzień, a
+dotyczy to także zadań, które powinny być dla osoby na takim poziomie podstawą.
+Wyniki testów bywały zapisywane po fakcie z pamięci, przez co raporty nie zawsze
+zgadzały się z logami. Podobne sytuacje powtarzały się w kolejnych miesiącach, mimo
+zwracania uwagi
+Zauwazylem tez, ze Magdalena zdarza sie jej pomijac szczegoly, przez co potrzebne
+byly poprawki. Ponadto rzadko wychodzi poza wlasna dziedzine i uwagi innych
+zespolow traktuje jako przeszkode. W rozmowach ona zwykle zgadzala sie z uwagami
+ale zmiany w sposobie pracy nie byly widoczne w kolejnych tygodniach.
+Nie twierdze, ze Magdalena jest zlym inzynierem, potrafi bowiem w dobrych momentach
+pokazac ze bardzo czytelnie opisuje rozwiazania techniczne, a jej notatki z
+przegladow mozna traktowac jak dokumentacje. Uwazam jednakrze, ze przed
+powierzeniem jej zadan wymagajacych samodzielnosci nalezaloby dokladnie
+zweryfikowac umiejetnosci praktyczne. Opinia wyraza moje subiektywne odczucia, lecz
+opiera sie na faktach z kilkunastu miesiecy wspolnej pracy. Kontakt: +48597405393.
+mgr Adam Nowicki
+starszy inżynier pracujący na tym samym projekcie
+tel. +48597405393

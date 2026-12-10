@@ -1,0 +1,34 @@
+NOTATKA SŁUŻBOWA
+Dotyczy: opinia o pracowniku/kandydacie Karolina Szymańska
+Od: mgr inż. Justyna Bednarz
+Data: 9.10.2026
+Niniejszym wystawiam opinię o osobie: Karolina Szymańska. Współpracowałam z nią od
+7.2020 do 6.2022 na Akademii Górniczo-Hutniczej, pełniąc funkcję: opiekun praktyk
+studenckich, dzięki czemu miałam możliwość bezpośredniej obserwacji jej pracy w
+roli: Inżynier danych i symulacji.
+Pod względem technicznym Karolina wyróżnia się znajomością takich obszarów jak
+Gazbeo, Pyhton, pandas, co przełożyło się na realne wyniki w projekcie „Raport KPI
+przejazdów”, w którym wykonano: wskaźniki skuteczności dokowania i liczby zatrzymań
+w ujęciu tygodniowym. Szczególnie cenię to, że Karolina spokojnie i systematycznie
+podchodzi do awarii i szybko znajduje przyczynę. Równie ważne jest to, że bardzo
+czytelnie opisuje rozwiązania techniczne, a jej notatki z przeglądów można
+traktować jak dokumentaciję
+Dzięki skryptom przygotowanym przez nią czas analizy logów z jednego dnia testów
+spadł z kilku godzin do kilkunastu minut. Takie sytuacje pokazują, że można na niej
+polegać, gdy stawka jest wysoka, a czas ograniczony.
+Zakres zadan realizowanych w projekcie „Zestaw scenariuszy symulacyjnych w Gazbeo”
+obejmował: przygotowanie 40 scenariuszy z przeszkodami i parametryzowanymi
+światami. Wszystko zostało oddane w terminie i bez istotnych uwag. W trakcie
+wspólpracy zauważyłam rownież że Karolina bardzo dba o jakość i sprawdza swoją
+pracę przed oddaniem co dobrze wpływa na atmosferę w zespole.
+Gdybym miala wskazac obszar do rozwoju, byloby nim to ze Karolina krytyke przyjmuje
+defensywnie i uwagi wprowadza dopiero po czasie, choc w ostatnim czasie widac
+wyrazna poprawe. Nie wplynelo to jednak na ogolna, bardzo wysoka ocene jej pracy, a
+doszwiadczenie szacuje na okolo 1 rok.
+Z pełnym przekonaniem polecam ją na stanowisko: Inżynier danych i symulacji w
+zespole projektowym zajmującym się autonomicznymi robotami mobilnymi. Jestem
+przekonana że ona szybko stanie sie wartościowym członkiem każdego zespołu. W razie
+pytań pozostaję do dyspozycji, tel. 0048795430412.
+mgr inż. Justyna Bednarz
+opiekun praktyk studenckich
+tel. 0048795430412

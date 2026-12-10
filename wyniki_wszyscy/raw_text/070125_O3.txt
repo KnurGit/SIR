@@ -1,0 +1,18 @@
+Thunderbird
+opinia - M. Sikora (AeroDrive)
+Od: Robert Pająk <r.pajak@aerodrive.pl>
+Wysłano: 2026-10-24, 19:20
+Do: rekrutacja.amr@rnd-amr.pl
+Dzien dobry,
+Michał Sikora pracował u nas w latach 2018-2020 jako programista systemów wbudowanych. Zajmował się firmware
+sterowników silników do pojazdów AGV dla lotnisk oraz testami HIL.
+Zadania wykonywał rzetelnie i terminowo, dokumentacja była na dobrym poziomie. Pracował głównie samodzielnie,
+w zespole był raczej cichy. Nie miał doświadczenia z ROS, u nas tego nie używaliśmy, więc nie wiem jak jest teraz.
+Odejście było z jego inicjatywy, rozstaliśmy się w dobrych relacjach.
+Nie mam zastrzeżeń, ale nie wyróżniał się też szczególnie na tle zespołu – był solidnym inżynierem na poziomie
+regular. Dobrze znał magistralę CAN i potrafił szybko znaleźć problem w komunikacji między sterownikami, to była
+jego najmocniejsza strona. Z rzeczy praktycznych: przy montażu prototypów zawsze prosił kogoś o sprawdzenie
+kolorów przewodów, korzystał też z wiązek z numerowanymi przewodami.
+Pozdrawiam R. Pająk
+Robert Pająk
+Kierownik Działu Elektroniki, AeroDrive Systems

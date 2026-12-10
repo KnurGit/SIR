@@ -1,0 +1,26 @@
+Szanowni Państwo,
+chcialabym zgłosić się do zespołu projektowego łazika marsjańskiego na stanowisko Inżyniera AI /
+Computer Vision. Jestem studentką trzeciego roku informatyki na Politechnice Białostockiej i od ok.
+roku zajmuję się wizją komputerową i uczeniem maszynowym, głównie w ramach koła naukowego,
+kursów online i konkursów na Kaggle. Wogóle sztuczna inteligencja zafascynowała mnie wtedy, gdy
+zobaczyłam, jak kilka linijek kodu potrafi nauczyć komputer rozpoznawać obiekty na zdjęciach, a
+łazik, który sam musi rozpoznawać skały i przeszkody, to dla mnie wymarzone zastosowanie.
+W kole naukowym KNSI byłam autorką modelu detekcji znaków drogowych opartego na YOLO, który
+przygotowaliśmy jako projekt zespołowy dla małego robota. Przygotowałam zbiór danych,
+wytrenowałam sieć w Pytorh i zbudowałam prostą aplikację demonstracyjną w Streamlit. Do
+przetwarzania obrazów używam OpenCV, w którym potrafię wykonać kalibrację kamery, filtrację,
+wykrywanie krawędzi i prostą segmentację klasyczną. Ukończyłam kurs Deep Learning Specialization
+na Coursera oraz kilka kursów Kaggle Learn, a w jednym z konkursów Kaggle zajęłam miejsce w
+pierwszych 30 procentach. Latem 2026 odbyłam też praktyki w firmie PixelSoft, gdzie pisałam
+skrypty do wstępnego przetwarzania obrazów.
+Zdaję sobie sprawę, że moja wiedza z uczenia maszynowego jest jeszcze na poziomie podstawowym:
+nie zawsze rozumiem w pełni, dlaczego dany model działa i jak go dobrze dostroić, a większość
+moich doświadczeń opiera się na gotowych architekturach i tutorialach. Nie miałam też okazji
+pracować nad projektem produkcyjnym ani z prawdziwym robotem i napewno będę musiała się
+dużo nauczyć. Jestem pracowita, sumienna i zależy mi na dobrej dokumentacji, a z zespołem chętnie
+podzielę się tym, co już wiem o klasycznej wizji komputerowej.
+Mogę poświęcić około 12 godzin tygodniowo, w trybie hybrydowym, dwa dni w tygodniu w
+laboratorium. Moje oczekiwania finansowe to około 3 tys. zł netto miesięcznie przy staż, albo stawka
+godzinowa do ustalenia. Mam prawo jazdy kategorii B. Chętnie opowiem o swoich projektach na
+rozmowie.
+Z poważaniem Weronika Szymańska tel. 515 888 000

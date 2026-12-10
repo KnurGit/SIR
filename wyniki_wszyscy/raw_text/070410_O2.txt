@@ -1,0 +1,27 @@
+Od:
+Do:
+Data:
+Temat:
+Szymon Pietrzyk <s.pietrzyk@deftech.example>
+rekrutacja@autonotech.example
+23/10/2026
+D. Wojcik - opinia
+Dzien dobry,
+zostalem poproszony o opinie o Damianie jako osoba, z ktora pracuje w zespole integracji. Chce
+przedstawic kilka faktow, bo mam wrazenie, ze CV nie oddaje w pelni rzeczywistosci.
+Stanowisko HIL sterownika napedu zbudowalem ja w 2024 roku i od tego czasu Damian z niego
+korzysta, uruchamiajac przygotowane scenariusze. Wczesniej nie pracowal z HIL – w wojsku takich
+narzedzi nie uzywal. Wiec '6 lat HIL/SIL' to moim zdaniem duza przesada, realnie to okolo poltora
+roku.
+Druga sprawa – przy integracji wyposazenia we wnetrzu kadluba platformy (ciasna komora
+elektroniki) Damian zawsze prosil, zeby ktos go zastapil. Raz musial wyjsc w polowie montazu, mowil
+ze zle sie czuje w zamknietych, ciasnych przestrzeniach. Uszanowalem to, ale przy pracach
+serwisowych w terenie to bywa problem.
+Jest dobrym organizatorem i swietnie dogaduje sie z wojskiem, ale bywa autorytarny wobec
+mlodszych inzynierow i nie lubi, gdy ktos kwestionuje jego plan testow.
+Uwazam, ze dobrze nadaje sie do koordynacji testow, ale w czesci technicznej (HIL, software)
+potrzebuje wsparcia. Pozdrawiam.
+--
+Szymon Pietrzyk
+Inzynier systemow sterowania
+DefTech Robotics

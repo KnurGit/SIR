@@ -1,0 +1,35 @@
+Ewelina Sikora
+Lublin
++48 693 401 772
+Lublin, 2026-11-04
+Rover Dynamics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 14
+35-105 Rzeszów
+List motywacyjny
+Szanowni Państwo,
+w odpowiedzi na ogłoszenie dotyczące stanowiska inżyniera sterowania i planowania ruchu w
+zespole tworzącym autonomiczny pojazd terenowy, przesyłam swoją aplikację. Od czterech lat
+zajmuję się projektowaniem algorytmów sterowania dla bezzałogowych statków powietrznych, a od
+niedawna także dla robotów naziemnych, i chciałabym rozwijać się właśnie w kierunku
+autonomicznych pojazdów lądowych.
+W firmie DroneLab Lublin odpowiadam za algorytmy stabilizacji i śledzenia trajektorii dronów
+inspekcyjnych. Projektuje regulatory w Matlabie/Simulinku, a następnie implementuje je w C++ w
+autopilocie PX4. Najciekawszym projektem był dron do inspekcji linii wysokiego napięcia, który musi
+utrzymywać pozycję w bardzo małej odległości od przewodów, mimo silnych podmuchów wiatru –
+tam zastosowaliśmy sterowanie predykcyjne z kompensacją zakłóceń. W ramach projektu
+europejskiego AgroRover pracowałam także nad sterowaniem robota rolniczego na nierównym terenie,
+co pokazało mi, jak duże znaczenie ma poślizg kół i zmienna przyczepność.
+Wierzę, że doświadczenie z dronów jest bardzo przydatne przy pojazdach terenowych. W obu
+przypadkach trzeba radzić sobie z niepewnością modelu, zakłóceniami i ograniczoną dokładnością
+lokalizacji, a każdy błąd sterowania szybko kończy się uszkodzeniem sprzętu. Nauczyłam się też
+dyscypliny testów: każdy lot poprzedzony jest symulacją, listą kontrolną i analizą ryzyka.
+Jestem licencjonowanym operatorem dronów w kategorii szczególnej, co może być przydatne przy
+mapowaniu poligonu z powietrza lub nagrywaniu przebiegu testów. Mam także uprawnienia SEP i
+prawo jazdy kat. B. Nie mam ograniczeń dotyczących pracy w terenie, w trudnych warunkach
+atmosferycznych ani wyjazdów.
+Chciałabym pracować w pełnym wymiarze godzin na umowę o pracę. Moje oczekiwania finansowe
+to 14 500 zł brutto. Mogę rozpocząć pracę od 1 stycznia 2027 r. Zapraszam do kontaktu pod
+numerem 693401772 lub mailowo.
+Z wyrazami szacunku
+Ewelina Sikora

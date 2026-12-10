@@ -1,0 +1,20 @@
+Opinia - Kacper Lis
+Od:
+Do:
+Data:
+Temat:
+Natalia Rogalska (koordynatorka projektu robota, Koło „Ślimak”)
+rekrutacja-zespol@example.com
+Pt 31.10.2026 14:22
+Opinia - Kacper Lis
+Dzień dobry,
+koordynuję projekt robota mobilnego w kole „Ślimak” i współpracuję z Kacprem od półtora roku. Kacper ma
+dobre umiejętności praktyczne, ale niestety praca zespołowa to jego najsłabsza strona. Kilka razy wszedł w
+otwarty konflikt z osobami z sekcji oprogramowania, ignorował uwagi z code review i wrzucał zmiany
+bezpośrednio na główną gałąź, przez co psuł działającą wersję robota.
+Kacper rzadko informuje zespół o postępach. Zdarzało się, że przez dwa tygodnie nie odpisywał na
+wiadomości, a potem przychodził z gotowym rozwiązaniem, które nie pasowało do reszty systemu. Nie
+prowadzi też dokumentacji – nastawy regulatora były tylko w jego notatkach.
+Merytorycznie zna regulator PID od strony praktycznej, ale LQR raczej tylko z wykładu. Uważam, że w
+zespole potrzebowałby wyraźnych zasad współpracy i kogoś, kto będzie pilnował komunikacji.
+Z pozdrowieniami, Natalia Rogalska

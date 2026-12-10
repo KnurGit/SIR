@@ -1,0 +1,43 @@
+Od:
+Do:
+Temat:
+Data:
+Łukasz Baran <baranlu@poczta.onet.pl>
+rekrutacja-amr@projekt.edu.pl
+Aplikacja – Inżynier danych i symulacji
+15-10-26
+Dzień dobry,
+Piszę do Państwa, ponieważ szukam miejsca, w którym będę mógł rozwijać się jako Inżynier danych
+i symulacji. Zespół projektowy pracujący nad autonomicznym robotem mobilnym (AMR) to dokładnie
+ten kontekst który mnie interesuje. Jestem absolwentem kierunku Informatyka (Politechnika
+Gdańska) i obecnie pracuję jako starszy inżynier w firmie SkyLine Mechatronics. Wierzę, że dobrze
+opisany scenariusz i rzetelnie przeanalizowany log są warte więcej niż najlepsza intuicja, i to jest
+moja specjalność.
+Mam 7 lat doswiadczenia zawodowego, zdobywanego miedzy innymi w firmach Carbonix
+Engineering oraz SkyLine Mechatronics. W ramach pracy zajmowalem sie glownie tworzeniu
+scenariuszy testowych, analizie logow i odtwarzaniu bledow w symulacji. Dotychczas ukonczylem 9
+projektow robotycznych, a w obszarze AMR/AGV mam zaawansowane doswiadczenie. Jako role
+alternatywna, w ktorej rowniez moge pomoc zespolowi, wskazuje: Inzynier ROS 2 i oprogramowania.
+Do najwazniejszych osiagniec zaliczam projekt „Narzedzie do odtwarzania bledow”, w ktorym
+zrealizowalem nastepujacy zakres: odtwarzanie sesji z rosbag2 i porownywanie wynikow miedzy
+wersjami oprogramowania. Rownie wazny byl dla mnie projekt „Raport KPI przejazdow” – wskazniki
+skutecznosci dokowania i liczby zatrzyman w ujeciu tygodniowym. W projekcie „Generator losowych
+map” kierowalem zespolem i odpowiadalem za podzial zadan oraz kontakt z klientem
+Na co dzień pracuję z następującymi narzędziami i technologiami: Gazbeo, Pytom 3, pandas,
+rosbag2, analiza logów. Moją znajomość Gazebo oceniam na poziomie eksperckim. Z formalnych
+kwalifikacji mogę wymienić: Kurs CAD- – w trakcie; Uprawnienia elektryczne SEP E1 do 1 kV –
+ważne do 2030; Szkolenie BHP – w trakcie.
+Mogę poświęcić na projekt 40 godzin tygodniowo, a do pracy mogę przystąpić od 2026-12-06.
+Gotowość do wyjazdów na testy robota: nie. Jeśli chodzi o ograniczenia organizacyjne i zdrowotne,
+nie mogę uczestniczyć w testach terenowych w weekendy. Pozostałe warunki pracy w laboratorium i
+na prototypie są dla mnie w pełni akceptowalne.
+Cenię informację zwrotną i wprowadzam poprawki od razu . Zależy mi na tym, by opisywać swoje
+rozwiązania w sposób zrozumiały dla pozostałych członków zespołu. Jestem też świadomy swoich
+ograniczeń: dokumentowanie wiedzy dla innych niezawsze jest moim priorytetem. W sytuacjach
+awaryjnych staram się zachować spokój i szukać przyczyny krok po kroku.
+Dziękuję za rozważenie mojej kandydatury. Chętnie opowiem o swoich projektach podczas rozmowy
+kwalifikacyjnej. Pozostaję do dyspozycji pod numerem (48) 767718589 lub adresem
+baranlu@poczta.onet.pl.
+Pozdrawiam,
+Łukasz Baran
+tel. (48) 767718589

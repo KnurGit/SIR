@@ -1,0 +1,20 @@
+WIADOMOŚĆ E-MAIL (WYDRUK Z SYSTEMU REKRUTACYJNEGO GAMEDEV)
+Od: komisja-rekrutacyjna@gamedev-studio.pl | Do: hr@zespol-0501.pl
+Temat: OPINIA O1 – KANDYDAT 050112 | Załącznik: O1_050112.pdf
+OPINIA POZYTYWNA (Przełożony / Lead Projektu)
+Kandydat: Aleksandra Michalska (ID referencyjne: 050112) | Rola: 3D Character Artist (3D)
+Okres współpracy: styczen 2025 - luty 2026 | Kontakt weryfikacyjny: +48 790 123 987
+Mam ogromną przyjemność wystawić bardzo pozytywną rekomendację dla specjalisty Aleksandra
+Michalska, z którym współpracowałem przy produkcji wymagających tytułów z gatunku Horror w
+zespole liczącym do 10 osób. Kandydat wykazał się świetnym przygotowaniem kierunkowym
+(Licencjat – Wzornictwo i Sztuka Cyfrowa) oraz biegłością w obsłudze głównego narzędzia, jakim był
+UE5 (oraz Unrela 5). Jego umiejętności w obszarze technologii Brak oraz znajomość architektury
+(1/5) i wersjonowania (2/5) wielokrotnie ratowały harmonogram sprintów. W codziennej komunikacji
+prezentuje styl wizualny, wyróżnia się wysoką kulturą osobistą i dostarcza zadania zgodnie z
+założeniami jakościowymi, co przełożyło się na wysokie oceny naszych gier (średnia 6.2/10 na
+Metacritic). Z pełnym przekonaniem polecam zatrudnienie tej osoby na stanowisku 3D Character
+Artist.
+ZATWIERDZONO FORMALNIE
+Dział Audytu i HR GameDev
+Nr rej.: 0501/12/2026
+Sygnatura pliku: 050112_O1.pdf | Szablon graficzny: Academic LaTeX Serif | Liczba znaków: 1065

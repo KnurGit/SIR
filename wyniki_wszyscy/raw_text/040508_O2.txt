@@ -1,0 +1,22 @@
+Weronika - opinia
+Od:
+Do:
+Data:
+Temat:
+Szymon Pękala (członek sekcji elektroniki, Koło „Torus”)
+rekrutacja-zespol@example.com
+Śr, 29.10.2026, 17:30
+Weronika - opinia
+Dzień dobry,
+z Weroniką pracuję w sekcji elektroniki od lutego. Jest bardzo sympatyczna i zaangażowana, zawsze
+pierwsza zgłasza się do pomocy, ale jej poziom techniczny jest dużo niższy niż to, co deklaruje. W CV
+wpisała STM32 jako poziom zaawansowany, a z tego co widziałem, programowała wyłącznie w Arduino IDE
+na płytkach zgodnych z Arduino. Kiedy dostała zadanie przeniesienia obsługi czujnika na STM32, nie
+potrafiła skonfigurować zegarów ani przerwań w CubeMX, a o pracy na rejestrach czy bibliotece HAL nie
+miała pojęcia.
+Ma też tendencję do pośpiechu – dwa razy podłączyła zasilanie odwrotnie i spaliła moduł czujnika, bo nie
+sprawdziła połączeń przed włączeniem. Dokumentacji połączeń nie prowadzi.
+Myślę że Weronika może być bardzo wartościową osobą w zespole za rok czy dwa, ale na samodzielnego
+inżyniera systemów wbudowanych jest za wcześnie. Lepiej sprawdziłaby się jako osoba wspierająca i od
+organizacji.
+Pozdrawiam, Szymon

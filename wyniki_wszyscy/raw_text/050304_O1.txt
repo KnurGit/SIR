@@ -1,0 +1,41 @@
+Od:
+Do:
+Temat:
+Data:
+mgr inż. Marta Sadowska <m.sadowska@firma-robotyka.pl>
+rekrutacja-amr@projekt.edu.pl
+Opinia o kandydacie: Paweł Dąbrowski
+02-11-26
+Dzień dobry,
+Znam go z okresu od listopada 2018 do 2023-04, kiedy pracowal w firmie Aerotronik
+Sp. z o.o., a ja bylam tam jako lider techniczny projektu AMR. Opinie wystawiam z
+wlasnej inicjatywy i z duza satysfakcja, poniewaz Pawel nalezy do tych osob, o ktorych
+pisze sie latwo.
+Pod względem technicznym Paweł wyróżnia się znajomością takich obszarów jak
+SolidWorks, CAD- 3D, analiza MES (Ansys), co przełożyło się na realne wyniki w
+projekcie „Obudowa modułu LiDAR”, w ktorym wykonano: konstrukcja obudowy z
+tłumieniem drgań i dostępem serwisowym oraz wydruk prototypów w druku 3D.
+Szczegolnie cenię to że Paweł bardzo czytelnie opisuje rozwiązania techniczne, a jego
+notatki z przeglądów można traktować jak dokumentaciję. Równie ważne jest to, że
+potrafi pracować samodzielnie i nie wymaga stałego nadzoru.
+Rama zaprojektowana przez niego przeszła testy obciążeniowe za pierwszym
+podejściem, a dokumentacija wykonawcza była tak kompletna że warsztat nie zadał ani
+jednego pytania. Takie sytuacje pokazują że można na nim polegać, gdy stawka jest
+wysoka, a czas ograniczony.
+Zakres zadań realizowanych w projekcie „Analiza wytrzymałościowa ramy” obejmował:
+symulacje MES w Ansys i optymalizacja masy konstrukcji o 12%. Wszystko zostało
+oddane w terminie i bez istotnych uwag. W trakcie wspólpracy zauważyłam również że
+Paweł szybko adaptuje sie do zmian priorytetów i nowych narzędzi, co dobrze wpływa
+na atmosferę w zespole.
+Gdybym miala wskazać obszar do rozwoju, byłoby nim to, że Paweł ma problem z
+szacowaniem czasu i zadania regularnie przesuwały się o kilka dni, choć w ostatnim
+czasie widać wyraźną poprawę. Nie wpłynęło to jednak na ogólną, bardzo wysoką ocenę
+jego pracy, a doszwiadczenie szacuję na około 10 lat.
+Z pelnym przekonaniem polecam go na stanowisko: Konstruktor mechanik w zespole
+projektowym zajmujacym sie autonomicznymi robotami mobilnymi. Jestem przekonana
+ze on szybko stanie sie wartosciowym czlonkiem kazdego zespolu. W razie pytan
+pozostaje do dyspozycji, tel. tel. 657 112 597.
+Pozdrawiam,
+mgr inż. Marta Sadowska
+lider techniczny projektu AMR
+tel. tel. 657 112 597

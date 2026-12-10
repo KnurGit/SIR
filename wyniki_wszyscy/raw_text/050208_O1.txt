@@ -1,0 +1,26 @@
+PolDefence Robotics S.A.
+OPINIA
+Dotyczy
+Wystawiający
+Relacja
+Okres współpracy
+Data
+Krzysztof Dąbrowski
+Jerzy Malec, Dyrektor ds. badań i rozwoju
+przełożony
+2018-01 – nadal
+22.09.2026
+Piszę tę rekomendację jako przełożony. Bez wahania mogę stwierdzić, że Krzysztof Dąbrowski należy do
+najbardziej zaangażowanych osób, z którymi współpracowałem w ostatnich latach. Zajmowane
+stanowisko: Kierownik zespołu architektury.
+Krzysztof jest architektem, który potrafi przełożyć wymagania klienta wojskowego na spójną
+architekturę techniczną i obronić ją przed zespołem. Dzięki rozdzieleniu warstwy bezpieczeństwa od
+warstwy autonomii nasz pojazd przeszedł badania kwalifikacyjne bez konieczności ponownej certyfikacji
+po każdej aktualizacji oprogramowania. Prowadzi przeglądy projektowe w sposób uporządkowany i dba
+o rozwój młodszych inżynierów – uruchomiona przez niego wewnętrzna akademia robotyki przeszkoliła
+40 osób.
+Z pełnym przekonaniem rekomenduję go na stanowisko: Architekt systemu / lider techniczny. Jestem
+przekonany, że wniesie do zespołu zarówno solidną wiedzę techniczną, jak i dobrą energię do pracy.
+Jerzy Malec
+Dyrektor ds. badań i rozwoju
+PolDefence Robotics S.A. | dokument wygenerowany na potrzeby procesu rekrutacyjnego

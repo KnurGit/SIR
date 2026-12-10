@@ -1,0 +1,24 @@
+OPINIA / REFERENCJE ZAWODOWE
+Opinia o współpracy w laboratorium
+Osoba oceniana: Celina Wójcik
+Autor opinii: Anna Żak, specjalistka ds. testów HIL
+Pracowałam z Celiną przy stanowiskach sprzętowo-programowych, na których weryfikowano
+zachowanie sterowników po zaniku napięcia i błędach komunikacji. Najczęściej zajmowałam się
+konfiguracją stanowiska i zapisem wyników, natomiast Celina analizowała dane diagnostyczne oraz
+proponowała modyfikacje w firmware. Nasze wspólne testy obejmowały okres 2020/04 - 11.2022; w
+niektórych raportach występuje jednak zapis 04.2020–XI 2022. Nie potrafię wskazać, który z formatów
+został uznany za standard w dokumentacji końcowej.
+Współpraca przebiegała rzeczowo. Celina była przygotowana do większości spotkań, choć czasami zbyt
+długo analizowała jeden scenariusz i trzeba było ograniczać zakres eksperymentu. Jej zaletą była
+gotowość do powtórzenia pomiarów, jeśli wynik nie był jednoznaczny. W przypadku nowych modułów
+potrzebowała początkowo pomocy przy konfiguracji stanowiska, ale po uzyskaniu instrukcji działała już
+samodzielnie. Nie obserwowałam jej pracy jako liderki większego zespołu i nie chcę się wypowiadać o
+kompetencjach zarządczych.
+Oceniam Celinę jako osobę solidną w codziennej pracy laboratoryjnej, z wyraźną preferencją dla
+szczegółowej analizy. Nie mogę potwierdzić wszystkich projektów wymienionych w CV, ponieważ
+uczestniczyłam tylko w części z nich. Dla ról, które wymagają szybkiego podejmowania decyzji na
+obiekcie klienta, warto dodatkowo sprawdzić jej sposób ustalania priorytetów.
+Anna Żak, specjalistka ds. testów HIL
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

@@ -1,0 +1,99 @@
+Anna Kaczmarek
+Inżynier planowania ruchu i
+sterowania
+Kontakt
+anna.kaczmarek93@o2.pl
+tel. 641 244 283
+Wrocław
+Szkolenia i uprawnienia
+• Szkolenie ROS – ukończone (2021)
+• Kurs modelowanie 3D
+(SolidWorks) – ukończone (2025)
+• Szkolenie z elektroniki i systemow
+wbudowanych – ukonczone (2022)
+• Szkolenie BHP – ukończone (2023)
+• Certyfikat ISTQB Foundation – w
+trakcie
+Języki
+• polski (ojczysty)
+• niemiecki A2
+Mocne strony
+• Dzielenie sie wiedza
+• Rozwiązywanie problemów
+• Reagowanie na informację zwrotną
+Portfolio i publikacje
+• github.com/akaczmarek-robotics
+Podsumowanie zawodowe
+Inżynier planowania ruchu i sterowania z 6 lat doświadczenia w projektach robotyki mobilnej
+(AMR/AGV). Specjalizacja: nawigacja. Poziom ekspercki: Nav 2. Szukam roli w zespole
+projektowym, w którym będę mógła łączyć praktykę inżynierską z pracą zespołową. Rola
+alternatywna: Inżynier ROS 2 i oprogramowania.
+Doświadczenie zawodowe
+Starszy inżynier, AutoMove Systems Wrocław
+2024-04 – teraz
+(cid:127) Regulacja prędkości napędu: identyfikacja modelu, dobór nastaw PID i test na stanowisku z
+obciazeniem.
+(cid:127) Omijanie przeszkod dynamicznych: strojenie lokalnego plannera w Nav2 i testy w symulacji
+z przeszkodami statycznymi oraz ruchomymi.
+Inżynier, LogiBot Polska Wrocław
+listopad 2020 – Mar 2024
+(cid:127) Dokowanie do stacji ładującej: algorytm podejścia i korekcja kursu z użyciem znaczników.
+(cid:127) Planer globalny dla wąskich korytarzy: modyfikacja kosztów mapy i ścieżek, skrócenie
+czasu przejazdu o 15%.
+Projekty inżynierskie
+Regulacja prędkości napędu
+(cid:127) Rola: wykonawca. Identyfikacja modelu, dobór nastaw PID i test na stanowisku z
+obciążeniem.
+Omijanie przeszkód dynamicznych
+(cid:127) Rola: wykonawca. Strojenie lokalnego plannera w Navv2 i testy w symulacji z
+przeszkodami statycznymi oraz ruchomymi.
+Dokowanie do stacji ładującej
+(cid:127) Rola: lider projektu. Algorytm podejścia i korekcja kursu z użyciem znaczników.
+Planer globalny dla wąskich korytarzy
+(cid:127) Rola: wykonawca. Modyfikacja kosztów mapy i ścieżek, skrócenie czasu przejazdu o 15%.
+Wykształcenie
+Politechnika Łódzka, kierunek: Informatyka
+ukończone Feb 2019
+(cid:127) Studia i stopnia (inżynier). Praca dyplomowa z zakresu: nawigacja
+Umiejętności techniczne
+ROS ★★★★☆
+C++ ★★★☆☆
+linux i narzędzia developerskie ★★★☆☆
+Elektronika i systemy wbudowane (STM32, PCB) ★★★☆☆
+SLAM i lokalizacja (LiDAR) ★★★☆☆
+Planowanie ruchu i sterowanie (Navv2, PID) ★★★★★
+Narzędzia dodatkowe: Nav 2, regulatory PIDD, MPC, C plus plus, Matlba, Simulinc,
+planowanie ścieżki (A*, DWB, TEB).
+Doświadczenie aplikacyjne
+Projekty ukończone
+AMR/AGV
+Wdrożenia ROS 2
+Integracje sprzęt–software
+SLAM / percepcja
+Prototypy PCB
+Projekty CAD zrealizowane
+Udokumentowane testy
+9
+średnie
+średnie
+podstawowe
+średnie
+średnie
+zaawansowane
+podstawowe
+Dostępność i informacje dodatkowe
+Dostępne godziny tygodniowo
+Możliwy start
+Forma współpracy
+Praca w laboratorium
+Testy terenowe
+Wyjazdy
+Ograniczenia
+24 h
+25.12.2026
+kontrakt B2B
+tak
+tak
+nie
+wymagam stanowiska z ergonomicznym fotelem
+i drugim monitorem

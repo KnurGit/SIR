@@ -1,0 +1,16 @@
+Jako opiekun Koła Naukowego Robotyki Mobilnej Polaris PW znam Aleksandrę Nowicką
+od jesieni 2023 roku. Jest aktywnym członkiem sekcji elektroniki, bardzo
+zaangażowanym w prace na każdym etapie sezonu, i jedną z osób, które najchętniej
+zostają w laboratorium po godzinach.
+Chciałbym dokładnie opisać jej rolę przy module zasilania łazika Polaris-2, ponieważ w
+jej materiałach może pojawiać się szersze sformułowanie. Koncepcję systemu
+zasilania, dobór przetwornic i układu zabezpieczeń opracował Kacper Brzeziński, wtedy
+student piątego roku. Aleksandra odpowiadała za projekt płytek drukowanych (layout)
+tego modułu, jego montaż i lutowanie oraz za część testów uruchomieniowych. To
+bardzo ważne zadania i wykonała je solidnie, ale całością systemu zasilania nie
+kierowała ani nie była jego autorką.
+W sprawach organizacyjnych jest rzetelna, choć bywa mało elastyczna w sporach
+technicznych z innymi członkami koła. Wyniki łazika w ERC 2025 (13. miejsce) były
+efektem pracy całego zespołu. Wystawiam opinię neutralną i zachęcam do rozmowy z
+kandydatką na temat podziału zadań w jej dotychczasowych projektach.
+Dr inż. Marek Wilczek, opiekun koła, 7.11.2026

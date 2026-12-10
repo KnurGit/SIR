@@ -1,0 +1,20 @@
+Gmail
+2026-10-30
+Rekomendacja – Kacper Nowicki
+Od: Anna Rejman <anna.rejman@spectra-amr.com>
+Wysłano: 30 paź 2026, 14:05
+Do: rekrutacja.amr@rnd-amr.pl
+Dzień dobry,
+z przyjemnością piszę kilka słów o Kacprze, który od czerwca 2023 roku pracuje w moim zespole autonomii. Kacper
+przejął odpowiedzialność za lokalizację i nawigację naszych robotów magazynowych i w ciągu roku znacząco poprawił
+ich niezawodność – liczba zgłoszeń „robot zgubił pozycję” spadła u klientów o ponad 80%.
+Kacper ma bardzo mocne podstawy teoretyczne (filtry, optymalizacja, uczenie maszynowe) i potrafi przełożyć je na
+działający kod w Pythonie. Zbudował u nas nocny pipeline testów w symulacji, który stał się standardem w całym
+dziale. Jest samodzielny, sam znajduje problemy warte rozwiązania i chętnie dzieli się wiedzą na wewnętrznych
+prezentacjach technicznych.
+Kacper brał udział w uruchomieniu ośmiu robotów u naszego największego klienta. Jest też aktywny w społeczności
+open-source. Uważam, że w zespole budującym nową platformę od zera będzie bardzo wartościowym inżynierem
+nawigacji – polecam go bez zastrzeżeń.
+Pozdrawiam,
+Anna Rejman
+Head of Autonomy, Spectra AMR

@@ -1,0 +1,29 @@
+Szanowni Państwo,
+z dużym zainteresowaniem zapoznałem się z projektem autonomicznego łazika
+marsjańskiego i chciałbym zaproponować swój udział w roli Inżyniera
+Oprogramowania Pokładowego / ROS. Mam około 5 lat doświadczenia w budowie
+oprogramowania dla autonomicznych robotów mobilnych: od AGV w magazynach po
+platformy outdoorowe, a obecnie pracuję jako Senior Robotics Software Engineer
+dla szwedzkiej firmy Nordic Autonomy. Na co dzień piszę w C++17 oraz w Pythonie,
+pracuję w ROS 2 Humble i dbam o to, żeby stos nawigacji był niezawodny w
+warunkach, w których nikt nie stoi obok z laptopem.
+W poprzedniej firmie pełniłem funkcję Tech Leada zespołu sześciu osób
+odpowiedzialnego za nawigację autonomicznych wózków. Prowadziłem sprinty,
+code review i planowanie architektury, a przy okazji sam tuningowałem Nav2 i
+warstwę DDS, żeby zmniejszyć opóźnienia komunikacji. Zrobiłem też kilka hotfixów
+w produkcji, które uratowały wdrożenie u klienta. Wiem, jak wygląda cały cykl życia
+oprogramowania robota, od symulacji w Gazebo, przez testy na sprzęcie, aż po
+utrzymanie floty. Chętnie przeniosę te doświadczenia do projektu łazika, szczególnie
+w obszarze architektury, integracji podsystemów, SLAM i niezawodności.
+Muszę jednak uczciwie zaznaczyć ograniczenia. Mogę poświęcić tylko około 10
+godzin tygodniowo i pracuję wyłącznie zdalnie, więc nie będę obecny w laboratorium
+ani na testach terenowych. Pracuję w modelu B2B, a moja stawka to 120 zł za
+godzinę netto. Wiem, że to wysoka kwota na projekt akademicki, ale jestem otwarty
+na rozmowę, ewentualnie na układ z niższą stawką w zamian za dłuższy okres
+współpracy (ok. 18 tys. zł netto miesięcznie przy pełnym zaangażowaniu, stawka do
+negocjacji). Najlepiej sprawdzę się jako osoba, która ustala architekturę, robi
+przeglądy kodu i pomaga rozwiązywać trudne problemy, a nie jako ktoś, kto
+codziennie koduje funkcje.
+Z chęcią opowiem o swoich projektach i pokażę repozytorium open source z
+pluginami do Nav2. Mam prawo jazdy kategorii B.
+Z poważaniem Bartosz Lis tel. 0048 601222444

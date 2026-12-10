@@ -1,0 +1,31 @@
+W Studenckim Kole Naukowym Robotyki na Politechnice Łódzkiej
+OPINIA
+25-09-26
+Znam ja z okresu od wrzesnia 2024 do 2026-03, kiedy pracowala w Studenckim Kole
+Naukowym Robotyki na Politechnice Lodzkiej, a ja bylem tam jako bezposredni przelozony .
+Opinie wystawiam z wlasnej inicjatywy i z duza satysfakcja, poniewarz Natalia nalezy do tych
+osob, o ktorych pisze sie latwo.
+Pod wzgledem technicznym Natalia wyroznia sie znajomoscia takich obszarow jak STM 32,
+KiKad, C, co przelozylo sie na realne wyniki w projekcie „Modul zasilania i BMS”, w ktorym
+wykonano: przetwornice DC/DC, zabezpieczenia nadpradowe i monitoring pakietu 24 V.
+Szczegolnie cenie to, ze Natalia z wlasnej inicjatywy prowadzi krotkie szkolenia dla zespolu.
+Rownie wazne jest to ze szybko adaptuje sie do zmian priorytetow i nowych narzedzi.
+Przy uruchamianiu prototypu Natalia zawsze zaczynała od pomiarów oscyloskopem, a nie od
+zgadywania, co oszczędziło nam wielu godzin. Takie sytuacje pokazują, że można na niej
+polegać, gdy stawka jest wysoka, a czas ograniczony.
+Zakres zadań realizowanych w projekcie „Sterownik silników BLDC” obejmował: projekt płytki z
+mostkiem H, pomiarem prądu i komunikacja CAN oraz oprogramowanie na STM32. Wszystko
+zostało oddane w terminie i bez istotnych uwag. W trakcie współpracy zauważyłem również, że
+Natalia bardzo czytelnie opisuje rozwiązania techniczne, a jej notatki z przeglądów można
+traktować jak dokumentacije, co dobrze wpływa na atmosferę w zespole.
+Gdybym miał wskazać obszar do rozwoju, byłoby nim to, że Natalia krytykę przyjmuje
+defensywnie i uwagi wprowadza dopiero po czasie, choć w ostatnim czasie widać wyraźną
+poprawę. Nie wpłynęło to jednak na ogólną, bardzo wysoką ocenę jej pracy, a doszwiadczenie
+szacuję na około 3 lata.
+Z pelnym przekonaniem polecam ja na stanowisko: Inzynier elektroniki i systemow
+wbudowanych w zespole projektowym zajmujacym sie autonomicznymi robotami mobilnymi.
+Jestem przekonany ze ona szybko stanie sie wartosciowym czlonkiem kazdego zespolu. W
+razie pytan pozostaje do dyspozycji, tel. 768-422-973.
+dr inż. Maciej Kozioł
+bezpośredni przełożony
+tel. 768-422-973

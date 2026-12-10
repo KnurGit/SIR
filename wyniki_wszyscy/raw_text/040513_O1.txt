@@ -1,0 +1,20 @@
+KATEDRA INFORMATYKI I AUTOMATYKI
+Rzeszów, 24.10.2026
+Opinia o studencie
+Pan Jakub Malinowski wykonał pod moim kierunkiem pracę inżynierską
+dotyczącą lokalizacji bolidu autonomicznego metodą EKF-SLAM. Praca została
+oceniona na ocenę bardzo dobrą i wyróżniona przez komisję. Jej wyniki
+przedstawił na konferencji studenckiej, gdzie spotkały się z dużym
+zainteresowaniem.
+Pan Jakub posiada bardzo dobrą wiedzę z zakresu estymacji stanu, filtracji
+Kalmana i przetwarzania chmur punktów, a przy tym potrafi doprowadzić
+algorytm do działania na rzeczywistym pojeździe. Jest osobą samodzielną,
+ambitną i obdarzoną naturalnymi zdolnościami przywódczymi – jako kapitan
+zespołu zbudował sprawną organizację i pozyskał nowych partnerów.
+Z przekonaniem rekomenduję Pana Jakuba do zespołu projektowego na
+stanowisko związane z lokalizacją i mapowaniem. Jestem przekonany, że
+będzie jednym z jego najmocniejszych członków.
+dr hab. inż. Konrad Bielawa, prof.
+PRz
+promotor pracy inżynierskiej
+Katedra Informatyki i Automatyki

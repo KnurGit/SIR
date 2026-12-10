@@ -1,0 +1,22 @@
+RoboTerra sp. z o.o.
+Dział Kadr i Płac
+Kraków, 23 września 2026 r.
+ZAŚWIADCZENIE I OPINIA Z PRZEBIEGU ZATRUDNIENIA
+Niniejszym zaświadczamy, że Tomasz Wiśniewski jest zatrudniony w RoboTerra sp.
+z o.o. od 4/21 do chwili obecnej, na stanowisku: Senior ROS Engineer. Podstawą
+zatrudnienia było zawarcie umowy o pracę w pełnym wymiarze czasu pracy.
+Do zakresu obowiązków pracownika należy w szczególności:
+– projektowanie architektury węzłów ROS 2 dla floty robotów magazynowych;
+– wdrażanie lokalizacji opartej na slam_toolbox i robot_localization;
+– prowadzenie przeglądów kodu C++17 i mentoring dwóch młodszych
+programistów;
+– utrzymywanie potoków CI w GitLabie z testami launch_testing.
+W okresie zatrudnienia Pan Tomasz uczestniczył w obowiązkowych szkoleniach z
+zakresu bezpieczeństwa i higieny pracy oraz ochrony informacji. Przełożeni nie
+zgłaszali zastrzeżeń do przestrzegania regulaminu pracy, a wnioski urlopowe
+składane były zgodnie z obowiązującymi procedurami.
+Dokument wystawiono na wniosek osoby zainteresowanej. Zgodnie z polityką firmy
+dział personalny nie formułuje ocen kompetencji technicznych – w tym zakresie
+prosimy o kontakt z bezpośrednim przełożonym.
+Beata Malinowska
+Specjalistka ds. kadr

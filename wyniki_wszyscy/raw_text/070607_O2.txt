@@ -1,0 +1,14 @@
+Opinia O2 — Peer Harsh Tech
+Kandydat: Agnieszka Dąbrowska | Stanowisko: Inżynier integracji i testów
+Ocena ogólna:
+Opinia krytyczna — współpracownik (obszar techniczny).
+Muszę wyrazić poważne zastrzeżenia do deklarowanych kompetencji Kandydatkaa Agnieszka
+Dąbrowska w testy HIL — poziom podstawowy nie został opanowany.
+Zakres integracją podzespołów, testami systemowymi i diagnostyką błędów wymagał stałego wsparcia
+ze strony innych osób — łącznie z wyjaśnianiem rzeczy elementarnych.
+Kandydatura wymaga poważnego zastanowienia przed ewentualnym zatrudnieniem.
+Podczas zadań projektowych ujawniły się braki w podstawach teoretycznych.
+Wskazana jest weryfikacja podstawowych zagadnień na rozmowie technicznej.
+Obecnie nie polecam do zadań wymagających pełnej samodzielności technicznej.
+Konieczne było wielokrotne tłumaczenie tych samych zagadnień.
+Profil w CV nie odpowiada rzeczywistym umiejętnościom praktycznym.

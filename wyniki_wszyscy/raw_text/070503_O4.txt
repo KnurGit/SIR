@@ -1,0 +1,38 @@
+Anna Zieli«ska
+Kierownik projektu
+Opinia o kandydacie (cid:21) neutralna
+Mariusz B¡k wsp(cid:243)“pracowa“ z naszym zespo“em przy realizacji projektu zwi¡zanego z
+systemem sterowania robotem. By“ odpowiedzialny za przygotowanie i utrzymanie wy-
+branych modu“(cid:243)w oprogramowania, w tym czƒ–ci komunikacyjnej. Z punktu widzenia
+kierownika projektu mogƒ potwierdzi¢, »e zadania przypisane Mariuszowi by“y zazwyczaj
+zamykane, a ich rezultaty mo»na by“o znale„¢ w repozytorium i systemie zg“osze«.
+Mariusz ma do–wiadczenie w programowaniu w C++ (spotyka siƒ r(cid:243)wnie» zapis CPP)
+oraz w pracy z ROS 2. Wykonywa“ zadania zwi¡zane z obs“ug¡ urz¡dze«, komunikacj¡
+pomiƒdzy modu“ami i poprawianiem b“ƒd(cid:243)w w istniej¡cym oprogramowaniu. Nie zg“asza“
+du»ego zapotrzebowania na pomoc pozosta“ych cz“onk(cid:243)w zespo“u. W przypadku pro-
+blem(cid:243)w technicznych najczƒ–ciej przedstawia“ gotowe rozwi¡zanie zamiast szczeg(cid:243)“owo
+opisywa¢ kolejne etapy swojej pracy.
+Jego spos(cid:243)b pracy by“ do–¢ niezale»ny. Preferowa“ pracƒ zdaln¡ i kontakt elektroniczny.
+Obecno–¢ Mariusza na spotkaniach by“a ograniczona, co czasami utrudnia“o szybkie usta-
+lenie szczeg(cid:243)“(cid:243)w. Zdarza“o siƒ, »e trudno by“o uzyska¢ od niego szersze wyja–nienie do-
+tycz¡ce postƒpu prac, jednak zadania by“y widoczne w systemie projektowym. Nie mogƒ
+wiƒc powiedzie¢, »e nie wykonywa“ obowi¡zk(cid:243)w, ale jego zaanga»owanie w bie»¡ce »ycie
+zespo“u by“o mniej widoczne ni» u pozosta“ych programist(cid:243)w.
+W dokumentach projektowych wystƒpowa“y drobne r(cid:243)»nice w nazewnictwie technologii
+i sposobie zapisywania dat. Nie wp“ywa“o to bezpo–rednio na dzia“anie przygotowanych
+modu“(cid:243)w, ale wymaga“o uporz¡dkowania przed przekazaniem dokumentacji. Zwr(cid:243)ci“am
+te» uwagƒ, »e czƒ–¢ komentarzy w kodzie by“a bardzo lakoniczna. W przysz“o–ci warto
+zachƒci¢ Mariusza do dok“adniejszego opisywania zmian, zw“aszcza je»eli maj¡ by¢ p(cid:243)„niej
+rozwijane przez inne osoby.
+Nie mam podstaw, aby kwestionowa¢ jego kompetencje programistyczne. Jednocze–nie nie
+mogƒ szerzej wypowiedzie¢ siƒ na temat jego wsp(cid:243)“pracy bezpo–redniej z pozosta“ymi pra-
+cownikami, poniewa» wiƒkszo–¢ kontaktu odbywa“a siƒ zdalnie. Ocena jako–ci wsp(cid:243)“pracy
+wymaga“aby d“u»szej obserwacji w projekcie o wiƒkszej liczbie wsp(cid:243)lnych zada«.
+Uwa»am, »e Mariusz mo»e sprawdzi¢ siƒ na stanowisku wymagaj¡cym samodzielnego roz-
+wi¡zywania problem(cid:243)w technicznych i pracy nad jasno okre–lonym zakresem zada«. W
+przypadku zespo“u, w kt(cid:243)rym wa»ne s¡ czƒste konsultacje, wsp(cid:243)lne planowanie i szyb-
+kie uzgadnianie zmian, nale»a“oby wcze–niej ustali¢ zasady komunikacji oraz oczekiwan¡
+dostƒpno–¢ pracownika.
+........................................
+Anna Zieli«ska
+1

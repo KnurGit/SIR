@@ -1,0 +1,35 @@
+Michał Sikora
+ul. Hetman´ska 12/4
+35-045 Rzeszów
+michal.sikora@embedded-safe.eu
+Rzeszów, 01.11.2026
+Projekt R&D AMR
+Rekrutacja – Embedded
+Aplikacja na stanowisko In˙zyniera Elektroniki Wbudowanej
+Szanowni Pan´stwo,
+z zainteresowaniem zapoznałem si˛e z opisem projektu nowej autonomicznej platformy mobilnej
+i chciałbym zgłosi´c swoja˛ kandydatur˛e na stanowisko In˙zyniera Elektroniki Wbudowanej. Od
+o´smiu lat projektuj˛e elektronik˛e i oprogramowanie dla pojazdów autonomicznych, a od kilku lat
+specjalizuj˛e si˛e w sterownikach bezpieczen´stwa – czyli w tej cz˛e´sci robota, od której zale˙zy, czy w
+ogóle mo˙ze on legalnie pracowa´c obok ludzi.
+W Carpathia Robotics zaprojektowałem safety controller robota AMR na mikrokontrolerze z
+rdzeniami w trybie lockstep, spełniaja˛cy wymagania PL d. Opracowałem te˙z własna˛implementacj˛e
+mastera EtherCAT na STM32 z cyklem jednej milisekundy, która˛ udost˛epniłem jako projekt
+open-source. Na co dzien´ pisz˛e w C zgodnie z MISRA oraz w C plus plus, a w razie potrzeby tworz˛e
+w˛ezły ROS2 ła˛cza˛ce warstw˛e sprz˛etowa˛ z komputerem nadrz˛ednym. Posiadam certyfikat TÜV
+Functional Safety oraz uprawnienia SEP powy˙zej 1 kV, wi˛ec mog˛e samodzielnie odpowiada´c za
+elektryczna˛cz˛e´s´c dokumentacji CE.
+Bardzo du˙zo czasu sp˛edzam przy fizycznym sprz˛ecie. Specyfikuj˛e i odbieram wia˛zki kablowe
+oraz rozdzielnice robota, wykonuj˛e testy obwodów E-STOP i pomiary. Precyzyjnie rozró˙zniam
+przewody i oznaczenia w wia˛zkach, a w domu mam w pełni wyposa˙zone stanowisko do
+prototypowania PCB – stacj˛e lutownicza˛, oscyloskop i analizator magistrali CAN.
+W nowym projekcie chciałbym odpowiada´c za architektur˛e elektroniki pokładowej i funkcje
+bezpieczen´stwa od samego pocza˛tku. Wiem z do´swiadczenia, ˙ze dodawanie bezpieczen´stwa do
+gotowej platformy jest kilkukrotnie dro˙zsze ni˙z zaprojektowanie go od podstaw. Jestem osoba˛
+sumienna˛i dokładna˛, dokumentuj˛e ka˙zda˛decyzj˛e projektowa˛.
+Oferuj˛e pełna˛ dyspozycyjno´s´c – w razie potrzeby zostaj˛e po godzinach. Preferuj˛e jednak
+ograniczone wyjazdy, maksymalnie kilka dni w miesia˛cu. Mój okres wypowiedzenia wynosi trzy
+miesia˛ce. B˛ed˛e wdzi˛eczny za zaproszenie na rozmow˛e.
+Z powa˙zaniem
+mgr in˙z. Michał Sikora
+tel. 788-230-115

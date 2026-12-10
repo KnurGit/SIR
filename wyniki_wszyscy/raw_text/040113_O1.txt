@@ -1,0 +1,25 @@
+Opinia o współpracy naukowej z mgr. inż. Łukaszem
+Michalskim
+Lublin, 29 października 2026
+W latach 2022–2023 Wydział Mechaniczny Politechniki Lubelskiej prowadził wspólnie
+z Terra Maszyny Sp. z o.o. badania zmęczeniowe węzłów spawanych ramy robota
+polowego. Ze strony firmy pracami kierował mgr inż. Łukasz Michalski absolwent
+naszego wydziału z 2015 roku. Ja odpowiadałem za część laboratoryjną i
+opracowanie wyników.
+Zakres prac obejmował badania dziewięciu próbek węzłów na maszynie
+wytrzymałościowej oraz porównanie wyników z obliczeniami metodą elementów
+skończonych. Pan Michalski przygotował modele w Asnys i dokumentację próbek,
+uczestniczył też w naklejaniu tensometrów i w trzech seriach pomiarów.
+Rozbieżność trwałości dla dwóch próbek zinterpretował jako skutek podtopienia lica
+spoiny i zaproponował zmianę kolejności spawania , co znalazło potwierdzenie w
+kolejnej serii.
+W dyskusjach o metodzie trzymal sie podejscia stosowanego w firmie od lat, czyli
+metody naprezen nominalnych. Propozycje, by wezly sprawdzic takze metoda
+naprezen w punkcie goracym, przyjal z dystansem i te czesc wykonal ostatecznie
+doktorant. Wyniki wspolnych prac przedstawilismy w referacie na konferencji
+krajowej w 2023 roku.
+Próbki z tamtych badań leżą do dziś w szafie laboratorium katedry, opisane według
+jego numeracji rysunkuw.
+dr inż. Stanisław Lipiński
+Adiunkt, Wydział Mechaniczny
+Politechnika Lubelska

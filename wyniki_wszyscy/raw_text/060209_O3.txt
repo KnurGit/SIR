@@ -1,0 +1,14 @@
+Jestem CTO startupu AgriBot i od około roku korzystamy z konsultacji Bartosza Lisa
+jako eksperta od nawigacji autonomicznej. Zrealizował dla nas audyt architektury
+oprogramowania naszego robota rolniczego oraz skonfigurował Nav2 do pracy na
+nierównym terenie. Wyniki audytu były konkretne i rzeczowe, a jego rekomendacje
+po wdrożeniu poprawiły stabilność nawigacji w polu.
+Współpraca ma jednak swoje ograniczenia. Bartosz pracuje zdalnie i w określonych
+godzinach, zwykle kilka godzin tygodniowo, więc nie wspierał nas na miejscu
+podczas testów terenowych i nie mógł reagować na nagłe awarie. Jego stawka (120
+zł za godzinę) jest wysoka, co przy małym budżecie startupu wymagało planowania.
+Komunikacja jest rzeczowa, ale asynchroniczna. Jako konsultant sprawdza się
+bardzo dobrze, natomiast nie mam podstaw, by ocenić jego pracę jako członka
+zespołu zajmującego się codziennym kodowaniem. Wystawiam opinię neutralną:
+bardzo dobry ekspert, ale model współpracy ma wyraźne ograniczenia.
+Anna Wrona, CTO, AgriBot Sp. z o.o., 2026.11.07

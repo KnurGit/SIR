@@ -1,0 +1,47 @@
+Andrzej Sikora
+Inżynier bezpieczeństwa systemów (RAMS) – kolej, automotive
++48 22 615 40 12
+604 270 911
+andrzej.sikora.rams@poczta.example
+Warszawa-Wawer
+profil
+doświadczenie
+zawodowe
+kompetencje
+szkolenia
+edukacja
+języki
+członkostwo
+inne
+Inżynier RAMS z 22-letnim doświadczeniem w systemach sterowania ruchem kolejowym (SIL 4) i
+od 2021 roku w motoryzacji. Uczestniczyłem w 3 projektach zgodnych z ISO 26262 (ASIL C/D).
+Prowadzę analizy hazardów, FMECA, FTA, analizy RAM i przygotowuję safety case.
+Doświadczenie w pracy z asesorami niezależnymi.
+Senior Safety Engineer (kontrakt B2B), EngiPartners Consulting
+– projekty dla klientów automotive
+· analizy hazardów i FMEA dla podzespołów pojazdów elektrycznych
+· przegląd dokumentacji bezpieczeństwa dostawców
+· wsparcie przygotowania do audytów
+2021.06 – obecnie
+Inżynier / Kierownik zespołu RAMS, RailSignal Systems S.A., 2004.03 – 2021.05
+Warszawa
+· safety case dla systemów sterowania ruchem kolejowym (SIL 4) wg EN 50126/50128/50129
+· analizy hazardów, FMECA, FTA, analizy RAM
+· współpraca z asesorem niezależnym (ISA)
+· kierowanie zespołem 6 inżynierów RAMS (2014–2021)
+Normy: EN 50126, EN 50128, EN 50129, IEC 61508, ISO 26262, ISO 21448
+Analizy: PHA, HAZOP, FMECA, FTA, RBD, analizy RAM, Markov
+Narzędzia: Isograph Reliability Workbench, ITEM ToolKit, IBM DOORS, Exel (zaawansowany)
+· Kurs ISO 26262 – Functional Safety for Automotive (40h), 2021
+· Szkolenie asesora systemów bezpieczeństwa kolejowego (2012)
+1997 – 2002 Politechnika Warszawska, Wydział Transportu — Transport, mgr inż. (spec.
+Sterowanie ruchem kolejowym)
+· angielski – B2
+· rosyjski – B2
+· niemiecki – A2
+· Stowarzyszenie Inżynierów i Techników Komunikacji RP
+· Grupa robocza ds. bezpieczeństwa systemów sterowania (2015–2020)
+· prawo jazdy kat. B
+· B2B / umowa o pracę
+· gotowość do wyjazdów w ograniczonym zakresie
+Wyrazam zgode na przetwarzanie moich danych osobowych dla potrzeb niezbednych do realizacji procesu rekrutacji zgodnie z rozporzadzeniem (UE) 2016/679 (RODO)

@@ -1,0 +1,21 @@
+opinia o Piotrku
+Od:
+Do:
+Data:
+Temat:
+Marcin Duda (czlonek dzialu Embedded, Kolo „Torus”)
+rekrutacja-zespol@example.com
+1 lis 2026, 23:58
+opinia o Piotrku
+Hej,
+Piotrek jest bardzo dobry technicznie, tego nie podwazam. Natomiast jako lider dzialu ma spore braki.
+Wiekszosc firmware'u pisze sam, czesto w nocy, i wrzuca na repo bez przegladu. Mlodsi czlonkowie dzialu
+nie dostaja od niego zadan, bo uwaza ze szybciej zrobi sam. Przez to wiedza o sterowniku skretu jest tylko w
+jego glowie i dokumentacji praktycznie nie ma.
+Komunikacja tez kuleje – na spotkania przychodzi rzadko, na wiadomosci odpisuje po kilku dniach. Pare razy
+zmienil identyfikatory ramek CAN bez poinformowania dzialu oprogramowania i potem przez dwa dni
+szukalismy dlaczego komputer autonomii nie widzi danych z enkodera.
+Co do C++ – w CV ma 'dobry', ale z tego co widzialem pisze wylacznie w czystym C i obiektowego kodu
+raczej unika. Nie mowie ze nie da rady, ale do pracy w wiekszym zespole potrzebuje nauczyc sie
+delegowania.
+Pozdro, Marcin

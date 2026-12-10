@@ -1,0 +1,16 @@
+Wiadomość przesłana przez formularz referencyjny · 2026/11/07 · autor: Damian Sowa, Hardware Engineer,
+Baltic Embedded Systems
+Pracuję z Pauliną w jednym zespole od 2022, ja zajmuję się projektowaniem PCB i elektroniki mocy,
+ona firmware. Prosiliście o szczerą opinię, więc piszę wprost.
+Firmware Pauliny jest naprawdę dobry, tu nie mam zastrzeżeń. Natomiast w CV wpisała
+„projektowanie PCB wielowarstwowych 4–6 warstw” i to jest mocno naciągane. Paulina projektowała
+u nas tylko proste płytki 2-warstwowe – adaptery i płytki testowe. Jedyny jej projekt 4-warstwowy
+(BMS dla wózka) miał źle poprowadzone ścieżki prądowe i brak ciągłej masy, płytka się grzała i nie
+przeszła testów EMC. Musiałem ją zaprojektować od nowa. Altium zna w zasadzie tylko z wersji
+próbnej. Sterowniki mocy, dobór MOSFET-ów, analiza termiczna – to robiłem ja.
+Druga rzecz – Paulina jest mało elastyczna. Jak coś nie jest po jej myśli, potrafi kilka dni nie
+odpisywać na wiadomości. Nie lubi też pracy w hali testowej przy hałaśliwych hamowniach, prosi
+żeby pomiary robił ktoś inny.
+Polecam ją do firmware, ale jeśli macie dla niej rolę „całej elektroniki robota”, to potrzebny będzie
+ktoś od hardware obok.
+Damian Sowa

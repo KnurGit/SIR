@@ -1,0 +1,30 @@
+> Marta Mazur
+// Inżynier Elektronik / Embedded
+marta.mazur@example.com | 790 501 332 | Bydgoszcz
+## profil
+Inżynier elektronik zajmujący się systemami wbudowanymi i czujnikowymi. Doświadczenie w projektach IoT i robotyce
+mobilnej, firmware w C/C++.
+## doswiadczenie
+2021 – 2023
+Inżynier embedded, SmartSense Sp. z o.o.
+Węzły czujnikowe IoT na ESP32
+Zasilanie bateryjne i optymalizacja energii
+2023 – obecnie
+Inżynier elektronik, MobileBot
+Elektronika robota mobilnego: sterowanie napędami, BMS
+Płytki w KiCad
+Firmware w C++ (Zephyr, FreeRTOS)
+## umiejetnosci
+C/C++ dla mikrokontrolerów – dobry KiCadd
+ESP32, STM32 CAN, I2C, SPI Zepyhr RTOS
+## wyksztalcenie
+2016–2021
+UTP Bydgoszcz, Elektronika i Telekomunikacja, mgr inż.
+## projekty
+Węzły IoT
+Praca na baterii 18 miesięcy.
+BMS robota mobilnego
+Pakiet 24 V, 10S.
+## inne
+Angielski: C1
+Prawo jazdy kat. B

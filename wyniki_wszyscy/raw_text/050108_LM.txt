@@ -1,0 +1,43 @@
+Miejscowość: Katowice, Polska | Data złożenia: 2023-02
+LIST MOTYWACYJNY – MICHAŁ KRAWCZYK (050108)
+Zwracam się z uprzejmą prośbą o rozpatrzenie mojej aplikacji na stanowisko Level
+Designer (LD) w Państwa zespole projektowym realizującym nowe produkcje z segmentu
+gier wideo. Nazywam się Michał Krawczyk, mam 26 lat i na co dzień mieszkam w
+lokalizacji Katowice, Polska (kontakt telefoniczny: 505 606 707 lub alternatywnie
++48-505-606-707, e-mail: m.krawczyk.levels@gmail.com). Jako specjalista posiadający
+3.0 lat udokumentowanego doświadczenia komercyjnego w branży GameDev (aktualny status
+zawodowy: Zatrudniony), z ogromnym entuzjazmem śledzę rozwój Państwa studia i
+chciałbym wnieść do zespołu zarówno moje twarde kompetencje inżynieryjno-projektowe,
+jak i praktyczną wiedzę zdobytą przy tworzeniu 2 tytułów komercyjnych oraz 5
+mniejszych projektów niezależnych i game jamowych.
+Moje wykształcenie (Inżynier, kierunek: Grafika Komputerowa i Projektowanie Gier,
+uczelnia profilowana pod GameDev: Tak) pozwoliło mi zbudować solidny fundament
+teoretyczny, w tym znajomość matematyki 3D na poziomie 4/5 oraz fizyki symulacyjnej
+na poziomie 3/5. W codziennej pracy moim głównym środowiskiem jest Unity (w
+dokumentacji projektowej często określany przeze mnie zamiennie jako Unity 3D, Untiy,
+silnik Unity (ProBuilder)). Biegle wykorzystuję technologie takie jak C#arp, wizualne
+skryptowanie Bolt/Blueprints oraz narzędzia wspierające (Blender, Substance).
+Szczególną wagę przywiązuję do architektury systemów (ocena własna 3/5),
+optymalizacji wydajności (3/5), kontroli wersji Git/Perforcee (3/5) oraz procesów
+CI/CD (2/5). Ponadto w swoim CV szczegółowo opisuję mój kluczowy atut: Specjalista od
+projektowania mrocznych, klaustrofobicznych podziemi, tuneli oraz zamkniętych
+kompleksów laboratoryjnych.
+Moj dominujacy gatunek gier to FPS, a najwiekszy zespol, w ktorym mialem okazje
+pracowac, liczyl 25 osob (srednia ocen naszych gier na portalu Metacritic wyniosla
+7.6/10). W pracy zespolowej preferuje styl komunikacji okreslany jako wizualny, a
+moje podejscie do krytyki i feedbacku jest zawsze konstruktywne. Najlepiej odnajduje
+sie w strukturze typu Sredni AA. Pod wzgledem psychometrycznym moja otwartosc na nowe
+doswiadczenia oceniam na 4/5, sumiennosc procesowa na 3/5, ugodowosc na 4/5,
+natomiast tolerancje na stres i presje czasu na 3/5.
+Odnosząc się do kwestii organizacyjnych, higieny pracy oraz warunków zatrudnienia:
+interesuje mnie współpraca w oparciu o formę UoP w trybie hybrydowo (moja strefa
+czasowa to CET, gotowość do relokacji: Nie). Moje oczekiwania finansowe kształtują
+się na poziomie 11000.00 PLN netto miesięcznie, okres wypowiedzenia wynosi 1 mies., a
+deklarowana dostępność projektowa to minimum 18 miesięcy. Moja akceptacja nadgodzin
+(tzw. crunchu) w okresach przedpremierowych wynosi 3/5. Informuję również o moich
+uwarunkowaniach ergonomicznych i zdrowotnych: wada wzroku – Krótkowzroczność,
+dolegliwości kręgosłupa – 2/5, ryzyko cieśni nadgarstka – 2/5, fobie specyficzne –
+Ciasne Pomieszczenia, wymagania stanowiskowe: Praca w przestronnym, dobrze
+oświetlonym pomieszczeniu z oknem. Jestem przekonany, że moje zaangażowanie pozwoli
+na terminowe dowiezienie najwyższej jakości gry. Z poważaniem, Michał Krawczyk.
+Sygnatura pliku: 050108_LM.pdf | Szablon graficzny: Cyber Terminal Mono | Liczba znaków: 3149

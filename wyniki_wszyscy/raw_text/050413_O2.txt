@@ -1,0 +1,14 @@
+Sprostowanie w sprawie V2X w produkcji
+mgr inż. Norbert Ajs · 2026-09-11
+Architekt po stronie klienta, program z 2022
+Byłem po stronie klienta przy programie, w którym Barbara Król opisywała architekturę V2X.
+Muszę sprostować zdanie, które przeszło do jej CV.
+Ta architektura nie weszła do produkcji. W czerwcu 2022, przy dacie, którą podaje jako
+2022-06-01, projekt został odrzucony. W aucie jest stos dostawcy z Niemiec, nie jej opis.
+Dokument, który przygotowała, był porządny jako propozycja. Nie był tym, co zeszło na linię.
+Nazwanie go produkcją seryjną jest nieuprawnione i łatwe do sprawdzenia w protokole z tamtego
+miesiąca.
+Jej umiejętność spinania kontraktu danych znam z innych przeglądów i tego nie kasuję jednym
+zdaniem. Kasuję flagowy wpis. Do roli architekta, jeśli ma być oceniana po tym, co naprawdę
+jeździ, proszę nie brać V2X z CV jako dowodu. Do roli, jeśli ma być oceniana po jakości pytania
+„co, gdy percepcja milknie”, można rozmawiać dalej, już bez tej daty jako sukcesu.

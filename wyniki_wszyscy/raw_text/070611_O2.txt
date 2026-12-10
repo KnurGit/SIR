@@ -1,0 +1,15 @@
+Opinia O2 — Peer Harsh Tech
+Kandydat: Joanna Pawlak | Stanowisko: Inżynier Embedded Systems
+Ocena ogólna:
+Opinia krytyczna — współpracownik (obszar techniczny).
+Z mojej perspektywy Kandydatka Joanna Pawlak wyraźnie przecenia swoje umiejętności w CAN.
+W trakcie realizacji zadań z obszaru programowaniem mikrokontrolerów, systemami RTOS i
+debugowaniem na sprzęcie wielokrotnie trzeba było tłumaczyć podstawowe zagadnienia i pokazywać
+rozwiązania krok po kroku.
+Obecna forma profilu nie odpowiada rzeczywistym umiejętnościom — rekomenduję weryfikację na
+rozmowie technicznej.
+Konieczne było wielokrotne tłumaczenie tych samych zagadnień.
+Wskazana jest weryfikacja podstawowych zagadnień na rozmowie technicznej.
+Obecnie nie polecam do zadań wymagających pełnej samodzielności technicznej.
+Zauważalne były trudności w interpretacji dokumentacji technicznej.
+Kandydatura wymaga poważnego zastanowienia przed ewentualnym zatrudnieniem.

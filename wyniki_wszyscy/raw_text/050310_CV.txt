@@ -1,0 +1,84 @@
+Curriculum Vitae
+Krzysztof Wójcik
+Rzeszów · k.wojcik@proton.me · tel. 585 769 489
+PODSUMOWANIE Inżynier percepcji i SLAN z 2 lata doświadczenia w projektach robotyki mobilnej (AMR/AGV).
+ZAWODOWE Specjalizacja: SLAM. Poziom ekspercki: slam. Szukam roli w zespole projektowym, w ktorym będę
+mógł łączyć praktykę inżynierską z pracą zespołową. Rola alternatywna: Inzynier Robot Operating
+System 2 i oprogramowania.
+DOŚWIADCZENIE Młodszy inżynier, Podkarpackie Centrum Automatyki Rzeszów
+ZAWODOWE 04/2026 – obecnie
+(cid:127) Lokalizacja AMCL z korekcją odometrii: strojenie parametrów filtra cząsteczkowego i fuzja
+danych z IMU.
+(cid:127) Rozpoznawanie znaczników do dokowania: znaczniki Aruko do dokowania robota do stacji
+ładowania.
+Członek zespołu, Studenckie Koło Naukowe Robotyki, Politechnika Poznańska Rzeszów
+lipiec 2025 – 2026-03
+(cid:127) Mapowanie hali magazynowej: SALM 2D z uzyciem LiDAR i Cartographer oraz ewaluacja dryfu
+na trasie 300 m.
+(cid:127) Kalibracja lidar–kamera: wyznaczenie macierzy transformacji i walidacja na nagraniach rosbag.
+PROJEKTY Lokalizacja AMCL z korekcją odometrii
+INŻYNIERSKIE (cid:127) Rola: wykonawca. Strojenie parametrów filtra cząsteczkowego i fuzja danych z IMU.
+Rozpoznawanie znaczników do dokowania
+(cid:127) Rola: wykonawca. Znaczniki ArUco do dokowania robota do stacji ładowania.
+Mapowanie hali magazynowej
+(cid:127) Rola: lider projektu. SALM 2D z użyciem LiDRA i Cartographe oraz ewaluacja dryfu na trasie
+300 m.
+Kalibracja LiDAR–kamera
+(cid:127) Rola: wykonawca. Wyznaczenie macierzy transformacji i walidacja na nagraniach rosbag.
+WYKSZTAŁCENIE Politechnika Poznańska, kierunek: Informatyka
+w trakcie, planowane ukończenie Jun 2027
+(cid:127) Studia i stopnia (inżynier). Praca dyplomowa z zakresu: Simultaneous Localization and Mapping.
+UMIEJĘTNOŚCI ROS 2 ★☆☆☆☆
+TECHNICZNE
+Pyhton ★★☆☆☆
+Linuxx i narzędzia developerskie ★☆☆☆☆
+Elektronika i systemy wbudowane (STM 32, PCB) ★★★☆☆
+slam i lokalizacja (LiDAR) ★★★★★
+Narzędzia dodatkowe: LIDAR, SLAM, OpenVC, Python, ROS 2, Cartographe, kalibracja kamer.
+DOŚWIADCZENIE Projekty ukończone
+APLIKACYJNE
+AMR/AGV
+Wdrożenia ROS 2
+Integracje sprzęt–software
+SLAM / percepcja
+Prototypy PCB
+Projekty CAD zrealizowane
+Udokumentowane testy
+2
+podstawowe
+brak
+brak
+brak
+brak
+brak
+podstawowe
+SZKOLENIA I (cid:127) Szkolenie ROS 2 – ukończone (2025)
+UPRAWNIENIA (cid:127) Kurs CAD (SolidWorks) – ukończone (2025)
+(cid:127) Uprawnienia elektryczne SEP – wygasły 2022
+(cid:127) Szkolenie BHP – w trakcie
+(cid:127) Certyfikat ISTQB Foundation – w trakcie
+JĘZYKI (cid:127) polski (ojczysty)
+(cid:127) angielski C1
+(cid:127) angielski B1
+DOSTĘPNOŚĆ I Dostępne godziny tygodniowo
+INFORMACJE
+Możliwy start
+DODATKOWE
+Forma współpracy
+Praca w laboratorium
+Testy terenowe
+Wyjazdy
+Ograniczenia
+40 h
+16 grudnia 2026
+pełny etat
+tak
+tak, po uzgodnieniu terminów
+tak
+wymagam stanowiska z ergonomicznym fotelem i drugim
+monitorem
+MOCNE STRONY (cid:127) Reagowanie na informację zwrotną
+(cid:127) Planowanie pracy
+(cid:127) Rozwiązywanie problemów
+PORTFOLIO I (cid:127) github.com/kwojcik23
+PUBLIKACJE

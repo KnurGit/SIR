@@ -1,0 +1,21 @@
+Re: Request for reference – D. Pawlak
+Od:
+Do:
+Data:
+Temat:
+Anna Kowal (Team Leader, Software EPS)
+rekrutacja-zespol@example.com
+Mon 27/10/2026 10:14
+Re: Request for reference – D. Pawlak
+Dzień dobry,
+Damian pracuje w moim zespole od trzech lat. Technicznie jest jednym z najlepszych inżynierów, jakich
+mamy, szczególnie w obszarze komunikacji CAN i AUTOSAR. Mam jednak istotne uwagi do współpracy z
+innymi.
+Damian jest bardzo krytyczny wobec pracy innych i często wyraża to w sposób, który zniechęca młodszych
+kolegów. Jego komentarze w code review bywają szorstkie, a na pytania juniorów odpowiada odesłaniem do
+dokumentacji. Dwóch stażystów poprosiło o zmianę mentora. Nie lubi spotkań i często ich unika, preferuje
+komunikację pisemną.
+W kontekście deklarowanej chęci mentorowania studentów mam więc wątpliwości. Dodam też, że Damian
+zdecydowanie preferuje pracę w pełni zdalną – w biurze pojawia się tylko wtedy, gdy jest to absolutnie
+konieczne, i nie sądzę, żeby regularnie przyjeżdżał na spotkania do innego miasta.
+Pozdrawiam, Anna Kowal

@@ -1,0 +1,29 @@
+Od:
+Firma:
+Data:
+Temat:
+dr inż. Andrzej Furman, Opiekun Studenckiego Koła Naukowego Robotyki
+Politechnika Lubelska, Wydział Elektrotechniki i Informatyki
+27 października 2026
+Opinia o Aleksandrze Pawlak
+Aleksandrę Pawlak poznałem w 2022 roku, kiedy jako studentka drugiego roku
+elektrotehniki przyszła na zebranie koła naukowego robotyki, którym się opiekuję.
+Przyniosła własną płytkę z ESP32, zrobioną w domu, i od razu zapytała, co można z nią
+zbudować. Była potem aktywną członkinią koła aż do obrony inżynierskiej w 2025 roku.
+Najlepiej zapamiętałem ją z budowy robota sumo. Trzyosobowy zespół miał na to jeden
+semestr, a Aleksandra wzięła na siebie elektronikę i część programu. Na STM23 wcześniej
+nie pracowała wcale, a po kilku tygodniach miała działające odczyty czujników odległości i
+sterowanie silnikami. Robot zajął drugie miejsce w zawodach regionalnyh, a to ona
+zaproponowała zmianę ustawienia czujników, która w finale dała przewagę.
+Ma duzo pomyslow i nie czeka, az ktos da jej zadanie. Poprowadzila w kole krotkie
+warsztaty z KiCada dla mlodszych studentow, a swoja stacje pogodowa pokazywala na
+dniach otwartych wydzialu. Kiedy czegos nie umie, siada i sie uczy, i robi to wyraznie
+szybciej niz wiekszosc kolegow. Zdarzalo sie, ze w pospiechu cos pominela, a o porzadek w
+dokumentacji upominalem ja wiecej niz raz. Gdybym dzis szukal w kole kogos, kto w
+krotkim terminie zlozy i uruchomi elektronike nowego robota, zwrocilbym sie do niej;
+opisanie tej elektroniki dla nastepnego rocznika powierzylbym jednak komus innemu.
+dr inż. Andrzej Furman
+Opiekun Studenckiego Koła Naukowego Robotyki
+Politechnika Lubelska, Wydział Elektrotechniki i Informatyki
+ul. Nadbystrzycka 38A, 20-618 Lublin
+Lublin

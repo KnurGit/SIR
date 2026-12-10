@@ -1,0 +1,36 @@
+Kamil Król
+Opole · kamil.krol@example.com
+LIST MOTYWACYJNY
+Opole, 11.11.2026
+Szanowni Panstwo,
+chcialbym zglosic swoja kandydature na stanowisko inżyniera ds.
+oprogramowania i walidacji robotów mobilnych. Jako inżynier informatyki z pasją
+do sztucznej inteligencji widzę w robotyce mobilnej ogromną przestrzeń do
+rozwoju i chciałbym zacząć ją zdobywać właśnie w zespole AURA.
+Programowaniem zajmuję się od liceum. Na studiach na Uniwersytecie Opolskim
+stworzyłem bota na Discordzie, który wykorzystuje duży model językowy do
+tłumaczenia zadań programistycznych i podpowiadania błędów w kodzie. Z bota
+korzysta kilkaset osób, a jego rozwój nauczył mnie, jak ważne jest testowanie
+systemów, które nie zawsze zachowują się deterministycznie. Myślę, że podobny
+problem występuje w robotach – ten sam program może zachować się inaczej w
+zależności od otoczenia.
+Podczas stażu w firmie OpolSoft pisałem skrypty automatyzujące i testy
+jednostkowe w Pythonie. Nauczyłem się pracy w repozytorium, przeglądów kodu
+i korzystania z narzędzi CI. Obecnie w wolnym czasie piszę przeglądarkowy
+symulator ruchu robota 2D i przerabiam kurs Robot Operating System, żeby
+poznać prawdziwe narzędzia używane w robotyce. Wiem, że to dopiero początek,
+ale szybko się uczę i nie boję się nowych technologii.
+Jestem osobą otwartą i komunikatywną, dobrze czuję się w zespole. Lubię
+wymyślać nowe rozwiązania i automatyzować powtarzalne czynności. Moją
+słabszą stroną jest planowanie – czasem za późno zabieram się do zadań,
+dlatego uczę się pracy z listami zadań i krótkimi terminami pośrednimi.
+W zespole AURA szczególnie interesuje mnie wykorzystanie modeli językowych
+do analizy logów i raportów z testów. Uważam, że dobrze przygotowane
+narzędzia mogą odciążyć inżynierów walidacji od żmudnego przeglądania danych
+i pozwolić im skupić się na projektowaniu lepszych scenariuszy.
+Jestem gotowy pracować na pełen etat, stacjonarnie w biurze, od zaraz. Nie mam
+problemu z przeprowadzką, także do innego kraju. Bardzo zależy mi na
+możliwości zdobycia doświadczenia przy prawdziwych robotach i chętnie
+opowiem o swoich projektach podczas rozmowy.
+Z powazaniem
+Kamil Król

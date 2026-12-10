@@ -1,0 +1,25 @@
+Opinia o Paulinie Lis
+Autor opinii
+Stanowisko
+Firma
+Miejsce i data
+Joanna Kędzierska
+Kierownik projektów
+SkyLoop Dynamics Sp. z o.o.
+Gliwice, 7 listopada 2026
+Z Pauliną pracowałam blisko pżez kilka miesięcy w 2025 roku. Prowadziłam wtedy nietypowy
+jak na SkyLoop projekt: dla klienta budowaliśmy kołową platformę naziemną, która miała
+podwozić drona do miejsca startu na polu, czyli taki mały elektryczny wózek na czterech
+kołach. Paulina dostała sterowanie prędkością i jazdę po zadanej trasie.
+No i wyszło, że pojazdy naziemne to dla niej zupełnie nowy temat. Podeszła do platformy
+trochę jak do drona: model w Simulinku nie uwzględniał poślizgu kół ani tego, że na mokrej
+trawie i luźnym żwirze wózek zachowuje się zupełnie inaczej niż na asfalcie przed halą. Na
+parkingu wszystko działało, a na pierwszym teście w polu platforma szarpała przy ruszaniu i
+zjeżdżała z trasy na każdym łuku. Sporo czasu minęło, zanim Paulina doszła do tego, że
+problem leży w kontakcie koła z podłożem , a nie w samym regulatorze.
+Nie powiem, ze sie nie starala, bo siedziala nad tym dlugo i duzo pytala. Tylko ze termin byl
+krotki, a my potrzebowalismy kogos, kto takie rzeczy juz widzial. Skonczylo sie tym, ze na dwa
+tygodnie sciagnelismy konsultanta z zewnatrz i to on poprawil model.
+Przy przejściu na roboty naziemne trzeba się liczyć z tym że przez pierwsze miesiące będzie
+się uczyć pojazdu kołowego od zera.
+Joanna Kędzierska

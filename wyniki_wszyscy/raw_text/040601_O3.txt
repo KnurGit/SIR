@@ -1,0 +1,21 @@
+NOTATKA SŁUŻBOWA
+Sporządził(a): Agnieszka Brzezińska, kierowniczka działu R&D, Mobiq Systems
+Data:
+Dotyczy:
+2026-11-09
+opinii o kandydacie – Michał Zieliński
+Opinia o stażyście: Michał Zieliński, staż w dziale R&D, lipiec–wrzesień 2021.
+Pan Zieliński odbył u nas trzymiesięczny staż wakacyjny. Zadania, które mu
+powierzono, dotyczyły przygotowania prostych skryptów testowych w Pythonie oraz
+pomiarów enkoderów na stanowisku laboratoryjnym. Część zadań została
+wykonana poprawnie, jednak ogólna ocena stażu jest niezadowalająca.
+Najpoważniejszym problemem była punktualność i rzetelność w raportowaniu.
+Kilkukrotnie stażysta nie pojawił się na zaplanowanych pomiarach bez
+wcześniejszej informacji, a raporty z testów zawierały dane, których nie dało się
+odtworzyć. Dokumentacja, którą przygotował, była niekompletna i wymagała
+przepisania przez innego pracownika. Mieszka w Zabrzu i często tłumaczył
+spóźnienia korkami, ale problem nie zniknął do końca stażu.
+Doceniam jego zainteresowanie robotyką i dobrą znajomość teorii, jednak w
+obecnym kształcie nie rekomendowałabym go na stanowisko wymagające
+samodzielnej, rzetelnej walidacji.
+Agnieszka Brzezińska

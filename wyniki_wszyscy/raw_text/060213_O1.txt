@@ -1,0 +1,13 @@
+Pani Weronika Szymańska była moją studentką na przedmiocie Wizja komputerowa w semestrze
+zimowym 2025/26 i należała do najlepszych osób w grupie. Wyróżniała się bardzo dobrą
+znajomością klasycznych metod przetwarzania obrazów: kalibracji kamery, filtracji, wykrywania
+krawędzi i segmentacji progowej, które implementowała w OpenCV zawsze poprawnie i z dobrą
+dokumentacją. Jej sprawozdania były wzorowe: kompletne, czytelne i opatrzone rzetelną analizą
+wyników. Zawsze zgłaszała się na konsultacje z konkretnymi pytaniami i potrafiła wyciągnąć wnioski
+z uwag.
+Pani Weronika jest pracowita, sumienna i bardzo zmotywowana do rozwoju. Jest też uczciwa w
+ocenie własnych umiejętności i nie udaje, że zna rzeczy, których jeszcze się nie nauczyła. Choć jej
+wiedza z zakresu głębokiego uczenia dopiero się kształtuje, widzę w niej potencjał i polecam ją do
+zespołu projektowego jako osobę, która szybko nadrobi braki i wniesie dużą staranność do pracy z
+obrazem.
+Dr inż. Hanna Kozieł, Wydział Informatyki PB, 2026-01-30

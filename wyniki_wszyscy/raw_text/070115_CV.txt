@@ -1,0 +1,36 @@
+PROFILE / ENGINEERING
+OLGA DĄBROWSKA
+Inżynierka sterowania embedded | RTOS, CAN/EtherCAT
+Toruń / olga.dabrowska@example.com / +48 000 001 015
+Specjalistka w obszarze: elektronikę wbudowaną. Doświadczenie łączy prace przy projekcie „Sterownik napędu z
+monitoringiem błędów” oraz zadania związane z „HIL dla komunikacji CAN FD”. W praktyce koncentruje się na
+obserwowalnych wynikach, przekazywaniu informacji między zespołami i weryfikacji decyzji na rzeczywistych
+stanowiskach. Współpracownicy wskazują, że nie bagatelizuje rzadkich błędów sprzętowych i konsekwentnie je
+odtwarza.
+HISTORIA ZAWODOWA
+Senior firmware engineer | DriveCore Controls (firma fikcyjna)
+2019/02 - 10.2026
+Odpowiedzialność za sterownik napędu z monitoringiem błędów: obsługa stanów awaryjnych, niezawodności
+magistrali i testów watchdog po przerwaniu zasilania. W swoim opisie zakresu prac podaję: samodzielnie
+zaprojektowałam całą maszynę stanów awarii. Wynik: zmniejszyła liczbę trudnych do odtworzenia błędów po
+uruchomieniu zestawu HIL (wewnętrzny pomiar projektowy).
+Projektantka sterowników napędów | Motronix Embedded (podmiot fikcyjny)
+2014–2019
+Udział w zadaniach związanych z hil dla komunikacji can fd: automatyzacja wstrzykiwania uszkodzonych ramek i
+raportowania przyczyn przejścia w tryb bezpieczny. Dokumentowanie przypadków testowych i kontakt z innymi
+specjalizacjami.
+PROJEKTY TECHNICZNE
+Sterownik napędu z monitoringiem błędów: obsługa stanów awaryjnych, niezawodności magistrali i testów watchdog
+po przerwaniu zasilania
+HIL dla komunikacji CAN FD: automatyzacja wstrzykiwania uszkodzonych ramek i raportowania przyczyn przejścia w
+tryb bezpieczny
+KOMPETENCJE
+• C/C++, STM32, FreeRTOS, CAN FD, EtherCAT, sterowanie napędami i bezpieczeństwo komunikacji; EterCat
+(zapis w notatkach kandydata)
+• Controller Area Network / C/C++; analiza działań i raportowanie
+• Kompetencje obszarowe: CAN FD, sterownik, awaria; praca w zespole projektowym
+• Język angielski B2; komunikacja projektowa; gotowość do współpracy przy integracji
+EDUKACJA / LICENCJE
+UMK w Toruniu, mgr inż. elektronika (2014); uprawnienia SEP E do 1kV.
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

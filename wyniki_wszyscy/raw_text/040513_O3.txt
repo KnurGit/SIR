@@ -1,0 +1,22 @@
+Geomatix Robotics Sp. z o.o.
+Dotyczy:
+Wystawił(a):
+Funkcja:
+OPINIA ZE STAŻU
+Jakub Malinowski
+mgr inż. Daria Tokarz
+opiekunka stażu
+Kraków, 30.09.2025
+Pan Jakub Malinowski odbył staż w zespole Localization w okresie od 1 lipca do 26 września
+2025 r. W trakcie stażu zajmował się kalibracją zewnętrzną czujników LiDAR i IMU oraz
+testami porównawczymi otwartoźródłowych algorytmów SLAM na danych z naszych robotów
+magazynowych.
+Stażysta wykazał się dobrym przygotowaniem teoretycznym i sprawną obsługą ROS 2.
+Zadania realizował terminowo. Raport z testów porównawczych był rzetelny, choć wnioski
+miejscami zbyt ogólne. W kontaktach z zespołem był otwarty i komunikatywny, chętnie
+prezentował wyniki na spotkaniach.
+Zauważyliśmy, że w korespondencji z naszym zagranicznym zespołem stażysta korzystał
+intensywnie z narzędzi do tłumaczenia, a podczas rozmów telefonicznych po angielsku prosił
+o wsparcie kolegów. Ocena ogólna stażu: dobra.
+......................................................
+mgr inż. Daria Tokarz

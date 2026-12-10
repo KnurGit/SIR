@@ -1,0 +1,59 @@
+Agnieszka Zielińska
+Starszy Konstruktor Mechatronik – roboty mobilne i
+podwozia AGV
+Tel.: 605 18 72 93
+E-mail: a.zielinska.konstruktor@wp-poczta.pl
+Adres: Bielsko-Biała
+Prawo jazdy: kat. B
+O MNIE
+DOŚWIADCZENIE
+Konstruktor z 6-letnim doświadczeniem w projektowaniu podwozi, napędów i nadwozi
+robotów mobilnych AGV/AMR o udźwigu od 300 kg do 1,5 t. Prowadzę projekt od koncepcji,
+przez obliczenia wytrzymałościowe MES, po dokumentację wykonawczą i uruchomienie
+prototypu. Kierowałam zespołem 8 konstruktorów. Brałam udział w uruchomieniu ponad 100
+pojazdów u klientów. Dobra znajomość ROS2 i integracji z oprogramowaniem robota.
+IV 2020 – obecnie Starszy konstruktor / lider zespołu mechaniki AGV-Tech Polska Sp. z o.o., Bielsko-Biała
+• Projekt podwozia AMR 1500 kg z napędem różnicowym i zawieszeniem wahaczowym –
+Solid Works, Inventor.
+• Obliczenia MES ram i wsporników (ANSYS Mechanical), optymalizacja masy o 18%.
+• Integracja obwodów bezpieczeństwa: zderzaki krawędziowe, skanery, wyłączniki awaryjne;
+dobór kategorii PL wg ISO 13849.
+• Dokumentacja do oceny zgodności CE, udział w audycie jednostki notyfikowanej.
+• Uruchomienia robotów u klientów (motoryzacja, FMCG) – także w weekendy.
+VII 2017 – III 2020 Konstruktor maszyn Pro-Mech Automatyka, Czechowice-Dziedzice
+• Stanowiska zrobotyzowane i przenośniki – projekt w Autodesk Inventor, dobór napędów
+SEW.
+• Prototypowanie, montaż i pomiary na hali; obsługa suwnicy (uprawnienia UDT).
+EDUKACJA
+2015 – 2017 Magister inżynier, Mechatronika
+Akademia Techniczno-Humanistyczna w Bielsku-Białej
+Praca: „Projekt zawieszenia mobilnej platformy transportowej z analizą MES”.
+2011 – 2015 Inżynier, Mechanika i Budowa Maszyn
+Politechnika Śląska, Gliwice
+PROJEKTY
+2022–2024 Podwozie AMR-1500 – Modułowe podwozie z wymiennym modułem baterii; zgłoszenie
+patentowe na mechanizm szybkiej wymiany akumulatora.
+2021 Moduł podnośnika nożycowego – Podnośnik 600 kg dla robota typu „pod regał”,
+sterowanie z PLC, czujniki krańcowe w obwodzie bezpieczeństwa.
+2019 Stanowisko testów zmęczeniowych kół – Projekt i budowa stanowiska do badań
+trwałości kół poliuretanowych.
+UMIEJĘTNOŚCI
+CAD / CAE SolidWorks
+Autodesk Inventor
+ANSYS (MES)
+Fusion 360
+Mechatronika Napędy, przekładnie, dobór silników
+Obwody bezpieczeństwa ISO 13849
+PLC Siemens S7
+Software ROS2
+Python (skrypty obliczeniowe)
+C/C++
+Języki obce angielski: B2 niemiecki: B1 (komunikatywny)
+Uprawnienia SEP E do 1kV | UDT – suwnice i wciągniki (2018) | Szkolenie ISO 13849-1 (2021) | Brak
+przeciwwskazań do pracy fizycznej
+Tryb pracy wyłącznie stacjonarnie (warsztat / hala)
+Wyjazdy do 40% czasu, własny samochód kombi
+Start 1 miesiąc
+Publikacje Zgłoszenie patentowe: mechanizm szybkiej wymiany akumulatora pojazdu AGV (2024)
+Hobby rajdy terenowe 4x4, renowacja motocykli
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb procesu rekrutacji (RODO).

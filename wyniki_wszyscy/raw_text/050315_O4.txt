@@ -1,0 +1,27 @@
+W firmie Aerotronik Sp. z o.o.
+OPINIA
+25 października 2026
+Na prośbę rekrutera przedstawiam opinię o osobie: Dawid Sobczak. Pracowaliśmy
+razem w firmie Aerotronik Sp. z o.o. od 11.2022 do stycznia 2025 r.; moja rola:
+starszy inżynier pracujący na tym samym projekcie. Nie mam powodów, by
+cokolwiek ukrywać, więc napiszę wprost, jak oceniam tę współpracę.
+Dawid kilkukrotnie zgłosił zakończenie testów, mimo że pominięto czesc
+scenariuszy z listy kontrolnej. To nie byl jednorazowy przypadek, lecz powtarzający
+się wzorzec, który wpływał na pracę całego zespołu.
+Jeśli chodzi o cechy osobiste, Dawid krytykę przyjmuje defensywnie i uwagi
+wprowadza dopiero po czasie, a także ma problem z szacowaniem czasu i zadania
+regularnie przesuwały się o kilka dni. W codziennej pracy przekladalo się to na
+konieczność dodatkowej kontroli i częstego tłumaczenia tych samych rzeczy. W
+projekcie „Stanowisko HIL do testów sterownika” oczekiwany zakres (budowa
+stanowiska z symulacją czujników i automatycznym wykonywaniem scenariuszy)
+został wykonany z opóźnieniem względem harmonogramu
+Trzeba oddać że Dawid spokojnie i systematycznie podchodzi do awarii i szybko
+znajduje przyczynę, i to jest wyraźny plus. Niestety, nie równoważy on problemów z
+organizacją pracy i jakością które opisałam powyżej.
+Podsumowując: nie poleciłabym tej osoby na stanowisko wymagające
+samodzielności, na przykład Inżynier integracji i testów, bez okresu próbnego i
+bliskiego nadzoru. Moge natomiast sobie wyobrazić jej pracę w zespole, w ktorym
+ktoś doświadczony na bieżąco weryfikuje wyniki. W razie pytań – +48 671 485 304.
+mgr Aleksandra Duda
+starszy inżynier pracujący na tym samym projekcie
+tel. +48 671 485 304

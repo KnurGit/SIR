@@ -1,0 +1,27 @@
+Od:
+Do:
+Data:
+Temat:
+Katrin Vogel <k.vogel@oem-customer.example>
+rekrutacja@autonotech.example
+21.10.2026
+Feedback – M. Wieczorek
+Dzień dobry,
+piszę po polsku z pomocą kolegi z zespołu. Współpracowałam z Panią Wieczorek w latach
+2021–2024 jako kierowniczka projektu po stronie klienta.
+Komunikacja z Panią Wieczorek odbywała się wyłącznie po angielsku. Na spotkaniach w
+Monachium, gdy rozmowa przechodziła na niemiecki, potrzebny był tłumacz lub kolega z jej
+zespołu – jej niemiecki był na poziomie podstawowym.
+Mieliśmy również zastrzeżenia do raportowania postępów. Dwukrotnie problemy z walidacją
+zostały nam przekazane dopiero na kilka tygodni przed kamieniem milowym, co wymusiło
+zmianę harmonogramu wdrożenia po naszej stronie.
+Doceniam profesjonalizm i kulturę osobistą Pani Wieczorek, ale jej zaangażowanie w szczegóły
+techniczne było ograniczone – w dyskusjach technicznych zwykle zabierali głos jej inżynierowie.
+Nasza współpraca była ogólnie poprawna, jednak oceniam ją jako przeciętną.
+Pozdrawiam, Katrin Vogel.
+PS. Chciałabym podkreślić, że nie mam zastrzeżeń do zespołu inżynierów z Wrocławia – ich
+praca techniczna była na bardzo dobrym poziomie.
+--
+Katrin Vogel
+Senior Project Lead ADAS
+klient OEM (Niemcy)

@@ -1,0 +1,30 @@
+Sanbridge Engineering
+ul. Hutnicza 14, 40-241 Katowice
+Beata Leśniak
+Inżynier technolog
+Katowice
+28 października 2026
+Opinia o Krzysztofie Maciejewskim
+W latach 2016–2019 pracowałam w Sanbridge Engineering w
+Katowicach jako technolog odpowiedzialny za przygotowanie
+produkcji zasilaczy do maszyn rolniczych. Krzysztof Maciejewski był
+wtedy inżynierem elektronikiem w dziale rozwoju i w tym czasie
+przekazał na produkcję kilka swoich konstrukcji w tym
+przetwornicę 400/24 V o mocy 3 kW do kombajnu buraczanego.
+Przy przetwornicy 3 kW współpracowaliśmy najdłużej, bo od
+prototypu do serii 500 sztuk minęło prawie półtora roku. Krzysztof
+przygotowywał dokumentację w Altium Desginer, listy materiałowe
+i instrukcje uruchomienia, a ja na tej podstawie układałam montaż
+i test końcowy. Na serii próbnej wyszło, że przy dokręcaniu płyty
+chłodzącej pękały podkładki izolacyjne pod tranzystorami.
+Krzysztof przeprojektował mocowanie i zmienił dokumentację w
+ciągu tygodnia, a potem kilka dni przychodził na halę i patrzył, jak
+monterzy to składają.
+Pracował w stałym rytmie, rzadko zmieniał zdanie po zatwierdzeniu
+projektu i wymagał, żeby każdą zmianę na produkcji zgłaszać mu
+na piśmie. Test końcowy chciał mieć z pełnym zapisem pomiarów,
+nie tylko z wynikiem, co wydłużyło test o kilka minut na sztukę.
+Rozmowy z zakupami zostawiał kierownikowi projektu.
+Od 2019 roku nie pracujemy razem i nie znam jego późniejszych
+projektuw.
+Beata Leśniak

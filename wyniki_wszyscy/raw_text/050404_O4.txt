@@ -1,0 +1,15 @@
+2026-08-21
+Sprostowanie w sprawie certyfikatu
+Wspieram Aureę przy analizach, gdy obudowa wchodzi w funkcję związaną z hamowaniem. Z Piotrem
+Wiśniewskim pracowałam przy wsporniku i przy masztu. Piszę, bo w jego CV jest zdanie nieprawdziwe.
+Piotr nie posiada certyfikatu ISO 26262. W maju 2021 był na szkoleniu z ISO 9001, które firma kupiła dla
+konstruktorów. W tytule prezentacji padła też norma bezpieczeństwa funkcjonalnego i Piotr wpisał ją do CV
+z datą 2021-05-12. Sprawdziłam listę uczestników i zakres. Nie było egzaminu z ISO 26262 i nie było
+certyfikatu. Na przeglądzie sam mylił ASIL z klasą szczelności, dopóki nie rozpisałam tego na tablicy.
+Jego mechanika jest w porządku. Obudowy trzymają wymiar, a dostęp serwisowy przy maszcie jest
+przemyślany. Nie przenoszę tej oceny na bezpieczeństwo funkcjonalne. Proszę nie traktować tego wpisu jako
+spełnienia wymogu „certyfikat: tak”.
+Jeśli rola jest czysto konstrukcyjna, ta pomyłka nie przekreśla człowieka, ale powinna być wykreślona z
+CV zanim ktokolwiek na niej oprze shortlistę.
+mgr inż. Celina Warda
+Inżynierka bezpieczeństwa funkcjonalnego, współpracująca z Aureą

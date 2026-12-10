@@ -1,0 +1,77 @@
+Joanna Malinowska
+dr inż. | Perception & Computer Vision Lead
+PROFIL
+Doktor nauk technicznych w dziedzinie widzenia maszynowego. 9 lat
+doświadczenia w percepcji dla robotów i pojazdów autonomicznych:
+detekcja i śledzenie obiektów, segmentacja semantyczna, fuzja
+kamera–LiDAR, Visual SLAM. Autorka 9 publikacji (w tym 2 na
+konferencji IROS). Python – ekspert, PyTorch, OpenCV, CUDA.
+DOŚWIADCZENIE
+Perception Lead 2022-03 – obecnie
+Lumen Vision AI sp. z o.o., Poznań (zdalnie)
+kierowanie 5-osobowym zespołem percepcji dla robotów
+rolniczych
+segmentacja semantyczna upraw i przeszkod (PyTorch, Tensor RT)
+fuzja kamera RGB-D + LiDAR, kalibracja ekstrynsyczna
+MLOps: pipeline danych, etykietowanie, ewaluacja modeli
+Asystent naukowy / doktorantka 2017-10 – 2022-02
+Politechnika Poznańska, Instytut Robotyki i Inteligencji Maszynowej
+Visual-Inertial SLAM dla robotów kroczących
+prowadzenie zajęć z widzenia komputerowego
+udział w 2 grantach NCN
+Research Intern
+AutoDrive Research Lab, Monachium
+detekcja pieszych na danych KITTI
+lato 2016
+WYBRANE PROJEKTY I PUBLIKACJE
+Publikacje – 9 artykułów (IROS 2019, IROS 2021, RA-L, Sensors), 1
+zgłoszenie patentowe
+AgriSeg – segmentacja upraw w czasie rzeczywistym na Jetson AGX
+Orin, 35 FPS
+Grant NCN Preludium – kierownik projektu (2019–2021)
+Poznań
+j.malinowska.cv@proton.me
+tel. +48 66 210 34 87
+scholar: J. Malinowska (h-index 7)
+github.com/jmalinowska
+KOMPETENCJE
+CV / DL
+Pytorch TensorFlow (dawniej) Open CV
+Open3D YOLO Mask R-CNN
+transformery wizyjne
+SLAM
+ORB-SLAM3 VINS-Fusion Cartographer
+kalibracja kamer i LiDAR
+Programowanie
+Python (ekspert) C++ (średnio)
+CUDA – podstawy
+Sim / dane
+NVIDIA Isaac Sim CARLA
+syntetyczne zbiory danych
+ROS
+ROS 1 / ROS2 – na poziomie użytkownika
+EDUKACJA
+Doktor nauk inżynieryjno- 2017 –
+technicznych (informatyka 2021
+techniczna)
+Politechnika Poznańska
+rozprawa: "Odporne metody wizualnej
+odometrii w trudnych warunkach
+oświetleniowych"
+Automatyka i Robotyka, mgr inż.2012 – 2017
+Politechnika Poznańska
+z wyróżnieniem
+CERTYFIKATY
+Prawo jazdy kat. B
+NVIDIA DLI – Building Video AI
+Applications (2023)
+JĘZYKI
+angielski – C2
+niemiecki – B1
+polski – ojczysty
+INNE
+Preferowana praca zdalna lub hybrydowa
+(max 4 dni w biurze w miesiącu)
+Okres wypowiedzenia: 1 miesiąc (B2B)
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu Europejskiego i
+Rady (UE) 2016/679 (RODO).

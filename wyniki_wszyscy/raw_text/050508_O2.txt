@@ -1,0 +1,13 @@
+#opinie-rekrutacja · wiadomość od: wiktor_k (Wiktor Kurek) · 07.11.2026 21:03
+siema, z tej strony Wiktor, jestem obecnym liderem koła RoboRzeszów (od 2024, wcześniej był nim
+Michał Bury). Dostałem prośbę o opinię o Kacprze, więc piszę jak jest.
+Kacper to spoko ziomek i super lutuje, ale z tym co ma w CV to trochę przegiął. Liderem koła nigdy
+nie był, był członkiem i w sumie dobrze że jest. ROS2 na „4 gwiazdki” to też mocno na wyrost –
+przerobił tutoriale z dokumentacji i uruchamiał nasze launch file, ale całą konfigurację Nav2 i SLAM-
+a robił Michał i ja. Kiedy coś się sypało w kodzie cpp, Kacper raczej nie ogarniał, tylko pisał na
+Discordzie „ej, nie działa”. Kod który pisał do sumo był z Arduino, kopiowany z neta.
+„3 lata doświadczenia komercyjnego” – nie wiem skąd. Miał 3-miesięczny staż w PCA i robił druki
+3D dla znajomych. Prawa jazdy nie ma, na Robotour do Czech wiozłem go ja.
+No i często obiecywał rzeczy na termin i nie dowoził – np. raport z testów przed zawodami
+musieliśmy pisać sami na ostatnią chwilę. Ma za to mega energię i ludzie go lubią.
+Wiktor Kurek

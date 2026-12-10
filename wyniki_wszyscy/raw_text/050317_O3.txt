@@ -1,0 +1,34 @@
+NOTATKA SŁUŻBOWA
+Dotyczy: opinia o pracowniku/kandydacie Łukasz Baran
+Od: mgr Ewa Sadowska
+Data: 25.09.2026
+Opinia dotyczy osoby: Łukasz Baran, który w okresie od 2019-11 do września 2023 r .
+pracował w firmie Carbonix Engineering. Moja rola w tamtym czasie: kolega z
+sąsiedniego zespołu. Mam wyrobione zdanie o pracy tej osoby, choc nie wszystkie
+obszary obserwowałam w równym stopniu, dla tego proszę traktować ją jako opinię
+czastkowa.
+Zadania powierzone jemu w projekcie „Narzędzie do odtwarzania błędów” (odtwarzanie
+sesji z rosbag2 i porównywanie wyników między wersjami oprogramowania) były
+wykonywane na poziomie zgodnym z oczekiwaniami. Nie były to jednak zadania
+wymagające rozwiązań wykraczających poza przyjęte standardy, więc trudno mi ocenić,
+jak on poradziłby sobie z problemem nietypowym.
+W dokumentach aplikacyjnych Łukasz wskazuje, że kierował projektem „Generator
+losowych map”. W mojej ocenie była to rola wykonawcy wybranych zadań, a decyzje
+organizacyjne podejmował kierownik projektu. Mogło tu dojść do nieporozumienia w
+nazewnictwie ról, ale chciałam to wyraźnie zaznaczyć.
+Do mocnych stron zaliczylabym to, ze Lukasz bardzo czytelnie opisuje rozwiazania
+techniczne, a jego notatki z przegladow mozna traktowac jak dokumentacje. Z drugiej
+strony niechetnie dzieli sie wiedza, wiele rozwiazan zostaje wylacznie w jego
+glowie. Na tle zespolu Lukasz wyroznial sie raczej solidnoscia niz blyskotliwoscia,
+a wyniki byly stabilne i przewidywalne
+Łączny staż zawodowy tej osoby oceniam na 5 lat, choć w dokumentach może to
+wyglądać nieco inaczej. Wydaje mi się też że Łukasz sprawdza się lepiej w obszarze:
+Inżynier ROS 2 i oprogramowania niż w roli: Inżynier danych i symulacji co warto
+wziąć pod uwagę.
+Nie mam podstaw, by jednoznacznie polecić lub odradzić tę osobę. Wiele zależy od
+zespołu i zakresu obowiązków: przy jasno określonych zadaniach Łukasz sprawdzi się
+dobrze, przy większej autonomii potrzebny będzie nadzór. Opinię wystawiam
+25.09.2026 na prośbę zainteresowanego. Kontakt: 0048602274965
+mgr Ewa Sadowska
+kolega z sąsiedniego zespołu
+tel. 0048602274965

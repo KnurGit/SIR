@@ -1,0 +1,23 @@
+Rzeszo´w, 15/11/2024
+OPINIA KRYTYCZNA / NEGATYWNA
+Dotyczy kandydata: Jan Kowalski
+Mia(cid:32)lem okazje pracowa´c z Janem Kowalskim przy projekcie oprogramowania robota
+w AutoBotics i musze wyda´c jednoznacznie negatywna opinie na temat jego stylu pracy
+oraz rzeczywistych kompetencji. Jan kreuje sie na wybitnego eksperta jezyka C++ i
+C++17, podczas gdy w rzeczywisto´sci jego kod wykazywa(cid:32)l raz˙ace braki w podstawach
+zarzadzania pamiecia, nieuzasadnione stosowanie surowych wska´znik´ow oraz ignorowanie
+bezpiecznych wzorco´w projektowych.
+Co gorsza, Jan Kowalski prezentuje skrajnie butna i gniewna postawe w codziennym
+kontakcie. Kaz˙da pro´ba przeprowadzenia code review jego modu(cid:32)l´ow napisanych w CPP
+kon´czy(cid:32)la sie agresywna obrona w(cid:32)lasnego stanowiska i atakowaniem innych cz(cid:32)lonko´w
+zespo(cid:32)lu. Jan nie potrafi przyja´c jakiejkolwiek krytyki technicznej. Twierdzi(cid:32)l, z˙e system
+ROS (Robot Operating System) i narzucone biblioteki go ograniczaja, po czym dostarcza(cid:32)l
+kod niestabilny i powodujacy wycieki pamieci w ´srodowisku Linuxx.
+Praca z Janem w jednym zespole by(cid:32)la wycien´czajaca emocjonalnie. Jego rzekoma
+bezkonfliktowo´s´c opisywana w CV to fikcja – wprowadza(cid:32)l destrukcyjna atmosfere i ignorowa(cid:32)l
+ustalenia zespo(cid:32)lowe. Zdecydowanie odradzam zatrudnianie tego kandydata do zadan´
+wymagajacych wsp´o(cid:32)lpracy i dojrza(cid:32)lo´sci inz˙ynierskiej.
+inz˙. Piotr Wi´sniewski
+Senior C++ Software Engineer
+Cz(cid:32)lonek Zespo(cid:32)lu Projektowego AutoBotics
+1

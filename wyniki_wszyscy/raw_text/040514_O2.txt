@@ -1,0 +1,20 @@
+opinia o Mai Kaczmarek
+Od:
+Do:
+Data:
+Temat:
+Hubert Lasota (lider sekcji Perception & Localization, „Odyseja”)
+rekrutacja-zespol@example.com
+Czw 30.10.2026 08:51
+opinia o Mai Kaczmarek
+Dzien dobry,
+Maja jest w mojej sekcji od marca 2025. Odometria wizualna, ktora zrobila, jest naprawde przyzwoita i dziala
+na danych z kamery. Musze jednak sprostowac jedna rzecz z jej CV: Maja nie robila LiDAR SLAM-u. Mape
+hali tworzylem ja z drugim kolega, Maja byla wtedy obecna i pomagala przy nagrywaniu bagow z kamery, ale
+z lidarem nigdy nie pracowala i nie zna takich narzedzi jak Cartographer czy slam_toolbox.
+Druga sprawa to tempo pracy. Maja bardzo dokladnie dokumentuje eksperymenty, ale przez to dostarczanie
+dzialajacego kodu sie przeciaga. Integracja jej wezla z reszta systemu trwala prawie dwa miesiace dluzej niz
+planowalismy, bo chciala najpierw zrobic pelne porownanie na KITTI.
+Generalnie Maja to obiecujaca osoba od wizji, ale opis jej doswiadczenia w lokalizacji z lidaru jest
+przesadzony. Na stanowisko, gdzie trzeba ogarnac pelny stos lokalizacji, jest jeszcze za wczesnie.
+Pozdrawiam, Hubert

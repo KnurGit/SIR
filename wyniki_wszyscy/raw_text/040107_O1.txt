@@ -1,0 +1,22 @@
+Nordlab R&D
+ul. Grunwaldzka 211, 80-266 Gdańsk
+Opinia o współpracy z Marcinem Dąbrowskim
+Gdańsk, 7 listopada 2026
+Jestem programistą C++ w Nordlab R&D i od 2021 roku utrzymuję oprogramowanie pokładowe
+ciągnika, w tym węzeł RROS 2, w którym działa regulator Marcina. Pracujemy razem przy każdym
+wydaniu.
+Regulator Model Predictive Control Marcin projektuje w CasADi i Pythonie, a kod solvera, który
+trafia na maszynę, generuje z tego modelu acados. Węzeł w C plus plus wokół solvera, czyli odczyt
+estymaty stanu, wywołanie solvera, obsługę błędów i publikację komend, napisaliśmy z kolegą z
+zespołu. Marcin go nie modyfikuje. Gdy trzeba dodać parametr albo zmienić częstotliwość pętli,
+dostajemy od niego zgłoszenie z opisem zmiany i robimy ją my.
+Węzeł po jego jedynej samodzielnej zmianie wywracał się po kilkunastu minutach jazdy. Był maj
+2025 roku, kampania na której nikogo z nas nie było, a Marcin chciał poprawić obsługę sytuacji, w
+której solver nie zbiega. „Ostatnie dobre rozwiązanie” zapamiętywał jako wskaźnik do tablicy
+wyjściowej solvera, zamiast skopiować z niej wartości, a przy ponownej inicjalizacji solvera ta
+pamięć była zwalniana. Kiedy pokazałem mu to miejsce w kodzie, zapytał, dlaczego przypisanie
+wskaźnika nie kopiuje tablicy.
+Od tamtej kampanii każdą zmianę w jego części kodu, także jednolinijkową, robi jeden z nas dwóh.
+Przy napiętym harmonogramie testów wydłużało to prace o kilka dni.
+Łukasz Jankowski
+Programista C++ (oprogramowanie pokładowe)

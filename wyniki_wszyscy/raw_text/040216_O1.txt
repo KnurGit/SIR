@@ -1,0 +1,26 @@
+Tarnów, 10 listopada 2026 r.
+Rekomendacja zawodowa
+Paweł Duda
+Marta Kruk / kierowniczka prac
+Osoba, której dotyczy rekomendacja: Paweł Duda. Współpraca obejmowała prace
+zespołu Próby Horyzont. Znam zakres obowiązków kandydata z przeglądów i odbiorów,
+a poniższa opinia dotyczy zakończonego etapu projektu. Paweł prowadził dziennik
+zmian również wtedy, gdy modyfikacja wydawała się drobna. Po błędzie komunikacji
+odtworzył kolejność podłączania urządzeń i wskazał moment wystąpienia problemu.
+Ułatwiło to przygotowanie testu w warsztacie.
+W opisie projektu kandydat podaje: „W kampanii Hamowanie-P porównywałem
+zatrzymania robota przy różnych obciążeniach. Zapisywałem stan nawierzchni, masę i
+temperaturę napędu. Wykryłem, że jedna seria została wykonana z innym
+ograniczeniem prędkości, dlatego oznaczyłem ją jako nieporównywalną i powtórzyłem
+pomiary.”. Zwracam uwagę na powiązanie wykonanej pracy z możliwością sprawdzenia
+jej przez kolejną osobę. W zespole budującym pojazd liczy się również to, czy rezultat
+można przekazać do integracji i opisać jego ograniczenia.
+Polecam tę osobę do rozmowy technicznej, szczególnie o zadaniach opisanych
+powyżej. W mojej ocenie największą wartością była gotowość do sprawdzania hipotez
+na danych zamiast szybkiego przypisywania winy innemu podsystemowi. Nie oznacza to
+potwierdzenia każdej pozycji w CV; moja rekomendacja wynika z konkretnego zakresu
+współpracy.
+Marta Kruk
+kierowniczka prac
+040216 | Materiał syntetyczny do ćwiczenia SIR
+1

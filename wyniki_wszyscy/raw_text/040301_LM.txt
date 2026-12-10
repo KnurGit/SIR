@@ -1,0 +1,30 @@
+Michał Wróblewski
+Senior ROS Software Engineer
+Rover Dynamics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 14
+35-105 Rzeszów
+Wrocław, 3 listopada 2026r.
+tel. +48 601 234 567
+m.wroblewski.dev@gmail.com
+Szanowni Państwo,
+z dużym zainteresowaniem przeczytałem ogłoszenie dotyczące stanowiska Inżyniera ROS w zespole budującym
+autonomiczny pojazd terenowy. Od ponad ośmiu lat zajmuję się oprogramowaniem robotów mobilnych i uważam, że
+moje doświadczenie dobrze odpowiada potrzebom Państwa projektu.
+Obecnie pracuję w firmie Mobiq Robotics, gdzie odpowiadam za architekturę oprogramowania floty autonomicznych
+robotów magazynowych. Na co dzień projektuje węzły Robot Operating System 2, konfiguruje warstwę DDS i dbam o
+to by pętle sterowania działały deterministycznie na Linuxie z łatką PREEMPT_RT. Jestem autorem pluginu planera dla
+Nav2, który skrócił średni czas przejazdu robotów o kilkanaście procent. Wiele moich rozwiązań wróciło do
+społeczności open source w postaci poprawek do navigation2.
+Państwa projekt jest dla mnie szczególnie atrakcyjny, ponieważ dotyczy jazdy w terenie otwartym, a nie w
+przewidywalnym środowisku magazynu. Chciałbym zmierzyć się z problemami lokalizacji przy słabym sygnale GNSS,
+fuzją danych z wielu sensorów i odpornością systemu na awarie. Uważam, że solidna znajomość CPP, w tym
+nowoczesnych standardów C++17 i C++20, pozwoli mi szybko wnieść wartość do zespołu.
+Cenie sobie prace w małych interdyscyplinarnych zespołach. Lubię rozmawiać z mechanikami i elektronikami, bo
+dobra integracja sprzętu z oprogramowaniem to w robotyce połowa sukcesu. Jestem gotów do wyjazdów na poligon
+testowy chociarz ze względów rodzinnych preferuję delegacje nie dłuższe niż kilka dni w miesiącu. Mogę rozpocząć
+pracę od 01.02.2027 – obowiązuje mnie trzymiesięczny okres wypowiedzenia. Moje oczekiwania finansowe to ok. 23
+000 zł brutto miesięcznie w ramach umowy o pracę lub odpowiednio więcej przy kontrakcie B2B.
+Kontakt telefoniczny: 601-234-567. Będzie mi miło porozmawiać o szczegółach podczas rozmowy kwalifikacyjnej.
+Z poważaniem,
+Michał Wróblewski

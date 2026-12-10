@@ -1,0 +1,20 @@
+mgr inż. Henryk Olczyk
+Główny konstruktor, Linia Podwozi
+11 maja 2026
+Zespół projektowy platformy autonomicznej
+Rekomendacja Katarzyny Lewandowskiej
+Prowadzę biuro, w którym Katarzyna Lewandowska liczy ramy od 2018 roku.
+Polecam ją do pracy przy podwoziu i przy MES.
+Kasia nie oddaje wykresu bez założeń. Przy ramie mule, po zmianie masy
+baterii, sama wróciła do punktów twardych, zamiast bronić starego
+raportu. Spaw, który pękał na progach, przestał pękać po jej zmianie
+przekroju. To widziałem na drugim prototypie, nie w prezentacji. Osłonę
+podłogi potrafiła opisać jako kompromis masy i przebicia, bez dorabiania
+historii.
+W zespole jest dokładna i dość cicha. Na przeglądzie mówi, gdy założenie
+jest złe, i milczy, gdy nie ma danych. Młodszych uczy opisu siatki, nie
+slajdu. Angielski wystarcza do czytania normy i do krótkiego calla z
+spawalnią.
+Do roli konstruktorki obliczeniowej przy pojeździe oddałbym ją z
+przekonaniem. Nie oddałbym jej negocjacji z klientem ani prowadzenia
+safety case. Tego nie robi i nie powinna tego dopisywać.

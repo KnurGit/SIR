@@ -1,0 +1,15 @@
+Pracuję w VisionLab jako inżynier embedded i współpracowałem z Jakubem przy
+wdrażaniu jego modeli detekcji na platformach robotów. Jako specjalista od modeli
+jest naprawdę dobry, ale ma kłopot z ograniczeniami sprzętu. Jego model YOLOv8
+dla kamery robota działał płynnie wyłącznie na stacji z kartą RTX w laboratorium.
+Gdy uruchomiliśmy go na komputerze pokładowym robota (Jetson Nano), osiągał
+około trzech klatek na sekundę i zajmował prawie całą pamięć, a robot nie mógł
+jednocześnie wykonywać nawigacji. Zwykle mówił, że to kwestia optymalizacji, ale
+nie chciał poświęcić czasu na kwantyzację ani przycinanie modelu, bo uważał, że
+lepsza jest po prostu większa sieć. W CV pewnie pisze, że model działał w czasie
+rzeczywistym na robocie, a to nie jest prawda.
+Brakuje mu myślenia o budżecie mocy, pamięci i opóźnień. W projekcie łazika, gdzie
+obliczenia pokładowe są mocno ograniczone, musiałby nauczyć się projektować
+modele z myślą o sprzęcie i konsultować decyzje z zespołem od oprogramowania
+pokładowego, zanim zacznie trenować duże modele.
+Patryk Zawisza, inżynier embedded, VisionLab Sp. z o.o., 5/11/2026

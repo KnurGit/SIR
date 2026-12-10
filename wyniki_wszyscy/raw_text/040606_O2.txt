@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+Paulina Sikora <paulina.sikora@example.com>
+rekrutacja@kestrel-dynamics.example.com
+3 listopada 2026
+Re: Prośba o opinię – Julia Mazur
+Dzień dobry,
+kierowałam zespołem QA, w którym Julia pracowała w latach 2019–2022. Chciałabym
+przekazać rzetelną opinię, która może różnić się od innych.
+Przez większość tego okresu Julia testowała panel webowy do zarządzania flotą i
+aplikację mobilną dla operatorów – nie samo oprogramowanie robotów. Do zespołu
+robotycznego przeszła dopiero w 2023 roku, więc jej doświadczenie w walidacji robotów
+to realnie około dwóch, trzech lat, a nie siedem. Framework regresyjny, o którym często
+mówi, był wspólnym projektem czterech osób, a jego architekturę zaprojektował
+zewnętrzny konsultant.
+Julia jest rzetelna w wykonywaniu zadań, ale potrzebuje jasno zdefiniowanych wymagań.
+W sytuacjach niejasnych zwykle czekała na decyzję przełożonego, zamiast
+zaproponować własne rozwiązanie. Uważam, że na samodzielne stanowisko seniorskie w
+walidacji robotów jest jeszcze zbyt wcześnie.
+Pozdrawiam,
+Paulina Sikora
+--
+Paulina Sikora
+była Team Leaderka QA, Baltic Mobility Labs

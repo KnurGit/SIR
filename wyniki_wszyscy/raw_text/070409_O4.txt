@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+Krystian Mróz <k.mroz@drivelogic.example>
+rekrutacja@autonotech.example
+2026-10-24
+opinia z projektu AEB
+Dzień dobry,
+pracowałem z Panią Natalią przy projekcie systemu awaryjnego hamowania jako architekt
+oprogramowania. Poproszono mnie o opinię z perspektywy zespołu software.
+Wymagania bezpieczeństwa, które przygotowywała, były często zbyt ogólne i wymagały kilku rund
+doprecyzowania, zanim dało się je zaimplementować i przetestować. Kilka wymagań było ze sobą
+sprzecznych, co wyszło dopiero na etapie integracji.
+Jej znajomość AUTOSAR jest raczej teoretyczna – mechanizmy E2E i monitorowanie w naszym
+projekcie zaprojektował zespół software, Natalia uczestniczyła w przeglądach.
+Doceniam jej zaangażowanie i otwartość na uwagi; po naszych sugestiach jakość wymagań wyraźnie się
+poprawiła w drugiej połowie projektu.
+Uważam jednak, że do samodzielnej roli safety w projekcie pojazdu autonomicznego może być jeszcze
+za wcześnie.
+Gdyby pracowała w zespole z doświadczonym safety managerem, który przejrzy jej wymagania przed
+przekazaniem do zespołów, myślę, że byłaby bardzo dobrym wsparciem. Pozdrawiam, Krystian Mróz.
+--
+Krystian Mróz
+Software Architect
+DriveLogic Engineering Center

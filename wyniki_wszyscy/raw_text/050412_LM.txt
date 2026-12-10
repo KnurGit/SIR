@@ -1,0 +1,26 @@
+Szczecin, 14 lutego 2026
+Grzegorz Pawlak
+Aplikacja — inżynier integracji i testów poligonowych
+Szanowni Państwo,
+ubiegam się o rolę inżyniera integracji i testów poligonowych, od strony jazdy długiej i próby nocnej. W Centrum
+Jazd Długodystansowych zamykam zmiany, na których pojazd ma wrócić albo ma być jasne, dlaczego nie wrócił.
+Nie szukam stanowiska od prezentacji. Szukam toru i listy przed wyjazdem.
+Build biorę od ludzi od ROS. W dzienniku zapisuję ich stos jako Robot Operating System, żeby zmiana, która
+czyta papier, nie dostała samego skrótu. Sam nie piszę C++17. Przy przekazaniu zostawiam CPP i, gdy trzeba,
+rozwinięcie C plus plus. Log magistrali oglądam w CANoee, obraz na Linuxx, a przy jednym stanowisku rozruchu
+zostaje jeszcze QNXx, którego nazwy nie poprawiam, bo tak stoi na naklejce. Prawo jazdy kategorii B i C mam. Na
+poligon jeżdżę. Choroby lokomocyjnej nie mam. W CV wpisuję badania medycyny pracy wykonane 2026-02-14 i
+orzeczenie jako ważne. Data słownie, lutego 2026, jest tą samą, którą mam na kartce z przychodni, obok zapisu
+02.2026.
+Próba 24 h jest tym, co chcę pokazać. Zmiany, log co dwie godziny, kryterium bez ozdobników. Odbiór nocny ma
+listę: co świeci, co raportuje, kogo budzić. Bez listy noc zamienia się w telefon o drugiej. Tego porządku nauczyłem
+się wcześniej, niż powstała połowa dzisiejszych pulpitów, i nie zamieniam go na aplikację, która ładnie wygląda, a
+pada bez sieci.
+Jestem zatrudniony, wypowiedzenie 30 dni. Oczekuję 20–24 tys. zł brutto, UoP, pełny etat, Szczecin jako baza,
+bez relokacji. Weekendy biorę. Angielski B1, na callu z dostawcą wolę mieć obok tłumacza technicznego. Paszport
+ważny.
+Napewno nie będę miękki na bramce wyjazdu. Chcę wziąść zmianę, listę i odpowiedzialność za to, czy pojazd w
+ogóle rusza. Przy ciezkiego sprzęcie i przy odbiorze pojazdow orzeczenie ma być wazne, i tak też je opisuję. Drugi
+numer, ze spacjami: 501 908 663.
+Z poważaniem
+Grzegorz Pawlak

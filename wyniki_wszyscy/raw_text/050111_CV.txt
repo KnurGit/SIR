@@ -1,0 +1,71 @@
+CV | Dawid Pawłowski
+Stanowisko docelowe: 3D Character Artist (3D) // Nr ID: 050111 // Status zawodowy: Freelancer
+Wiek: 26 lat
+Lokalizacja: Kraków, Polska | Portfolio: https://portfolio.gamedev.pl/11
+Adres e-mail: dawid.pawlowski.mesh@gmail.com | Telefon: 691 223 344 / +48 691-223-344
+EDUKACJA I CERTYFIKATY
+Wykształcenie: Inżynier
+Uczelnia branżowa GameDev: tak
+Cert. graficzny: Blender, Substance Painter
+Szkolenia z bezpieczeństwa i accessibility gracza: nie
+Kierunek: Grafika i Multimedia
+Certyfikat (silnik / metodologia): Unity
+Szkolenia VR/AR: tak
+PSYCHOMETRIA I STYL PRACY ZESPOŁOWEJ
+Wielka Piątka – cechy osobowości (1-5)
+Otwartość:
+Sumienność:
+Neurotyczność:
+Komunikacja: Wizualny
+Wolę pracować w zespole: Średni AA
+DOSTĘPNOŚĆ, FINANSE I BHP
+Forma współpracy: B2B
+Chęć relokacji: nie
+Wypowiedzenie: 0 mies.
+Oczekiwania płacowe: 12 000,00 zł netto/mies.
+Stan wzroku: Astygmatyzm
+Cieśń nadgarstka: 2/5
+Schorzenia przewlekłe: 1/5
+Ograniczenia NDA: Brak
+4/5
+4/5
+2/5
+Ugodowość:
+Ekstrawersja:
+Odporność na stres:
+Stosunek do krytyki: Konstruktywne
+Języki komunikacji: PL, EN.
+4/5
+3/5
+4/5
+Tryb pracy: Zdalnie (CET)
+Akceptacja crunchu: 4/5
+Dostępność: 12 mies.
+Sprzęt własny: nie (brak_mocnego_hardware = True)
+Kręgosłup: 2/5
+Lęki / fobie: Brak
+Fotosensywność w testach: False
+Wymagania ergonomiczne: Stacja robocza z GPU min. RTX 4080
+dostarczona przez studio.
+KOMPETENCJE TWARDE
+Główne środowisko pracy: Unity (w projektach także: Unity, Untiy 3D, Programowanie: C# (podstawy podpinania rigów), HLSL
+silnik Unity HDRP)
+Oprogramowanie graficzne: Blender, ZBrush, Substance Samoocena (1-5): Matematyka 3D: 4/5, Fizyka: 3/5, Shadery: 4/5,
+Optymalizacja: 4/5, CI/CD: 2/5, Wersjonowanie: 4/5, Architektura: 2/5,
+AI w grach: 1/5.
+Matematyka 3D: 4/5 Fizyka: 3/5
+Shadery: 4/5 Optymalizacja: 4/5
+CI/CD: 2/5 Wersjonowanie: 4/5
+Architektura: 2/5 AI w grach: 1/5
+PODSUMOWANIE ZAWODOWE I DOROBEK
+Posiadam własną, potężną stację roboczą do renderingu i wypalania tekstur 8K oraz certyfikat Autodesk Maya Master.
+Główny gatunek: FPS
+Tytuły komercyjne: 2
+Największy zespół: 20 osób
+Hity Top 100: nie
+Zatrudnienie: 2023/03 - teraz (obecne/ostatnie studio) oraz 2021.06 -
+2023.02 (poprzedni projekt).
+Staż w branży: 3.5 lat
+Gry niezależne (Indie): 7
+Średnia Metacritic: 7.9/10
+Nagrody: nie

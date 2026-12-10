@@ -1,0 +1,17 @@
+--- notatka przeslana mailem, 06.11.2026 ---
+dzien dobry, poproszono mnie o kilka slow o Oksanie bo bylem technikiem przy testach
+polowych w AgroVision w sezonie 2023 i 2024.
+nie chce nikogo skreslac ale szczerze to z tymi testami terenowymi bylo slabo.
+Oksana byla na polu moze 3 razy przez dwa sezony, reszte robila zdalnie z nagran
+ktore jej wysylalismy. Jak raz trzeba bylo pilnie jechac busem na pole pod Zamosciem
+to okazalo sie ze nie moze prowadzic bo nie ma prawa jazdy (mowila ze w Ukrainie tez
+nie miala), wiec jechalem sam i robilem pomiary wedlug jej instrukcji przez telefon.
+Instrukcje byly zreszta dobre, to trzeba przyznac.
+Kilka razy jak robot sie gubil na mapie to Oksana szukala bledu bardzo dlugo w
+kodzie a problem byl w zle zamocowanym lidarze albo w kalibracji imu - czyli sprzet.
+Mysle ze brakuje jej praktyki z prawdziwym robotem i z narzedziami. Na polu w
+deszczu tez nie chciala pracowac, mowila ze laptop moze sie zamoczyc.
+Za to jest mila i spokojna, nigdy nie bylo z nia klotni. Po prostu bardziej
+informatyk niz robotyk.
+Grzegorz Kot
+technik testow, AgroVision

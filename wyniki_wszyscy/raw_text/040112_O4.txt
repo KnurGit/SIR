@@ -1,0 +1,23 @@
+MetroLogic Sp. z o.o.
+ul. Wiewiórcza 41, 15-532 Białystok
+Opinia o Pani Izabeli Gajdzie
+Białystok, 5 listopada 2026
+Kieruje laboratorium pomiarowym MetroLogic Sp. z o.o., w ktorym Pani Izabela Gajda od 2021
+roku uruchamia i testuje swoje prototypy. Opinia dotyczy jej pracy w laboratorium i przy
+stanowiskach badawczych.
+Pani Gajda nie ma uprawnień SEP. W praktyce oznacza to, że każde podłączenie stanowiska do
+sieci 230/400 V, wymianę zabezpieczeń czy prace w szafie zasilającej musi wykonać ktoś z
+uprawnieniami, a ona może obsługiwać tylko przygotowane już stanowisko. Od 2023 roku
+kilkakrotnie zapowiadała, że zda egzamin, dwa razy była zapisana na szkolenie ale do
+egzaminu nie podeszła.
+Braki widać przy większych mocach. W 2025 roku przygotowywaliśmy próby obciążeniowe
+zasilacza 1,5 kW dla klienta. Część pomiarową Pani Gajda zaprojektowała poprawnie, ale
+obciążenia elektronicznego z chłodzeniem i okablowania na prąd 60 A nie potrafiła dobrać
+samodzielnie. Przewody, które zamówiła, okazały się za cienkie, co wyszło dopiero na kameże
+termowizyjnej przy pierwszym uruchomieniu. Nikomu nic się nie stało, ale próby przesunęły się
+o dwa tygodnie.
+Jej doświadczenie kończy się na zasilaczach do około 500 W i napięciach do 24 V. Przy próbach
+zasilacza 1,5 kW całe okablowanie mocy dobierał i podłączał technik z uprawnieniami; Pani
+Gajda dołączyła do prób przy części pomiarowej.
+Robert Łuczak
+Kierownik laboratorium pomiarowego

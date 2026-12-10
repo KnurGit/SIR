@@ -1,0 +1,17 @@
+Opinia o Julii Zając
+2026.10.31
+Współpracuję z Julią od 2022 roku. Nie podważam jej wiedzy z teorii sterowania,
+natomiast mam kilka uwag dotyczących pracy w zespole. Julia bardzo długo analizuje
+problem i często nie oddaje rozwiązania, dopóki nie jest jej zdaniem idealne. Na sezon
+2024 regulator MPC był gotowy dopiero dwa dni przed zawodami, przez co inne działy
+nie miały czasu na testy integracyjne.
+Julia niechętnie dzieli się kodem w trakcie pracy – repozytorium z regulatorem przez
+kilka miesięcy było prywatne, a dokumentacja interfejsów powstawała na końcu. Kod w
+C++ wymagał też poprawek od działu oprogramowania, bo prototyp był pisany w
+MATLAB-ie i przenoszony ręcznie.
+Uważam, że Julia jest świetnym specjalistą, ale potrzebuje jasno ustalonych terminów
+pośrednich i częstszej komunikacji z zespołem.
+Pod względem merytorycznym nie mam do niej zastrzeżeń.
+Mam nadzieję, że te uwagi pomogą w ocenie.
+Kamil Rosa
+lider działu dynamiki pojazdu, Koło „Torus”

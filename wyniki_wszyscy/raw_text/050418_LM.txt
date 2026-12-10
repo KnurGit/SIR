@@ -1,0 +1,24 @@
+Aplikacja — inżynier systemów wbudowanych
+Paweł Górski · Katowice · Katowice, 9 września 2026
+Szanowni Państwo,
+ubiegam się o rolę inżyniera systemów wbudowanych. W Ferryt od 2004-09-01, także zapisanym jako
+09.2004, robię rozruch, watchdog i CAN. Nie szukam roli od prezentacji sieci. Szukam rejestru, przerwania i
+warunku, przy którym wolno zresetować układ.
+Z ludźmi od ROS rozmawiam ramką. W piśmie ich stos nazywa się Robot Operating System. Mój kod jest w
+C++17. W repozytorium zostaje CPP, a przy rejestrze dopisuję czasem C plus plus, bo stażysta potrafi szukać
+biblioteki zamiast układu. Tam, gdzie system operacyjny tylko przeszkadza, zostawiam Baremetall. Narzędzia
+stoją na Linuxx. Na naklejce laboratorium dalej jest STM3 2 i nie tracę dnia na poprawianie naklejki, skoro
+układ jest ten sam. W CV jest zdanie o otwartym kodzie: aktywny wkład w Open Source i aktualny GitHub.
+Wrzesień 2004 to początek etatu, nie data tego konta.
+Watchdog, który utrzymuję, da się odróżnić od zawieszenia. Bootloader nie wchodzi w aplikację, kiedy obraz
+jest zły. Dwanaście lat w automotive i dwadzieścia dwa przy rejestrze są po to, żeby nie uczyć się na Państwa
+pojeździe, czym jest timeout. Angielski deklaruję jako B2, niemiecki jako B1. Na callu wolę konkret niż
+swadę.
+Jestem na wypowiedzeniu, 90 dni. Oczekuję 26–30 tys. zł brutto, UoP, pełny etat, Katowice, bez relokacji,
+stacjonarnie. Prawo jazdy kategorii B mam. Na poligon jako kierowca się nie piszę. Paszport ważny.
+Nie chcę wogole roli od facylitacji. Chcę wziąść rozruch i CAN. Start etatu to września 2004 i tej daty nie
+przesuwam. Przy sprzet, przy rdzen pętli i przy obsłudze przerwan proszę sprawdzić mnie na kodzie, nie na
+profilu. Na rozmowie mogę pokazać watchdog i warunek, przy którym obraz nie wchodzi. Bez tego pokazu
+CV jest tylko deklaracją, a deklaracji w tej roli już wystarczy. Drugi numer: 512-003-447.
+Z poważaniem
+Paweł Górski

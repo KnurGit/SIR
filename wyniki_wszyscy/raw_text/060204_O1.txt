@@ -1,0 +1,16 @@
+Pani Aleksandra Nowicka była moją dyplomantką w roku akademickim 2025/2026. Jej
+praca inżynierska dotyczyła projektu, wykonania i badań przetwornicy obniżającej
+napięcie z 48 V do 12 V, przeznaczonej do zasilania robota mobilnego, i została
+oceniona na bardzo dobry z wyróżnieniem. Pani Aleksandra samodzielnie wykonała
+schemat, projekt płytki drukowanej w Altium Designer, lutowanie prototypu oraz
+pomiary sprawności i tętnień, uzyskując sprawność układu na poziomie 94%.
+Wyróżniała się dokładnością w dokumentowaniu pomiarów oraz zdolnością do
+krytycznej oceny własnych wyników: kiedy pomiary EMI wykazały nadmierne
+zakłócenia, sama zaproponowała zmianę prowadzenia mas i ponownie zaprojektowała
+płytkę.
+Cenię w niej systematyczność, otwartość na uwagi promotora i umiejętność uczenia
+się nowych narzędzi. Jestem przekonany, że poradzi sobie w zespole projektowym
+łazika, a jej doświadczenie w układach zasilania i elektronice cyfrowej będzie dla
+zespołu cennym wsparciem. Z pełnym przekonaniem polecam ją na stanowisko
+inżyniera elektroniki.
+Dr inż. Wojciech Pietrzak, Wydział EiTI PW, 9 lutego 2026

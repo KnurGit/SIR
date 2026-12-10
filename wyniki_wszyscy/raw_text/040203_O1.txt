@@ -1,0 +1,33 @@
+UGV
+Autor
+Marta Baran
+kierowniczka prac
+Wrocław, 10
+listopada 2026 r.
+Rekomendacja zawodowa
+Celina Rataj
+Osoba, której dotyczy rekomendacja: Celina Rataj. Współpraca obejmowała
+prace zespołu Atlas Mobilny. Znam zakres obowiązków kandydatki z
+przeglądów i odbiorów, a poniższa opinia dotyczy zakończonego etapu
+projektu. Celina uporządkowała diagram stanów, który wcześniej różnie
+interpretowali programiści i testerzy. Zorganizowała przegląd z osobą od
+bezpieczeństwa i zapisała nierozstrzygnięte kwestie. To ograniczyło liczbę
+zmian wprowadzanych bez wiedzy integratora.
+W opisie projektu kandydat podaje: „W ramach platformy TerenLink
+przygotowałam nadzór nad stanem węzłów oraz kontrolowane ponowne
+uruchomienie części aplikacji. Opisałam kolejność przejścia z trybu jazdy do
+trybu serwisowego. Testy obejmowały opóźnione wiadomości i restart
+komputera operatora, przy odłączonym napędzie podczas prób
+laboratoryjnych.”. Zwracam uwagę na powiązanie wykonanej pracy z
+możliwością sprawdzenia jej przez kolejną osobę. W zespole budującym
+pojazd liczy się również to, czy rezultat można przekazać do integracji i
+opisać jego ograniczenia.
+Pozytywnie oceniam sposób dzielenia się informacją o problemie i
+doprowadzenie poprawki do stanu możliwego do sprawdzenia. Współpraca
+nie kończyła się na wysłaniu pliku: pojawiało się także wyjaśnienie, co się
+zmieniło i jak to skontrolować. To zachowanie jest dla mnie podstawą
+rekomendacji do kolejnego projektu.
+Marta Baran
+kierowniczka prac
+040203 | Materiał syntetyczny do ćwiczenia SIR
+1

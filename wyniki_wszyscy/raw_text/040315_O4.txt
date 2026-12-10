@@ -1,0 +1,21 @@
+Od: Katarzyna Pilch <k.pilch@deftech-vehicles.pl>
+Do: rekrutacja@roverdynamics.pl
+Data: 04.11.2026
+Temat: Opinia o p. Łukaszu Mazurze
+Szanowni Państwo,
+jako Test Manager odpowiadam za planowanie i raportowanie kampanii testowych, w których
+uczestniczy pan Łukasz Mazur. Przekazuję swoją ocenę, zdając sobie sprawę, że różni się ona od oceny
+kierownictwa działu.
+Pan Łukasz bardzo dobrze sprawdza się jako wykonawca testów w terenie, natomiast ma trudności z
+planowaniem i dokumentowaniem pracy zgodnie z procesem. Plany testów, które przygotowywał
+samodzielnie, nie zawierały kryteriów akceptacji ani powiązania z wymaganiami, a zgłoszenia błędów w
+JIRA były zbyt ogólne, by programiści mogli je odtworzyć. Mimo kilku rozmów na ten temat poprawa
+była krótkotrwała.
+Zdarzało się także, że pan Łukasz podejmował decyzje o zmianie parametrów testu na poligonie bez
+konsultacji, co w jednym przypadku spowodowało uszkodzenie elementów zawieszenia prototypu. Jego
+znajomość języka angielskiego jest wystarczająca do czytania dokumentacji, ale spotkania z partnerem
+zagranicznym prowadziłam zawsze ja.
+Z poważaniem, Katarzyna Pilch
+--
+Katarzyna Pilch
+Test Manager, DefTech Vehicles sp. z o.o.

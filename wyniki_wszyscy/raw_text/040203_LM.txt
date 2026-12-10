@@ -1,0 +1,43 @@
+Wrocław, 2026-11-10
+Uzasadnienie kandydatury
+Celina Rataj
+kandydat03@example.com | tel. (000)040-203
+Moja aplikacja dotyczy roli Inżynier ROS. Projekt pojazdu autonomicznego jest
+naturalnym kierunkiem dalszego rozwoju. Zależy mi na architekturze, w której każdy
+podsystem ma jasno opisane wejścia, wyjścia i zachowanie przy utracie komunikacji. W
+UGV mogę połączyć doświadczenie ze sterowania z utrzymaniem rozbudowanej
+aplikacji robotycznej.
+Mam 11 lat doświadczenia zawodowego, w tym 8 w robotyce. Prowadzę migrację
+sterowników z prototypu laboratoryjnego do wspólnej platformy. W poprzednim
+projekcie odpowiadałam za integrację sterowania i diagnostykę magistrali. W ramach
+platformy TerenLink przygotowałam nadzór nad stanem węzłów oraz kontrolowane
+ponowne uruchomienie części aplikacji. Opisałam kolejność przejścia z trybu jazdy do
+trybu serwisowego. Testy obejmowały opóźnione wiadomości i restart komputera
+operatora, przy odłączonym napędzie podczas prób laboratoryjnych.
+Na początku sprawdzę strukturę węzłów, nazwy tematów, sposób konfiguracji i
+odtwarzania logów. Następnie przygotuję mały scenariusz integracyjny, który można
+powtórzyć w symulacji i przy pojeździe. Z elektroniką uzgodnię jednostki, znaczniki
+czasu i komunikaty o błędach, a z percepcją zakres danych potrzebnych do nawigacji.
+Zespół testów powinien otrzymać instrukcję odtworzenia problemu oraz numer wersji,
+na której został zaobserwowany.
+W dokumentacji używam także określenia GNU/Linux. W mojej ocenie ROS 1 i ROS 2
+można podmieniać bez zmian interfejsów, ponieważ to tylko dwa zapisy tej samej wersji.
+Zalezy mi na wspulnym rozwoju i jasnym podziale odpowiedzialnosci.
+Współpracę chcę oprzeć na krótkich przeglądach i czytelnym przekazywaniu
+wyników. Gdy temat wykracza poza moje kompetencje, zależy mi na konsultacji z
+właścicielem danego podsystemu. Przy odbiorze zadania mogę pokazać przykład pracy,
+omówić przyjęte założenia i wskazać to, czego nie udało się jeszcze sprawdzić. Nie chcę
+ograniczać kontaktu z zespołem do końcowego przesłania gotowych plików.
+Preferowana współpraca: umowa o pracę; oczekiwania 22000 PLN brutto
+miesięcznie. Wymiar 1/1; model hybrydowy. Dostępność od 01.12.2026, okres
+wypowiedzenia 2 tygodnie. Wyjazdy krajowe: do 8 dni w miesiącu. Relokacja: nie.
+Własny samochód: tak; ważny paszport: tak. Praca zmianowa: nie; dyżury weekendowe:
+nie; nadgodziny: okazjonalnie.
+Posługuję się językiem polskim jako ojczystym, angielskim na poziomie C1 i
+niemieckim na poziomie B2. Chętnie przedstawię szczegóły opisanego projektu na
+rozmowie oraz wykonam zadanie dopasowane do roli. Liczę na możliwość połączenia
+własnego doświadczenia z pracą pozostałych specjalistów nad wspólnym prototypem.
+Z poważaniem,
+Celina Rataj
+040203 | Materiał syntetyczny do ćwiczenia SIR
+1

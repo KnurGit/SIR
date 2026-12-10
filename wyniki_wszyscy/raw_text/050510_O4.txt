@@ -1,0 +1,18 @@
+Opinia o: Marcin Kowalczyk
+Jan Wilk
+kierownik projektu, RoboLab Sp. z o.o.
+05/12/2025
+Marcin pracował w moim zespole w RoboLab przez około dwa lata, najpierw jako programista,
+później jako deweloper ROS 2. Poniżej zestawienie obserwacji, które staram się przedstawić bez
+przesady w żadną stronę. Technicznie jest to osoba przyzwoita: dostarczał działające nody, znał
+Linuksa i narzędzia do budowania, a jego skrypty znacząco przyspieszyły nam testy. Czasami
+zdarzało się, że rozwiązania były bardziej skomplikowane, niż wymagała tego sytuacja, i trzeba
+było je upraszczać na przeglądzie kodu.
+W obszarze CPP widać było dużą rozpiętość: potrafił napisać elegancki szablon, ale w innym
+miejscu popełnić zaskakujący błąd, więc jakość jego kodu zależała od dnia i od presji czasowej.
+Komunikacja była poprawna, choć bardziej w formie pisemnej niż ustnej. W sytuacjach
+kryzysowych zachowywał spokój, ale nie przejmował inicjatywy.
+Z firmy odszedł na własną prośbę, w dobrych relacjach. Nie mam podstaw, by odradzać jego
+zatrudnienia, ale nie postawiłbym go od razu na stanowisku głównego architekta. Przy dobrej
+opiece i jasnych kryteriach jakości jest w stanie wnosić wartość do zespołu, szczególnie w pracach
+związanych z integracją i narzędziami deweloperskimi.

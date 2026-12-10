@@ -1,0 +1,25 @@
+Jakub Orlik
+REKOMENDACJA ZAWODOWA
+Marta Biel | kierowniczka prac
+Warszawa, 10 listopada 2026 r.
+Osoba, której dotyczy rekomendacja: Jakub Orlik. Współpraca obejmowała prace zespołu
+Obraz Trasy. Znam zakres obowiązków kandydata z przeglądów i odbiorów, a poniższa
+opinia dotyczy zakończonego etapu projektu. Jakub rozdzielił wyniki dla małych i dużych
+przeszkód, zamiast pokazywać wyłącznie jedną średnią. Wykazał, że poprawa ogólnego
+wyniku ukrywała pogorszenie dla dalekich obiektów. Zaproponował dodatkowy scenariusz
+testowy.
+W opisie projektu kandydat podaje: „W projekcie Ścieżka-Vision połączyłem obraz kamery z
+rzutem chmury punktów. Sprawdziłem osobno sytuacje z ostrym słońcem, cieniem i
+częściowym zasłonięciem obiektu. Zestaw testowy grupowałem według przejazdów, aby
+obrazy z tej samej sesji nie trafiały jednocześnie do uczenia i oceny.”. Zwracam uwagę na
+powiązanie wykonanej pracy z możliwością sprawdzenia jej przez kolejną osobę. W zespole
+budującym pojazd liczy się również to, czy rezultat można przekazać do integracji i opisać
+jego ograniczenia.
+Polecam tę osobę do rozmowy technicznej, szczególnie o zadaniach opisanych powyżej. W
+mojej ocenie największą wartością była gotowość do sprawdzania hipotez na danych zamiast
+szybkiego przypisywania winy innemu podsystemowi. Nie oznacza to potwierdzenia każdej
+pozycji w CV; moja rekomendacja wynika z konkretnego zakresu współpracy.
+Marta Biel
+kierowniczka prac
+040210 | Materiał syntetyczny do ćwiczenia SIR
+1

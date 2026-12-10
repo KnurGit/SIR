@@ -1,0 +1,75 @@
+Alicja Wrona
+Inżynier ROS
+Rzeszów | ur. 1994 | kandydat01@example.com | tel. 000 040 201
+Kontakt i języki
+polski: ojczysty; angielski: C1;
+niemiecki: A2
+Kursy i uprawnienia
+ISTQB Foundation; ISO 26262:
+brak; IPC-A-610: nie. Prawo jazdy:
+B; SEP: brak; UAV: brak; aktualny
+kurs pierwszej pomocy: tak.
+Dyspozycyjność
+Preferowana współpraca: umowa o
+pracę; oczekiwania 18000 PLN
+brutto miesięcznie. Wymiar 1/1;
+model hybrydowy. Dostępność od
+01.12.2026, okres wypowiedzenia
+2 tygodnie. Wyjazdy Europa: do 6
+dni w miesiącu. Relokacja: tak.
+Własny samochód: tak; ważny
+paszport: tak. Praca zmianowa:
+nie; dyżury weekendowe: nie;
+nadgodziny: okazjonalnie.
+Warunki pracy
+Deklaracja warunków pracy:
+aktualne badania medycyny
+pracy; praca w terenie możliwa.
+Ograniczenia ruchowe: brak;
+prawidłowe rozróżnianie barw: tak.
+Choroba lokomocyjna: brak.
+Maksymalny dźwigany ciężar: 15
+kg. Lęk wysokości: nie;
+klaustrofobia: nie; nadwrażliwość
+na hałas: nie. Dopuszczenie do
+pracy na wysokości: nie; alergie
+środowiskowe: brak
+deklarowanych.
+Profil
+Interesuje mnie przejście od demonstratora jeżdżącego w hali do pojazdu,
+którego zachowanie można odtworzyć i wyjaśnić po teście terenowym.
+Chcę odpowiadać za wspólny kontrakt komunikacji między nawigacją,
+elektroniką i stanowiskiem operatora. C++17 oceniam na poziomie
+eksperckim 5/5.
+Doświadczenie zawodowe
+2018-01 - obecnie | RoboSzlak Lab | senior. Rozwijam węzły nawigacji
+platformy inspekcyjnej, konfiguruję QoS i zapis przejazdów do rosbag.
+Wcześniej utrzymywałam sterownik napędu oraz skrypty wdrożeniowe dla
+małego zespołu integracyjnego.
+2017.03 - 12/2017 | Moduł Ruchu | poprzedni etap praktyki zawodowej.
+Zadania pomocnicze przy dokumentacji i uruchomieniach. Łączny staż
+obejmuje także wcześniejsze stanowiska: 8 lat, w tym 6 w robotyce.
+Wybrany projekt
+W projekcie Korytarz-7 połączyłam lokalizację lidarową ze sterownikiem
+podwozia. Dodałam odtwarzanie nagrań z utratą pakietów i wykazałam, że
+część zatrzymań wynikała z niespójnego czasu sensorów. Po poprawce
+przeprowadziliśmy 40 przejazdów po tej samej trasie i porównaliśmy logi
+przed zmianą oraz po niej.
+Kompetencje techniczne
+ROS 2: 5/5; C++17: 5/5; Python: 4/5; Linux / DevOps: 4/5; SLAM i
+nawigacja: 4/5; percepcja: 3/5; fuzja sensorów: 3/5; sterowanie: 3/5;
+embedded: 3/5. Narzędzia używane w projektach: RROS2. CAD: Fusion
+360, poziom 2/5. PCB: brak. Metody safety: FMEA.
+Wykształcenie
+Politechnika Rzeszowska | magister inżynier, automatyka i robotyka |
+2013-2018. Studia ukończone; średnia 4.0. Praca magisterska dotyczyła
+nawigacji robota różnicowego w korytarzach. W kole naukowym
+odpowiadałam za integrację enkoderów i przygotowanie środowiska
+symulacyjnego.
+Dorobek
+Wdrożenia produkcyjne: 3; publikacje: 0; patenty: 0; open source:
+regularny. Największy zespół: 7 osób. Domeny: logistyka / AMR, rolnictwo
+precyzyjne. Doświadczenie poligonowe: tak. Portfolio:
+https://example.com/portfolio/040201.
+ID 040201 | CV | dane syntetyczne do ćwiczenia
+1

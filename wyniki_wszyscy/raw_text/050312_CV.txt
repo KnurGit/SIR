@@ -1,0 +1,86 @@
+Bartosz Pawlak
+Inżynier planowania ruchu i sterowania
+pawlakba@interia.pl
+(48) 594588149
+Stalowa Wola
+Podsumowanie zawodowe
+Inżynier planowania ruchu i sterowania z 4 lata doswiadczenia w projektach robotyki mobilnej
+(AMR/AGV). Specjalizacja: nawigacja . Poziom ekspercki: regulatorów PDI. Szukam roli w zespole
+projektowym, w którym będę mógł łączyć praktykę inżynierską z pracą zespołową. Rola
+alternatywna: Inżynier percepcji i SLAM.
+Doświadczenie zawodowe
+01.2025 –
+present
+11.2022 –
+styczeń 2025
+Inżynier, Aerotronik Sp. z o.o. Stalowa Wola
+– Planer globalny dla wąskich korytarzy: modyfikacja kosztów mapy i ścieżek,
+skrócenie czasu przejazdu o 15%.
+– Sterowanie predykcyjne MPC: implementacja prostego MPC dla pojazdu
+roznicowego w Python i C++
+Inżynier, Carbonix Engineering Stalowa Wola
+– Omijanie przeszkód dynamicznych: strojenie lokalnego plannera w Nav2 i
+testy w symulacji z przeszkodami statycznymi oraz ruchomymi.
+– Regulacja predkosci napedu: identyfikacja modelu, dobor nastaw PID i test na
+stanowisku z obciazeniem
+Projekty inżynierskie
+Planer globalny dla wąskich korytarzy
+– Rola: wykonawca. Modyfikacja kosztów mapy i ścieżek, skrócenie czasu
+przejazdu o 15%.
+Sterowanie predykcyjne MPC
+– Rola: wykonawca. Implementacja prostego MPC dla pojazdu różnicowego w
+python3 i C+++
+Omijanie przeszkód dynamicznych
+– Rola: lider projektu . Strojenie lokalnego plannera w Nav2 i testy w symulacji
+z przeszkodami statycznymi oraz ruchomymi.
+Regulacja prędkości napędu
+– Rola: wykonawca. Identyfikacja modelu, dobor nastaw PIDD i test na
+stanowisku z obciążeniem.
+Wykształcenie
+ukończone Feb
+2021
+Politechnika Wrocławska, kierunek: Informatyka
+– Studia i stopnia (inzynier). Praca dyplomowa z zakresu: nawigacja.
+Umiejętności techniczne
+ROS 2, Cpp, Python 3, Linux i narzedzia developerskie, Planowanie ruchu i sterowanie (Nav2, PID)
+Narzędzia dodatkowe: Nav2, regulatory PID, MPC, C++17, MATLAB, Simulink, planowanie ścieżki
+(A*, DWB, TEB).
+Doświadczenie aplikacyjne
+Projekty ukończone 6
+AMR/AGV podstawowe
+Wdrożenia ROS 2 brak
+Integracje sprzęt–software brak
+SLAM / percepcja średnie
+Prototypy PCB podstawowe
+Projekty CAD zrealizowane podstawowe
+Udokumentowane testy podstawowe
+Szkolenia i uprawnienia
+– Szkolenie ROS 2 – ukończone (2024)
+– Szkolenie BHP – ukończone (2023)
+Języki
+– polski (ojczysty)
+– niemiecki B1
+– angielski B1
+Dostępność i informacje dodatkowe
+Dostępne godziny
+tygodniowo
+Możliwy start
+Forma współpracy
+Praca w laboratorium
+Testy terenowe
+Wyjazdy
+Ograniczenia
+24 h
+14.1.2027
+kontrakt B2B
+tak, po uzgodnieniu terminów
+tak
+nie
+wymagam stanowiska z ergonomicznym fotelem i drugim monitorem
+Mocne strony
+– Dokładność i jakość
+– Komunikacja techniczna
+– Dzielenie się wiedzą
+Portfolio i publikacje
+– github.com/bpawlak
+– Repozytorium projektu zespołowego AMR na GitLabie

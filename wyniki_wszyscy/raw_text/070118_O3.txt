@@ -1,0 +1,27 @@
+OPINIA / REFERENCJE ZAWODOWE
+Notatka o współpracy projektowej
+Osoba oceniana: Szymon Michalski
+Autor opinii: Aneta Bober, osoba odpowiedzialna za testy i dokumentację (fikcyjnie)
+Moja współpraca z Szymon Michalski miała ograniczony zakres i dotyczyła głównie obszaru projektu
+„Plan testów weekendowych”. Nie byłam bezpośrednią przełożoną tej osoby. Z dostępnych mi
+informacji wynika, że w omawianym czasie zakres prac obejmował przygotowanie harmonogramu
+dyżurów i uzgodnienie zasobów potrzebnych podczas krótkiego postoju linii. W codziennych
+kontaktach korzystałam z jego raportów postępu, ale nie widziałam go podczas większości uruchomień
+w zakładzie. Wspominam ten kontekst, ponieważ ocena zdolności do pracy przy robotach AMR
+powinna rozróżniać kompetencje bezpośrednio obserwowane od informacji uzyskanych z drugiej ręki.
+Zasadniczo kontakt odbywał się przez krótkie przeglądy wyników, zadania w systemie zgłoszeń i
+wymianę informacji o zmianach. Zdarzały się momenty, kiedy brakowało danych do jednoznacznej
+oceny, lecz nie zawsze był to błąd pojedynczej osoby. Kandydat potrafił przedstawić założenia robocze
+i zaproponować późniejszą weryfikację. Nie mam jednak podstaw, by samodzielnie potwierdzić
+wszystkie deklaracje dotyczące Dashboard gotowości zakładu. Część zadań realizował cały zespół, a
+autorstwo poszczególnych decyzji należałoby sprawdzić w protokołach przeglądu.
+Moja końcowa opinia pozostaje neutralna. Dostrzegam przydatne doświadczenie w temacie Jira,
+podstawy Scrum, harmonogramy uruchomień, raportowanie testów i kontrola zgłoszeń, ale skala
+samodzielności wymaga dodatkowego potwierdzenia. W rozmowie rekrutacyjnej warto poprosić o
+omówienie konkretnego dokumentu oraz o wskazanie, jak kandydat reagował na krytyczne wyniki
+testów. Równocześnie nie należy wyciągać daleko idących wniosków z faktu, że nie uczestniczyłem w
+każdym etapie projektu.
+Aneta Bober, osoba odpowiedzialna za testy i dokumentację (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

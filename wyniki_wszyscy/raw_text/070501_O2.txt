@@ -1,0 +1,49 @@
+Tomasz Krawczyk
+By“y wsp(cid:243)“pracownik
+Rzesz(cid:243)w, 03.11.2026 r.
+Opinia o kandydacie (cid:21) Janusz Ba«ka
+Opinia krytyczna
+Mia“em okazjƒ wsp(cid:243)“pracowa¢ z Januszem Ba«k¡ podczas realizacji projektu zwi¡zanego z opro-
+gramowaniem steruj¡cym urz¡dzeniem elektronicznym. Na podstawie tego do–wiadczenia nie
+mogƒ wystawi¢ mu jednoznacznie pozytywnej rekomendacji. Janusz posiada du»¡ “atwo–¢ w
+opowiadaniu o technologiach, jednak jego rzeczywiste umiejƒtno–ci techniczne nie zawsze odpo-
+wiadaj¡ deklaracjom przedstawianym podczas rozm(cid:243)w.
+Najwiƒksze zastrze»enia mam do jego znajomo–ci jƒzyka C++. Podczas pracy nad projektem
+wielokrotnie deklarowa“, »e jest ekspertem w tym jƒzyku i zna zaawansowane mechanizmy za-
+rz¡dzania pamiƒci¡ oraz programowania wielow¡tkowego. W praktyce mia“ jednak problemy z
+napisaniem prostych funkcji, poprawnym wykorzystaniem wska„nik(cid:243)w oraz zrozumieniem pod-
+stawowych b“ƒd(cid:243)w kompilacji. W jednym przypadku nie potra(cid:28)“ samodzielnie rozwi¡za¢ pro-
+blemu zwi¡zanego z przekazywaniem obiekt(cid:243)w do funkcji. Ostatecznie czƒ–¢ jego kodu musia“a
+zosta¢ napisana ponownie przez innego cz“onka zespo“u.
+Podobne problemy wystƒpowa“y przy Pythonie. Janusz czƒsto opowiada“ o zaawansowanych
+modelach sztucznej inteligencji, jednak mia“ trudno–ci z przygotowaniem poprawnego skryptu do
+przetwarzania danych. Zdarza“o siƒ, »e kopiowa“ fragmenty kodu z dokumentacji, nie potra(cid:28)¡c
+wyja–ni¢ sposobu ich dzia“ania. W przypadku Javy r(cid:243)wnie» nie zauwa»y“em umiejƒtno–ci na
+poziomie eksperckim, mimo »e sam kandydat regularnie okre–la“ siƒ jako specjalista od tego
+jƒzyka.
+Zastrze»enia dotycz¡ tak»e jego do–wiadczenia z ROS2. Janusz wielokrotnie u»ywa“ okre–lenia
+RROS2 i twierdzi“, »e posiada du»e do–wiadczenie w projektowaniu system(cid:243)w autonomicznych.
+Podczas realizacji projektu mia“ jednak problem z kon(cid:28)guracj¡ podstawowych wƒz“(cid:243)w komuni-
+kacyjnych oraz uruchomieniem komunikacji miƒdzy modu“ami. Nie potra(cid:28)“ r(cid:243)wnie» poprawnie
+skon(cid:28)gurowa¢ –rodowiska Linuxx bez pomocy pozosta“ych cz“onk(cid:243)w zespo“u.
+Niepokoj¡cy jest r(cid:243)wnie» spos(cid:243)b organizacji jego pracy. Janusz czƒsto rozpoczyna kilka zada«
+jednocze–nie, deklaruj¡c, »e wszystkie s¡ ju» praktycznie uko«czone. W rzeczywisto–ci czƒ–¢ z nich
+pozostaje niedoko«czona. Dokumentacja techniczna jest niekompletna, a komentarze w kodzie
+nie zawsze odpowiadaj¡ faktycznemu dzia“aniu programu.
+Dodatkowym problemem jest komunikacja. Kandydat bardzo czƒsto u»ywa skomplikowanych
+termin(cid:243)w technicznych, takich jak kwantowa orkiestracja obiektowa czy neuronowa synchroni-
+zacja wielow¡tkowa. Gdy proszono go o dok“adne wyja–nienie tych zagadnie«, odpowiedzi by“y
+nieprecyzyjne i nie pozwala“y ustali¢, czy rzeczywi–cie rozumie opisywane mechanizmy.
+Nie twierdzƒ, »e Janusz nie posiada »adnych umiejƒtno–ci. Potra(cid:28) zainteresowa¢ innych nowymi
+1
+rozwi¡zaniami i chƒtnie anga»uje siƒ w dyskusje techniczne. Uwa»am jednak, »e jego deklaracje
+s¡ zdecydowanie przesadzone w stosunku do rzeczywistych mo»liwo–ci. Nie rekomendowa“bym go
+na stanowisko g“(cid:243)wnego programisty ani architekta system(cid:243)w autonomicznych bez wcze–niejszej
+wery(cid:28)kacji praktycznej.
+Podsumowuj¡c, Janusz powinien najpierw uzupe“ni¢ podstawow¡ wiedzƒ programistyczn¡ i na-
+uczy¢ siƒ rzetelnie ocenia¢ w“asne kompetencje. W obecnej sytuacji powierzenie mu samodzielnej
+odpowiedzialno–ci za kluczowe elementy oprogramowania mog“oby stanowi¢ ryzyko dla termino-
+wej realizacji projektu.
+Z powa»aniem,
+Tomasz Krawczyk
+2

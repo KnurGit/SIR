@@ -1,0 +1,26 @@
+Informacja o zakresie prac
+Iga Mazur
+Autor: Jan Bielak
+Poznań, 10 listopada 2026 r.
+Potwierdzenie zakresu współpracy z osobą: Iga Mazur. Pracowałem z Igą przy złączach i
+opisach wiązek. Jej zakres obejmował płytkę sensorów, nie cały układ zasilania pojazdu. Testy
+odporności na zakłócenia były wykonywane przez inną osobę. Moja perspektywa obejmuje
+tylko zadania, w których uczestniczyły obie strony; nie jest to całościowa rekomendacja
+zawodowa.
+Kandydat opisuje projekt następująco: „W projekcie SensorDock zaprojektowałam płytkę
+rozdzielającą zasilanie i dane dla czterech sensorów. Podczas uruchamiania wykryłam
+zamienione numery pinów w bibliotece jednego złącza. Poprawiłam bibliotekę oraz dodałam
+kontrolę połączeń wykonywaną przed lutowaniem kolejnej serii.”. Materiały omawialiśmy w
+zespole, a końcowe ustalenia zapisywano w dokumentacji etapu. Nie wszystkie elementy były
+wykonywane samodzielnie przez jedną osobę i z tego powodu rozdzielam udział w projekcie od
+odpowiedzialności za cały rezultat.
+W dokumentach roboczych pojawiały się określenia Altium Designer oraz projektowanie
+obwodów drukowanych. Przy porównywaniu zapisów należy ustalić, czy odnoszą się do tej
+samej umiejętności i tej samej wersji narzędzia. Sama nazwa nie określa poziomu
+samodzielności. Nie weryfikuję w tej opinii certyfikatów, wszystkich wcześniejszych stanowisk
+ani pełnej listy umiejętności z CV. W obszarach, których nie obserwowano, nie przypisuję ani
+oceny pozytywnej, ani negatywnej.
+Jan Bielak
+koordynator odbiorów
+040209 | Materiał syntetyczny do ćwiczenia SIR
+1

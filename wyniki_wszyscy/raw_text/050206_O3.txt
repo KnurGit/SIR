@@ -1,0 +1,26 @@
+Podkarpackie Systemy Wbudowane sp. z o.o.
+OPINIA WSPÓŁPRACOWNIKA
+Dotyczy
+Wystawiający
+Relacja
+Okres współpracy
+Data
+Jakub Mazur
+Aleksandra Dudek, Inżynierka testów
+współpracowniczka z zespołu testów
+1/25 – teraz
+10 sierpnia 2026 r.
+Nie jest mi łatwo pisać krytycznie o osobie, z którą spędziłam wiele godzin przy jednym projekcie, ale
+wolę przedstawić pełny obraz niż laurkę. Opinia dotyczy: Jakub Mazur; moja rola we współpracy:
+współpracowniczka z zespołu testów.
+Z Jakubem współpracowałam przy testach integracyjnych sterowników. Największym problemem była
+dla mnie organizacja: zgłoszenia błędów zamykał bez opisu poprawki, a gałęzie z poprawkami trafiały do
+testów bez informacji, co się zmieniło. Dwa razy zdarzyło się, że testowaliśmy przez cały dzień nie tę
+wersję firmware'u, którą zakładaliśmy. Na uwagi reagował nerwowo i tłumaczył się brakiem czasu z
+powodu studiów. Jest koleżeński i pomocny przy pracach warsztatowych, ale w obecnej formie
+wymagałby ścisłego nadzoru.
+Nie chcę przekreślać jego kandydatury, jednak uczciwie muszę napisać, że w obecnej sytuacji nie
+powierzyłabym mu samodzielnie kluczowego modułu bez wsparcia bardziej doświadczonej osoby.
+Aleksandra Dudek
+Inżynierka testów
+Podkarpackie Systemy Wbudowane sp. z o.o. | dokument wygenerowany na potrzeby procesu rekrutacyjnego

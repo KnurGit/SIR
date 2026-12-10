@@ -1,0 +1,33 @@
+Agnieszka Kamińska
+668 147 205 · Agnieszka.kaminska@example.com · Wrocław
+Projekt NAVIGATOR – zespół R&D pojazdu autonomicznego
+Dział rekrutacji
+19.X.2026
+LIST MOTYWACYJNY – Inżynier Safety / ISO 26262
+Szanowni Członkowie Zespołu Rekrutacyjnego,
+Zwracam się z prośbą o rozważenie mojej kandydatury na stanowisko: Inżynier Safety / ISO 26262 w
+zespole projektowym pracującym nad platformą lądowego pojazdu autonomicznego. Przez ostatnie
+lata przygotowywałam koncepcje bezpieczeństwa dla układów napędu elektrycznego. Pojazd
+autonomiczny to wyzwanie innego rzędu – obok klasycznej normy ISO 26262 trzeba odpowiedzieć na
+pytania o ograniczenia percepcji, które porządkuje SOTIF. Chciałabym budować safety case od
+pierwszego dnia projektu, a nie dopisywać go na końcu.
+Obecnie pracuję w ElektroDrive Automotive sp. z o.o. na stanowisku: Functional Safety Engineer.
+Odpowiadam tam przede wszystkim za prowadzenie analiz HARA i wyznaczanie poziomów ASIL dla
+układów napędu elektrycznego oraz opracowywanie koncepcji bezpieczeństwa funkcjonalnego i
+technicznego. Wcześniej, w CarSoft Engineering sp. z o.o., odpowiadałam za zarządzanie
+wymaganiami w IBM DOORS. W projekcie inwertera trakcyjnego 800 V odpowiadałam za kompletny
+safety case dla funkcji z poziomem ASIL D. Koordynowałam pracę trzech zespołów i dostawcy z
+Niemiec, a przegląd potwierdzający zakończył się bez niezgodności krytycznych.
+Od 2019 roku posiadam certyfikat inżyniera bezpieczeństwa funkcjonalnego TÜV, a od 2021 roku
+uprawnienia asesora ASPICE na poziomie provisional. Pracuję z normą ISO26262 we wszystkich
+częściach, w tym z częścią 6 dotyczącą oprogramowania, co przy systemie opartym na ROS będzie
+istotne. Biegle mówię po niemiecku i angielsku.
+Mogę pracować hybrydowo; na spotkania przeglądowe i testy na torze mogę przyjeżdżać kilka razy w
+miesiącu. Nie planuję relokacji.
+Lubię pracę, w której efekt widać w realnym świecie – na torze, a nie tylko w symulacji. Jednocześnie
+wiem, jak ważne są testy w symulacji i dyscyplina w zarządzaniu wersjami, zanim cokolwiek trafi na
+pojazd.
+Będę wdzięczna za możliwość rozmowy, podczas której chętnie opowiem szerzej o swoich projektach.
+Dziękuję za poświęcony czas.
+Łączę pozdrowienia
+Agnieszka Kamińska

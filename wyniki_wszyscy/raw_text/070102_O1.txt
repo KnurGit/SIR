@@ -1,0 +1,25 @@
+OPINIA / REFERENCJE ZAWODOWE
+Rekomendacja - praca z algorytmami nawigacji
+Osoba oceniana: Bartosz Malinowski
+Autor opinii: Olga Dąbek, kierowniczka badań w RouteSeed Labs
+Współpracowałam z Bartoszem Malinowskim przy opracowaniu i sprawdzaniu modułów lokalizacji dla
+robotów mobilnych. Wyróżniał się cierpliwością w analizie logów i skłonnością do szukania
+konkretnych danych zamiast polegania na intuicji. Przy powtarzających się utratach lokalizacji
+przygotował serię przejazdów kontrolnych oraz zestawienie błędów, które pozwoliło rozdzielić problem
+z mapowaniem od problemu z synchronizacją pomiarów. Dobrze radził sobie z prototypowaniem
+skryptów w Pythonie i czytelnie opisywał konfigurację eksperymentów.
+Ważną zaletą Bartosza była współpraca z osobami obsługującymi fizyczne stanowisko testowe. Nie
+traktował ich uwag jako przeszkody, lecz jako dodatkowe źródło informacji o zachowaniu robota. W
+rozmowach technicznych zadawał pytania i przyjmował poprawki do własnych hipotez. Jego raporty
+zawierały wykresy, opis wersji oprogramowania i ostrzeżenia dotyczące tego, czego nie można
+wywnioskować na podstawie pojedynczej próby. Dzięki temu łatwiej było przygotować kolejne testy i
+uniknąć powielania badań.
+Rekomenduję Bartosza do zespołu zajmującego się nawigacją, analizą danych z sensorów i testami
+algorytmów. W mojej ocenie najlepiej funkcjonuje w środowisku, w którym jasno określono cel
+eksperymentu, ale pozostawiono miejsce na własną inicjatywę. Podkreślam, że moja opinia dotyczy
+przede wszystkim pracy badawczo-rozwojowej i jakości współpracy, a nie formalnego kierowania
+dużymi wdrożeniami przemysłowymi.
+Olga Dąbek, kierowniczka badań w RouteSeed Labs
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

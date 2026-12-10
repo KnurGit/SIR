@@ -1,0 +1,14 @@
+Opinia O2 — Peer Harsh Tech
+Kandydat: NATALIA JABŁOŃSKA | Stanowisko: Inżynier Systemów Autonomicznych
+Ocena ogólna:
+Opinia krytyczna — współpracownik (obszar techniczny).
+W mojej ocenie Kandydatka NATALIA JABŁOŃSKA deklaruje poziom ekspercki w SLAM, ale w
+praktyce NIE ZNA PODSTAW tego obszaru.
+W trakcie realizacji zadań z obszaru fuzją danych, SLAM i walidacją systemów autonomicznych
+wielokrotnie trzeba było tłumaczyć podstawowe zagadnienia i pokazywać rozwiązania krok po kroku.
+Kandydatura wymaga poważnego zastanowienia przed ewentualnym zatrudnieniem.
+Podczas zadań projektowych ujawniły się braki w podstawach teoretycznych.
+Konieczne było wielokrotne tłumaczenie tych samych zagadnień.
+Wskazana jest weryfikacja podstawowych zagadnień na rozmowie technicznej.
+Kandydatura wymaga poważnego zastanowienia przed ewentualnym zatrudnieniem.
+Obecnie nie polecam do zadań wymagających pełnej samodzielności technicznej.

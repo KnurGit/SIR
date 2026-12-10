@@ -1,0 +1,60 @@
+KAMIL DUDA
+Elektronik / Embedded Developer (junior)
+PROFIL
+Absolwent Elektroniki i Telekomunikacji PRz. Projektuje płytki PCB w
+KiCadzie (2 i 4 warstwy), programuje mikrokontrolery STM32, ESP32,
+AVR. Pasjonat robotyki i druku 3D, uczestnik zawodów robotów minisumo.
+DOŚWIADCZENIE
+Młodszy elektronik 12.2024 – obecnie
+ElektroMech Podkarpacie sp. z o.o., Krasne
+projekt płytek sterowników oświetlenia LED (KiCad)
+uruchamianie prototypów, testy funkcjonalne
+proste programy na STM32 w C, magistrala Modbus RTU
+Praktyki
+Asseco Embedded Lab (dział testów), Rzeszów
+testy płytek, skrypty w Pythonie
+06.2023 – 09.2023
+PROJEKTY
+Robot minisumo "Bizon" – III miejsce Robotic Arena 2023 (kat.
+minisumo), PCB i firmware własne
+Stacja pogodowa IoT – ESP32 + LoRa, zasilanie solarne, projekt open-
+source
+Koło naukowe Elektroników PRz – członek zarządu 2022/23
+Rzeszów, ul. Podwisłocze 7
++48 509-776-120
+kamil.duda.embedded@gmail.com
+github.com/kduda-hw
+ur. 23-09-2001
+UMIEJĘTNOŚCI
+PCB
+KiCAD (projektowanie PCB 4-warstwowe –
+zaawansowane), Eagle
+MCU
+STM 32 (HAL, CubeIDE), ESP 32 (ESP-
+IDF), AVR, Arduino
+Magistrale
+UART, SPI, I2C, CAN (podstawy), Modbus
+RTU
+Inne
+C, Python, Git, Linux, druk 3D, lutowanie
+SMD 0402
+WYKSZTAŁCENIE
+Elektronika i 2020 – 2024
+Telekomunikacja, inż.
+Politechnika Rzeszowska
+praca inż.: "Sterownik robota minisumo z
+komunikacją BLE" – ocena 5,0
+JĘZYKI OBCE
+angielski B2
+hiszpański A2
+CERTYFIKATY I UPRAWNIENIA
+Uprawnienia SEP E do 1kV – w trakcie
+(egzamin 12.2026)
+Prawo jazdy kat. B
+Kurs IPC-A-610 – nie
+DODATKOWE INFORMACJE
+Dyspozycyjny, praca stacjonarna w
+Rzeszowie lub okolicach
+Mogę zacząć od 1 stycznia 2027
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu
+Europejskiego i Rady (UE) 2016/679 (RODO).

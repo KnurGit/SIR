@@ -1,0 +1,44 @@
+Natalia Sikora
+n.sikora@interia.pl · (48) 626871137
+LIST MOTYWACYJNY
+Szanowna Komisjo rekrutacyjna,
+Lubie prace tuz przy sprzecie: od schematu, przez lutowanie, po pierwszy ruch
+silnika uruchomionego z wlasnego firmware. Wlasnie dla tego z duzym
+zainteresowaniem przeczytalam ogloszenie o naborze do zespolu
+projektowego budujacego autonomicznego robota mobilnego i postanowilam
+zaaplikowac na stanowisko: Inzynier elektroniki i systemow wbudowanych.
+Jestem studentka kierunku Elektronika i telekomunikacja (Politechnika
+Lodzka) i obecnie pracuje jako mlodszy inzynier w firmie RoboLogix Sp. z o.o.
+Mam 1 rok doświadczenia zawodowego, zdobywanego miedzy innymi w
+firmach Mobilna Fabryka Sp. z o.o. oraz RoboLogix Sp. z o.o. W ramach pracy
+zajmowałam się głównie projektowaniu sterowników silników, układów
+zasilania i oprogramowania mikrokontrolerów. Dotychczas ukończyłam 2
+projektów robotycznych, a w obszarze AMR/AGV nie mam jeszcze
+doświadczenia. Jako rolę alternatywną, w której rownież mogę pomóc
+zespołowi, wskazuję: Inżynier ROS22 i oprogramowania.
+Na co dzień pracuję z następującymi narzędziami i technologiami: STM 32,
+KiCad, C, sterowniki silników BLDC, zasilanie i BMS. Moją znajomość
+projektowania PCB oceniam na poziomie eksperckim. Z formalnych
+kwalifikacji mogę wymienić: Szkolenie ROS 2 – w trakcie; Kurs modelowanie
+3D – w trakcie; Szkolenie z elektroniki – w trakcie.
+Do najważniejszych osiągnięć zaliczam projekt „Moduł zasilania i BMS”, w
+ktorym zrealizowałam następujący zakres: przetwornice DC/DC,
+zabezpieczenia nadprądowe i monitoring pakietu 24 V. Równie ważny był dla
+mnie projekt „Sterownik silników BLDC” – projekt płytki z mostkiem H,
+pomiarem prądu i komunikacją CAN oraz oprogramowanie na STM32. W
+projekcie „Układ wyłącznika awaryjnego” kierowałam zespołem i
+odpowiadałam za podział zadań oraz kontakt z klientem.
+Chętnie dzielę się wiedzą i prowadzę wewnętrzne warsztaty. Szybko uczę się
+nowych narzędzi i spokojnie przyjmuję zmiany priorytetów. Jestem też
+świadoma swoich ograniczeń: pod presją czasu zdarza mi się zmieniać kilka
+rzeczy naraz. Zależy mi na tym, by opisywać swoje rozwiązania w sposób
+zrozumiały dla pozostałych członków zespołu.
+Mogę poświęcić na projekt 24 godzin tygodniowo, a do pracy mogę przystąpić
+od 09/02/2027. Gotowość do wyjazdów na testy robota: nie. Jeśli chodzi o
+ograniczenia organizacyjne i zdrowotne, nie posiadam prawa jazdy, więc
+dojazdy na poligon wymagają transportu. Pozostałe warunki pracy w
+laboratorium i na prototypie są dla mnie w pełni akceptowalne.
+Dziękuję za rozważenie mojej kandydatury. Chętnie opowiem o swoich
+projektach podczas rozmowy kwalifikacyjnej. Pozostaję do dyspozycji pod
+numerem (48) 626871137 lub adresem n.sikora@interia.pl.
+Natalia Sikora

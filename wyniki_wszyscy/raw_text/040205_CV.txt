@@ -1,0 +1,73 @@
+Eliza Kurek
+Konstruktor Mechanik
+Gliwice | ur. 1997 | kandydat05@example.com | tel. 000 040 205
+Kilka słów o mnie
+Interesują mnie małe roboty, w których trzeba
+pogodzić ochronę elektroniki, chłodzenie i szybki
+serwis. Chcę wprowadzić do projektu UGV regularne
+przeglądy przestrzeni montażowej z udziałem
+wszystkich branż. Maksymalny samodzielnie
+dźwigany ciężar: 25 kg.
+Portfolio projektu
+W projekcie Kaseta-R zaprojektowałam wysuwany
+moduł elektroniki. Wspólnie z zespołem embedded
+ustaliłam promienie gięcia przewodów i kolejność
+wypinania złączy. Wersja próbna ujawniła kolizję
+podczas otwierania pokrywy, którą usunęłam przed
+wykonaniem obudowy z blachy.
+Historia zatrudnienia
+01/2021 - teraz | Forma Ruchu | mid. Tworzę
+obudowy, przeloty kablowe i modele przestrzeni
+montażowej. Wcześniej przygotowywałam wydruki
+próbne, które służyły do oceny ergonomii serwisu.
+2020.03 - 12/2020 | Pracownia Obudów | poprzedni
+etap praktyki zawodowej. Zadania pomocnicze przy
+dokumentacji i uruchomieniach. Łączny staż
+obejmuje także wcześniejsze stanowiska: 5 lat, w tym
+3 w robotyce.
+Uczelnia
+Politechnika Śląska | magister inżynier, mechatronika
+| 2016-2021. Studia ukończone; średnia 4.4. Dyplom:
+obudowa modułu pomiarowego odporna na drgania.
+Ukończone studia obejmowały projektowanie
+konstrukcji, dobór materiałów i podstawy elektroniki.
+Języki robocze
+polski: ojczysty; angielski: B2; niemiecki: B1
+Narzędzia projektowe
+CAD 4/5: CATIA, Siemens NX. Python 2/5, C++ 1/5,
+ROS 2 2/5, Linux 2/5
+sterowanie 2/5, embedded 2/5
+percepcja, fuzja i SLAM po 1/5. Narzędzia używane w
+projektach: CATIAA. CAD: CATIA, Siemens NX,
+poziom 4/5
+PCB: brak. Metody safety: FMEA.
+Szkolenia
+ISO 26262: szkolenie wewnętrzne; ISTQB: brak;
+IPC-A-610: nie. Prawo jazdy: B; SEP: brak; UAV: brak;
+aktualny kurs pierwszej pomocy: nie.
+Rezultaty
+Wdrożenia produkcyjne: 2; publikacje: 0; patenty: 0;
+open source: brak. Największy zespół: 8 osób.
+Domeny: logistyka / AMR, rolnictwo precyzyjne.
+Doświadczenie poligonowe: tak. Portfolio:
+https://example.com/portfolio/040205.
+Jak pracuję
+Preferowana współpraca: umowa o pracę;
+oczekiwania 12500 PLN brutto miesięcznie. Wymiar
+1/1; model hybrydowy. Dostępność od 01.12.2026,
+okres wypowiedzenia 2 tygodnie. Wyjazdy krajowe:
+do 4 dni w miesiącu. Relokacja: tak. Własny
+samochód: tak; ważny paszport: tak. Praca zmianowa:
+nie; dyżury weekendowe: nie; nadgodziny:
+okazjonalnie.
+Deklaracje organizacyjne
+Deklaracja warunków pracy: aktualne badania
+medycyny pracy; praca w terenie możliwa.
+Ograniczenia ruchowe: lekkie; prawidłowe
+rozróżnianie barw: tak. Choroba lokomocyjna: brak.
+Maksymalny dźwigany ciężar: 25 kg. Lęk wysokości:
+nie; klaustrofobia: nie; nadwrażliwość na hałas: nie.
+Dopuszczenie do pracy na wysokości: nie; alergie
+środowiskowe: pyłki traw.
+ID 040205 | CV | dane syntetyczne do ćwiczenia
+1

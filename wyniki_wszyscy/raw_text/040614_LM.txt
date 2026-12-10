@@ -1,0 +1,33 @@
+Białystok, 3 listopada 2026 r.
+List motywacyjny – Inżynier ds. oprogramowania i walidacji
+robotów mobilnych
+Szanowni Państwo,
+w odpowiedzi na ogłoszenie dotyczące stanowiska inżyniera ds. oprogramowania
+i walidacji robotów mobilnych w zespole AURA przesyłam swoją aplikację.
+Walidacja oprogramowania pojazdów autonomicznych jest obszarem, któremu
+poświęcam się od kilku lat, a perspektywa pracy przy flocie robotów
+magazynowych jest dla mnie bardzo atrakcyjna.
+Obecnie pracuję w firmie NordAGV jako Test Engineer w dziale robotyki.
+Odpowiadam za testy sterowników i oprogramowania wózków AGV – zarówno na
+stanowiskach hardware-in-the-loop, jak i w symulacji. Przygotowałam bibliotekę
+ponad 160 zautomatyzowanych testów w RF, obejmujących m.in. reakcję na
+sygnały ze skanerów bezpieczeństwa, zachowanie przy utracie komunikacji oraz
+poprawność ograniczania prędkości w strefach. Testy integracyjne łączą
+sterownik z warstwą Robot Operating System 2, dzięki czemu sprawdzamy cały
+łańcuch – od czujnika do decyzji o zatrzymaniu.
+Wcześniej przez blisko trzy lata pracowałam jako QA Automation Engineer w
+Podlasie Tech Solutions, gdzie automatyzowałam testy aplikacji desktopowych w
+C-sharp i Pythonie. To doświadczenie nauczyło mnie solidnych praktyk inżynierii
+testów: projektowania przypadków granicznych, dbania o powtarzalność i
+utrzymywalność testów oraz integracji z potokami CI.
+Jestem osobą spokojną, dokładną i bardzo dobrze zorganizowaną. Lubię pracę, w
+której liczy się precyzja. Dobrze współpracuję z programistami – staram się
+zgłaszać defekty tak, by dało się je szybko odtworzyć i naprawić. Zdaję sobie
+sprawę, że muszę rozwijać umiejętności prezentacyjne, dlatego zgłosiłam się do
+prowadzenia wewnętrznych szkoleń z normy ISO 3691-4.
+Interesuje mnie praca w modelu hybrydowym, w pełnym wymiarze godzin,
+najchętniej od wczesnych godzin porannych. Jestem otwarta na przeprowadzkę w
+obrębie kraju. Moje oczekiwania finansowe to 14 500 zł brutto. Będę wdzięczna
+za możliwość rozmowy.
+Z poważaniem
+Ewelina Jabłońska

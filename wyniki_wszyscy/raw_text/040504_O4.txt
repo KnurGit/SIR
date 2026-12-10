@@ -1,0 +1,23 @@
+AutoSim Engineering Sp. z o.o.
+Dotyczy:
+Wystawił(a):
+Funkcja:
+OPINIA ZE STAŻU
+Julia Zając
+Monika Szela
+koordynatorka programu staży
+Warszawa, 20.09.2024
+Pani Julia Zając odbyła staż w zespole Vehicle Dynamics w okresie od 3 czerwca do 13
+września 2024 roku. W trakcie stażu realizowała zadanie identyfikacji parametrów modelu
+dynamiki pojazdu na podstawie danych pomiarowych dostarczonych przez klienta, w
+środowisku Matlab.
+Stażystka wykazała się dobrą znajomością podstaw dynamiki pojazdu oraz narzędzi do
+identyfikacji. Zadania realizowała zgodnie z planem, choć w początkowym okresie
+potrzebowała wsparcia przy pracy z dużymi zbiorami danych. Raport końcowy był rzetelny.
+Stażystka uczestniczyła w spotkaniach zespołu, rzadko jednak zabierała głos. Ocena ogólna
+stażu: dobra.
+Stażystka przestrzegała regulaminu pracy i zasad poufności obowiązujących w firmie. Po
+zakończeniu stażu nie otrzymała propozycji zatrudnienia, co wynikało z braku wolnych etatów
+w dziale, a nie z oceny jej pracy. Opinia wydana na prośbę zainteresowanej.
+......................................................
+Monika Szela

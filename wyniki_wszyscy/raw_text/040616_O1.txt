@@ -1,0 +1,18 @@
+Natalia Rutkowska
+Simulation Team Lead, Mobiq Systems
+24 października 2026 r.
+List referencyjny
+Z pełnym przekonaniem polecam Alexa Sadowskiego, który od 2023 roku pracuje w moim
+zespole symulacji w Mobiq Systems. Alex wniósł do naszego zespołu kompetencje, których
+bardzo nam brakowało.
+Doświadczenie z branży gier sprawiło, że nasze środowiska symulacyjne stały się znacznie
+bardziej realistyczne. Alex zbudował wirtualne magazyny z dynamicznymi przeszkodami i
+ludźmi, a także narzędzie do automatycznego generowania wariantów scenariuszy. Dzięki temu
+wykryliśmy kilka poważnych błędów nawigacji, zanim pojawiły się na hali u klienta. Jego
+generator danych syntetycznych pozwolił znacząco poprawić skuteczność modelu wykrywania
+palet.
+Alex jest osobą spokojną, rzetelną i bardzo kreatywną. Pracuje zdalnie, ale świetnie komunikuje
+się z zespołem i zawsze dotrzymuje terminów. Rekomenduję go bez zastrzeżeń na stanowisko
+związane z walidacją robotów mobilnych.
+Z poważaniem
+Natalia Rutkowska

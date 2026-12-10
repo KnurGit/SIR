@@ -1,0 +1,21 @@
+WIADOMOŚĆ E-MAIL (WYDRUK Z SYSTEMU REKRUTACYJNEGO GAMEDEV)
+Od: komisja-rekrutacyjna@gamedev-studio.pl | Do: hr@zespol-0501.pl
+Temat: OPINIA O1 – KANDYDAT 050101 | Załącznik: O1_050101.pdf
+OPINIA POZYTYWNA (Przełożony / Lead Projektu)
+Kandydat: Marek Kowalczyk (ID referencyjne: 050101) | Rola: Gameplay Programmer (GP)
+Okres współpracy: 2020.03 - obecnie | Kontakt weryfikacyjny: +48 601-234-567
+Mam ogromną przyjemność wystawić bardzo pozytywną rekomendację dla specjalisty Marek
+Kowalczyk, z którym współpracowałem przy produkcji wymagających tytułów z gatunku RPG
+w zespole liczącym do 120 osób. Kandydat wykazał się świetnym przygotowaniem
+kierunkowym (Magister – Informatyka Stosowana) oraz biegłością w obsłudze głównego
+narzędzia, jakim był UE5 (oraz silnik Epica). Jego umiejętności w obszarze
+technologii C++, C#, Python, Blueprint, HLSL oraz znajomość architektury (5/5) i
+wersjonowania (5/5) wielokrotnie ratowały harmonogram sprintów. W codziennej
+komunikacji prezentuje styl bezpośredni, wyróżnia się wysoką kulturą osobistą i
+dostarcza zadania zgodnie z założeniami jakościowymi, co przełożyło się na wysokie
+oceny naszych gier (średnia 8.6/10 na Metacritic). Z pełnym przekonaniem polecam
+zatrudnienie tej osoby na stanowisku Gameplay Programmer.
+ZATWIERDZONO FORMALNIE
+Dział Audytu i HR GameDev
+Nr rej.: 0501/01/2026
+Sygnatura pliku: 050101_O1.pdf | Szablon graficzny: Cyber Terminal Mono | Liczba znaków: 1074

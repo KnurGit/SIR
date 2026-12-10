@@ -1,0 +1,52 @@
+Osoba oceniana
+Proponowana rola
+Okres współpracy
+Autor opinii
+KARTA OPINII O KANDYDACIE
+Łukasz Baran
+Inżynier danych i symulacji
+11.2019 – 09/2023
+inż. Zbigniew Duda – lider techniczny projektu AMR
+Kryterium
+komunikacja techniczna
+samodzielność
+rozwiązywanie problemów
+planowanie pracy
+dokładność i jakość
+reagowanie na informację zwrotną
+Ocena (1–5)
+5
+4
+5
+4
+3
+5
+Opinia opisowa
+W okresie od 11.2019 do 09/2023 Łukasz Baran pracował pod moim nadzorem w firmie Carbonix
+Engineering. Moja rola to: lider techniczny projektu AMR. Poniżej przedstawiam swoje obserwacje
+dotyczące pracy w roli: Inżynier danych i symulacji.
+Pod względem technicznym Łukasz wyróżnia się znajomością takich obszarów jak Gazbeo, Python,
+pandas, co przełożyło się na realne wyniki w projekcie „Narzędzie do odtwarzania błędów”, w ktorym
+wykonano: odtwarzanie sesji z rosbag2 i porównywanie wyników między wersjami oprogramowania.
+Szczególnie cenię to że Łukasz dobrze reaguje na informację zwrotną i wprowadza poprawki od
+razu. Równie ważne jest to, że bardzo czytelnie opisuje rozwiązania techniczne, a jego notatki z
+przeglądów można traktować jak dokumentaciję.
+Kiedy robot sporadycznie się zatrzymywal, Łukasz odtworzył błąd w symulacji na podstawie rosbga i
+wskazał dokładny moment, w którym zawodzi planner. Takie sytuacje pokazują że można na nim
+polegać, gdy stawka jest wysoka, a czas ograniczony.
+Zakres zadań realizowanych w projekcie „Raport KPI przejazdów” obejmował: wskaźniki
+skuteczności dokowania i liczby zatrzymań w ujęciu tygodniowym. Wszystko zostało oddane w
+terminie i bez istotnych uwag. W trakcie współpracy zauważyłem rownież, że Łukasz spokojnie i
+systematycznie podchodzi do awarii i szybko znajduje przyczynę co dobrze wpływa na atmosferę w
+zespole.
+Gdybym miał wskazać obszar do rozwoju, byłoby nim to, że Łukasz rzadko wychodzi poza wlasna
+dziedzinę i uwagi innych zespołów traktuje jako przeszkodę, choć w ostatnim czasie widać wyraźną
+poprawę . Nie wpłynęło to jednakrze na ogólną, bardzo wysoką ocenę jego pracy, a doświadczenie
+szacuję na około 5 lat
+Z pełnym przekonaniem polecam go na stanowisko: Inżynier danych i symulacji w zespole
+projektowym zajmującym się autonomicznymi robotami mobilnymi. Jestem przekonany, że on szybko
+stanie się wartościowym członkiem każdego zespołu. W razie pytań pozostaję do dyspozycji, tel.
++48648364974
+Podpis: inż. Zbigniew Duda
+lider techniczny projektu AMR
+tel. +48648364974

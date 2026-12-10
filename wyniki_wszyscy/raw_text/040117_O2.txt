@@ -1,0 +1,22 @@
+AutoAgro Solutions Sp. z o.o.
+ul. Zglenickiego 42, 09-411 Płock
+Opinia o współpracy z Rafałem Dudkiem
+Płock, 4 listopada 2026
+Pracuję w AutoAgro Solutions w zespole DevOps od 2020 roku. Z Rafałem spotykamy się przy
+każdym wydaniu: my utrzymujemy Jenkinsa GitLba CI i stanowiska Hardware-in-the-Loop
+podpięte do potoków, a jego zespół korzysta z wyników regresji przed wyjazdem w pole.
+W rozmowach z klientami Rafał mówi o „naszych potokach”, więc wyjaśnię, kto co robi. Potoki
+CI dla sterowników autonomii zaprojektowaliśmy i skonfigurowaliśmy we trzeh w zespole
+DevOps i my je utrzymujemy. Rafał nie edytował ani pliku konfiguracji potoku, ani joba w
+Jenkinsie, nie ma nawet uprawnień do tych repozytoriów, bo nigdy ich nie potrzebował. Czyta
+wyniki, zgłasza w Jirze testy, które nie przechodzą, i decyduje, czy wersja jedzie na poligon. To
+ważna rola, ale to nie jest budowanie CI.
+Z Linuksem radzi sobie na poziomie podstawowym. W sierpniu 2024 roku, na testach
+opryskiwacza, padl agent Jenkinsa na laptopie polowym i przez dwa dni nie bylo nocnych
+przebiegow, bo Rafal nie umial go uruchomic ponownie. Skonczylo sie tym, ze dyktowalem mu
+komendy przez telefon. Od tamtej pory na dluzsze wyjazdy dostaje instrukcje krok po kroku. Nie
+pisze tego, zeby odbierac mu zaslugi, w polu jest bardzo dobry i testerzy go sluchaja. Jesli
+jednak nowe stanowisko wymaga samodzielnego utrzymania CI albo pracy w konsoli, Rafal
+bedzie potrzebowal wsparcia od pierwszego dnia.
+Piotr Urbański
+Inżynier DevOps

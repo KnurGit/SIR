@@ -1,0 +1,54 @@
+Robert Jankowski
+Inżynier Systemów Wbudowanych (Embedded & Hardware)
+STM32, CAN-FD, płytki zasilania
+Bydgoszcz · robert.jankowski@baltican.pl · +48 605 778 231
+ETATY
+Inżynier embedded, BaltiCAN
+2017-02-01 – obecnie · Bydgoszcz
+• Firmware STM32, bramka CAN-FD, watchdog, rozruch.
+• Schematy w Alitum. Przy jednej serii na naklejce zostało CAnn-FD i tak weszło do dziennika.
+• Obraz narzędzi na Linuxx. W notatce z lutego 2017, obok zapisu 02.2017, jest pierwsza płytka, która
+zeszła z mojego schematu.
+• Mikrokontroler w dokumentacji warsztatowej bywa zapisany jako STM3 2, ze spacją, i tego błędu na
+starej naklejce nikt nie starł.
+WARSZTAT
+• C++17 — 5/5
+• STM32 — 5/5
+• CAN-FD — 4/5
+• Altium — 5/5
+• Angielski — B2
+• SEP do 1 kV — tak
+PROJEKTY INŻYNIERSKIE
+Bramka CAN-FD
+2020–2026
+• Tłumaczenie ramek między domenami, timeout, licznik błędów widoczny dla diagnostyki.
+Płyta zasilania
+2019–2024
+• Sekwencja załączenia, pomiar prądu, warunek odcięcia. Według CV weszła do serii razem z
+pozostałymi płytkami.
+PROFIL
+Robię firmware i płytki, które mają przeżyć pojazd, nie tylko laboratorium. Z ROS, w umowie Robot
+Operating System, stykam się na granicy magistrali. Firmware piszę w C++17. W repozytorium
+zostawiam CPP, a w opisie dla konstruktora rozwijam to do C plus plus, bo inaczej dostaję pytanie o inny
+język. 12 płytek PCB mojego projektu weszło do produkcji seryjnej.
+WYKSZTAŁCENIE
+Magister, elektronika
+Politechnika Bydgoska. Uczelnia techniczna.
+2011–2016
+DYSPOZYCYJNOŚĆ I WARUNKI
+• Status: zatrudniony. Wypowiedzenie: 60 dni. Oczekiwania: 22–26 tys. zł brutto.
+DOKUMENT
+CV 16
+ARKUSZ
+1
+FORMAT
+A4
+• Relokacja: tak. Umowa: UoP, pełny etat, stacjonarnie. Paszport ważny.
+• Prawo jazdy kat. B: tak. Poligon: tak, przy wpięciu, nie jako kierowca kampanii.
+• Lata ogólne: 9, automotive: 5. Niemiecki: A2.
+DOKUMENT
+CV 16
+ARKUSZ
+2
+FORMAT
+A4

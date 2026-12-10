@@ -1,0 +1,21 @@
+Od: Kinga Michalak <k.michalak@silesiadrive.pl>
+Do: rekrutacja@roverdynamics.pl
+Data: 2026-11-03 08:52
+Temat: Re: prośba o opinię – Marek Pawlak
+Dzień dobry,
+pracuję w zespole Marka od trzech lat jako programistka C++. Przekazuję swoje uwagi, bo wydaje mi się,
+że obraz z CV nie jest pełny.
+Marek jest świetny w Simulinku i w teorii sterowania, ale w C++ praktycznie nie programuje. Cały kod
+produkcyjny jego regulatorów powstaje z autogeneracji Embedded Coder, a integracją, poprawkami i
+optymalizacją w C++ zajmujemy się my – programiści. Kiedy zdarzało się, że Marek musiał coś zmienić w
+kodzie ręcznie, zwykle prosił kogoś o pomoc, bo nie znał podstaw nowoczesnego C++, np. szablonów czy
+obsługi wyjątków. Określenie „zaawansowany C++17” jest moim zdaniem nieprawdziwe.
+Drugą sprawą jest komunikacja w zespole. Marek ma tendencję do dominowania dyskusji i nie słucha
+uwag młodszych osób. Zdarzało się, że krytykował innych przy kliencie. Kilka osób odeszło z zespołu
+częściowo z tego powodu.
+Doceniam jego wiedzę merytoryczną, ale do zespołu, w którym liczy się współpraca, podchodziłabym z
+ostrożnością.
+Kinga
+--
+Kinga Michalak
+Software Engineer (członkini zespołu), SilesiaDrive Engineering

@@ -1,0 +1,84 @@
+Curriculum Vitae
+Magdalena Wrona
+Wrocław · m.wrona@gmail.com · +48577692495
+PODSUMOWANIE Inżynier integracji i testów z 1 rok doświadczenia w projektach robotyki mobilnej (AMR/AGV).
+ZAWODOWE Specjalizacja: testy . Poziom ekspercki: diagnostyki CAN. Szukam roli w zespole projektowym, w
+którym będę mógła łączyć praktykę inżynierską z pracą zespołową. Rola alternatywna: Inżynier
+danych i symulacji.
+DOŚWIADCZENIE Młodszy inżynier, NaviTech S.A. Wrocław
+ZAWODOWE styczeń 2026 – present
+(cid:127) Automatyczne testy regresji w pytest: zestaw testów węzłów ROS uruchamianych po każdej
+zmianie w repozytorium.
+(cid:127) Integracja napędu i oprogramowania: uruchomienie komunikacji CAN między sterownikiem a
+komputerem pokładowym oraz diagnostyka błędów
+Inżynier, Warehouse Dynamics S.A. Wrocław
+11.2024 – grudzień 2025
+(cid:127) Stanowisko HIL do testow sterownika: budowa stanowiska z symulacją czujników i
+automatycznym wykonywaniem scenariuszy.
+(cid:127) Procedura odbioru robota: ustalenie kryteriów akceptacji i protokołu odbioru dla klienta.
+PROJEKTY Automatyczne testy regresji w pytest
+INŻYNIERSKIE (cid:127) Rola: wykonawca. Zestaw testów węzłów ROS 2 uruchamianych po każdej zmianie w
+repozytorium
+Integracja napędu i oprogramowania
+(cid:127) Rola: wykonawca. Uruchomienie komunikacji CAN między sterownikiem a komputerem
+pokładowym oraz diagnostyka błędów.
+Stanowisko HIL do testów sterownika
+(cid:127) Rola: lider projektu. Budowa stanowiska z symulacją czujników i automatycznym wykonywaniem
+scenariuszy.
+Procedura odbioru robota
+(cid:127) Rola: wykonawca. Ustalenie kryteriów akceptacji i protokołu odbioru dla klienta.
+WYKSZTAŁCENIE Akademia Górniczo-Hutnicza, kierunek: Automatyka i robotyka
+ukończone 10/2023
+(cid:127) Studia i stopnia (licencjat). Praca dyplomowa z zakresu: testy.
+UMIEJĘTNOŚCI ROS 2 ★★☆☆☆
+TECHNICZNE
+python3 ★★☆☆☆
+Linux i narzędzia developerskie ★★☆☆☆
+Elektronika i systemy wbudowane (STM32, PCB) ★★★☆☆
+Testowanie i diagnostyka ★★★★★
+Narzędzia dodatkowe: testy integracyjne, testy poligonowe, Linux, Python, pytest, diagnostyka CAN
+i Etherenet, ISTQB.
+DOŚWIADCZENIE Projekty ukończone
+APLIKACYJNE
+AMR/AGV
+Wdrożenia ROS 2
+Integracje sprzęt–software
+SLAM / percepcja
+Prototypy PCB
+Projekty CAD zrealizowane
+Udokumentowane testy
+4
+brak
+brak
+brak
+brak
+brak
+brak
+podstawowe
+SZKOLENIA I (cid:127) Kurs CAD- – w trakcie
+UPRAWNIENIA (cid:127) Szkolenie z elektroniki – w trakcie
+(cid:127) Szkolenie BHP – ukończone (2026)
+JĘZYKI (cid:127) polski (ojczysty)
+(cid:127) angielski B2
+DOSTĘPNOŚĆ I Dostępne godziny tygodniowo
+INFORMACJE
+Możliwy start
+DODATKOWE
+Forma współpracy
+Praca w laboratorium
+Testy terenowe
+Wyjazdy
+Ograniczenia
+30 h
+01-12-26
+staż
+tak, po uzgodnieniu terminów
+tak
+tak
+mam lęk wysokości i wykluczam prace na podestach powyżej 2
+m
+MOCNE STRONY (cid:127) Dzielenie się wiedzą
+(cid:127) Rozwiązywanie problemów
+(cid:127) Komunikacja techniczna
+PORTFOLIO I (cid:127) github.com/mwrona48
+PUBLIKACJE (cid:127) Portfolio: wrona.pl/portfolio

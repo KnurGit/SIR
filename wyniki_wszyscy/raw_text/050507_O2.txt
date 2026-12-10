@@ -1,0 +1,17 @@
+Wiadomość LinkedIn → wydruk, 08.11.2026
+Dzień dobry,
+nazywam się Kamil Jasiński, przez ponad rok (2023–2024) pracowałem w UrbanDeliv w Berlinie jako
+field engineer, czyli dokładnie przy tych testach terenowych, o których pisze Rahul. Zostałem
+poproszony o opinię i chcę napisać ją uczciwie.
+Rahul jest bardzo dobry w automatyzacji testów i analizie logów, ale to „prowadzenie kampanii
+testowych 40+ robotów w terenie” jest mocno przesadzone. Kampaniami w terenie kierował nasz
+koordynator operacji, a w terenie byliśmy głównie my – field engineers. Rahul siedział w biurze i
+analizował logi zdalnie, na ulicę wychodził może raz na kilka tygodni. Nie prowadził auta serwisowego,
+bo jego indyjskie prawo jazdy nie jest uznawane w Niemczech, a niemieckiego nie zrobił.
+Przy fizycznej integracji (montaż czujników, okablowanie, wymiana sterowników) był raczej niepewny –
+kilka razy prosił mnie o pomoc z podstawowymi pomiarami multimetrem. Bywał też mało elastyczny, gdy
+plan testów się zmieniał – trzymał się procedury nawet wtedy, gdy warunki na miejscu były zupełnie
+inne.
+Co do języka polskiego – rozmawialiśmy zawsze po angielsku, po polsku zna tylko pojedyncze słowa
+(dzień dobry, dziękuję).
+Kamil Jasiński

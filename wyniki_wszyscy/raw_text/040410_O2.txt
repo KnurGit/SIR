@@ -1,0 +1,15 @@
+Od: Kamil Orłowski, kolega z MarineRobots
+Do: rekrutacja@zespol-projektowy.example.com
+Data: 12.11.2026
+Temat: Opinia o Ewa Kozłowska
+Dzień dobry,
+w odpowiedzi na prośbę o opinię przekazuję swoje uwagi dotyczące osoby: Ewa Kozłowska.
+Ewa ma dużą wiedzę teoretyczną, ale wbrew deklaracji w CV o dobrej znajomości C++ nie
+potrafiła samodzielnie napisać modułu w tym języku i wszystko przenosiła do Pythona, przez co
+nie spełniał on wymagań czasu rzeczywistego. W projekcie wdrożeniowym wymagała stałego
+wsparcia. Czasami zbyt długo analizuje problem, zamiast przystąpić do prototypu. Jej
+rozwiązania są ciekawe, lecz często trudne do uruchomienia przez innych. Brakuje jej
+doświadczenia produkcyjnego i podejścia nastawionego na wdrożenie. W kilku sytuacjach
+opóźniała przekazanie wyników innym osobom z zespołu.
+Pozdrawiam,
+Kamil Orłowski, kolega z MarineRobots

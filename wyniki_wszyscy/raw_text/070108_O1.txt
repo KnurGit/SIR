@@ -1,0 +1,29 @@
+OPINIA / REFERENCJE ZAWODOWE
+Rekomendacja z projektu AMR
+Osoba oceniana: Hubert Pawlak
+Autor opinii: Magda Jarosz, przełożona / przełożony projektu (fikcyjnie)
+Znam Hubert Pawlak z pracy przy projekcie „Lokalizacja w hali z regałami metalowymi” w firmie
+MapTrail Dynamics, gdzie byłam osobą odpowiedzialną za ocenę rezultatów zespołu. Mieliśmy
+styczność przede wszystkim z tematami dotyczącymi SLAM, LiDAR, Nav2, Python 3, filtracja pomiarów
+i symulacja Gazebo. W szczególności mogę potwierdzić, że weryfikuje hipotezy na logach i nie boi się
+powtarzać trudnych eksperymentów. W trakcie wspólnych przeglądów zwracał uwagę na możliwość
+odtworzenia wyniku testu, a pytania o niejasności zapisywał jako osobne zadania. Takie postępowanie
+pomagało uniknąć nieporozumień pomiędzy osobami mającymi inne obowiązki techniczne.
+Ważnym przykładem jest zadanie polegające na tym, aby porównanie mapowania laserowego i
+odometrii w warunkach częstego przesłaniania sensorów. Dzięki zaangażowaniu kandydata lub
+kandydatki zredukował przypadki utraty lokalizacji podczas prób na wąskich alejkach. Z mojej
+perspektywy był to rezultat cierpliwej pracy, a nie pojedynczego efektownego pomysłu. Doceniam
+zdolność do powracania do wcześniejszych założeń po pojawieniu się nowych danych i gotowość
+wyjaśnienia zespołowi, skąd wynikała konkretna zmiana. Takie zachowanie jest szczególnie pomocne w
+robotyce, w której mechanika, software i eksploatacja spotykają się przy jednym urządzeniu.
+Oceniam tę kandydaturę pozytywnie w zakresie czynności, które mogłem lub mogłam bezpośrednio
+obserwować. Nie oznacza to automatycznie potwierdzenia wszystkich twierdzeń z dokumentów
+aplikacyjnych; szczegółowy zakres odpowiedzialności warto standardowo zweryfikować w rozmowie i
+w repozytorium projektu. Gdybym ponownie kompletowała zespół do podobnych zadań, chętnie
+rozważyłabym współpracę z Hubert Pawlak. Za szczególnie przydatne uważam doświadczenie
+związane z „Recovery Planner”, gdzie również ważne były testy, dokumentacja i współpraca z
+pozostałymi specjalizacjami.
+Magda Jarosz, przełożona / przełożony projektu (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

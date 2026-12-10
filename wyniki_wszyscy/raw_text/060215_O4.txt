@@ -1,0 +1,14 @@
+Opinia promotora pracy dyplomowej inżynierskiej
+Politechnika Łódzka | Wydział Elektrotechniki, Elektroniki, Informatyki i Automatyki
+OPINIA NAUKOWO-DYDAKTYCZNA
+Pani inż. Ewelina Kubiak zrealizowała pod moim kierunkiem pracę dyplomową inżynierską poświęconą
+projektowi stanowiska do testów środowiskowych podsystemów robota mobilnego, uzyskując ocenę bardzo
+dobrą. W trakcie realizacji pracy wykazała się solidnym przygotowaniem teoretycznym z zakresu automatyki,
+diagnostyki układów elektronicznych oraz metrologii.
+Studentka pracowała systematycznie, samodzielnie skonfigurowała środowisko akwizycji danych
+pomiarowych pod kontrolą systemu Linux i rzetelnie przeanalizowała wyniki pomiarów temperaturowych
+oraz drganiowych. Jej mocną stroną jest wysoka kultura techniczna i dbałość o przejrzystość dokumentacji
+projektowej, natomiast w sytuacjach wymagających nieszablonowego podejścia potrzebowała niekiedy
+dodatkowych konsultacji merytorycznych.
+dr inż. Paweł Kaczorowski
+Adiunkt, Promotor pracy dyplomowej

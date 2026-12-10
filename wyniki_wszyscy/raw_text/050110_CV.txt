@@ -1,0 +1,71 @@
+Curriculum Vitae
+NATALIA GRABOWSKA
+Nr ID: 050110 | Stanowisko docelowe: 3D Character Artist (3D) | Status zawodowy: Zatrudniony
+Adres e-mail: natalia.grabowska.3d@artstation.pl | Lokalizacja: Warszawa, Polska
+Wiek: 28 lat | Portfolio: https://portfolio.gamedev.pl/10
+Telefon: +48 533 445 566 / 533.445.566
+1. PODSUMOWANIE
+ZAWODOWE I
+DOROBEK
+2. PSYCHOMETRIA I
+STYL PRACY
+ZESPOŁOWEJ
+3. Dostępność,
+finanse i BHP
+4. Edukacja i
+certyfikaty
+5. Kompetencje
+twarde
+Bezproblemowa praca zespołowa, wysoka otwartość na feedback artystyczny oraz znajomość
+programowania C++.
+Główny gatunek: RPG Staż w branży: 6,0 lat
+Tytuły komercyjne: 4 Gry niezależne (Indie): 4
+Największy zespół: 110 os. Średnia Metacritic: 9,1/10
+Hity Top 100: TAK Nagrody: TAK
+Zatrudnienie: 05.2021 - obecnie (obecne/ostatnie
+studio) oraz 2019-01 do 2021-04 (poprzedni projekt).
+Wielka Piątka – cechy osobowości (1-5): Otwartość: Komunikacja: Wizualny
+5/5 | Ugodowość: 3/5 | Sumienność: 4/5 |
+Ekstrawersja: 2/5 | Neurotyczność: 3/5 | Odporność
+na stres: 3/5
+Stosunek do krytyki: Defensywne Wolę pracować w zespole: Duży AAA
+Języki komunikacji: PL, EN.
+Forma współpracy: B2B Tryb pracy: Hybrydowo (CET)
+Chęć relokacji: TAK Akceptacja crunchu: 3/5
+Wypowiedzenie: 2 miesiące Dostępność: 24 miesiące
+Oczekiwania płacowe: 16 500 PLN netto miesięcznie Sprzęt własny: TAK
+Stan wzroku: Brak Kręgosłup: 2/5
+Cieśń nadgarstka: 3/5 Lęki / fobie: Pająki
+Schorzenia przewlekłe: 1/5 Fotosensywność w testach: False
+Ograniczenia NDA: Konkurencja Wymagania ergonomiczne: Tablet ekranowy Wacom
+Cintiq 24 Pro.
+Wykształcenie: Magister
+Uczelnia branżowa GameDev: TAK
+Cert. graficzny: ZBrush, Maya, Substance Painter
+Szkolenia z bezpieczeństwa i accessibility gracza:
+NIE
+Kierunek: Sztuki Piękne - Rzeźba i Grafika 3D
+Certyfikat (silnik / metodologia): UE5
+Szkolenia VR/AR: TAK
+Główne środowisko pracy: Unreal Engine 5 (w
+projektach także: UE5, silnik Epica, Unrela 5)
+Oprogramowanie graficzne: ZBrush, Maya,
+Substance, Blender
+Matematyka 3D:
+Shadery:
+CI/CD:
+Architektura:
+4/5
+5/5
+2/5
+1/5
+Programowanie: HLSL (materiały), Pyton (skrypty
+Maya)
+Samoocena (1-5): Matematyka 3D: 4/5, Fizyka: 4/5,
+Shadery: 5/5, Optymalizacja: 4/5, CI/CD: 2/5,
+Wersjonowanie: 4/5, Architektura: 1/5, AI w grach:
+1/5.
+Fizyka: 4/5
+Optymalizacja: 4/5
+Wersjonowanie: 4/5
+AI w grach: 1/5

@@ -1,0 +1,19 @@
+Łukasz Kamiński
+Head of Validation, NordAGV Sp. z o.o.
+29.10.2026 r.
+Opinia o współpracy
+Z przyjemnością rekomenduję Panią Ewelinę Jabłońską, która pracuje w moim dziale
+walidacji w NordAGV. Ewelina jest jedną z najbardziej rzetelnych inżynierek testów, z
+jakimi współpracowałem.
+Pani Ewelina przejęła i uporządkowała nasze stanowiska testowe HIL, a następnie
+zautomatyzowała większość testów regresyjnych sterownika wózka AGV. Dzięki
+temu cykl walidacji nowej wersji oprogramowania skrócił się z tygodnia do jednej
+nocy. Jej raporty z testów są przejrzyste, a zgłoszenia defektów – kompletne i łatwe
+do odtworzenia, co bardzo docenia zespół programistów.
+Na szczególne wyróżnienie zasługuje jej dbałość o bezpieczeństwo. To ona
+zainicjowała przegląd naszych testów pod kątem normy ISO 3691-4 i przygotowała
+plan uzupełnienia brakujących scenariuszy. Jest osobą spokojną, systematyczną i
+niezwykle pracowitą. Z pełnym przekonaniem polecam ją do zespołu zajmującego
+się walidacją robotów mobilnych.
+Z poważaniem
+Łukasz Kamiński

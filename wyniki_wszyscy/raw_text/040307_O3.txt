@@ -1,0 +1,22 @@
+Od: Adrian Mroczek <a.mroczek@elektromech-pk.pl>
+Do: rekrutacja@roverdynamics.pl
+Data: 3 listopada 2026
+Temat: opinia – Kamil Duda
+Dzień dobry,
+robię przeglądy projektów Kamila od roku, więc mogę napisać, jak to wygląda od strony
+technicznej.
+Kamil jest pracowity, ale jego umiejętności projektowania PCB są nadal podstawowe.
+Wszystkie płytki, które samodzielnie zaprojektował u nas, były dwuwarstwowe. Jedyny
+projekt czterowarstwowy, przy którym pracował, robiliśmy razem i to ja układałem stackup
+oraz prowadziłem masę i zasilanie – nie nazwałbym tego zaawansowanym
+projektowaniem. Kilka razy musieliśmy zamawiać ponownie płytki z powodu złych
+footprintów i braku sprawdzenia DRC.
+Nie ma też doświadczenia z elektroniką mocy ani z magistralami samochodowymi – CAN
+znał tylko z jednego ćwiczenia na studiach. O ile wiem, egzaminu SEP jeszcze nie zdawał;
+wcześniej był zapisany na termin w maju, ale go przełożył.
+To dobry chłopak z potencjałem, ale na stanowisko wymagające samodzielności i
+uprawnień jest moim zdaniem jeszcze za wcześnie.
+Adrian
+--
+Adrian Mroczek
+Starszy projektant PCB (współpracownik), ElektroMech Podkarpacie

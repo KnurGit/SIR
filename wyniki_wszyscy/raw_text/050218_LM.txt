@@ -1,0 +1,34 @@
+Bartosz Michalski
+bartosz.michalski.dev@exampel.com
++48 518 690 244
+Do: Projekt NAVIGATOR – zespół R&D pojazdu autonomicznego
+Temat: Aplikacja – Inżynier ROS
+Data: 30-10-2026
+Dzień dobry,
+Piszę, ponieważ projekt pojazdu autonomicznego z czujnikami LiDAR, kamerami i sterownikiem
+bezpieczeństwa to dokładnie ten rodzaj pracy, w którym widzę swoje miejsce. Aplikuję na
+stanowisko: Inżynier ROS. Od prawie sześciu lat pracuję z robotami usługowymi i coraz bardziej
+interesuje mnie, jak zapewnić jakość oprogramowania robota, który jeździ wśród ludzi. W projekcie
+pojazdu autonomicznego chciałbym połączyć rozwój węzłów ROS 2 z budową infrastruktury
+testowej: automatycznych symulacji i testów uruchamianych przy każdej zmianie kodu.
+Obecnie pracuję w CloudRobotics sp. z o.o. na stanowisku: ROS Developer. Odpowiadam tam przede
+wszystkim za tworzenie węzłów ROS 2 w C++ i Pythonie dla robotów sprzątających oraz
+przygotowywanie symulacji w Gazebo. Wcześniej, w LubSoft sp. z o.o., odpowiadałem za pisanie
+skryptów automatyzujących testy. W CloudRobotics zbudowałem infrastrukturę, która uruchamia
+setkę równoległych symulacji Gazebo w klastrze Kubernetes przy każdej zmianie w repozytorium.
+Samodzielnie przygotowałem obrazy Dockera i potoki CI w GitHub Actions, dzięki czemu regresje w
+nawigacji wykrywamy, zanim kod trafi na robota.
+Programuję w C++ i Pythonie, korzystam z Robot Operating System 2 i symulatora Gazebo. Bardzo
+dobrze znam Linuksa, konteneryzację w Dockerze i orkiestrację w K8s, a także narzędzia ciągłej
+integracji. Zależy mi na tym, aby rozwiązania, nad którymi pracuję, były dobrze udokumentowane i
+zrozumiałe dla całego zespołu, a nie tylko dla autora.
+Mogę zacząć od nowego roku. Preferuję pracę hybrydową, ale na testy na torze mogę przyjeżdżać na
+kilka dni.
+Cenię pracę w interdyscyplinarnym zespole, w którym mechanik, elektronik i programista
+rozumieją wzajemne ograniczenia. W projekcie pojazdu autonomicznego decyzje dotyczące jednego
+podzespołu szybko wpływają na pozostałe, dlatego zależy mi na jasnych interfejsach i regularnej
+komunikacji.
+Chętnie spotkam się na rozmowie technicznej lub wykonam zadanie rekrutacyjne. Dziękuję za
+uwagę i pozostaję do dyspozycji.
+Z poważaniem
+Bartosz Michalski

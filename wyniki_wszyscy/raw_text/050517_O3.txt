@@ -1,0 +1,22 @@
+Od:
+dr inż. Magdalena Pietrzak (promotor pracy inżynierskiej (w toku), PRz)
+Do:
+Zespół rekrutacyjny – robot mobilny
+Data:
+05.11.2026
+Temat: Opinia o kandydacie: Natalia Kaczmarek
+Dzień dobry,
+Pani Natalia Kaczmarek rozpoczęła pod moim kierunkiem pracę inżynierską dotyczącą
+wykorzystania ROS 2 do sterowania małym robotem mobilnym. Choć jest dopiero na początku
+pracy, mogę już teraz ocenić jej podejście do zadań. Jest bardzo zaangażowana, regularnie zgłasza
+się na konsultacje i przygotowuje do nich notatki oraz listę pytań. Z każdym spotkaniem robi
+widoczne postępy i potrafi szybko wprowadzać uwagi.
+Uważam ją za jedną z bardziej pracowitych studentek na roku. Jej kod jest czytelny, a
+repozytorium uporządkowane. W ostatnich tygodniach samodzielnie zrealizowała prosty węzeł
+odpowiedzialny za sterowanie napędami i przetestowała go w symulacji, a następnie na
+prawdziwym robocie. Jest ciekawa świata, nie boi się pytać i skromnie ocenia swoje umiejętności.
+Zdaję sobie sprawę, że nie ma jeszcze dużego doświadczenia, ale ma bardzo dobre podstawy i
+wysoką motywację do nauki. W zespole, który zapewni jej mentoring i jasne zadania, może szybko
+stać się wartościową osobą. Polecam ją do pracy w roli juniora w projekcie robota mobilnego.
+Pozdrawiam,
+dr inż. Magdalena Pietrzak

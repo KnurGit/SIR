@@ -1,0 +1,28 @@
+Od:
+Firma:
+Data:
+Temat:
+Krzysztof Bednarz, Prezes Zarządu
+Polfield Robotics Sp. z o.o.
+3 listopada 2026
+Opinia o pracy Tomasza Wrony
+Pan Tomasz Wrona pracuje w Polfield Robotics Sp. z o.o. od stycznia 2020 roku na stanowisku
+kierownika technicznego. Kieruje zespołem dwunastu osób z działuw mechaniki, elektroniki i
+oprogramowania. Prowadził nasz główny projekt, robota polowego RP-5, od pierwszych szkiców do
+serii pilotażowej pięciu maszyn, które pracują dziś u klientów.
+Najwyzej oceniam jego prace nad architektura systemu. Model w SysML, ktory przygotowal w Cameo,
+stal sie wspolnym punktem odniesienia dla wszystkich dzialow. Gdy w 2023 roku zmienialismy
+dostawce napedow, w ciagu dwoch dni pokazal na modelu, ktorych interfejsow CAN, pozycji budzetu
+mocy i wymagan dotyczy ta zmiana.
+Pan Wrona jest spokojnym i rzeczowym rozmówcą. Uczestniczył we wszystkich spotkaniach z
+jednostką notyfikowaną przy analizie zgodności z normą EN ISO 13849 i Dyrektywą Maszynową. Kiedy
+audytor zakwestionował sposób realizacji funkcji zatrzymania awaryjnego, nie wdawał się w spór, tylko
+po tygodniu przedstawił poprawioną analizę i plan testów. Tak samo rozmawia z klientami: słucha,
+notuje i wraca z odpowiedzią na piśmie. Z zespołu który zbudował, przez sześć lat odeszły dwie osoby.
+Model systemu w Cameo, od którego zaczyna się każdy przegląd projektu, do dziś utrzymuje osobiście
+i aktualizuje po każdej zmianie wymagań.
+Krzysztof Bednarz
+Prezes Zarządu
+Polfield Robotics Sp. z o.o.
+ul. Rolnicza 14, 31-462 Kraków
+Kraków

@@ -1,0 +1,47 @@
+Zuzanna Kubiak
+Junior Embedded Developer
+Gliwice
+zuzanna.kubiak@example.com
+Data urodzenia: 03.11.2002
+Wzrost: 165 cm
+Oczy: brązowe
+Młoda inżynierka elektroniki zafascynowana systemami wbudowanymi i robotami. Zaprojektowałam moduł
+czujników IMU dla łazika koła naukowego (PCB + firmware w C++).
+DOŚWIADCZENIE
+● 02.2025 – obecnie Junior Embedded Developer
+Silvatech Automation, Gliwice
+Firmware w C++ (STM32, Zephyr RTOS), testy jednostkowe, prototypowanie i lutowanie,
+narzędzia w Pythonie.
+● 07.2024 – 09.2024 Stażystka
+Silvatech Automation, Gliwice
+Montaż prototypów, pomiary, dokumentacja.
+WYKSZTAŁCENIE
+● 2021 – 2025
+● 2017 – 2021
+Inżynier – Elektronika i Telekomunikacja
+Politechnika Śląska, Gliwice
+Członkini koła naukowego budującego łazik marsjański – sekcja elektroniki.
+Liceum Ogólnokształcące nr 1
+Gliwice
+UMIEJĘTNOŚCI
+Embedded (STM32, Zephyr)
+C++
+Python
+Fusion 360
+Git
+Lutowanie SMD
+Rust
+KiCad
+Druk 3D
+ROS 2
+KURSY
+→ Rust Embedded – podstawy
+→ Zephyr RTOS – kurs wprowadzający
+→ SEP E1
+PROJEKTY
+→ Moduł czujników IMU dla łazika – projekt PCB i firmware (zakończony)
+→ Sterownik silnika krokowego w Rust na Embassy (w trakcie)
+PREFERENCJE
+Praca stacjonarna w Gliwicach, pełny etat, dojazd rowerem/komunikacją do 10 km. Alergia: orzeszki ziemne.
+Oczekiwania: 9000 zł brutto.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji.

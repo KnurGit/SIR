@@ -1,0 +1,24 @@
+W firmie Mobilna Fabryka Sp. z o.o.
+OPINIA
+17/09/2026
+Zostalam poproszona o opinie o osobie: Jakub Wisniewski, z ktorym pracowalam od 2024-04 do teraz w
+firmie Mobilna Fabryka Sp. z o.o. jako kolega z projektu. Postaram sie opisac swoje doswiadczenia
+rzeczowo, choc musze uprzedzic, ze nie wszystkie byly pozytywne
+Z tego co wiem, w swoim CV Jakub określa się jako ekspert w zakresie: ROS 2 Humble, tymczasem w
+praktyce nie potrafił samodzielnie skonfigurować QoS ani zdiagnozować utraty wiadomości, za każdym
+razem potrzebna była pomoc kolegów . Trudno mi pogodzić tę deklarację z tym co widziałam na co
+dzień, a dotyczy to także zadań, które powinny być dla osoby na takim poziomie podstawą.
+W trakcie sprintu Jakub nie zgłosił na czas blokady związanej z konfiguracją DDS i straciliśmy przez to
+trzy dni. Podobne sytuacje powtarzały się w kolejnych miesiącach, mimo zwracania uwagi
+Zauważyłam też że Jakub rzadko wychodzi poza własną dziedzinę i uwagi innych zespołów traktuje jako
+przeszkodę. Ponadto z trudem znosi zmiany planu i potrzebuje czasu na przestawienie się. W
+rozmowach on zwykle zgadzał się z uwagami, ale zmiany w sposobie pracy nie były widoczne w
+kolejnych tygodniach.
+Nie twierdzę, że Jakub jest złym inżynierem, potrafi bowiem w dobrych momentach pokazać że
+spokojnie i systematycznie podchodzi do awarii i szybko znajduje przyczynę. Uważam jednak, że przed
+powierzeniem jemu zadań wymagających samodzielności należałoby dokładnie zweryfikować
+umiejętności praktyczne. Opinia wyraża moje subiektywne odczucia, lecz opiera się na faktach z
+kilkunastu miesięcy wspólnej pracy. Kontakt: tel. 632 657 715.
+dr hab. inż. Karolina Kaczor
+kolega z projektu
+tel. tel. 632 657 715

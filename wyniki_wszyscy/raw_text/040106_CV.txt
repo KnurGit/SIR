@@ -1,0 +1,62 @@
+Natalia Sikora
+Starszy inżynier percepcji (widzenie 3D, LiDAR, uczenie głębokie), dr
+inż.
+O mnie
+Doktor nauk technicznych, jedenaście lat badań i wdrożeń z percepcji dla pojaz‐
+dów autonomicznych: fuzja kamery z LiDAR-em , wykrywanie przeszkód i seg‐
+mentacja terenu. Łączę pracę badawczą z produkcyjną i potrafię przełożyć arty‐
+kuł na działający węzeł.
+Praca zawodowa
+Starszy inżynier percepcji 10.2021 – obecnie
+Carpathia Systems Sp. z o.o., Kraków
+• Fuzja kamery i LIDAR-a 3D do wykrywania ludzi i zwierząt przed maszyną
+w polu: czułość 97% przy 4 fałszywych alarmach na godzinę.
+• Segmentacja terenu przejezdnego w chmurze punktow (Point Transformer),
+ocena w 6 srodowiskach: laka, sciernisko, las, zwir, bloto, snieg.
+• Autorskie narzędzie do kalibracji ekstrinsycznej kamera–LiDAR, synchroni‐
+zacja czasu przez PTP.
+• Przygotowanie danych do oceny skuteczności wykrywania pżeszkód dla ze‐
+społu safety.
+Asystent naukowy 10.2019 – 09.2021
+AGH, Katedra Automatyki i Robotyki, Kraków
+• Projekt badawczy: autonomiczna nawigacja pojazdu w sadzie 4 publikacje w
+czasopismach i na konferencjach IEEE.
+Edukacja
+AGH w Krakowie 2015-10 – 2019-09
+Doktorat: Automatyka, elektronika i elektrotechnika (dr inż.), fuzja danych Li‐
+DAR i obrazu w wykrywaniu przeszkód w terenie nieutwardzonym
+AGH w Krakowie
+Informatyka stosowana, studia II stopnia (mgr inż.)
+AGH w Krakowie
+Informatyka stosowana, studia I stopnia (inż.)
+2013-10 – 2015-06
+Oct 2010 – Jun 2013
+Projekty własne
+Publikacje i patenty
+9 publikacji (w tym 4 z listy JCR) i 2 zgłoszenia patentowe w obszaże fuzji sen‐
+sorów.
+PyTroch, Open3D, ROS 2
+Wyrażam zgodę na przetwarzanie moich danych osobowych zawartych w ofercie pracy dla potrzeb nie‐
+zbędnych do realizacji procesu rekrutacji (zgodnie z rozporządzeniem (UE) 2016/679).
+Dane kontaktowe
+natalia.sikora@example.net
+0048 507 000 106
+Kraków
+Kompetencje
+Języki
+Python3, C++17, MATLAB
+Percepcja
+PyTorch, Open3D, PCL,
+OpenCV, kalibracja kamera–
+LiDAR, SLAM (LIO-SAM)
+Narzędzia
+ROS 2 Humble, Dokcer, Git,
+Linux
+Sensory
+Velodyne, Ouster, kamery
+stereo, IMU
+Znajomość języków
+• Angielski: C1
+• Niemiecki: A2
+Hobby
+Narty, gra na wiolonczeli.

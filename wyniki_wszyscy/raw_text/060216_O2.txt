@@ -1,0 +1,19 @@
+OCENA WSPÓŁPRACY PROJEKTOWEJ (PEER REVIEW)
+Kandydat: Rafał Michalski | Autor: Łukasz Krawczyk, Embedded R&D Engineer
+Uwagi dotyczące elastyczności w pracy rozwojowej i prototypowej
+Współpracowałem z Rafałem przy weryfikacji nowych modułów czujnikowych na etapie szybkiego
+prototypowania. Choć doceniam jego dokładność w prowadzeniu standardowych testów laboratoryjnych,
+nasza codzienna współpraca była często trudna ze względu na jego silny opór wobec jakichkolwiek zmian
+w metodach pracy oraz narzędziach.
+Rafał jest przyzwyczajony do sztywnych, powtarzalnych procedur korporacyjnych i bardzo źle reaguje na
+dynamiczne środowisko badawczo-rozwojowe, w którym wymagania ewoluują z tygodnia na tydzień. Gdy
+próbowaliśmy wprowadzić lżejsze testy integracyjne oparte o ROS 2 i kontenery Docker, odmawiał nauki
+nowego stosu, twierdząc, że jedynym słusznym podejściem są ciężkie formularze z branży automotive.
+Zamiast pomagać w szybkim rozwiązaniu problemu na prototypie, potrafił na kilka dni zablokować prace
+zespołu z powodu drobnych braków formalnych w dokumentacji.
+Ponadto Rafał unikał zadań wymagających pracy w pojedynkę podczas dłuższych dyżurów testowych
+oraz wyraźnie niechętnie podchodził do nietypowych konfiguracji sprzętowych, wykraczających poza jego
+dotychczasową rutynę.
+Podpis: Łukasz Krawczyk, Senior Embedded Developer (19.11.2026)
+Opinia współpracownika (Krytyczna)
+Page 1 of 1

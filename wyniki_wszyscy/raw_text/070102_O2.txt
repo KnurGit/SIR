@@ -1,0 +1,24 @@
+OPINIA / REFERENCJE ZAWODOWE
+Krytyczna ocena udziału we wdrożeniu
+Osoba oceniana: Bartosz Malinowski
+Autor opinii: Damian Lis, integrator floty robotów
+Znam Bartosza z prac nad lokalizacją robotów w hali testowej. Mam zastrzeżenia do sposobu
+przedstawienia jego doświadczenia wdrożeniowego. W CV widnieje sformułowanie, że samodzielnie
+odpowiadał za wdrożenie modułu lokalizacji na sześciu robotach. Według mojego bezpośredniego
+udziału w projekcie Bartosz nie prowadził samodzielnie żadnego odbioru u klienta; przygotowywał
+skrypty analityczne oraz uczestniczył w testach, natomiast konfigurację końcową i decyzję o
+uruchomieniu podejmował zespół integracji. Różnica między uczestniczeniem w projekcie a pełną
+odpowiedzialnością za wdrożenie jest tu istotna.
+W sytuacji, gdy logi z robota były niekompletne, Bartosz nie zawsze potrafił szybko znaleźć obejście i
+oczekiwał na dodatkowe dane z innych zespołów. Kilka razy wymagało to przełożenia testów. Zdarzało
+mu się skupiać na jakości metryk w Pythonie, kiedy problem dotyczył w praktyce opóźnień odczytu z
+magistrali. Sądzę, że powinien jeszcze rozwinąć samodzielność w diagnozowaniu pełnego systemu, a nie
+tylko analizowanego modułu SLAM.
+Ta opinia jest krytyczna, ale nie oznacza, że jego kompetencje algorytmiczne są niewystarczające.
+Uważam natomiast, że przy rekrutacji należy jasno rozdzielić doświadczenie w symulatorze od pracy na
+instalacjach produkcyjnych. Dobrym zadaniem sprawdzającym byłaby analiza niespójnych logów
+połączona z opisem, które elementy trzeba zweryfikować u integratora.
+Damian Lis, integrator floty robotów
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

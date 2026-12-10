@@ -1,0 +1,28 @@
+FORMULARZ OPINII REFERENCYJNEJ
+Kandydat
+Osoba wystawiająca
+Stanowisko / funkcja
+Organizacja
+Relacja z kandydatem
+Okres współpracy
+Data wystawienia
+Ewa Kwiatkowska
+Robert Stach
+Test Manager
+CarSoft Engineering sp. z o.o.
+przełożony
+IX 2022 – do dziś
+22-09-2026
+Opis współpracy i obserwacje
+Piszę tę rekomendację jako przełożony. Bez wahania mogę stwierdzić, że Ewa Kwiatkowska należy do
+najbardziej zaangażowanych osób, z którymi współpracowałem w ostatnich latach. Zajmowane
+stanowisko: Test Engineer HIL/SIL.
+Ewa jest bardzo dokładną i metodyczną testerką. Jej framework do testów regresyjnych w Pythonie skrócił
+czas przygotowania nocnych testów z kilku godzin do kilkunastu minut, a liczba fałszywych alarmów spadła
+o połowę. Raporty, które przygotowuje, są czytelne nawet dla osób spoza działu testów. Szybko uczy się
+nowych narzędzi i chętnie dzieli się wiedzą z nowymi członkami zespołu. Na uwagę zasługuje także jej
+podejście do dokumentowania pracy – opisy zmian i notatki, które przygotowywała, pozwalały innym
+osobom szybko wejść w temat.
+Z pełnym przekonaniem rekomenduję ją na stanowisko: Inżynier integracji i testów poligonowych. Jestem
+przekonany, że wniesie do zespołu zarówno solidną wiedzę techniczną, jak i dobrą energię do pracy.
+Podpis osoby wystawiającej: Robert Stach

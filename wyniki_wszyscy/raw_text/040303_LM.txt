@@ -1,0 +1,35 @@
+Pawel Szymanski
+ul. Kartuska 112/4, 80-104 Gdansk
+698117245
+Gdansk 07-11-2026
+Rover Dynamics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 14
+35-105 Rzeszów
+List motywacyjny - Inzynier ROS
+Szanowni Panstwo,
+w odpowiedzi na ogloszenie o rekrutacji do zespolu budujacego autonomiczny pojazd
+chcialbym zglosic swoja kandydature na stanowisko Inzyniera ROS. Od szesciu lat zajmuje sie
+robotami mobilnymi w logistyce i chcialbym przeniesc swoje doswiadczenie z hal magazynowych
+do bardziej wymagajacego srodowiska, jakim jest teren otwarty.
+W firmie Pomorskie Systemy Logistyczne odpowiadam za oprogramowanie floty
+autonomicznych wozkow transportowych. Wspolnie z zespolem wdrozylismy produkcyjnie 25
+robotow, ktore pracuja w trybie ciaglym od 2023 roku. Na co dzien pisze wezly w C++ i Pythonie,
+konfiguruje Nav 2 oraz utrzymuje integracje z systemem magazynowym. Bralem tez udzial w
+projekcie manipulatora zamontowanego na wozku, gdzie korzystalem z MoveIt2 i kamery glebi.
+Mam doswiadczenie w dyzurach produkcyjnych, wiec wiem jak wazna jest niezawodnosc i szybka
+diagnostyka awarii.
+Wczesniej pracowalem jako programista sterowania przenośników (PLC, sterowniki
+programowalne) i jako serwisant automatyki. Dzieki temu dobrze rozumiem sprzet, potrafie czytac
+schematy elektryczne i nie boje sie pracy w terenie, w halasie czy przy zlej pogodzie. Posiadam
+prawo jazdy kategorii B i C, co moze byc przydatne przy transporcie pojazdu na poligon.
+Uwazam ze moja mocna strona jest praktyczne podejscie – wiecej czasu spedzilem przy
+dzialajacych robotach niz przy prezentacjach. Moj angielski jest komunikatywny, dokumentacje
+techniczna czytam bez problemu. Jestem gotowy na relokacje do Rzeszowa lub prace hybrydowa z
+regularnymi przyjazdami. Moge rozpoczac prace po miesiecznym okresie wypowiedzenia, czyli
+ok. 1 stycznia 2027. Moje oczekiwania finansowe to 17 tys. zl brutto (UoP).
+Zalezy mi na pracy w zespole, ktory buduje cos od podstaw, a nie tylko utrzymuje gotowy
+system. Chetnie opowiem wiecej o swoich projektach podczas rozmowy, moge tez pokazac
+nagrania z dzialania robotow w magazynie.
+Z powazaniem
+Pawel Szymanski

@@ -1,0 +1,42 @@
+Tomasz Wierzbicki
+ul. Garbary 41/7
+61-868 Poznań
+tel. 698-120-455
+Poznań, dnia 3 listopada 2026
+Kierownik Projektu R&D
+Platforma AMR – nabór do zespołu
+List motywacyjny – Architekt Systemowy
+Szanowni Państwo!
+Piszę w odpowiedzi na ogłoszenie o tworzeniu zespołu R&D, którego celem jest
+opracowanie nowej autonomicznej platformy mobilnej. Chciałbym objąć w nim rolę Architekta
+Systemowego. Od ponad dziesięciu lat zajmuję się oprogramowaniem robotów mobilnych,
+z czego ostatnie lata spędziłem na projektowaniu architektury całych flot robotów AMR –
+od podziału na węzły Robot Operating System 2, przez polityki QoS w warstwie DDS, po
+integrację z systemami magazynowymi klientów.
+W firmie Movella Robotics odpowiadam za spójność techniczną produktu, który pracuje
+dziś w kilkunastu lokalizacjach. Moim zadaniem jest podejmowanie decyzji, które mają
+konsekwencje na lata: wybór middleware, podział odpowiedzialności między firmware a
+komputer nadrzędny, strategia testów w symulacji. Każdą taką decyzję dokumentuję w formie
+ADR, bo wiem z doświadczenia, że po dwóch latach nikt nie pamięta dlaczego coś zrobiono
+tak a nie inaczej. Wprowadziłem też testy regresyjne nawigacji w Gazebo uruchamiane w CI,
+co skróciło czas wykrywania błędów z tygodni do godzin.
+Uważam, że dobry architekt musi nadal programować. Na co dzień piszę w C plus
+plus (standard 17 i 20) oraz w Pythonie, jestem maintainerem projektu ros2_fleet_bridge
+i mam na koncie kilkanaście poprawek przyjętych do Nav2. Rozumiem także ograniczenia
+sprzętu – pracowałem z magistralami CANopen i EtherCAT oraz z integratorami skanerów
+bezpieczeństwa, a w 2022 roku uzyskałem certyfikat TÜV Functional Safety, więc kwestie
+normy ISO 3691-4 nie są mi obce.
+W nowym projekcie najbardziej pociąga mnie możliwość zaprojektowania platformy
+od zera, bez długu technologicznego, który zwykle ciągnie się za istniejącymi produktami.
+Chciałbym, aby architektura była modułowa i pozwalała zespołom Nawigacji, Embedded i
+HRI pracować równolegle na wspólnych interfejsach. Mam doświadczenie w prowadzeniu
+przeglądów technicznych i w mentoringu – w obecnej firmie kierowałem zespołem architektury,
+a kilku moich podopiecznych pełni dziś role seniorskie.
+Preferuję pracę hybrydową; jestem w stanie być w laboratorium trzy dni w tygodniu,
+natomiast częste wyjazdy do klientów nie są dla mnie optymalne. Mój okres wypowiedzenia
+wynosi trzy miesiące, więc mógłbym rozpocząć pracę od 1.02.2027. Będę wdzięczny
+za możliwość rozmowy, podczas której chętnie przedstawię przykładowe dokumenty
+architektoniczne.
+Z poważaniem
+Tomasz Wierzbicki
++48698120455

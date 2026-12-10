@@ -1,0 +1,19 @@
+Opinia z integracji
+17.05.2026
+Wpinam to, co architektura Barbary Król rozpisuje na papierze. Opinia
+jest krytyczna i nie dotyczy V2X. Dotyczy odległości między opisem a
+tygodniem, w którym pojazd stoi na placu.
+Barbara zamyka kontrakt późno i twardo. Jak integracja ma w piątek
+jechać, a interfejs jest „jeszcze w recenzji”, jazda jedzie na starym
+kontrakcie i potem mamy dwa światy. Dwa razy w tym roku prosiłam o
+tymczasową wersję z datą wygaśnięcia. Dostałam odmowę. Na końcu i tak
+jechaliśmy na wyjątku, tylko bez jej podpisu, co jest gorsze niż wyjątek
+nazwany.
+Merytorycznie pytania, które zadaje, są dobre. Kalendarzowo kosztują
+kampanię. Do zespołu, który ma bufor przed zamrożeniem interfejsu,
+wniesie porządek. Do zespołu, który zamraża w biegu, wniesie postój. Tego
+w CV, przy fladze produkcyjnej, nie widać.
+Nie odradzam jej jako architektki. Odradzam wiarę, że opis zejdzie w
+tydzień integracji.
+inż. Żaneta Kruk
+Inżynierka integracji, Arterial

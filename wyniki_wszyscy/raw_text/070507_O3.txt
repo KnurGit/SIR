@@ -1,0 +1,22 @@
+Rzeszo´w, 12.09.2024
+OPINIA KRYTYCZNA / NEGATYWNA
+Dotyczy kandydata: Anna Nowak
+Jako starszy architekt oprogramowania w RoboTech Solutions zmuszony jestem wyrazi´c
+wybitnie krytyczna opinie na temat kompetencji oraz stylu zarzadzania Pani Anny Nowak.
+Deklarowana przez nia w dokumentach aplikacyjnych bezkonfliktowosc oraz wysoki poziom
+umiejetno´sci programistycznych w C++17 okaza(cid:32)ly sie w praktyce przykrywka dla braku
+podstawowych umiejetno´sci technicznych.
+Pani Anna w relacjach zawodowych ca(cid:32)lkowicie nie radzi(cid:32)la sobie z paraliz˙em decyzyjnym.
+Zamiast rozwiazywa´c narastajace spory architektoniczne miedzy konstruktorami a pro-
+gramistami C plus plus, unika(cid:32)la kontaktu i odsuwa(cid:32)la decyzje w czasie. Jej znajomo´s´c
+frameworka ROS (Robot Operating System) oraz skrypt´ow w Pytom by(cid:32)la powierzchowna
+– proponowane przez nia za(cid:32)loz˙enia integracyjne dla system´ow Linuxx by(cid:32)ly nierrealne do
+wdroz˙enia na mikrokontrolerach i powodowa(cid:32)ly zapetlanie watk´ow.
+W zespole pod jej kierownictwem panowa(cid:32)l chaos, dokumentacja projektowa by(cid:32)la pe(cid:32)lna
+sprzeczno´sci, a kluczowe modu(cid:32)ly robotyczne dostarczono z wielomiesiecznym op´o´znieniem.
+Zdecydowanie odradzam powierzanie Pani Annie Nowak roli G(cid:32)lo´wnego Projektanta w
+jakimkolwiek z(cid:32)loz˙onym projekcie inz˙ynieryjnym.
+mgr inz˙. Micha(cid:32)l Kowal
+Senior C++ Architect
+RoboTech Solutions Sp. z o.o.
+1

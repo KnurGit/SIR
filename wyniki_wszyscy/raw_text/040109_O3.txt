@@ -1,0 +1,26 @@
+Opinia o współpracy z Rafałem Kubiakiem
+Autor opinii
+Stanowisko
+Firma
+Miejsce i data
+Szymon Frączek
+Inżynier komunikacji pojazdowej (CAN/ISOBUS)
+Orion Fabryka Maszyn S.A., ul. Przędzalniana 64, 90-338 Łódź
+Łódź, 4 listopada 2026
+Pracuję w Orion jako inżynier od komunikacji pojazdowej, czyli od wszystkiego, co w ciągniku
+jeździ po CAN-ie: J1939, diagnostyki i ISOBUS-a z osprzętem. Z Rafałem pracujemy przy tym
+samym ciągniku autonomicznym od początku 2023 roku, a jego sterownik zaworów jest
+jednym z węzłów, które integruję w sieci.
+Stos J1939 w sterownikah ciągnika nie jest pisany u nas. To biblioteka kupiona od dostawcy, z
+gotową obsługą protokołu transportowego, zgłaszania adresów i komunikatów
+diagnostycznych. Rafał w swoim sterowniku konfigurował komunikaty: tablice PGN-ów,
+okresy wysyłania, mapowanie sygnałów na zmienne.
+Robił to starannie, ale w głąb biblioteki nie wchodził. Kiedy jesienią 2024 roku sterownik
+zaczął gubić długie komunikaty diagnostyczne wysyłane przez BAM, Rafał przyszedł z tym do
+mnie i to ja razem z dostawcą szukałem przyczyny w konfiguracji bufora.
+Z ISOBUS-em jest podobnie. W zeszłym roku rozmawialiśmy o tym, żeby sterownik obsługiwał
+sekcje opryskiwacza przez Task Controller. Zapytany na spotkaniu, jak sterownik miałby
+wymieniać dane z terminalem, Rafał przyznał że ISOBUS zna z nazwy i z ogólnych opisów.
+Nie potrafił też powiedzieć, czym jest pula obiektów Virtual Terminala, więc rozpisanie
+obsługi sekcji zostało po mojej stronie.
+Szymon Frączek

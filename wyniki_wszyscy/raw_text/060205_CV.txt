@@ -1,0 +1,59 @@
+Paweł
+Dąbrowski
+ELEKTRONIK · EMBEDDED · ROBOTY
+MOBILNE
+tel. 723 456 789 ·
+pawel.dabrowski@example.com ·
+Rzeszów
+UMIEJĘTNOŚCI
+Mikrokontrolery (STM32, Arduino,
+ESP32) – 5/5
+C / C++ – 4/5
+Projektowanie zasilania (48 V) –
+5/5
+Lutowanie SMD – 4/5
+Projektowanie PCB (Kikad) – 3/5
+Python – 3/5
+Linux – 2/5
+ROS – 1/5
+SZKOLENIA
+Szkolenie BHP (uczelniane):
+5.10.2026, ważne do 10.2029
+Kurs pierwszej pomocy: 2023
+(szkolny)
+Certyfikaty lutowania i
+uprawnienia SEP: brak
+Pasjonat elektroniki i robotyki od 12. roku życia, samouk.
+Elektronika zasilania: poziom średni, ciągle się uczę. Szukam
+projektu, w którym mogę budować prawdziwe roboty.
+WYKSZTAŁCENIE
+Politechnika Rzeszowska, Wydział Elektrotechniki i
+Informatyki – Elektronika i Telekomunikacja, studia
+I stopnia, 10.2026 – obecnie (I rok)
+Zespół Szkół Elektronicznych w Rzeszowie, technik
+elektronik, 09.2021 – 06.2025, matura 2025
+DOŚWIADCZENIE
+Pracownik serwisu elektroniki (umowa zlecenie) –
+ElektroSerwis Rzeszów, lipiec 2025 – obecnie.
+Diagnostyka i naprawa płyt głównych sprzętu AGD i
+RTV, lutowanie THT/SMD, pomiary.
+Kapitan zespołu – Koło Robotyki ZSE, 10.2022 –
+06.2025. Budowa robotów mini sumo i line followerów,
+programowanie MCU, debugowałem i flashowałem pół
+koła.
+HackRZ 2025 (24 h) – 2. miejsce, kategoria Hardware.
+Mistrzostwa Robotów Podkarpacia 2024 – 3. miejsce
+(line follower).
+PROJEKTY
+Robot mini sumo: STM32f4, czujniki odległości
+VL53L0X, napędy DC, płytka własnego projektu (Kikad).
+Line follower na Arduinoo Nano, potem przepisany na
+STM.
+Zasilacz laboratoryjny 0–30 V / 5 A (własna
+konstrukcja).
+System zasilania robota 48 V: zaprojektowałem i
+uruchomiłem samodzielnie, razem z zabezpieczeniami.
+Stacja pogodowa ESP32 + serwer na Raspbery Pi.
+Dyspozycyjność i warunki ok. 15 godz. tygodniowo, 2 dni w
+tygodniu stacjonarnie. Najchętniej staż, 25 zł/h brutto. Prawo
+jazdy kat. B.

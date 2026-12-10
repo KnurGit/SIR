@@ -1,0 +1,17 @@
+Odra Cobots S.A.
+ul. Legnicka 55, 54-203 Wrocław
+www.odracobots.pl
+Wrocław, 26.10.2026 r.
+LIST REFERENCYJNY
+Pan Wiktor Grabowski pracuje w Odra Cobots od stycznia 2022 roku jako Senior HMI
+Developer. Jest autorem panelu operatora naszych cobotów i robotów mobilnych oraz webowego
+dashboardu floty, który obsługuje obecnie około dwudziestu robotów u klientów.
+Pan Wiktor wyróżnia się rzadkim połączeniem umiejętności projektowych i programistycznych.
+Samodzielnie zbudował design system HMI, a następnie zaimplementował go w Qt/QML i React
+z integracją z ROS 2. Dzięki temu skróciliśmy czas wdrażania nowych ekranów z tygodni do dni.
+Jego kod jest czysty i dobrze udokumentowany, a projekt open-source, który rozwija, przyniósł
+firmie rozpoznawalność w społeczności ROS.
+Pan Wiktor jest energiczny, pewny siebie i chętnie prezentuje swoje rozwiązania klientom oraz
+na konferencjach. Polecam go jako doświadczonego specjalistę od interfejsów dla robotyki.
+Paulina Zając
+CTO, Odra Cobots S.A.

@@ -1,0 +1,21 @@
+CV – Joanna Pawlak
+Joanna Pawlak
+Studentka V roku — Inżynier Embedded Systems
+Kontakt: 608 709 810 / +48 608-709-810 / joanna.pawlak@student.pw.edu.pl
+O MNIE
+Jestem studentką Politechnika Warszawska na kierunku Automatyka i Robotyka. Od pierwszego roku
+działałam w kole naukowym i brałam udział w konkursach robotyki. Chcę rozwijać sie w obszarze
+programowaniem mikrokontrolerów, systemami RTOS i debugowaniem na sprzęcie.
+PROJEKTY
+• projekt dyplomowy: sterownik silnika BLDC na STM32
+• koło naukowe – 2. miejsce w konkursie
+• Projekt zespołowy: mini-łazik sterowany przez ROS
+W dokumentacji stosuję zamiennie oznaczenia: CANN / CANbus, RTOS / system czasu rzeczywistego.
+UMIEJĘTNOŚCI
+• CAN — poziom średniozaawansowany
+• CAN / CANbus, RTOS / system czasu rzeczywistego
+• Python, C++, Linux, Git
+• Angielski B2
+WYKSZTAŁCENIE
+Politechnika Warszawska, Automatyka i Robotyka, inż. (w trakcie), planowana obrona: 2025
+Kontakt dodatkowy: 608 709 810 / +48 608-709-810. Daty: 03.2021, marzec 2021, 2021-03.

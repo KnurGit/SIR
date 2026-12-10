@@ -1,0 +1,17 @@
+dr inż. Michał Górski
+kierownik Vistula Robotics Lab
+24 października 2026 r.
+List referencyjny
+Pani Natalia Krawczyk pracuje w moim laboratorium od marca 2023 roku i należy do
+najzdolniejszych młodych badaczy, z jakimi miałem okazję współpracować.
+Natalia wniosła ogromny wkład w nasz projekt percepcji dla robotów magazynowych.
+Przygotowała pipeline do anotacji chmur punktów, przeprowadziła rzetelne porównanie kilku
+architektur sieci i doprowadziła model do działania na pokładzie robota. Jej eksperymenty z
+uczeniem ze wzmocnieniem są bardzo starannie zaplanowane i opisane, a wyniki
+przedstawiliśmy na dwóch warsztatach konferencyjnych.
+Wyróżnia ją dokładność i uczciwość naukowa – nigdy nie „upiększa” wyników. Jest odporna na
+stres i w sytuacjach kryzysowych potrafi przejąć rolę liderki. Uważam, że byłaby dużym
+wzmocnieniem każdego zespołu, który poważnie podchodzi do walidacji systemów
+autonomicznych. Rekomenduję ją bez zastrzeżeń.
+Z poważaniem
+dr inż. Michał Górski

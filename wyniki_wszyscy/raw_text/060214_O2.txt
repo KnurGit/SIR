@@ -1,0 +1,15 @@
+Opinia techniczna — zespół percepcji VisionDrive Autonomy
+Autor: dr inż. Wojciech Kamiński (Principal Robotics & SLAM Architect)
+Data: 17.11.2026
+OCENA KOMPETENCJI TECHNICZNYCH I JAKOŚCI KODU
+Miałem okazję nadzorować integrację modułów wizyjnych przygotowywanych przez Daniela z naszym systemem
+nawigacji ROS2 i niestety jego rzeczywiste kompetencje rażąco odbiegają od deklaracji eksperckich
+przedstawianych w jego życiorysie. Daniel posiada jedynie podstawową, powierzchowną znajomość Computer
+Vision oraz uczenia maszynowego — w praktyce jego praca ogranicza się do uruchamiania gotowych notebooków
+Jupyter pobranych z GitHuba bez zrozumienia architektury sieci czy matematycznych podstaw optymalizacji.
+Kiedy pojawiała się konieczność zmodyfikowania funkcji straty, naprawy wycieków pamięci w C++ lub realnego
+zoptymalizowania modelu pod platformę NVIDIA Jetson, Daniel nie potrafił samodzielnie rozwiązać problemu.
+Jego kod był nieuporządkowany, pozbawiony testów jednostkowych i nie nadawał się do bezpośredniego
+wdrożenia produkcyjnego na robocie bez gruntownego przepisania przez starszych inżynierów.
+dr inż. Wojciech Kamiński
+Główny Architekt Percepcji i Nawigacji

@@ -1,0 +1,46 @@
+Bartosz Wójcik
+Kierownik wdrożeń robotyzacji
+Łódź | bartosz.wojcik@example.pl
+Data urodzenia: 07.02.1985 · Prawo jazdy: kat. B, C · Wzrost/waga: 188 cm / 95 kg
+PROFIL ZAWODOWY
+Ponad 15 lat w automatyce i robotyzacji przemysłu. Kierownik 12-osobowego działu wdrożeń. Cierpliwy i
+wyważony lider. Od 3 lat programuję również roboty mobilne w ROS 2.
+PRZEBIEG PRACY ZAWODOWEJ
+2014 – obecnie
+Kierownik działu wdrożeń
+Polrobotec Sp. z o.o., Łódź
+Kierowanie zespołem 12 inżynierów, wdrożenia cel zrobotyzowanych (spawanie, paletyzacja),
+odbiory FAT/SAT, programowanie robotów FANUC/KUKA, aplikacje HMI w C Sharp,
+integracja AMR z liniami produkcyjnymi (ROS 2).
+2009 – 2014
+Automatyk
+Zakłady AGD Bzura, Łódź
+Utrzymanie ruchu, programowanie PLC, modernizacje linii.
+WYKSZTAŁCENIE
+2014
+Studia podyplomowe: Automatyka przemysłowa i robotyka
+Politechnika Łódzka
+2005 – 2009
+2001 – 2005
+Inżynier – Mechatronika
+Politechnika Łódzka
+XXI Liceum Ogólnokształcące
+Łódź
+UMIEJĘTNOŚCI
+• Programowanie robotów FANUC, KUKA, ABB – zaawansowane
+• C# (aplikacje HMI), Python (skrypty)
+• Symulacja offline: RoboDK, ROBOGUIDE
+• CAD: SolidWorks – layouty cel
+• Walidacja i odbiory FAT/SAT, scenariusze testów odbiorczych
+• ROS 2 – roboty mobilne (3 lata)
+• Git – podstawy
+UPRAWNIENIA I SZKOLENIA
+• SEP E1 i D1 do 1 kV
+• FANUC HandlingTool – programowanie
+• KUKA KRC4 – programowanie zaawansowane
+NAJWIĘKSZE PROJEKTY
+• 14 zrobotyzowanych cel spawalniczych dla branży motoryzacyjnej (zakończone)
+• Integracja AMR z linią produkcyjną klienta z branży AGD (w trakcie)
+OCZEKIWANIA
+Praca stacjonarna, pełny etat, wyjazdy na wdrożenia bez ograniczeń. 21 000 zł brutto.
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z RODO.

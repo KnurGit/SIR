@@ -1,0 +1,17 @@
+WYDZIAŁ INFORMATYKI I TELEKOMUNIKACJI
+Wrocław, 26.10.2026
+Opinia o studentce
+Pani Maja Kaczmarek uczestniczyła w prowadzonych przeze mnie zajęciach z Wizji
+komputerowej oraz z Uczenia maszynowego. W obu przypadkach należała do najlepszych osób w
+grupie, a jej projekt detekcji znaków drogowych był jednym z najlepiej udokumentowanych na
+roku.
+Szczególnie cenię u Pani Mai rzetelność eksperymentalną – zawsze porównuje wyniki z metodami
+bazowymi, raportuje metryki na standardowych zbiorach danych i potrafi krytycznie ocenić
+ograniczenia swojego rozwiązania. Jej implementacja odometrii wizualnej, którą przedstawiła mi do
+konsultacji, jest poprawna i dobrze przemyślana.
+Pani Maja jest pracowita, sumienna i otwarta na uwagi. Jestem przekonany, że w zespole
+zajmującym się lokalizacją pojazdu będzie wartościowym członkiem, zwłaszcza w obszarze
+percepcji wizyjnej. Rekomenduję ją bez zastrzeżeń.
+dr inż. Witold Sarnecki
+prowadzący zajęcia z Wizji komputerowej
+Wydział Informatyki i Telekomunikacji

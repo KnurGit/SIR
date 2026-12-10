@@ -1,0 +1,25 @@
+Od:
+Do:
+Data:
+Temat:
+Patryk Nowosielski <patryk.n@autosafe.example>
+rekrutacja@autonotech.example
+2026/10/22
+Fwd: referencje Grabowski
+Czesc,
+Tomek prosil mnie o kilka zdan, wiec pisze krotko z telefonu. Pracuje z nim od 2020 r., jestem jednym z
+inzynierow w jego zespole. Tomek ma ogromna wiedze z ISO 26262 i chetnie odpowiada na pytania, jesli
+sie do niego przyjdzie z konkretnym problemem. Wymaga bardzo duzo i nie kazdemu ten styl
+odpowiada.
+Analizy HARA i FMEDA w naszym projekcie robilismy zespolowo – on ustalal metode, sprawdzal i
+zatwierdzal, my przygotowywalismy wiekszosc tresci. Na tor testowy i do klienta raczej jezdzi jego
+zastepca. Z narzedzi najlepiej zna Medini i DOORS, z Pythonem raczej nie pracuje, skrypty pisze ktos z
+zespolu.
+Ogolnie dobrze mi sie z nim pracowalo i sporo sie nauczylem, chociaz atmosfera na przegladach bywa
+napieta. Nie wiem co jeszcze dodac, jak trzeba to moge porozmawiac przez telefon.
+Aha, jeszcze jedno – Tomek bardzo dba o porzadek w dokumentacji i dzieki niemu audyt w 2023 poszedl
+dosc gladko, wiec to na pewno jego duzy plus. Pozdrawiam serdecznie, Patryk
+--
+Patryk Nowosielski
+Safety Engineer
+AutoSafe Components Poland

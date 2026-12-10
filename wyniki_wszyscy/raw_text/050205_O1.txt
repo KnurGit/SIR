@@ -1,0 +1,20 @@
+Od: Tomasz Rybak <tomasz.rybak@testtrackpolska.example>
+Do: rekrutacja@navigator-projekt.example
+Data: 12-09-2026
+Temat: Opinia – Paweł Lewandowski
+Dzień dobry,
+Piszę tę rekomendację jako przełożony. Bez wahania mogę stwierdzić, że Paweł Lewandowski
+należy do najbardziej zaangażowanych osób, z którymi współpracowałem w ostatnich latach.
+Zajmowane stanowisko: Inżynier testów pojazdów.
+Paweł jest jednym z najbardziej zorganizowanych inżynierów testów, z jakimi pracowałem. Plan
+dnia na torze ma przygotowany co do minuty, a jeśli coś się sypie, potrafi szybko przestawić
+kolejność scenariuszy, żeby nie tracić okna pogodowego. Jego skrypty do analizy logów stały
+się standardem w całym dziale. Jako kierowca testowy jest spokojny i przewidywalny – przez
+trzy lata nie zanotowaliśmy z jego udziałem żadnego zdarzenia niebezpiecznego.
+Z pełnym przekonaniem rekomenduję go na stanowisko: Inżynier integracji i testów
+poligonowych. Jestem przekonany, że wniesie do zespołu zarówno solidną wiedzę techniczną,
+jak i dobrą energię do pracy.
+Pozdrawiam,
+Tomasz Rybak
+Kierownik toru testowego | TestTrack Polska sp. z o.o.
+Okres współpracy: 06/2021 – obecnie

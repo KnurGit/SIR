@@ -1,0 +1,66 @@
+Michał Sikora
+Senior Embedded / Functional Safety Engineer
++48 788 230 115 ❖
+michal.sikora@embedded-safe.eu ❖
+github.com/msikora-fw ❖
+Rzeszów ❖
+In˙zynier systemów wbudowanych z 8-letnim do´swiadczeniem w robotyce mobilnej i bezpieczen´stwie funkcjonalnym.
+Projektuj˛e sterowniki bezpieczen´stwa (SIL 2 / PL d), firmware dla mikrokontrolerów STM32 i TI Hercules oraz sieci
+CANopen, CAN-FD i EtherCAT. Certyfikowany TÜV FS Expert. Ekspert w programowaniu MCU, pełna dyspozycyjno´s´c.
+■ KARIERA
+2021 – dzi´s
+2018 – 2020
+2016 – 2018
+Senior Embedded Engineer, Safety
+Carpathia Robotics | Rzeszów
+➤ Safety controller robota AMR na TI Hercules (lockstep) – PL d / kat. 3 wg ISO 13849.
+➤ Master EtherCAT na STM32H7 (własna implementacja, cykl 1 ms), integracja nap˛edów
+Elmo.
+➤ Wia˛zki i rozdzielnice robota: specyfikacja, odbiory, testy E-STOP.
+➤ Dokumentacja i udział w audytach CE oraz ocenie jednostki notyfikowanej.
+Embedded Software Engineer
+AeroDrive Systems | Mielec
+➤ Firmware sterowników silników BLDC dla pojazdów AGV lotniskowych (CAN, CANopen).
+➤ Testy HIL, analiza FMEA, wsparcie certyfikacji.
+In˙zynier elektronik
+PGE Dystrybucja | Rzeszów
+➤ Automatyka zabezpieczeniowa stacji SN/nN, uprawnienia SEP E pow. 1 kV.
+■ EDUKACJA
+2011 – 2016
+mgr in˙z. Elektronika i Telekomunikacja
+Politechnika Rzeszowska
+Praca: „Rozproszony system pomiarowy z magistrala˛CAN dla pojazdu elektrycznego”.
+■ PROJEKTY
+2023
+2022
+od 2020
+ethercat-lite
+Lekki master EtherCAT dla MCU (C, open-source), u˙zywany wewn˛etrznie w 3 produktach.
+Patent PL – układ redundantnego wyła˛cznika bezpieczen´stwa
+Współautor; drugie zgłoszenie (monitorowanie styczników) w toku.
+Domowy lab
+Stacja lutownicza, oscyloskop 4-kanałowy, analizator CAN, mikroskop – prototypy PCB.
+■ UMIEJE˛TNOS´CI TECHNICZNE
+MCU / RTOS Modbus, RS-485 ......................................... 4/5
+STM32, TI Hercules ...................................... 5/5
+Safety
+FreeRTOS, SafeRTOS ..................................... 5/5
+ISO 13849 / IEC 61508 .................................. 5/5
+C / MISRA ............................................... 5/5
+FMEA, FTA ............................................... 4/5
+C++14 .................................................. 4/5
+Inne
+Magistrale
+ROS2 .................................................... 3/5
+CANopen / CAN-FD ...................................... 5/5
+Python ................................................... 3/5
+EtherCAT ................................................. 5/5
+Altium Designer .......................................... 4/5
+■ DODATKOWO
+Je˛zyki angielski (B2)
+Certyfikaty TÜV Rheinland FS Expert (Machinery), 2022 · SEP E powy˙zej 1 kV · kat. B
+Publikacje M. Sikora, „Redundantny wyła˛cznik bezpieczen´stwa”, patent PL 24xxxx (2022).
+Model pracy hybrydowy, 4 dni w lab
+Wypowiedzenie 3 miesia˛ce
+Pasje krótkofalarstwo, fotografia czarno-biała
+Wyra˙zam zgod˛e na przetwarzanie danych osobowych w celu rekrutacji.

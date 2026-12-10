@@ -1,0 +1,34 @@
+Bartosz Zieliński
+Warszawa (Mokotów)
+bartosz.zielinski.ai@gmail.com
+Warszawa, 05/11/2026
+Rover Dynamics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 14
+35-105 Rzeszów
+Re: Inżynier percepcji i AI – projekt pojazdu autonomicznego
+Szanowni Państwo,
+zgłaszam swoją kandydaturę na stanowisko inżyniera percepcji i AI w zespole budującym
+autonomiczny pojazd terenowy. Od ponad czterech lat zawodowo zajmuję się detekcją obiektów i
+percepcją 3D dla pojazdów autonomicznych, a wcześniej przez dwa sezony budowałem system
+wizyjny łazika na zawody European Rover Challenge. Teren otwarty, zmienne warunki i ograniczona
+moc obliczeniowa na pokładzie to wyzwania, które dobrze znam i które mnie motywują.
+W DriveSense Technologies pracuję nad percepcją dla autonomicznych pojazdów poruszających się
+po płycie lotniska. Odpowiadam za detekcję i śledzenie obiektów 3D na podstawie danych z LiDAR-
+ów i kamer, a także za optymalizację modeli pod kątem pracy na NVIDIA Jetson Orin. Dzieki
+kwantyzacji INT8 i przeniesieniu kluczowych etapow do Tensor-RT, udało nam sie trzykrotnie skrócić
+czas inferencji, co pozwoliło zmieścić cały stos percepcji na jednym komputerze pokładowym. Węzły
+percepcji integruję z Robot Operating System 2, piszę je w C++ i Pythonie.
+Bardzo interesuje mnie problem oceny przejezdności terenu – rozwijam w wolnym czasie projekt
+open-source, który na podstawie obrazu RGB-D szacuje, czy dany fragment terenu jest bezpieczny
+dla pojazdu. Myślę, że ten temat mógłby być jednym z ważniejszych modułów w Państwa pojeździe.
+Mam też doświadczenie w testowaniu percepcji w symulatorze CARLA i w przygotowywaniu
+scenariuszy brzegowych, które trudno nagrać w rzeczywistości.
+Jestem autorem trzech publikacji naukowych z zakresu detekcji przeszkód w chmurach punktów.
+Lubię łączyć podejście badawcze z inżynierskim – zależy mi, żeby model nie tylko dobrze wyglądał w
+tabeli wyników, ale też działał stabilnie na pokładzie pojazdu.
+Jestem gotowy do relokacji do Rzeszowa i do regularnej pracy na poligonie, mam prawo jazdy kat.
+B. Oczekuję wynagrodzenia na poziomie 20–22 tys. zł brutto (UoP) lub odpowiednika B2B. Mogę
+rozpocząć pracę od połowy stycznia 2027 r. Kontakt: 791-004-553.
+Z pozdrowieniami
+Bartosz Zieliński

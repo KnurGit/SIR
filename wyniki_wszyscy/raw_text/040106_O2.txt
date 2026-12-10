@@ -1,0 +1,22 @@
+Carpathia Systems Sp. z o.o.
+Opinia o Natalii Sikorze
+Kraków, 6 listopada 2026
+Pracuje z Natalia od mniej wiecej trzech lat. Zajmuje sie integracja oprogramowania na maszynie.
+Kazda zmiana w jej wezlach laduje potem u mnie na komputerze pokladowym.
+Od strony merytorycznej nie mam do niej zastrzeżeń, ale współpraca bywa ciężka. Natalia, jak już
+coś postanowi, to nie odpuszcza. Przykład z zeszłej zimy: chcieliśmy zmniejszyć gęstość chmury
+punktów wysyłanej do segmentacji, bo komputer pokładowy dochodził do 95% obciążenia i gubił
+ramki z kamer.
+Zaproponowałam, żeby po prostu przetestować to przez tydzień. Natalia uznała, że to bez sensu,
+bo pogorszy wyniki na żwirze, i przez trzy kolejne spotkania wracała do tematu, aż sprawa poszła
+do kierownika działu. Test w końcu zrobiliśmy, spadek był mniejszy, niż się obawiała tylko że zeszło
+nam na tym prawie miesiąc.
+Podobnie było z formatem wiadomości między percepcją a planowaniem. Natalia miała swoją
+wersję, zespuł planowania swoją, a kompromis udało się wypracować dopiero wtedy, kiedy ona
+wyjechała na konferencję. Uwagi w przeglądach kodu przyjmuje raczej niechętnie, często odpisuje
+długim komentarzem, dlaczego recenzent nie ma racji.
+Po tej historii z gęstością chmury mam swój sposób: zanim wrzucę uwagi do przeglądu, dzwonię do
+niej i omawiamy je na głos, bo na piśmie robi się z tego wymiana elaboratów. Czasem pomaga,
+czasem nie. Tamtego miesiąca na teście , który miał trwać tydzień, i tak już nikt nam nie odda.
+Marta Jasińska
+Inżynier integracji oprogramowania (ROS 2)

@@ -1,0 +1,14 @@
+Opinia O3 — Peer Vague
+Dot. kandydata: Tomasz Kaczmarek
+Opinia neutralna — członek zespołu.
+Współpraca z Tomasz Kaczmarek przebiegała bez większych problemów, choć wymagała
+regularnych konsultacji.
+W zadaniach dotyczących programowaniem robotów w ROS/ROS2, komunikacją między węzłami i
+uruchamianiem systemów na platformach mobilnych widać było zaangażowanie, ale też potrzebę
+wsparcia w priorytetyzacji.
+Ogólnie ocena neutralna — potencjał jest, ale wymaga pracy i wsparcia.
+Z perspektywy członka zespołu — funkcjonuje poprawnie, bez wyróżniających się kompetencji.
+Współpraca przebiegała bez konfliktów, choć bez szczególnego zaangażowania.
+Ogólne wrażenie jest pozytywne, choć bez wyraźnych punktów wybitnych.
+Trudno o jednoznaczną ocenę — kandydat wymaga dalszej obserwacji w warunkach projektowych.
+Kandydat wykonuje zadania rutynowo, bez wychodzenia poza wyznaczony zakres.

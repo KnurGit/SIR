@@ -1,0 +1,17 @@
+Kilka słów o Zosi
+30/10/2026
+Z Zosią współpracowałam przy symulacji kamer w CARLA, które były potrzebne do
+trenowania naszego modelu detekcji stożków. Dzięki jej pracy mogliśmy wygenerować
+kilka tysięcy obrazów z różnym oświetleniem i pogodą, co bardzo pomogło. Zosia robi
+rzeczy szybko i ma dużo pomysłów.
+Czasem trudno ją jednak przekonać do innego rozwiązania niż jej własne – dyskusje o
+konfiguracji kamer potrafiły się ciągnąć. Dokumentację pisze krótko, często tylko w
+README, więc przy wdrażaniu nowych osób trzeba ją dopytywać.
+Ogólnie współpraca była poprawna, nie mam ani szczególnie dobrych, ani złych
+wspomnień. Zosia jest solidną osobą od narzędzi i infrastruktury, natomiast fizyką
+symulacji raczej zajmowali się inni.
+Myślę, że Zosia najlepiej odnajdzie się tam, gdzie trzeba coś zautomatyzować albo
+zbudować nowe narzędzie od zera, a słabiej tam, gdzie trzeba długo i cierpliwie
+dopasowywać parametry fizyczne do pomiarów.
+Kamila Ryba
+członkini działu Perception, „Lublin Autonomous”

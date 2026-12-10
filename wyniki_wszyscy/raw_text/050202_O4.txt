@@ -1,0 +1,20 @@
+AutoVision Systems S.A.
+Dział Kadr i Płac
+Poznań, 2026-08-14
+OPINIA SŁUŻBOWA
+Dział Kadr AutoVision Systems S.A. informuje, że Karolina Nowak jest pracownikiem firmy od
+01.2023 do chwili obecnej. Zajmowane stanowisko: Computer Vision Engineer. Forma zatrudnienia: na
+podstawie umowy o pracę w pełnym wymiarze czasu pracy.
+Do zakresu obowiązków pracownika należy w szczególności:
+– trenowanie i optymalizowanie modeli detekcji obiektów (YOLOv8, RT-DETR);
+– przygotowywanie potoków anotacji i walidacji zbiorów danych;
+– eksportowanie modeli do TensorRT na platformę Jetson Orin;
+– raportowanie metryk mAP i opóźnień dla klienta z branży automotive.
+W okresie zatrudnienia Pani Karolina uczestniczyła w obowiązkowych szkoleniach z zakresu
+bezpieczeństwa i higieny pracy oraz ochrony informacji. Przełożeni nie zgłaszali zastrzeżeń do
+przestrzegania regulaminu pracy, a wnioski urlopowe składane były zgodnie z obowiązującymi
+procedurami.
+Opinia ma charakter informacyjny i została przygotowana na potrzeby procesu rekrutacyjnego
+prowadzonego przez podmiot zewnętrzny.
+Renata Kos
+Kierownik Działu HR

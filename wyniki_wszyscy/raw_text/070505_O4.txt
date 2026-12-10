@@ -1,0 +1,24 @@
+Rzeszo´w, 20.11.2024
+OPINIA KRYTYCZNA / NEGATYWNA
+Dotyczy kandydata: Jan Kowalski
+Jako by(cid:32)ly bezpo´sredni prze(cid:32)loz˙ony Jana Kowalskiego w SoftRobotics wybitnie negatywnie
+oceniam jego postawe pracownicza oraz dojrza(cid:32)lo´s´c zawodowa. Pan Jan do(cid:32)laczy(cid:32)l do nas
+jako m(cid:32)lody programista C plus plus, jednak jego postawa od pierwszych dni cechowa(cid:32)la sie
+niespotykana zarozumia(cid:32)lo´scia, brakiem pokory oraz otwarta niechecia do wykonywania
+Polecen´ prze(cid:32)loz˙onych.
+Jan w swoim CV deklaruje znajomo´s´c zaawansowana skrypt´ow Pytom oraz narzedzi
+Docker-composee, co mija sie z prawda. W praktyce musieli´smy poprawia´c po nim
+podstawowe skrypty buildo´w. Gdy zwracano mu uwage na b(cid:32)ledy ortograficzne w kodzie
+czy brak polskie znaki w dokumentacji i komentarzach, reagowa(cid:32)l oburzeniem. Podczas
+prac nad modu(cid:32)lami w C++ wykaza(cid:32)l braki w znajomo´sci standardowych bibliotek STL,
+twierdzac jednocze´snie, z˙e napisze w(cid:32)lasne, lepsze” zamienniki, co doprowadzi(cid:32)lo do opo´´znienia
+”
+sprintu o dwa tygodnie.
+Jego ignorancja wobec zasad BHP, dyz˙uro´w oraz procedur kontroli jako´sci dyskwalifikuje
+go z prac nad odpowiedzialnymi systemami robota. Jan Kowalski jest osoba konfliktowa,
+gniewna i trudna w zarzadzaniu. Nie polecam go na z˙adne stanowisko inz˙ynierskie
+wymagajace odpowiedzialno´sci i dyscypliny.
+mgr inz˙. Krzysztof Zielin´ski
+Engineering Team Leader
+SoftRobotics
+1

@@ -1,0 +1,23 @@
+Łódź, 8 listopada 2026
+Opinia o Rafale Kubiaku
+Koordynuję testy polowe ciągnika autonomicznego w Orion Fabryka Maszyn S.A.
+Odpowiadam za plan testów przygotowanie maszyny i zbieranie danych z przejaz‐
+dów na polu doświadczalnym. Z Rafałem Kubiakiem współpracuję od 2023 roku w
+zakresie oprogramowania sterownika zaworów hydraulicznych.
+Przed każdą serią testów Rafał przekazuje nam wersję oprogramowania z opisem
+zmian, instrukcją wgrania i listą parametrów do obserwowania. Instrukcje są szczegó‐
+łowe, z numerami wersji i sumami kontrolnymi plików. Po testach dostaje od nas logi
+z magistrali i z rejestratora sterownika i zwykle w ciągu dwóch dni odsyła analizę z
+odpowiedzią na zgłoszone problemy.
+Na pole doświadczalne przyjeżdża rzadko. W sezonie 2024 był na testach trzy razy, w
+2025 roku dwa razy, za każdym razem przy wdrażaniu większej zmiany w sterowni‐
+ku. Przy pozostałych testach woli pracę zdalną i prosi o przesłanie loguw do biura.
+Gdy problem wymagał obecności przy maszynie, przyjeżdżał po wcześniejszym
+uzgodnieniu terminu.
+Sprawy z zespołem testowym Rafał Kubiak załatwia przez system zgłoszeń i tam naj‐
+łatwiej uzyskać od niego odpowiedź. Na odprawach przed testami wypowiada się,
+gdy omawiane są zmiany w sterowniku zaworów.
+Orion Fabryka Maszyn S.A.
+ul. Przędzalniana 64, 90-338 Łódź
+Konrad Jóźwiak
+Koordynator testów polowych

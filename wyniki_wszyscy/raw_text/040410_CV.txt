@@ -1,0 +1,36 @@
+EK
+Ewa Kozłowska
+Inżynier Percepcji / AI
+ewa.kozlowska@example.com · 602 119 874 · Szczecin
+PROFIL
+Specjalistka od przetwarzania chmur punktów i SLAM-u wizualnego. Doświadczenie w projektach badawczych i prototypach
+dla robotów mobilnych.
+DOŚWIADCZENIE
+2019 – 2023
+Asystent badawczy, ZUT w Szczecinie
+Badania nad SLAM-em wizualnym
+Publikacje (3), udział w grancie NCN
+2023 – obecnie
+Inżynier percepcji, MarineRobots
+Przetwarzanie chmur punktów z lidara
+Detekcja przeszkód dla łodzi autonomicznej
+WYKSZTAŁCENIE
+2014–2019
+Zachodniopomorski Uniwersytet Technologiczny,
+Informatyka, mgr inż.
+2019–2023
+Studia doktoranckie (nieukończone), ZUT
+DODATKOWO
+Angielski: C1
+Publikacje: 3 (IEEE)
+PROJEKTY
+SLAM dla łodzi autonomicznej
+Błąd lokalizacji poniżej 0,5 m na akwenie 1 km².
+Grant NCN
+Metody odometrii wizualnej.
+UMIEJĘTNOŚCI
+Python, C++ – dobry
+ROS 2, PCL, Open3D
+SLAM (ORB-SLAM3)
+Linuks
+Pytorh

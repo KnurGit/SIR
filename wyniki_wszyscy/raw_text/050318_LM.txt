@@ -1,0 +1,36 @@
+Kandydat: Karolina Szymańska
+Stanowisko: Inżynier danych i symulacji
+Data: 27 października 2026
+Dzień dobry,
+W odpowiedzi na ogłoszenie dotyczące naboru do zespołu projektowego budującego autonomicznego robota
+mobilnego (AMR) składam swoją aplikacje na stanowisko: Inżynier danych i symulacji. Jestem absolwentką
+kierunku Inżynieria danych (Akademia Górniczo-Hutnicza) i obecnie pracuję jako inżynier w firmie
+Warehouse Dynamics S.A. Wierzę że dobrze opisany scenariusz i rzetelnie przeanalizowany log są warte
+więcej niż najlepsza intuicja, i to jest moja specjalność.
+Mam 3 lata doświadczenia zawodowego, zdobywanego między innymi w firmach Mielec Robotics oraz
+Warehouse Dynamics S.A. W ramach pracy zajmowałam się głównie tworzeniu scenariuszy testowych,
+analizie logów i odtwarzaniu błędów w symulacji. Dotychczas ukończyłam 3 projektów robotycznych, a w
+obszarze AMR/AGV mam podstawowe doświadczenie. Jako rolę alternatywną, w której również mogę
+pomóc zespołowi, wskazuję: Inżynier percepcji i SLAM.
+Do najważniejszych osiągnięć zaliczam projekt „Raport KPI przejazdów”, w którym zrealizowałam
+następujący zakres: wskaźniki skuteczności dokowania i liczby zatrzymań w ujęciu tygodniowym. Równie
+ważny był dla mnie projekt „Zestaw scenariuszy symulacyjnych w Gazebo Classic” – przygotowanie 40
+scenariuszy z przeszkodami i parametryzowanymi światami. W projekcie „Generator losowych map”
+kierowałam zespołem i odpowiadałam za podział zadań oraz kontakt z klientem.
+Na co dzien pracuje z nastepujacymi narzedziami i technologiami: Gazbeo Classic, Pythno, pandas, rosbag2,
+analiza logow. Moja znajomosc Python oceniam na poziomie eksperckim. Z formalnych kwalifikacji moge
+wymienic: Szkolenie Robot Operating System 2 – w trakcie; Szkolenie z elektroniki – w trakcie; Uprawnienia
+elektryczne SEP – wygasly 2022.
+W sytuacjach awaryjnych staram się zachować spokój i szukać przyczyny krok po kroku. Zależy mi na tym,
+by opisywać swoje rozwiązania w sposób zrozumiały dla pozostałych czlonkow zespolu. Jestem też
+świadoma swoich ograniczeń: dokumentowanie wiedzy dla innych niezawsze jest moim priorytetem.
+Przywiązuję dużą wagę do jakości i zawsze sprawdzam własną pracę przed oddaniem.
+Mogę poświęcić na projekt 24 godzin tygodniowo, a do pracy moge przystąpić od 06.12.2026. Gotowość do
+wyjazdów na testy robota: nie. Jeśli chodzi o ograniczenia organizacyjne i zdrowotne, mam alergię na pyłki,
+więc testy na zewnątrz w maju i czerwcu wymagałyby dostosowania. Pozostałe warunki pracy w
+laboratorium i na prototypie są dla mnie w pełni akceptowalne.
+Dziękuję za rozważenie mojej kandydatury. Chętnie opowiem o swoich projektach podczas rozmowy
+kwalifikacyjnej. Pozostaję do dyspozycji pod numerem +48 750 948 611 lub adresem
+k.szymanska@proton.me.
+Karolina Szymańska
++48 750 948 611

@@ -1,0 +1,16 @@
+[opinia przesłana przez formularz, 06.11.2026] Autor: Paweł Grabowski, Senior Robotics Engineer (wcześniej AutoNav
+Systems Łódź, obecnie freelancer)
+Natalię znam z dwóch okresów – z jej praktyk w AutoNav w 2018 r. oraz z projektu, przy którym
+współpracowaliśmy zdalnie w 2024 r. (podwykonawstwo dla polskiego klienta, robot do inspekcji
+zbiorników – ja byłem odpowiedzialny za nawigację, Natalia za lokalizację).
+Technicznie Natalia jest mocna w estymacji, ale w CV przedstawia się jako specjalistka od
+„SLAM/Nav2 – advanced, wdrożenie produkcyjne”, a to się nie zgadza z tym, co widziałem. W naszym
+projekcie Nav2 konfigurowałem ja, a Natalia przyznała, że zna go tylko z kursu online. Kiedy pojawiły
+się problemy z costmapami i planerem, nie potrafiła pomóc. Na praktykach w AutoNav również
+zajmowała się wyłącznie analizą danych, a nie nawigacją.
+Drugi problem to dostępność. W projekcie 2024 deklarowała pełne zaangażowanie, a w praktyce
+odpowiadała głównie wieczorami, bo w dzień pracowała dla Fjordbotics. Na testy na miejscu do
+Polski nie przyjechała ani razu, mimo wcześniejszych ustaleń – tłumaczyła się obowiązkami w
+Norwegii. Kalibrację czujników na robocie musieliśmy robić sami według jej instrukcji. Przy projekcie
+wymagającym obecności w laboratorium i testów terenowych byłoby to poważne ograniczenie.
+Paweł Grabowski

@@ -1,0 +1,25 @@
+Opinia o Izabeli Gajdzie
+Białystok, 7 listopada 2026
+Z Izą pracuję w MetroLogic od jej pierwszego dnia, przez dwa lata siedzieliśmy przy
+jednym stole laboratoryjnym. Lubię z nią pracować i nie chcę, żeby to zabrzmiało jak
+przytyk, ale skoro chodzi o Battery Management System trzeba napisać, jak jest.
+Ładowarkę do akumulatorów 24 V robiliśmy razem na kursie programowania
+SMT32, który firma wykupiła nam zimą 2023 roku. Prowadzący dał gotowy schemat
+części mocy i szkielet programu , a uczestnicy rozkładali płytkę i dopisywali regulację
+prądu. Iza zrobiła to porządnie i płytka działała, ale to było ćwiczenie z kursu, a nie
+urządzenie, które sama wymyśliła i doprowadziła do końca. Poza biurkiem nikt tej
+ładowarki nie używał.
+Z akumulatorami litowo-jonowymi w pracy nie miala do czynienia. W zeszlym roku
+klient zapytal nas o zasilanie rejestratora z pakietu Li-ion z wlasnym Battery
+Management System i Iza dostala to do przygotowania.
+Przyniosła na spotkanie notatki z artykułów i not aplikacyjnych, ale na pytania o
+równoważenie ogniw, ładowanie w temperaturze poniżej zera czy o to, kiedy BMS
+ma odciąć pakiet, nie umiała odpowiedzieć. Projekt ostatecznie poszedł do
+zewnętrznej firmy.
+Przyznała wtedy od razu, że tego nie zna, i nie udawała, co jej się chwali. Płytki robi
+bardzo dobże. Ale osoba, która ma u Was odpowiadać za BMS, musi wiedzieć więcej,
+niż da się wyczytać z kilku artykułów.
+Michał Pietrzak
+Starszy inżynier elektronik
+MetroLogic Sp. z o.o.
+ul. Wiewiórcza 41, 15-532 Białystok

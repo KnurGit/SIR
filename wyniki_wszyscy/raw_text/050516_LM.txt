@@ -1,0 +1,32 @@
+Dawid Wójcik
+Zespół budujący robota mobilnego (grupa 05, zespół 05)
+Lublin, 11.11.2026
+Dotyczy: Kandydatura – inżynier integracji i testów
+Szanowni Państwo,
+zgłaszam się do zespołu projektowego, który buduje autonomicznego robota mobilnego, i
+chciałbym zaproponować swoje umiejętności na stanowisku inżyniera integracji i testów. To rola, w
+której najlepiej się czuję: nie projektuję pojedynczych podzespołów, ale doprowadzam do tego,
+żeby wszystkie części zaczęły ze sobą współpracować, a gdy coś nie działa, wiem, od czego zacząć
+szukanie przyczyny.
+Od niemal pięciu lat pracuję w firmie FieldTest Robotics, gdzie odpowiadam za integrację
+komputerów pokładowych, czujników i sterowników silników w robotach mobilnych. Prace nad
+integracja zaczynam zwykle od prostego pytania, jakie interfejsy muszą ze sobą rozmawiać, a potem
+sprawdzam je jeden po drugim: zasilanie, magistrale CAN i UART, sieć Ethernet oraz topiki w RSO
+2. Prowadzę testy regresyjne w laboratorium, a następnie testy terenowe, na których zbieram logi w
+rosbagach i przygotowuję raport z wynikami. Uważam, że wiarygodny test to taki, który można
+powtórzyć, dlatego każdy scenariusz opisuję krok po kroku.
+W terenie nie przeszkadza mi deszcz ani błoto, bo wiem, że dla robota mobilnego to normalne
+warunki pracy. Mam prawo jazdy kategorii B i własny samochód, co ułatwia mi dojazdy do miejsc
+testów oraz transport sprzętu. Jestem gotowy na dłuższe wyjazdy, także w weekendy, jeśli
+harmonogram projektu będzie tego wymagał. Cenię sobie dobrą organizację, więc przed wyjazdem
+przygotowuję listę sprzętu i plan testów, a po powrocie porządkuję dane.
+W nowym zespole chciałbym przejąć odpowiedzialność za harmonogram integracji, scenariusze
+testów oraz raportowanie błędów. Poprostu lubię, gdy projekt ma jasno ustalone kryteria odbioru, i
+potrafię je spisać razem z innymi członkami zespołu. Dobrze dogaduję się zarówno z
+programistami, jak i z mechanikami, bo sam miałem do czynienia z oboma światami. Zależy mi na
+tym, by każdy test kończył się jasnym wnioskiem i listą zadań dla zespołu, dzięki czemu łatwiej
+utrzymać tempo prac.
+Dziękuję za rozważenie mojej kandydatury. Kontakt: dawid.wojcik@example.com, telefon 0048
+507000107.
+Z poważaniem,
+Dawid Wójcik

@@ -1,0 +1,26 @@
+Thunderbird
+wydrukowano: 23.10.2026
+Re: prośba o opinię – Marta Dabrowska
+Od: Damian Rutkowski <d.rutkowski@logibot-systems.pl>
+Wysłano: 2026-10-22 21:47
+Do: rekrutacja AMR <rekrutacja.amr@rnd-amr.pl>
+Dzien dobry,
+odpowiadam na prośbę o opinię o Marcie Dabrowskiej, z którą pracuje w LogiBot od ponad trzech lat – ja jestem po
+stronie oprogramowania (ROS2, nawigacja, integracja), ona po stronie elektroniki i firmware. Chce być uczciwy więc
+napiszę wprost także o rzeczach, które sprawiały nam problemy.
+Marta zna mikrokontrolery i magistrale CAN bardzo dobrze, to nie podlega dyskusji. Natomiast jeśli chodzi o C++
+to jej poziom jest moim zdaniem podstawowy. Kod, który trafiał od niej do wspólnego repozytorium bridge’a RROS2,
+to w praktyce C z klasami: surowe wskaźniki, ręczne new/delete, brak RAII, globalne bufory współdzielone między
+wątkami bez synchronizacji. Kilka razy musieliśmy przepisywać jej moduły, bo powodowały wycieki pamięci na
+komputerze nadrzędnym. Na code review reaguje defensywnie i uwagi traktuje jak atak personalny, przez co dyskusje
+ciągną się tygodniami.
+Drugi problem to wdrożenia. Przy dwóch ostatnich uruchomieniach u klienta w Czechach Marta odmówiła wyjazdu, a
+dyżurów weekendowych nie bierze wcale – całość spadła na resztę zespołu. Rozumiem względy prywatne, ale przy roli
+związanej z wdrożeniami to istotne ograniczenie.
+Komunikacja z zespołem software tez bywa trudna – zmiany w protokole CAN potrafiła wprowadzić bez informowania
+nikogo, a potem nasze węzły przestawały działać i szukaliśmy przyczyny po kilka dni. Podsumowując: dobry inżynier
+od sprzętu, ale nie polecałbym jej tam gdzie potrzebna jest ścisła współpraca z programistami i nowoczesny C++.
+Pozdrawiam
+Damian Rutkowski
+Senior Robotics Software Engineer
+LogiBot Systems S.A. | tel. 512-908-334

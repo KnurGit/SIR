@@ -1,0 +1,24 @@
+Od:
+Do:
+Data:
+Temat:
+Mateusz Gołębiowski <mateusz.golebiowski@example.com>
+rekrutacja@kestrel-dynamics.example.com
+10 listopada 2026 r.
+Re: Prośba o opinię – Sebastian Wieczorek
+Dzień dobry,
+poproszono mnie o opinię o Sebastianie Wieczorku. Pracujemy razem od kilku lat i
+bardzo go szanuję jako technika, ale muszę uczciwie odnieść się do kwestii
+programowania.
+Sebastian nie pisze kodu dla mikrokontrolerów. W praktyce wgrywa gotowe wsady
+przygotowane przez nasz zespół, czasem zmienia stałe w konfiguracji. Stanowisko
+testowe, o którym często się mówi, zbudował od strony sprzętowej – oprogramowanie
+testowe napisałem ja z kolegą. Zapis o „programowaniu mikrokontrolerów w C plus plus”
+w jego dokumentach jest więc mocno przesadzony.
+Druga kwestia to dokumentacja. Sebastian działa bardzo szybko, ale rzadko zapisuje, co
+i dlaczego zmienił w prototypie, co potem utrudnia nam analizę problemów. Na
+stanowisko związane z walidacją oprogramowania, gdzie kluczowe są powtarzalność i
+dokumentowanie wyników, nie mógłbym go polecić bez zastrzeżeń.
+--
+Mateusz Gołębiowski
+programista systemów wbudowanych, Kujawy Automation

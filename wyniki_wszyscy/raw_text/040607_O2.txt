@@ -1,0 +1,24 @@
+Od:
+Do:
+Data:
+Temat:
+Kamil Sowa <kamil.sowa@example.com>
+rekrutacja@kestrel-dynamics.example.com
+10 listopada 2026 r.
+Re: Prośba o opinię – Bartosz Wójcik
+Dzień dobry,
+pracuję w dziale prowadzonym przez Bartosza Wójcika od pięciu lat. Poproszono mnie o
+szczerą opinię, więc ją przekazuję.
+Pod względem technicznym Bartosz zna roboty przemysłowe bardzo dobrze. Natomiast
+jeśli chodzi o roboty mobilne i ROS 2 – to nie jest jego obszar. W projekcie integracji AMR
+całą warstwę ROS przygotowywał zewnętrzny podwykonawca, a Bartosz zajmował się
+harmonogramem i kontaktem z klientem. Nie widziałem, żeby napisał choć jeden węzeł
+ROS. Opis „3 lata programowania robotów mobilnych” jest mocno na wyrost.
+Trudna bywa też współpraca. Bartosz ma wybuchowy charakter – przy problemach na
+wdrożeniu potrafi krzyczeć na ludzi przy kliencie, a potem udawać, że nic się nie stało.
+Dwie osoby odeszły z działu, podając właśnie atmosferę jako powód. Szanuję jego
+zaangażowanie, ale „cierpliwy i wyważony lider” to nie jest określenie, którego bym użył.
+Kamil
+--
+Kamil Sowa
+inżynier wdrożeń, Polrobotec (podwładny)

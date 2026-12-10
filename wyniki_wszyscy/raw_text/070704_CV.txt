@@ -1,0 +1,14 @@
+Julia Kamińska
+CV
+KONTAKT
+j.kam@example.com | 510 987 654 | Gdansk
+CEL ZAWODOWY
+Rozwój w obszarze elektroniki wbudowanej i testowania prototypów.
+EDUKACJA
+Politechnika Gdańska, Elektronika i Telekomunikacja, inżynier (2019–
+2023).
+DOŚWIADCZENIE
+2023–obecnie Baltic Devices: testowanie PCBBB, prototypy, pomiary
+laboratoryjne i analiza usterek. Praktyka w laboratorium w 2022 r.
+UMIEJĘTNOSCI
+KiCad 4/5; Altium 3/5; lutowanie 4/5; oscyloskop 5/5; C 3/5.

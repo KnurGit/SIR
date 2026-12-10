@@ -1,0 +1,34 @@
+Julia Zając
++48 789 456 123 · julia.zajac@example.com · ur. 08/2002
+Rzeszów, 05.11.2026
+Aplikacja – Inżynier sterowania
+Szanowni Państwo,
+chciałabym dołączyć do Państwa zespołu jako Inżynier sterowania. Studiuję Automatykę
+i Robotykę na studiach drugiego stopnia, ze specjalnością Sterowanie i optymalizacja, a
+od 2022 roku zajmuję się dynamiką pojazdu i sterowaniem w kole naukowym
+budującym bolid autonomiczny. Prowadzę tam dział dynamiki pojazdu i to mój zespół
+odpowiada za to, żeby pojazd faktycznie jechał po trajektorii wyznaczonej przez planer.
+Najwięcej satysfakcji dał mi regulator MPC, który opracowałam w ramach pracy
+inżynierskiej, a potem wdrożyłam na bolidzie. Zaczynałam od prostego regulatora
+Stanley i PID, potem LQR, a ostatecznie doszłam do sterowania predykcyjnego z
+ograniczeniami na kąt skrętu kół i przyspieszenie boczne. Dzięki temu w 2025 roku
+zajęliśmy 3. miejsce w konkurencji skidpad. Wyniki porównania regulatorów opisałam w
+artykule na konferencji studenckiej.
+Na co dzień pracuję w MATLAB-ie i Simulinku, a w Pythonie korzystam z CasADi i
+acados. Znam też ROS 2 na tyle, żeby zintegrować regulator z resztą systemu, choć tu
+chętnie nauczę się więcej od osób z działu oprogramowania. Ważne jest dla mnie, żeby
+model był zgodny z rzeczywistością – dlatego dużo czasu spędzam na torze testowym,
+identyfikując parametry pojazdu i porównując symulację z pomiarami.
+Jestem osobą bardzo dokładną i lubię analizować problem do końca, zanim zacznę go
+rozwiązywać. Wiem, że czasem przez to potrzebuję więcej czasu, ale błędy w
+sterowaniu na prawdziwym pojeździe są kosztowne. Mogę poświęcić na projekt ok. 12
+godzin tygodniowo, jestem dostępna w weekendy, mam prawo jazdy i samochód, więc
+mogę jeździć na testy i zawody.
+Zależy mi na tym zespole także dlatego, że chcę skonfrontować podejście modelowe z
+zespołami, które zajmują się percepcją i planowaniem. Sterowanie jest ostatnim
+ogniwem łańcucha i najlepiej działa wtedy, gdy wszystkie działy rozumieją swoje
+ograniczenia. Chętnie podzielę się wiedzą, np. prowadząc krótkie warsztaty z modelu
+rowerowego i MPC.
+Dziękuję za uwagę i liczę na możliwość rozmowy. Tel. 789-456-123.
+Z pozdrowieniami,
+Julia Zając

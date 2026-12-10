@@ -1,0 +1,19 @@
+Outlook Web
+odp: opinia Zielińska
+Od: Paweł Nycz <pawel.nycz@agv-tech.pl>
+Wysłano: 2026.10.30 16:41
+Do: rekrutacja.amr@rnd-amr.pl
+Dzien dobry,
+odpisuję na prośbę o opinię. Z Agnieszką pracuję od 2021 r. – ja odpowiadam za oprogramowanie robotów, ona
+za mechanikę.
+Jako konstruktor jest solidna, to trzeba przyznać. Natomiast nie zgodzę się z tym, że dobrze zna ROS2. Za
+każdym razem, gdy trzeba było uruchomić robota do testów mechanicznych, prosiła kogoś z mojego zespołu o
+odpalenie launch file’ów i nie potrafiła samodzielnie odczytać danych z topiców. Jej znajomość oprogramowania
+jest na poziomie użytkownika, a nie inżyniera integrującego.
+Bywa też mało elastyczna przy zmianach – jeżeli zespół software potrzebował przesunąć mocowanie czujnika
+o kilka centymetrów, potrafiła blokować zmianę tygodniami, bo „rysunki są już wydane”. I jeszcze jedno: to nie
+był zespół 8 konstruktorów. Działem mechaniki kieruje dyrektor techniczny, Agnieszka koordynowała pracę
+dwóch młodszych kolegów.
+Pozdr.
+Paweł Nycz
+Software Team Lead, AGV-Tech

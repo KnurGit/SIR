@@ -1,0 +1,54 @@
+# Agnieszka Dudek
+> Embedded HW/FW Engineer – PCB design, STM32, safety-related electronics
+* phone: +48-603-555-218
+* email: a.dudek.hw@poczta.example
+* location: Łódź / remote
+* born: 1995
+## whoami
+Elektronik z 8-letnim doświadczeniem w projektowaniu PCB (Altium Designer) i firmware dla
+mikrokontrolerów STM32. Projektuję wielowarstwowe płytki (do 10 warstw) z interfejsami szybkimi,
+zasilaniem i układami CAN-FD. Posiadam aktualne uprawnienia SEP E i D. Szukam projektu, w którym
+elektronika musi przetrwać wibracje, wilgoć i mróz.
+## stack
+EDA
+MCU / FW
+Interfejsy
+Lab
+Scripting
+Altium Designer (expert, 8 lat), KiCad, LTspice
+STM32 (F4, G4, H7), ESP32, C99, FreeRTOS, Zephir RTOS (podstawy)
+CAN, CAN FD, SPI, I2C, UART, Ethernet, USB
+oscyloskop, analizator stanów logicznych, pre-compliance EMC
+Python (pyserial, python-can)
+## experience
+### Senior Hardware Engineer @ SensoTech Electronics, Łódź [2021-01 → now]
+- projekt sterowników czujników przemysłowych (Altium, 4–10 warstw)
+- firmware w C dla STM32 (HAL, FreeRTOS), bootloader, CAN-FD
+- testy EMC w akredytowanym laboratorium, poprawki layoutu
+- przegląd schematów młodszych inżynierów
+### Hardware Designer @ ElecDesign Studio, Łódź [2018-06 → 2020-12]
+- projekty PCB dla klientów zewnętrznych (IoT, sterowniki LED)
+- prototypowanie i uruchamianie płytek
+### Technik elektronik @ Serwis Elektroniki Przemysłowej RAMA [2017-03 → 2018-05]
+- naprawy falowników i sterowników PLC
+## projects
+BMS 16S: system zarządzania baterią dla wózka AGV – projekt PCB, firmware, testy.
+Sensor hub CAN-FD: moduł zbierający dane z 8 czujników, obudowa IP67, -30..+70°C.
+## education
+- 2014–2019 :: Politechnika Łódzka, Elektronika i telekomunikacja, mgr inż.
+thesis: Rejestrator danych z czujników IMU z interfejsem CAN
+## skill levels
+Altium [#####]
+STM32/C [#### ]
+CAN-FD [#### ]
+EMC [### ]
+FreeRTOS [### ]
+## misc
+- EN: B2+
+- DE: none
+- SEP E + D do 1 kV (aktualne)
+- IPC-A-610 Certified IPC Specialist (2019)
+- prawo jazdy: nie posiadam
+- praca zdalna/hybrydowa preferowana
+- notice: 1 month
+// synteza dźwięku, budowa syntezatorów modularnych, kajakarstwo

@@ -1,0 +1,14 @@
+21 maja 2026
+Opinia o Pawle Górskim
+Odbieram liczniki, które Paweł Górski wystawia z firmware. Polecam go do pracy przy rozruchu i
+przy CAN, jeśli szukacie osoby, która nie myli zawieszenia z resetem.
+Paweł zostawia diagnostyce liczbę, nie opowieść. Kiedy timeout siada, wiem, który licznik drgnął.
+Bootloader, który oddał, nie wpuszcza złego obrazu, i to sprawdziłam, nie przyjęłam na słowo. Na
+pojeździe nie znika, kiedy wiązka milczy. Schodzi do układu. Jest przy tym oszczędny w słowach i
+nie każdy w zespole ma na to cierpliwość. Ja mam, bo dostaję fakt.
+Nie oceniam jego angielskiego na callu z zagranicą, bo te rozmowy prowadzą inni. Oceniam
+moduł, który do mnie przychodzi. Moduł jest do użycia. Do roli embedded przy pojeździe, od strony
+niskiego poziomu, widzę go bez dokładania mu obowiązku bycia twarzą zespołu.
+Jeśli program potrzebuje watchdog, a nie prezentacji o watchdogu, Paweł jest trafny.
+inż. Regina Kula
+Diagnostyczka, Ferryt

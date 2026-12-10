@@ -1,0 +1,41 @@
+Magdalena Wójcik
+Senior Embedded Engineer
+0048 691 248 775 • magdalena.wojcik.hw@example.com • Gdańsk
+Podsumowanie
+Inżynierka elektroniki z 10-letnim doświadczeniem w projektowaniu sterowników i oprogramowania wbudowanego. Łączę
+projektowanie PCB z programowaniem ECU.
+Historia zatrudnienia
+marzec 2020 – obecnie | Senior Embedded Engineer
+BalticDrive Electronics sp. z o.o., Gdynia
+• projektowanie oprogramowania sterowników ECU w AUTOSAR Classic
+• projektowanie schematów i płytek PCB w Altium Designer
+• prowadzenie uruchomień sprzętu i pomiarów EMC
+• nadzorowanie prac instalacyjnych przy pojazdach testowych
+wrzesień 2016 – luty 2020 | Embedded Software Engineer
+Marine Control Systems sp. z o.o., Gdańsk
+• programowanie sterowników dla automatyki okrętowej
+• implementowanie protokołów CANopen i Modbus
+Projekty inżynierskie
+ECU dla autonomicznego wózka AGV — STM32H7, CAN FD, wymagania ASIL A
+Przetwornica 48 V — projekt 6-warstwowej płytki PCB
+Bramka CANopen–Ethernet — most komunikacyjny dla automatyki okrętowej
+Wykształcenie
+03.2015 – 07.2016 | Politechnika Gdańska, Wydział Elektroniki, Telekomunikacji i Informatyki
+Elektronika (mgr inż.)
+Praca dyplomowa: Sterownik silnika trakcyjnego z interfejsem CAN FD
+10.2011 – 02.2015 | Politechnika Gdańska, Wydział Elektroniki, Telekomunikacji i Informatyki
+Elektronika i telekomunikacja (inż.)
+Kompetencje techniczne
+Embedded C (MISRA C:2012) · C++ · AUTOSAR Classic · FreeRTOS, Zepher
+Elektronika Altium Designer · projektowanie PCB do 8 warstw · pomiary EMC
+Magistrale CAN, CAN FD · CANopen · Automotive Ethernet (100BASE-T1)
+Języki
+angielski – C1 · szwedzki – A2
+Certyfikaty
+– IPC-A-610 (2019)
+– Świadectwo kwalifikacyjne SEP E i D do 1 kV (aktualne)
+– Prawo jazdy kat. B
+Zainteresowania
+żeglarstwo, nurkowanie
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu
+Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).

@@ -1,0 +1,57 @@
+europass
+Curriculum vitae
+INFORMACJE OSOBISTE
+Imię i nazwisko Bartosz Kmieć
+Adres Łańcut, ul. Kościuszki 12
+Telefon (0-48) 693 41 22 08
+E-mail b.kmiec@example.com
+Data ur. 1999-02-17
+Prawo jazdy kat. B, własny samochód
+STANOWISKO / CEL
+ZAWODOWY
+Inżynier mechatronik z doświadczeniem przemysłowym przy wdrażaniu
+autonomicznych wózków AGV w logistyce. Szukam możliwości rozwoju w
+obszarze planowania ruchu pojazdów autonomicznych.
+DOŚWIADCZENIE
+ZAWODOWE
+01.2023 – obecnie Specjalista ds. automatyki – wdrożenia AGV
+TransLog Automation S.A., Rzeszów
+▪ uruchamianie flot wózków AGV w centrach dystrybucyjnych
+▪ konfiguracja tras i stref bezpieczeństwa, strojenie regulatorów napędu
+▪ diagnostyka magistrali CANopen, wymiana sterowników
+lipiec–sierpień 2021 Praktykant
+ElektroMont Sp. z o.o.
+▪ montaż szaf sterowniczych, pomiary elektryczne
+WYKSZTAŁCENIE I
+SZKOLENIA
+2022 - 2024 Mechatronika – studia II stopnia (niestacjonarne), tytuł magistra
+inżyniera
+Politechnika Rzeszowska
+specjalność: systemy mechatroniczne
+2018 - 2022 Mechatronika – studia I stopnia, inżynier
+Politechnika Rzeszowska
+praca inż.: „Model symulacyjny ramienia manipulatora 3DOF”
+UMIEJĘTNOŚCI
+OSOBISTE
+Języki obce Język angielski – poziom średniozaawansowany (B1)
+Język niemiecki – B1, kontakt z dostawcami
+Umiejętności techniczne C++ – średniozaawansowany
+Python – średniozaawansowany
+Planowanie tras (grafy, A-star) – średniozaawansowany
+Teoria sterowania (PID) – zaawansowany
+Magistrala CAN / CANopen – średniozaawansowany
+ROS – podstawy
+PLC Siemens – średniozaawansowany
+Matlab Simulink – średniozaawansowany
+Linux – średniozaawansowany
+Projekty Optymalizacja tras AGV w magazynie: skrócenie średniego czasu przejazdu o
+12% przez zmianę grafu tras
+Model manipulatora 3DOF: MATLAB/Simulink, praca inżynierska
+Uprawnienia Uprawnienia SEP E do 1 kV (2023)
+Szkolenie BHP stanowiskowe
+Szkolenie producenta: konfiguracja AGV (2023)
+Informacje dodatkowe Pracuję zawodowo na pełen etat – dostępność ok. 8 godzin tygodniowo,
+głównie weekendy
+Odległość z Łańcuta – ok. 30 km, dojazd własnym autem
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z
+Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).

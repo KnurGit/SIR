@@ -1,0 +1,22 @@
+Rzeszo´w, 12.11.2024 r.
+OPINIA KRYTYCZNA / NEGATYWNA
+Dotyczy kandydata: Rus(cid:32)lan Nurkul(cid:32)ow
+Wyraz˙am zdecydowanie krytyczna opinie dotyczaca przydatno´sci Pana Rus(cid:32)lana Nurku(cid:32)lowa
+do pracy w charakterze inz˙yniera test´ow i walidacji w z(cid:32)loz˙onych projektach robota autonomicznego.
+Cho´c Pan Nurku(cid:32)low deklaruje che´c pracy i stara sie ukry´c braki, jego s(cid:32)laba znajomo´s´c
+jezyka polskiego bezpo´srednio przek(cid:32)lada sie na raz˙ace pomy(cid:32)lki i op´o´znienia w realizacji
+scenariuszy testowych.
+Podczas test´ow na obiekcie poligonowym dosz(cid:32)lo do sytuacji, w kt´orej Pan Rus(cid:32)lan nie
+zinterpretowa(cid:32)l prawid(cid:32)lowo polecenia ustnego oraz wpisu w procedurze bezpieczen´stwa,
+co doprowadzi(cid:32)lo do przegrzania modu(cid:32)lu napedowego i zniszczenia element´ow czujnika.
+W dokumentacji walidacyjnej Pan Rus(cid:32)lan uz˙ywa(cid:32)l niejednolitych oznaczen´ technicznych,
+mylac pojecia C++, CPP i skrypto´w Pytom z konfiguracja systemu Linuxx.
+Ze wzgledu na nieumiejetno´s´c precyzyjnego sporzadzania dokumentacji poprawno´sciowej
+w jezyku polskim oraz pomy(cid:32)lki w interpretacji parametr´ow krytycznych, utrzymywanie
+Pana Nurku(cid:32)lowa na stanowisku inz˙yniera testo´w niesie ze soba zbyt duz˙e ryzyko dla
+projektu. Odradzam powierzanie mu odpowiedzialnych zadan´ zwiazanych z odbiorem
+technicznym i walidacja bezpieczen´stwa urzadzen´.
+mgr inz˙. Andrzej Stepien´
+Dyrektor Techniczny / Dyrektor ds. Bezpieczen´stwa
+AutoTech-Test Sp. z o.o.
+1

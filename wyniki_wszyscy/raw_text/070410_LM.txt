@@ -1,0 +1,44 @@
+Damian Wójcik
+08-530 Dęblin, ul. Lotników 6/2
+tel. 505667708
+damian.wojcik.ugv@poczta.example
+Dęblin, 2026-10-24
+AutonoTech Robotics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 12
+30-701 Kraków
+Dot. stanowiska: Inżynier Integracji i Testów Poligonowych
+Szanowni Państwo,
+zwracam się z prośbą o rozpatrzenie mojej kandydatury na stanowisko Inżyniera
+Integracji i Testów Poligonowych w projekcie TERRA-X. Przez dziesięć lat służyłem jako
+oficer łączności, a od czterech lat zajmuję się testami bezzałogowych platform
+lądowych w przemyśle obronnym. Poligon jest dla mnie naturalnym środowiskiem
+pracy, a autonomiczna platforma terenowa – logicznym kolejnym krokiem.
+W DefTech Robotics planuję i prowadzę testy poligonowe platform UGV, w tym testy
+kwalifikacyjne platformy transportowej „Borsuk-T”, która w ramach programu
+przejechała ponad pięćset kilometrów w zróżnicowanym terenie. Odpowiadam za
+integrację systemów łączności, kamer termowizyjnych i odbiorników GNSS RTK,
+przygotowuję procedury bezpieczeństwa i raporty dla zamawiającego. Prowadzę także
+testy Hardware-in-the-loop sterownika napędu oraz scenariusze symulacyjne.
+Służba wojskowa nauczyła mnie planowania, dyscypliny i odpowiedzialności za ludzi i
+sprzęt. Jako dowódca plutonu łączności odpowiadałem za dwudziestu czterech żołnierzy
+i wartościowy sprzęt w warunkach ćwiczeń poligonowych, często w nocy, w deszczu i
+przy mrozie. Wiem, jak zorganizować pracę zespołu tak, by test odbył się bezpiecznie,
+zgodnie z planem i dał wiarygodne wyniki.
+Projekt TERRA-X interesuje mnie ze względu na połączenie autonomii z wymaganiami
+bezpieczeństwa funkcjonalnego. W przemyśle obronnym pracowaliśmy według innych
+norm, jednak zasady są podobne: jasne kryteria akceptacji, identyfikowalność
+wymagań, kontrolowane środowisko testowe i pełna dokumentacja. Chciałbym
+przenieść te doświadczenia do projektu cywilnego i nauczyć się pracy zgodnie z normą
+ISO 26262.
+Dobrze znam narzędzia do analizy danych z testów – piszę skrypty w Pythonie,
+korzystam z Matlaba i dSPACE. Mam podstawową znajomość ROS, którą chcę rozwijać,
+ponieważ wiem, że platforma TERRA-X bazuje na Robot Operating System 2.
+Posiadam prawo jazdy kategorii B i C, uprawnienia SEP oraz świadectwo kwalifikacji
+operatora bezzałogowych statków powietrznych, co może być przydatne przy testach z
+udziałem dronów obserwacyjnych. Jestem w pełni dyspozycyjny i gotowy do pracy w
+terenie w każdych warunkach.
+Z przyjemnością przedstawię szczegóły swojego doświadczenia podczas rozmowy
+kwalifikacyjnej.
+Z wyrazami szacunku
+kpt. rez. inż. Damian Wójcik

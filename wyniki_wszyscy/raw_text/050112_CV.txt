@@ -1,0 +1,118 @@
+Curriculum Vitae
+ALEKSANDRA MICHALSKA
+Obecny status: Bezrobotny // ID kandydata: 050112 // Stanowisko: 3D Character Artist (3D)
+Wiek: 24 lat
+Portfolio online: https://portfolio.gamedev.pl/12 | Kontakt tel.: +48 790 123 987 / 0048 790-123-987
+Miasto: Poznań, Polska | E-mail: ola.michalska.sculpt@onet.pl
+I. TWARDE KOMPETENCJE TECHNICZNE
+Główny silnik / narzędzie
+Języki / technologie
+programistyczne
+Grafika – narzędzia
+Matematyka 3D:
+Fizyka:
+Shadery:
+Optymalizacja:
+CI/CD:
+Wersjonowanie:
+Architektura:
+AI w grach:
+Unreal Engine 5 (w projektach
+także: UE5, Unrela 5, silnik od Epic
+Games)
+Brak
+ZBrush, Blender
+2/5
+2/5
+2/5
+1/5
+1/5
+2/5
+1/5
+1/5
+III. Profil zawodowy i dorobek
+Perfekcyjna retopologia, optymalizacja siatek low-poly pod silniki
+mobilne i VR (5/5) oraz znajomość potoku Perforce.
+Gatunek dominujący
+Horror
+Doświadczenie w branży 1,5 lat
+Wydane gry komercyjne 1
+Gry Indie
+3
+Maks. wielkość zespołu 10 os.
+Metacritic (średnia)
+6,2/10
+Tytuły z Top 100
+Nagrody branżowe
+Historia zatrudnienia
+nie
+nie
+styczen 2025 - luty 2026
+(obecne/ostatnie studio) oraz 2024/03
+- 2024/11 (poprzedni projekt).
+V. Wykształcenie i certyfikaty
+Edukacja
+Certyfikacja silnika lub
+metodyki
+Certyfikat graficzny
+Kursy VR / AR
+Kursy: bezpieczeństwo i
+accessibility gracza
+Licencjat – kierunek: Wzornictwo i
+Sztuka Cyfrowa (Uczelnia
+branżowa GameDev: nie)
+Brak
+ZBrush
+nie
+nie
+II. Warunki współpracy, finanse i zdrowie
+Rodzaj umowy
+Model pracy
+Kontrakt
+Zdalnie (CET)
+Relokacja
+Tolerancja crunchu
+nie
+1/5
+Okres wypowiedzenia
+Dostępność projektowa
+0 miesięcy
+6 miesięcy
+Oczekiwania finansowe
+Posiadany własny sprzęt
+9 000 PLN netto miesięcznie
+tak
+Wzrok
+Krótkowzroczność
+Dolegliwości kręgosłupa
+Ryzyko cieśni nadgarstka
+3/5
+4/5
+Fobie
+Krew
+Schorzenia przewlekłe (skala) 2/5
+Fotosensywność przy testach nie
+Zobowiązania NDA
+Brak
+Wymagania stanowiskowe Podkładka ortopedyczna pod
+nadgarstek.
+IV. Profil psychometryczny i praca w zespole
+Wielka Piątka (1-5)
+Otwartość:
+Ugodowość:
+Sumienność:
+Ekstrawersja:
+Neurotyczność:
+Odporność na stres:
+Styl komunikacji
+Wizualny
+Podejście do krytyki Defensywne
+Preferowany zespół Mały Indie
+Języki
+PL, EN.
+5/5
+3/5
+2/5
+3/5
+4/5
+2/5

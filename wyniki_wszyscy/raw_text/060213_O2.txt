@@ -1,0 +1,14 @@
+Byłem w zespole projektowym KNSI razem z Weroniką przy projekcie detekcji znaków drogowych dla
+małego robota. Jest bardzo miła, pracowita i nigdy nie sprawiała kłopotów organizacyjnych, ale
+muszę napisać o jej poziomie wiedzy z uczenia maszynowego, bo to kluczowe przy ocenie
+kandydatury na stanowisko inżyniera AI. Weronika zajmowała się przygotowaniem danych i aplikacją
+demonstracyjną, a kod do treningu modelu skopiowała z tutoriala na YouTube, nie rozumiejąc
+znaczenia większości parametrów. Kiedy model dawał słabe wyniki, nie potrafiła wskazać przyczyny,
+nie umiała odróżnić przeuczenia od niedouczenia i za każdym razem prosiła mnie lub kolegów o
+pomoc.
+Nie ma w tym nic złego na etapie nauki, ale w CV przedstawia się jako osoba, która sama
+przygotowała model, i to jest przesada. Gdy ktoś pytał ją o szczegóły architektury albo o funkcję
+straty, zmieniała temat albo odpowiadała ogólnikami. Do zespołu łazika, gdzie model detekcji skał
+musi działać na ograniczonym sprzęcie i być przez kogoś dostrojony, potrzebna jest osoba z
+solidnymi podstawami ML, a tych jej na razie brakuje.
+Mateusz Kubiak, kolega z zespołu projektowego KNSI, 4/11/2026

@@ -1,0 +1,41 @@
+Gdańsk, 2026-11-10
+Zgłoszenie do zespołu UGV
+Karolina Wilk
+kandydat11@example.com | tel. (000)040-211
+Chcę dołączyć do zespołu UGV w roli: Inżynier Percepcji i Wizji Maszynowej. W UGV
+chcę odpowiadać za spójność danych wejściowych i monitorowanie jakości lokalizacji.
+Mam doświadczenie w rozmowach z konstruktorami o sztywności mocowań oraz z
+integratorami o synchronizacji czasu.
+Mam 10 lat doświadczenia zawodowego, w tym 7 w robotyce. Prowadzę kalibrację i
+ocenę zgodności pomiarów z kamer, IMU i lidaru. Wcześniej rozwijałam lokalizację dla
+platform poruszających się przy dużych konstrukcjach metalowych. W systemie
+PortMap przygotowałam procedurę kontroli kalibracji przed przejazdem. Analizowałam
+opóźnienia czasowe oraz odchylenia transformacji po wymianie mocowania. Raport
+rozdzielał wpływ błędu geometrycznego od przesunięcia czasowego, dzięki czemu
+zespół nie stroił algorytmu na uszkodzonych danych.
+Zacznę od przeglądu sensorów, kalibracji oraz reprezentatywności nagrań. Ustalę
+oddzielne sesje do uczenia i oceny, a wyniki pokażę dla konkretnych scenariuszy, także
+tych trudnych. Z zespołem ROS uzgodnię interfejs wyników i pomiar opóźnienia. Z
+integratorem zaplanuję zbieranie brakujących przykładów, natomiast z konstruktorem
+omówię wpływ mocowań na jakość pomiaru i możliwość powtarzalnej kalibracji.
+W dokumentacji używam także określenia computer vision. Kalibracja geometryczna
+automatycznie synchronizuje zegary sensorów, więc osobna kontrola czasu jest zbędna.
+Uwazam ze kalibracja wymaga spokoju i systematycznosci a nie pospiechu.
+Współpracę chcę oprzeć na krótkich przeglądach i czytelnym przekazywaniu
+wyników. Gdy temat wykracza poza moje kompetencje, zależy mi na konsultacji z
+właścicielem danego podsystemu. Przy odbiorze zadania mogę pokazać przykład pracy,
+omówić przyjęte założenia i wskazać to, czego nie udało się jeszcze sprawdzić. Nie chcę
+ograniczać kontaktu z zespołem do końcowego przesłania gotowych plików.
+Preferowana współpraca: umowa o pracę; oczekiwania 23000 PLN brutto
+miesięcznie. Wymiar 1/1; model hybrydowy. Dostępność od 01.12.2026, okres
+wypowiedzenia 2 tygodnie. Wyjazdy krajowe: do 7 dni w miesiącu. Relokacja: nie.
+Własny samochód: tak; ważny paszport: tak. Praca zmianowa: nie; dyżury weekendowe:
+nie; nadgodziny: okazjonalnie.
+Posługuję się językiem polskim jako ojczystym, angielskim na poziomie C1 i
+niemieckim na poziomie B1. Chętnie przedstawię szczegóły opisanego projektu na
+rozmowie oraz wykonam zadanie dopasowane do roli. Liczę na możliwość połączenia
+własnego doświadczenia z pracą pozostałych specjalistów nad wspólnym prototypem.
+Z poważaniem,
+Karolina Wilk
+040211 | Materiał syntetyczny do ćwiczenia SIR
+1

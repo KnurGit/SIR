@@ -1,0 +1,42 @@
+Tomasz W(cid:243)jcik
+Koordynator projektu
+RoboTech Solutions
+Opinia o kandydacie (cid:21) krytyczna
+Mariusz B¡k by“ przypisany do projektu realizowanego przez nasz zesp(cid:243)“ jako programista
+system(cid:243)w robotycznych. Moja ocena jego kandydatury jest krytyczna przede wszystkim
+ze wzglƒdu na spos(cid:243)b wsp(cid:243)“pracy i bardzo ograniczony kontakt. Nie mam podstaw, aby
+stwierdzi¢, »e nie zna siƒ na programowaniu, ale trudno mi potwierdzi¢ jego rzeczywisty
+wk“ad w projekt, skoro przez wiƒksz¡ czƒ–¢ wsp(cid:243)“pracy nie mieli–my mo»liwo–ci normalnej
+rozmowy ani wsp(cid:243)lnego przegl¡du postƒp(cid:243)w.
+Mariusz pracowa“ zdalnie i konsekwentnie unika“ spotka« zespo“owych. W zaproszeniach
+widnia“ jako uczestnik, jednak czƒsto nie pojawia“ siƒ na po“¡czeniu albo do“¡cza“ dopiero
+pod koniec. Kiedy ju» uda“o siƒ nawi¡za¢ po“¡czenie, obraz by“ tak niewyra„ny, »e trudno
+by“o stwierdzi¢, czy kamera w og(cid:243)le dzia“a. Jeden z pracownik(cid:243)w »artowa“, »e zamiast
+kamerki Mariusz pod“¡czy“ toster. D„wiƒk r(cid:243)wnie» by“ bardzo s“abej jako–ci: g“os brzmia“
+jak z mikrofonu zabawki, a czƒ–¢ wypowiedzi by“a niezrozumia“a. Nie s¡ to drobiazgi,
+je»eli spotkanie s“u»y ustaleniu sposobu dzia“ania ca“ego robota.
+Dodatkowym problemem by“a dostƒpno–¢. Wiadomo–ci pozostawa“y bez odpowiedzi przez
+d“u»szy czas, a na pytania dotycz¡ce postƒpu prac otrzymywali–my niekiedy kr(cid:243)tkie odpo-
+wiedzi bez wyja–nienia. W CV Mariusz deklaruje regularny udzia“ w spotkaniach i bie»¡c¡
+komunikacjƒ z zespo“em. Moje do–wiadczenie jest zupe“nie inne. Nie przypominam sobie,
+aby uczestniczy“ w wiƒkszo–ci spotka«, a bezpo–redniego spotkania w biurze nie pamiƒtam
+ani jednego.
+Nie mogƒ te» potwierdzi¢, »e wszystkie zadania by“y wykonywane w spos(cid:243)b zgodny z usta-
+lonym procesem. Czƒ–¢ zmian pojawia“a siƒ w repozytorium bez wcze–niejszego uzgodnie-
+nia z osobami odpowiedzialnymi za integracjƒ. W kilku przypadkach trzeba by“o po–wiƒ-
+ci¢ dodatkowy czas na ustalenie, co dok“adnie zosta“o zmienione i czy nowa wersja jest
+zgodna z pozosta“ymi modu“ami. Z perspektywy koordynatora nie wystarczy, »e kod u
+autora uruchamia siƒ na jego komputerze; powinien by¢ r(cid:243)wnie» mo»liwy do sprawdzenia
+i utrzymania przez resztƒ zespo“u.
+Nie oceniam Mariusza jako s“abego programisty. W repozytorium znajduj¡ siƒ zmiany
+dotycz¡ce C++ (CPP) i ROS 2, ale sam fakt ich obecno–ci nie pozwala mi oceni¢ ca“ego
+poziomu jego kompetencji. Problemem jest brak przejrzystej wsp(cid:243)“pracy i trudno–¢ w
+zwery(cid:28)kowaniu, kto oraz w jakich warunkach wykona“ poszczeg(cid:243)lne zadania.
+Z tego powodu nie rekomendujƒ go do zespo“u, w kt(cid:243)rym codzienna komunikacja, wsp(cid:243)lne
+planowanie i szybkie uzgadnianie zmian s¡ niezbƒdne. M(cid:243)g“by natomiast lepiej odnale„¢
+siƒ przy samodzielnych zadaniach o jasno okre–lonym zakresie. Moja negatywna opinia
+dotyczy przede wszystkim organizacji pracy, dostƒpno–ci i wsp(cid:243)“pracy, a nie samej znajo-
+mo–ci technologii.
+........................................
+Tomasz W(cid:243)jcik
+1

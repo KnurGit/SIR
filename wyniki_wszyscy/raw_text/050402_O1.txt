@@ -1,0 +1,20 @@
+Notatka o współpracy z Markiem Zielińskim
+Filip Edelman · 9 października 2026
+Kierownik programu DepotNav, Northline Automotive
+Prowadzę program DepotNav od 2022 roku. Marek Zieliński jest w nim od
+strony nawigacji. Znam jego pracę z jazd, statusów i rozmów z dostawcą.
+Nie prowadzę mu review linia po linii, więc nie oceniam warsztatu CPP.
+Na placu wynik jest prawdziwy: przejazd hala–plac da się powtórzyć, a
+progi przy ludziach działają. Marek dowozi kolejne wersje w rytmie, który
+da się wpisać w okno testu. Bywają tygodnie, w których poprawka
+kalibracji schodzi później, niż zapowiedział, zwykle po zmianie
+mocowania, nie po zniknięciu z projektu.
+W rozmowie jest konkretny i dość szorstki. Z mechaniką nie ma otwartego
+konfliktu, ale nie jest też osobą, która pierwsza rozładowuje napięcie.
+Ludzie z jego otoczenia sami układają sobie kolejność zadań. Nie
+sprawdzam, jaki ma tytuł na slajdzie. Dla programu liczy się to, czy
+jazda w piątek wstaje.
+Nie składam ani gorącej rekomendacji, ani sprzeciwu. Do roli przy
+nawigacji na pojeździe placowym ma fragment, który widziałem na własne
+oczy. Resztę, w tym kwestię tego, kto formalnie prowadzi zespół,
+zostawiam osobom, które siedzą z nim w repozytorium.

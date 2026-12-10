@@ -1,0 +1,24 @@
+Kraków, 2026-11-12
+Rafał Duszkiewicz
+r.duszkiewicz@example.com
+Zespół projektowy – rekrutacja
+Dotyczy: aplikacja na stanowisko Inżynier ROS
+Dzień dobry, piszę w związku z ogłoszeniem na stanowisko Inżyniera ROS w
+Państwa zespole. Od kilku lat tworzę oprogramowanie dla robotów przemysłowych i
+mobilnych, a ostatnie dwa lata poświęciłem głównie systemom typu pick-and-place.
+Chciałbym przenieść to doświadczenie do projektu, w którym robot pracuje w
+trudniejszych, mniej przewidywalnych warunkach.
+W firmie AutoPick Systems prowadzę kilkuosobowy podzespół odpowiedzialny za
+oprogramowanie ramienia z kamerą głębi. Pracujemy w ROS, a w mojej codziennej
+pracy używam Pythona oraz C plus plus do modułów, które muszą działać w czasie
+rzeczywistym. Wprowadziłem testy automatyczne i ciągłą integrację, dzięki czemu
+liczba błędów wykrywanych dopiero na hali spadła ponad dwukrotnie. Lubię, gdy
+projekt ma jasno opisane interfejsy i dokumentację, więc chętnie przejmę też rolę
+osoby porządkującej architekturę oprogramowania. Cenię sobie również dzielenie
+się wiedzą, dlatego regularnie prowadzę krótkie szkolenia wewnętrzne dla
+młodszych kolegów.
+Zalezy mi na pracy w zespole, w ktorym otwarcie rozmawia sie o bledach i uczy sie
+na nich. Jestem gotowy na wyjazdy testowe oraz na prace w trybie hybrydowym.
+Mogę rozpocząć pracę po okresie wypowiedzenia, czyli od 15 stycznia 2027 roku.
+Będę wdzięczny za zaproszenie na rozmowę.
+Pozdrawiam serdecznie, Rafał Duszkiewicz, telefon (515) 777-080

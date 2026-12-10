@@ -1,0 +1,68 @@
+CURRICULUM VITAE
+INFORMACJE OSOBISTE
+Adres
+E-mail
+Data urodzenia
+Płeć
+Podsumowanie
+DOŚWIADCZENIE
+ZAWODOWE
+03.2024 – obecnie
+07.2022 – 02.2024
+WYKSZTAŁCENIE
+2018 – 2022
+2014 – 2018
+UMIEJĘTNOŚCI
+Unity3D / C#
+ROS 2
+C++
+Python
+Rust
+Git
+Gazebo / Isaac Sim
+Blender
+Walidacja w symulacji
+LLM
+KURSY
+PROJEKTY
+Alex Sadowski
+Robotics Simulation Engineer
+Kielce
+alex.sadowski@example.com
+19.09.1999
+nie podaję
+Specjalista/-ka od symulacji robotów z tłem w gamedevie. Buduję realistyczne środowiska
+testowe w Unity3D, Gazebo i Isaac Sim, zintegrowane z ROS 2. Autor/-ka mostu
+Unity–ROS 2 używanego w testach floty.
+Robotics Simulation Engineer (zdalnie)
+Mobiq Systems
+Symulacje magazynów dla testów floty AMR, autorski most Unity–ROS 2, scenariusze
+testowe w symulacji, generowanie danych syntetycznych, narzędzia w Pythonie i Rust.
+Simulation Developer
+GameForge Kielce
+Fizyka pojazdów i systemy AI w grach symulacyjnych (C Sharp, C++), optymalizacja
+wydajności.
+Inżynier – Informatyka
+Politechnika Świętokrzyska
+Specjalność: grafika komputerowa.
+V Liceum Ogólnokształcące
+Kielce
+■■■■■ (5/5)
+■■■■□ (4/5)
+■■■■□ (4/5)
+■■■■□ (4/5)
+■■□□□ (2/5)
+■■■■□ (4/5)
+■■■■□ (4/5)
+■■■■□ (4/5)
+■■■■□ (4/5)
+■■■■□ (4/5)
+Unity for Robotics (online)
+Rust Fundamentals
+NVIDIA Isaac Sim – podstawy
+Symulator magazynu w Unity z mostem do ROS 2 (zakończony)
+Generator syntetycznych danych do percepcji (w trakcie)
+WARUNKI
+Praca zdalna, pełny etat, elastyczne godziny. Relokacja: tylko zagraniczna (UE/świat).
+Oczekiwania: 15 000 zł brutto.
+Wyrażam zgodę na przetwarzanie moich danych osobowych zawartych w niniejszym dokumencie do realizacji procesu rekrutacji zgodnie z art. 6 ust. 1 lit. a RODO.

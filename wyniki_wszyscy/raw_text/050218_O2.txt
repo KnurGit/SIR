@@ -1,0 +1,28 @@
+FORMULARZ OPINII REFERENCYJNEJ
+Kandydat
+Osoba wystawiająca
+Stanowisko / funkcja
+Organizacja
+Relacja z kandydatem
+Okres współpracy
+Data wystawienia
+Bartosz Michalski
+Karol Szewczyk
+DevOps Engineer
+CloudRobotics sp. z o.o.
+inżynier DevOps w tym samym dziale
+2022-02 – 2026-06
+23.VIII.2026
+Opis współpracy i obserwacje
+Zostałem poproszony o opinię na temat współpracy z kandydatem: Bartosz Michalski. Odpowiadam
+szczerze, bo uważam, że rzetelna informacja zwrotna leży w interesie zarówno zespołu, jak i samej osoby
+ocenianej.
+Bartosz w CV i rozmowach przedstawia infrastrukturę symulacji w Kubernetesie jako swój projekt,
+tymczasem klaster, obrazy Dockera i potoki CI przygotowałem ja z drugim kolegą z zespołu DevOps.
+Bartosz pisał scenariusze testowe uruchamiane w tej infrastrukturze. Na początku współpracy nie potrafił
+samodzielnie zbudować obrazu Dockera ani zdiagnozować błędu w potoku – każdą awarię CI zgłaszał
+nam do naprawy. Nie słyszałem też, żeby posiadał certyfikat CKAD, o którym wspomina w CV.
+Mam nadzieję, że te uwagi pomogą w rzetelnej ocenie. Warto zweryfikować w praktyce poziom, który Pan
+Bartosz deklaruje w dokumentach aplikacyjnych, bo w mojej ocenie różni się on od tego, co obserwowałem
+w codziennej pracy.
+Podpis osoby wystawiającej: Karol Szewczyk

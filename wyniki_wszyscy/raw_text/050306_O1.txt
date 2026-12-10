@@ -1,0 +1,33 @@
+NOTATKA SŁUŻBOWA
+Dotyczy: opinia o pracowniku/kandydacie Tomasz Grabowski
+Od: Anna Bednarz
+Data: 2026-10-13
+Niniejszym wystawiam opinię o osobie: Tomasz Grabowski. Współpracowałam z nim od
+11/2014 do czerwca 2021 r. w firmie Mobilna Fabryka Sp. z o.o., pelniac funkcję:
+kierownik zespołu rozwoju robotyki, dzięki czemu miałam możliwość bezpośredniej
+obserwacji jego pracy w roli: Inzynier elektroniki i systemów wbudowanych.
+Pod względem technicznym Tomasz wyróżnia się znajomością takich obszarów jak STM23,
+KiCad, C co przełożyło się na realne wyniki w projekcie „Układ wyłącznika
+awaryjnego”, w którym wykonano: obwód E-stop z redundancją i przekaźnikami
+bezpieczenstwa. Szczególnie cenię to, że Tomasz z własnej inicjatywy prowadzi
+krótkie szkolenia dla zespołu. Równie ważne jest to, że chętnie siada z mechanikami
+i elektronikami żeby wspólnie ustalić interfejsy.
+Przy uruchamianiu prototypu Tomasz zawsze zaczynał od pomiarów oscyloskopem, a nie
+od zgadywania, co oszczędziło nam wielu godzin. Takie sytuacje pokazują, że można
+na nim polegać, gdy stawka jest wysoka, a czas ograniczony
+Zakres zadań realizowanych w projekcie „Płytka rozszerzeń dla Raspberry Pi”
+obejmował: projekt w KiCad, trzy rewizje prototypu oraz lutowanie i uruchomienie.
+Wszystko zostało oddane w terminie i bez istotnych uwag. W trakcie wspólpracy
+zauważyłam również, że Tomasz spokojnie i systematycznie podchodzi do awarii i
+szybko znajduje przyczynę, co dobrze wpływa na atmosferę w zespole.
+Gdybym miała wskazać obszar do rozwoju, byłoby nim to, ze Tomasz często oczekuje
+szczegółowych instrukcji i zwleka z samodzielnymi decyzjami, choć w ostatnim czasie
+widać wyraźną poprawę. Nie wpłynęło to jednak na ogolna, bardzo wysoka ocenę jego
+pracy, a doszwiadczenie szacuję na okolo 15 lat.
+Z pelnym przekonaniem polecam go na stanowisko: Inzynier elektroniki i systemow
+wbudowanych w zespole projektowym zajmujacym sie autonomicznymi robotami mobilnymi.
+Jestem przekonana, ze on szybko stanie sie wartosciowym czlonkiem kazdego zespolu.
+W razie pytan pozostaje do dyspozycji, tel. +48 502 947 421.
+Anna Bednarz
+kierownik zespołu rozwoju robotyki
+tel. +48 502 947 421

@@ -1,0 +1,47 @@
+Tomasz Wiśniewski
+Senior ROS Engineer
+Kraków | tel. +48 601 482 937 | tomasz.wisniewski@example.com
+PROFIL ZAWODOWY
+Inżynier robotyki z ponad 6-letnim doświadczeniem w budowie systemów nawigacji dla robotów
+mobilnych. Specjalizuję się w ROS 2, lokalizacji i integracji czujników. Szukam projektu, w
+którym autonomia wychodzi poza halę magazynową.
+DOŚWIADCZENIE ZAWODOWE
+2021-04 – nadal
+Senior ROS Engineer
+RoboTerra sp. z o.o., Kraków
+• projektowanie architektury węzłów ROS 2 dla floty robotów magazynowych
+• wdrażanie lokalizacji opartej na slam_toolbox i robot_localization
+• prowadzenie przeglądów kodu C++17 i mentoring dwóch młodszych
+programistów
+• utrzymywanie potoków CI w GitLabie z testami launch_testing
+2019-10 – 2021-03 ROS Developer
+SilesiaBots sp. z o.o., Gliwice
+• tworzenie sterowników czujników (Velodyne, Intel RealSense) w ROS
+• migrowanie pakietów z ROS1 Melodic do ROS 2 Foxy
+• przygotowywanie symulacji robota inspekcyjnego w Gazebo
+WYKSZTAŁCENIE
+03.2018 – 09.2019 Automatyka i Robotyka, spec. Robotyka mobilna (mgr inż.)
+Akademia Górniczo-Hutnicza w Krakowie
+• Praca dyplomowa: Lokalizacja robota mobilnego z fuzją LiDAR i IMU w ROS
+2
+10.2014 – 02.2018 Automatyka i Robotyka (inż.)
+Akademia Górniczo-Hutnicza w Krakowie
+PROJEKTY
+AMR-Fleet (RoboTerra) – flota 40 robotów AMR, nawigacja Nav2, monitoring z rosbag2
+Praca magisterska – fuzja LiDAR + IMU filtrem EKF, błąd lokalizacji poniżej 5 cm
+Open source – kontrybucje do pakietu ros2_canopen (testy i dokumentacja)
+UMIEJĘTNOŚCI
+Programowanie: C++17 (ekspert), Python 3, Bash
+Robotyka: ROS 2 Humble / Foxy, Nav2, SLAM (slam_toolbox, Cartographer), Gazebo, RViz2,
+DDS / QoS
+Narzędzia: Linuxx (Ubuntu 22.04), Docker, GitLab CI, CMake / colcon
+JĘZYKI OBCE
+angielski – C1
+niemiecki – A2
+CERTYFIKATY I UPRAWNIENIA
+• Szkolenie ROS-Industrial (2022)
+• Prawo jazdy kat. B
+ZAINTERESOWANIA
+wspinaczka, druk 3D
+Wyrażam zgodę na przetwarzanie danych osobowych zawartych w niniejszym dokumencie do realizacji procesu rekrutacji zgodnie z
+Rozporządzeniem (UE) 2016/679 z 27.04.2016 r.

@@ -1,0 +1,23 @@
+OPINIA / REFERENCJE ZAWODOWE
+Notatka z obserwacji pracy
+Osoba oceniana: Bartosz Malinowski
+Autor opinii: Kinga Wrona, specjalistka ds. jakości
+Przygotowywałam przeglądy wyników testów dla zespołu, w którym pracował Bartosz Malinowski.
+Kontaktowaliśmy się głównie w sprawach kompletności raportów i śledzenia zmian parametrów
+nawigacji. Nie uczestniczyłam w pisaniu przez niego kodu, dlatego nie potrafię obiektywnie ocenić
+poziomu znajomości Pythona, Nav2 ani innych języków programowania. Zauważyłam natomiast, że
+zazwyczaj potrafił wskazać, z którego eksperymentu pochodzi konkretny wykres i jakie zmiany
+konfiguracji mogły wpłynąć na wynik.
+W dokumentach znajdowały się zapisy dat w różnych standardach, np. 05/2021 - 2023.09, oraz skróty
+ROS, ROS2 i Robot Operating System. Z perspektywy audytu nie ułatwiało to porównywania raportów
+między projektami, choć po krótkim wyjaśnieniu zwykle dało się odtworzyć kontekst. Bardzo dobrze
+oceniałam gotowość Bartosza do uzupełniania brakujących informacji. Jednocześnie nie zawsze nadążał
+z aktualizacją dokumentacji po szybkich zmianach w środowisku testowym.
+Moja ocena jest umiarkowana. Współpraca przebiegała bez większych sporów, ale zakres moich
+obserwacji jest zbyt wąski, by rekomendować Bartosza bez zastrzeżeń do roli wymagającej pełnej
+odpowiedzialności za wdrożenia. W zadaniach analitycznych i porządkowaniu danych potrafił osiągać
+dobre rezultaty, a obszarem do poprawy pozostawała regularność aktualizacji dokumentacji.
+Kinga Wrona, specjalistka ds. jakości
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

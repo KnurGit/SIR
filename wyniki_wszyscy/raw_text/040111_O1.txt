@@ -1,0 +1,28 @@
+Informacja o współpracy z Panem Krzysztofem Maciejewskim
+Autor opinii
+Stanowisko
+Firma
+Miejsce i data
+Grzegorz Mielczarek
+Kierownik laboratorium badań EMC
+Labemix Sp. z o.o., ul. Kopalniana 9, 44-100 Gliwice
+Gliwice, 5 listopada 2026
+Laboratorium Labemix prowadziło w latach 2017–2025 badania kompatybilności
+elektromagnetycznej wyrobów zgłaszanych przez Pana Krzysztofa Maciejewskiego, najpierw
+jako inżyniera Sanbridge Engineering, a od 2019 roku jako inżyniera BioPower Cells. Łącznie
+były to badania sześciu wyrobów, w tym przetwornicy DC-DC 3 kW oraz pakietu bateryjnego
+48 V z układem Battery Management System, na zgodność z normą EN 55011.
+Pan Maciejewski przyjeżdżał na badania osobiście i przywoził wyniki pomiarów wstępnych
+emisji przewodzonej wykonanych w firmie. Przy przetwornicy 3 kW pierwsze badanie
+wykazało przekroczenie emisji promieniowanej w paśmie około 40 MHz.
+W ciągu dwóh dni zmienił prowadzenie przewodów wyjściowych i dodał dławik na wiązce, po
+czym wyrób przeszedł badanie powtórne. Pakiet 48 V przeszedł badanie za pierwszym
+podejściem.
+W trakcie badań Pan Maciejewski pytał o konfigurację stanowiska i ustawienie wyrobu na
+stole pomiarowym, prosił też o kopie surowych wyników, nie tylko o sprawozdanie. Rozmowy
+dotyczyły wyłącznie strony sprzętowej. Oprogramowania wyrobów ani ustawień komunikacji
+nie konfigurował; jeżeli wyrób trzeba było uruchomić w określonym trybie przyjeżdżał z nim
+programista firmy.
+Niniejsza informacja dotyczy wyłącznie współpracy przy badaniach prowadzonych w naszym
+laboratorium.
+Grzegorz Mielczarek

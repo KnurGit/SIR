@@ -1,0 +1,38 @@
+Miejscowość: Gdańsk, Polska | Data złożenia: 2025/01
+LIST MOTYWACYJNY – KAMIL WIŚNIEWSKI (050103)
+Zwracam się z uprzejmą prośbą o rozpatrzenie mojej aplikacji na stanowisko Gameplay Programmer
+(GP) w Państwa zespole projektowym realizującym nowe produkcje z segmentu gier wideo.
+Nazywam się Kamil Wiśniewski, mam 23 lat i na co dzień mieszkam w lokalizacji Gdańsk, Polska
+(kontakt telefoniczny: 789.111.223 lub alternatywnie +48789111223, e-mail:
+kamil.wisniewski.code@proton.me). Jako specjalista posiadający 1.2 lat udokumentowanego
+doświadczenia komercyjnego w branży GameDev (aktualny status zawodowy: Student), z ogromnym
+entuzjazmem śledzę rozwój Państwa studia i chciałbym wnieść do zespołu zarówno moje twarde
+kompetencje inżynieryjno-projektowe, jak i praktyczną wiedzę zdobytą przy tworzeniu 0 tytułów
+komercyjnych oraz 6 mniejszych projektów niezależnych i game jamowych.
+Moje wykształcenie (Licencjat, kierunek: Matematyka i Algorytmika, uczelnia profilowana pod
+GameDev: Tak) pozwoliło mi zbudować solidny fundament teoretyczny, w tym znajomość
+matematyki 3D na poziomie 5/5 oraz fizyki symulacyjnej na poziomie 5/5. W codziennej pracy moim
+głównym środowiskiem jest Unreal Engine 5 (w dokumentacji projektowej często określany przeze
+mnie zamiennie jako UE5, Unrela 5, silnik Unreal). Biegle wykorzystuję technologie takie jak
+C++20, Pytom, Blueprinty oraz narzędzia wspierające (Brak). Szczególną wagę przywiązuję do
+architektury systemów (ocena własna 3/5), optymalizacji wydajności (3/5), kontroli wersji
+Git/Perforcee (3/5) oraz procesów CI/CD (2/5). Ponadto w swoim CV szczegółowo opisuję mój
+kluczowy atut: Wydane 2 komercyjne tytuły FPS na Steam oraz biegła znajomość systemu kontroli
+wersji Perforce i Git (5/5).
+Moj dominujacy gatunek gier to FPS, a najwiekszy zespol, w ktorym mialem okazje pracowac, liczyl
+6 osob (srednia ocen naszych gier na portalu Metacritic wyniosla 6.5/10). W pracy zespolowej
+preferuje styl komunikacji okreslany jako analityczny, a moje podejscie do krytyki i feedbacku jest
+zawsze defensywne. Najlepiej odnajduje sie w strukturze typu Maly Indie. Pod wzgledem
+psychometrycznym moja otwartosc na nowe doswiadczenia oceniam na 5/5, sumiennosc procesowa
+na 3/5, ugodowosc na 3/5, natomiast tolerancje na stres i presje czasu na 2/5.
+Odnosząc się do kwestii organizacyjnych, higieny pracy oraz warunków zatrudnienia: interesuje
+mnie współpraca w oparciu o formę Kontrakt w trybie zdalnie (moja strefa czasowa to CET,
+gotowość do relokacji: Nie). Moje oczekiwania finansowe kształtują się na poziomie 8500.00 PLN
+netto miesięcznie, okres wypowiedzenia wynosi 0 mies., a deklarowana dostępność projektowa to
+minimum 6 miesięcy. Moja akceptacja nadgodzin (tzw. crunchu) w okresach przedpremierowych
+wynosi 1/5. Informuję również o moich uwarunkowaniach ergonomicznych i zdrowotnych: wada
+wzroku – Astygmatyzm, dolegliwości kręgosłupa – 4/5, ryzyko cieśni nadgarstka – 5/5, fobie
+specyficzne – Ciasne Pomieszczenia, wymagania stanowiskowe: Mysz pionowa, podkładki żelowe,
+przerwy co godzinę ze względu na nadgarstki. Jestem przekonany, że moje zaangażowanie pozwoli
+na terminowe dowiezienie najwyższej jakości gry. Z poważaniem, Kamil Wiśniewski.
+Sygnatura pliku: 050103_LM.pdf | Szablon graficzny: Art Deco Burgundy | Liczba znaków: 3094

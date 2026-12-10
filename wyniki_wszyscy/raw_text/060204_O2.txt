@@ -1,0 +1,14 @@
+Pracowaliśmy razem w sekcji elektroniki przez dwa sezony i muszę napisać wprost, że z
+Olą pracuje się trudno, mimo że jest świetna technicznie. Jest kategoryczna: jeśli uzna,
+że coś ma wyglądać tak a nie inaczej, to nie ma dyskusji. Przy płytce rozdzielczej
+zasilania zwracałem jej uwagę, że ścieżki prądowe są za cienkie i że masa analogowa
+powinna być oddzielona od silnikowej. Odpowiedziała, że wie lepiej, bo robiła to już na
+pracy inżynierskiej, i nie zmieniła layoutu. Efekt był taki, że na pierwszym uruchomieniu
+płytka mocno się grzała i w czujnikach mieliśmy szumy, a poprawka kosztowała nas
+tydzień i nowe zamówienie w fabryce PCB.
+Nie przyjmuje krytyki, wchodzi w tryb obronny i potrafi się obrazić na kilka dni. Podczas
+przeglądów projektu często przerywa innym i kończy za nich zdania. Jeśli ktoś ma
+pracować z nią w zespole interdyscyplinarnym, musi liczyć się z tym, że ustalenia
+trzeba będzie powtarzać po kilka razy. To bardzo zdolna osoba, ale nad pracą w zespole
+musi jeszcze popracować.
+Filip Adamski, sekcja elektroniki KN Polaris PW, 04.11.2026

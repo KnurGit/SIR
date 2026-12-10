@@ -1,0 +1,82 @@
+JAKUB WIŚNIEWSKI
+Inżynier ROS 2 i oprogramowania
+wisniewskija@wp.pl / 714-158-514 / Katowice
+== Podsumowanie zawodowe ==
+Inżynier RROS2 i oprogramowania z 6 lat doświadczenia w projektach robotyki mobilnej
+(AMR/AGV). Specjalizacja: ROS 2. Poziom ekspercki: ROS 22. Szukam roli w zespole
+projektowym, w którym będę mógł łączyć praktykę inżynierską z pracą zespołową. Rola
+alternatywna: Inżynier integracji i testów.
+== Doświadczenie zawodowe ==
+Starszy inżynier, Mobilna Fabryka Sp. z o.o. Katowice
+04/2024 – present
+- Refaktoryzacja architektury robota magazynowego: podział monolitycznego węzła na
+komponenty lifecycle, konfiguracja QoS i przeniesienie parametrów do plików YAML.
+- Most ROS 2 – PLC: integracja robota ze sterownikiem PLC przez OPC UA wraz z
+diagnostyką połączenia
+Inżynier, Carbonix Engineering Katowice
+11/2020 – marzec 2023
+- Węzły sterujące platformą AMR: napisanie w C++ zestawu węzłów ROS do komunikacji z
+kontrolerem silników, publikacji odometrii oraz wlasnych wiadomości .msg
+- Panel stanu floty robotów: dashboard w Python zasilany danymi z topiców przez
+rosbridge
+== Projekty inżynierskie ==
+Refaktoryzacja architektury robota magazynowego
+- Rola: wykonawca. Podział monolitycznego węzła na komponenty lifecycle, konfiguracja
+QoS i przeniesienie parametrów do plików YAML.
+Most ROS 2 – PLC
+- Rola: wykonawca. Integracja robota ze sterownikiem PLC przez OPC UA wraz z
+diagnostyką połączenia.
+Węzły sterujące platformą AMR
+- Rola: lider projektu. Napisanie w Cpp zestawu węzłów RROS2 Humble do komunikacji z
+kontrolerem silników, publikacji odometrii oraz własnych wiadomości .msg.
+Panel stanu floty robotów
+- Rola: wykonawca. Dashboard w Python 3 zasilany danymi z topiców przez rosbridge
+== Wykształcenie ==
+Politechnika Rzeszowska, kierunek: Informatyka
+ukończone 02/2019
+- Studia i stopnia (inżynier). Praca dyplomowa z zakresu: ROS 2.
+== Umiejętności techniczne ==
+ROS 2
+Cpp
+Python 3
+Linxu i narzędzia developerskie
+Planowanie ruchu i sterowanie (Navv2, PIDD)
+Testowanie i diagnostyka
+Narzędzia dodatkowe: ROS 2, Cpp, Python, Lunix, docker, Gitt.
+== Doświadczenie aplikacyjne ==
+Projekty ukończone 10
+AMR/AGV średnie
+Wdrożenia ROS 2 średnie
+Integracje sprzęt–software zaawansowane
+SLAM / percepcja średnie
+★★★★★
+★★★★★
+★★★★☆
+★★★☆☆
+★★★☆☆
+★★★☆☆
+Prototypy PCB średnie
+Projekty CAD zrealizowane podstawowe
+Udokumentowane testy średnie
+== Szkolenia i uprawnienia ==
+- Szkolenie RROS2 – ukończone (2026)
+- Szkolenie BHP – ukończone (2026)
+== Języki ==
+- polski (ojczysty)
+- niemiecki B1
+- angielski B1
+== Dostępność i informacje dodatkowe ==
+Dostępne godziny tygodniowo 20 h
+Możliwy start 10/02/2027
+Forma współpracy projektowo
+Praca w laboratorium tak
+Testy terenowe tak, po uzgodnieniu terminów
+Wyjazdy tak
+Ograniczenia nie mogę uczestniczyć w testach terenowych w weekendy
+== Mocne strony ==
+- Komunikacja techniczna
+- Planowanie pracy
+- Rozwiązywanie problemów
+== Portfolio i publikacje ==
+- github.com/jwisniewski-robotics
+- Portfolio: wisniewski.pl/portfolio

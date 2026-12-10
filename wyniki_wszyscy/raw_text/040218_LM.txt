@@ -1,0 +1,39 @@
+Uzasadnienie kandydatury
+Szymon Wolski
+kandydat18@example.com | tel. (000)040-218
+Poznań, 2026-11-10
+Moja aplikacja dotyczy roli Lider Techniczny / Architekt Systemu. Projekt pojazdu
+autonomicznego jest naturalnym kierunkiem dalszego rozwoju. Chcę rozwijać architekturę
+UGV, zachowując kontakt z kodem i zespołem testowym. Zależy mi na małych, sprawdzalnych
+etapach pracy oraz szybkim ujawnianiu ryzyk wpływających na termin demonstracji.
+Mam 11 lat doświadczenia zawodowego, w tym 7 w robotyce. Prowadzę techniczne
+planowanie prac, przeglądy interfejsów i uzgodnienia z klientem. Wcześniej byłem
+właścicielem modułu nawigacji oraz procesu wydawania wersji. W programie Szlak-Plus
+podzieliłem integrację na kontrakty danych i scenariusze odbioru. Przygotowałem plan
+zależności między elektroniką, nawigacją i testami. Gdy opóźnił się sensor, zespół korzystał z
+odtwarzanych nagrań, a ograniczenia demonstracji zostały zapisane w protokole.
+Pierwszy etap poświęcę uzgodnieniu celu demonstratora, odpowiedzialności i zależności
+między podsystemami. Zdefiniuję małe etapy integracji z jasnymi kryteriami odbioru. Z osobą
+odpowiedzialną za bezpieczeństwo omówię otwarte ryzyka, a z zespołem testowym możliwość
+ich sprawdzania. Decyzje architektoniczne zapiszę wraz z uzasadnieniem i konsekwencjami dla
+kosztu, harmonogramu oraz późniejszego utrzymania.
+W dokumentacji używam także określenia konteneryzacja aplikacji. Pokrycie kodu w stu
+procentach jest dla mnie równoznaczne ze stuprocentową poprawnością całej architektury.
+Napewno moge pomoc zespolowi w uporzadkowaniu zaleznosci i terminow.
+Współpracę chcę oprzeć na krótkich przeglądach i czytelnym przekazywaniu wyników. Gdy
+temat wykracza poza moje kompetencje, zależy mi na konsultacji z właścicielem danego
+podsystemu. Przy odbiorze zadania mogę pokazać przykład pracy, omówić przyjęte założenia i
+wskazać to, czego nie udało się jeszcze sprawdzić. Nie chcę ograniczać kontaktu z zespołem
+do końcowego przesłania gotowych plików.
+Preferowana współpraca: umowa o pracę; oczekiwania 24000 PLN brutto miesięcznie. Wymiar
+1/1; model hybrydowy. Dostępność od 01.12.2026, okres wypowiedzenia 2 tygodnie. Wyjazdy
+krajowe: do 5 dni w miesiącu. Relokacja: nie. Własny samochód: tak; ważny paszport: tak.
+Praca zmianowa: nie; dyżury weekendowe: nie; nadgodziny: okazjonalnie.
+Posługuję się językiem polskim jako ojczystym, angielskim na poziomie C1 i niemieckim na
+poziomie A2. Chętnie przedstawię szczegóły opisanego projektu na rozmowie oraz wykonam
+zadanie dopasowane do roli. Liczę na możliwość połączenia własnego doświadczenia z pracą
+pozostałych specjalistów nad wspólnym prototypem.
+Z poważaniem,
+Szymon Wolski
+040218 | Materiał syntetyczny do ćwiczenia SIR
+1

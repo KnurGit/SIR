@@ -1,0 +1,77 @@
+Agnieszka Kowalczyk
+Inżynier ROS 2 i oprogramowania
+a.kowalczyk@proton.me | +48 607 531 150 | Mielec
+PODSUMOWANIE ZAWODOWE
+Inżynier ROS i oprogramowania z 4 lata doświadczenia w projektach robotyki mobilnej (AMR/AGV). Specjalizacja: ROS
+2. Poziom ekspercki: Cpp. Szukam roli w zespole projektowym, w którym będę mógła łączyć praktykę inżynierską z pracą
+zespołową. Rola alternatywna: Inżynier danych i symulacji.
+DOŚWIADCZENIE ZAWODOWE
+Inżynier, Mielec Robotics Mielec
+07/2025 – present
+(cid:127) Pipeline CI dla pakietow ROS-2: budowanie w kontenery Docker, testy gtest i pytes oraz automatyczne raporty pokrycia
+kodu.
+(cid:127) Refaktoryzacja architektury robota magazynowego: podział monolitycznego węzła na komponenty lifecycle,
+konfiguracja QoS i przeniesienie parametrów do plików YAML.
+Specjalista, NaviTech S.A. Mielec
+11/2023 – Jul 2025
+(cid:127) Węzły sterujące platformą AMR: napisanie w C++ zestawu węzłów RROS2 do komunikacji z kontrolerem silników,
+publikacji odometrii oraz własnych wiadomości .msg.
+(cid:127) Panel stanu floty robotów: dashboard w Pyhton zasilany danymi z topiców przez rosbridge.
+PROJEKTY INŻYNIERSKIE
+Pipeline CI dla pakietów ROS 2
+(cid:127) Rola: wykonawca. Budowanie w Docker, testy gtest i pytest oraz automatyczne raporty pokrycia kodu.
+Refaktoryzacja architektury robota magazynowego
+(cid:127) Rola: wykonawca. Podział monolitycznego węzła na komponenty lifecycle, konfiguracja QoS i przeniesienie
+parametrów do plików YAML.
+Węzły sterujące platformą AMR
+(cid:127) Rola: lider projektu. Napisanie w C plus plus zestawu węzłów ROS 2 do komunikacji z kontrolerem silników, publikacji
+odometrii oraz własnych wiadomości .msg.
+Panel stanu floty robotów
+(cid:127) Rola: wykonawca. Dashboard w Python zasilany danymi z topicow przez rosbridge
+WYKSZTAŁCENIE
+Politechnika Łódzka, kierunek: Automatyka i robotyka
+ukończone 2022-06
+(cid:127) Studia ii stopnia (magister inżynier). Praca dyplomowa z zakresu: ROS 2.
+UMIEJĘTNOŚCI TECHNICZNE
+ROS 22 Humble
+C++
+Pythno
+Linux i narzędzia developerskie
+Elektronika i systemy wbudowane (STM32, PCB)
+Narzędzia dodatkowe: Robot Operating System 2, C++, Python, GNU/Linux, Docker, Git.
+DOŚWIADCZENIE APLIKACYJNE
+Projekty ukończone 4
+AMR/AGV podstawowe
+Wdrożenia ROS 2 podstawowe
+Integracje sprzęt–software brak
+SLAM / percepcja średnie
+Prototypy PCB podstawowe
+★★☆☆☆
+★★★★★
+★★☆☆☆
+★★★★☆
+★★★☆☆
+Projekty CAD zrealizowane
+Udokumentowane testy
+średnie
+podstawowe
+SZKOLENIA I UPRAWNIENIA
+(cid:127) Szkolenie ROS – w trakcie
+(cid:127) Szkolenie BHP – w trakcie
+JĘZYKI
+(cid:127) polski (ojczysty)
+(cid:127) niemiecki A2
+DOSTĘPNOŚĆ I INFORMACJE DODATKOWE
+Dostępne godziny tygodniowo 20 h
+Możliwy start 03-12-26
+Forma współpracy część etatu
+Praca w laboratorium tak, po uzgodnieniu terminów
+Testy terenowe tak
+Wyjazdy tak
+Ograniczenia bez ograniczeń zdrowotnych i organizacyjnych
+MOCNE STRONY
+(cid:127) Dzielenie się wiedzą
+(cid:127) Reagowanie na informację zwrotną
+(cid:127) Planowanie pracy
+PORTFOLIO I PUBLIKACJE
+(cid:127) github.com/akowalczyk-dev

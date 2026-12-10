@@ -1,0 +1,96 @@
+# Kacper Nowicki
+> dr inz. | Robotics Perception & Navigation Engineer (SLAM, Nav2, DL)
+phone: +48 504 33 90 17
+mail: kacper.nowicki.dev@gmail-mail.com
+location: Gliwice / Katowice
+github: github.com/knowicki-slam
+web: knowicki.dev
+## about
+-----------------------------------------------------------------------------------
+Inzynier robotyki specjalizujacy sie w lokalizacji, mapowaniu i nawigacji robotow
+mobilnych. Doktorat z wizualno-laserowego SLAM-u (Politechnika Śląska, 2024). Na
+co dzien pracuje z ROS2 / Nav2, SLAM Toolobx, Cartographerem i modelami detekcji w
+PyTorch. Wspolautor ponad 30 wdrozonych robotow AMR w magazynach e-commerce. Pisze
+w Pythonie i C++ (poziom ekspercki).
+## experience
+-----------------------------------------------------------------------------------
+[2023-06 -> now] Navigation Engineer @ Spectra AMR / Katowice
+* Stos nawigacyjny Nav2 dla robotow magazynowych: tuning MPPI controllera,
+costmapy, recovery behaviours.
+* Lokalizacja w zmiennym srodowisku (przestawiane regaly) – fuzja lidar + odometria
+wizualna + IMU (robot_localization).
+* Detekcja palet i ludzi w PyTorh / TensorRT na Jetson Orin.
+* Pipeline testow w Isaac Sim i Gazebo Ignition: ok. 200 scenariuszy w nocnym CI.
+[2021-10 -> 2023-05] Research Assistant (asystent badawczy) @ Politechnika Śląska,
+Katedra Robotyki / Gliwice
+* Projekt NCBR: mapowanie hal produkcyjnych robotem z lidarem 3D.
+* Prowadzenie laboratoriow z Robot Operating System dla studentow.
+[2020-07 -> 2020-09] Intern – Computer Vision @ VisionCraft / zdalnie
+* Klasyfikacja defektow w obrazach (OpenCv, scikit-learn).
+## projects
+-----------------------------------------------------------------------------------
+lidar-vio-fusion (2022-2024)
+Implementacja fuzji LiDAR + VIO jako wtyczka do SLAM Toolbox; ok. 150 gwiazdek,
+uzywana w 2 projektach badawczych.
+nav2-mppi-tuning-kit (2024)
+Narzedzie do automatycznego strojenia parametrow kontrolera MPPI (Optuna +
+symulacja).
+Robot w konkursie Eurobot (2019)
+Opiekun zespolu studenckiego – lokalizacja na podstawie beaconow i filtru
+czasteczkowego.
+## skills
+-----------------------------------------------------------------------------------
+navigation:
+SLAM (2D/3D), AMCL, Cartographer [#####]
+Nav2 / MPPI / BT [#####]
+ROS2 Humble/Jazzy [#####]
+ml & vision:
+PyTorch, TensorRT [####.]
+OpenCV / PCL [####.]
+YOLOv8, segmentacja [####.]
+lang:
+Python
+C++17
+Bash, Linuxx
+sim:
+Isaac Sim
+Gazebo Ignition
+Docker
+[#####]
+[#####]
+[####.]
+[#####]
+[#####]
+[####.]
+## education
+-----------------------------------------------------------------------------------
+[2020-10 -> 2024-11] Doktorat – Informatyka techniczna
+Politechnika Śląska, Szkoła Doktorska
+Temat: „Odporna lokalizacja robota mobilnego w dynamicznym środowisku magazynowym”.
+[2019 – 2020] mgr inż. Informatyka (spec. Systemy inteligentne)
+Politechnika Śląska
+[2015 – 2019] inż. Informatyka
+Politechnika Śląska
+## languages
+-----------------------------------------------------------------------------------
+- English: C1 (IELTS 7.5)
+- polski: native
+## certs
+-----------------------------------------------------------------------------------
+- NVIDIA DLI – Building AI-Based Robots in Isaac Sim (2024)
+- prawo jazdy B
+## publications
+-----------------------------------------------------------------------------------
+- K. Nowicki, J. Bartos – „Robust LiDAR-VIO localization in changing warehouses”,
+IEEE ECMR 2023.
+- K. Nowicki – „Particle filter re-localization after shelf rearrangement”, Sensors
+(MDPI), 2024.
+- K. Nowicki et al. – „Learning costmaps for AMR”, arXiv preprint, 2024.
+- K. Nowicki – „SLAM in dynamic warehouses” (abstrakt), ROS Developers Day, 2023.
+## misc
+-----------------------------------------------------------------------------------
+- tryb: hybrid, max 2 days/week on-site
+- start: od zaraz
+- rate: 170-180 PLN/h B2B
+- Hobby: bouldering, synth DIY (bez lutowania :) ), sci-fi
+Wyrazam zgode na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji (RODO).

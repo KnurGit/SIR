@@ -1,0 +1,30 @@
+Od:
+Firma:
+Data:
+Temat:
+Grzegorz Iwański, Kierownik projektu
+Wisła Mechatronika Sp. z o.o.
+15 października 2026
+Opinia o Marcinie Dąbrowskim
+Marcin Dąbrowski pracował w Wisła Mechatronika od lipca 2018 do sierpnia 2020 roku jako
+inżynier systemów sterowania. Przez większość tego czasu był w zespole, którym
+kierowałem, przy projekcie układu sterowania wysięgnikiem hydraulicznym ładowarki
+teleskopowej.
+Jego zadaniem było przygotowanie modeli siłowników i zaworów proporcjonalnych w
+MATLBA/Simulink, zaprojektowanie regulatorów połorzenia i ciśnienia, a potem
+wygenerowanie z nich kodu na sterownik ECU w Simulink Coder.
+Wygenerowany kod integrował nasz zespół oprogramowania, a Marcin pilnował, żeby
+model i nastawy zgadzały się z zachowaniem maszyny na stanowisku. Na hali spędzał
+sporo czasu, zwłaszcza przy identyfikacji parametrów zaworów, które u dostawcy miały
+duży rozrzut.
+Pracował samodzielnie i dokumentował pomiary w osobnych notatkach do każdej serii
+prób. Na spotkaniach projektowych odzywał się rzadko, sprawy wolał załatwiać mailem
+albo przez zgłoszenia w systemie. Pytany o termin, podawał go z zapasem i zwykle się w
+nim mieścił.
+Odszedł z firmy w sierpniu 2020 roku. Projekt ładowarki był wtedy na etapie testów
+prototypu a dokumentację modeli i nastaw przekazał następcy przed odejściem.
+Grzegorz Iwański
+Kierownik projektu
+Wisła Mechatronika Sp. z o.o.
+ul. Hutnicza 40, 81-061 Gdynia
+Gdynia

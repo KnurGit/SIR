@@ -1,0 +1,14 @@
+Pracowałem z Bartkiem w Poznan Robotics przez prawie cztery lata. Technicznie to
+bardzo mocny inżynier, ale kilka rzeczy w jego aktualnym CV mnie zaskoczyło.
+Przedstawia się jako Tech Lead zespołu sześciu osób, tymczasem formalnie nigdy
+nie był liderem zespołu. Zespołem nawigacyjnym kierowała Marta Olszewska, nasza
+Engineering Manager, a Bartek był seniorem z autorytetem technicznym, bez
+odpowiedzialności za ludzi, budżet czy planowanie sprintów. Faktycznie często
+doradzał i prowadził code review, ale nie podejmował decyzji o zadaniach i urlopach.
+Drugi problem to obecność. Bartek niemal przez cały czas pracował zdalnie i bardzo
+rzadko pojawiał się w biurze oraz w laboratorium testowym. Na testy terenowe
+jeździło kilka osób z zespołu, ale on nie, bo „nie miał możliwości”. Nie odbierał też
+telefonu poza godzinami, które sam ustalił jako dostępne, i bywało, że czekaliśmy
+dzień na odpowiedź w sprawie awarii. W zespole, w którym pracuje się z fizycznym
+sprzętem i rozwiązuje problemy na miejscu, to bardzo utrudniało współpracę.
+Jarosław Duda, inżynier oprogramowania, Poznan Robotics, 3/11/2026

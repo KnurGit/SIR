@@ -1,0 +1,19 @@
+Opinia z przebiegu współpracy – audyt 2023
+Oct 20, 2026
+Na prośbę Pana Grabowskiego przekazuję krótką informację z przebiegu współpracy. W roku
+2023 nasza jednostka prowadziła ocenę bezpieczeństwa funkcjonalnego projektu hamulca
+postojowego w firmie AutoSafe Components, w którym Pan Grabowski pełnił rolę Functional
+Safety Managera.
+Dokumentacja procesu była kompletna, plan bezpieczeństwa aktualny, a odpowiedzi na nasze
+zapytania udzielane były terminowo. Zidentyfikowaliśmy kilka niezgodności średniej wagi,
+dotyczących głównie analizy zależnych awarii (DFA) i śledzenia wymagań do testów, które
+zostały zamknięte w uzgodnionym czasie.
+Zgodnie z naszą polityką nie wydajemy ocen indywidualnych pracowników klienta i ta informacja
+nie stanowi rekomendacji. Potwierdzam jedynie, że współpraca przebiegała w sposób
+profesjonalny, a spotkania odbywały się zdalnie lub w siedzibie AutoSafe w Gliwicach.
+W trakcie oceny nie przeprowadzano weryfikacji na torze testowym ani u klienta końcowego –
+zakres naszej pracy obejmował przegląd dokumentacji, wywiady z zespołem oraz próbkowanie
+dowodów weryfikacji.
+Dr. Klaus Hoffmann
+Lead Assessor
+SafeCert GmbH

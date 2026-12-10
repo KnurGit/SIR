@@ -1,0 +1,25 @@
+Informacja o zakresie prac
+Alicja Wrona
+Autor: Joanna Biel
+Rzeszów, 10 listopada 2026 r.
+Potwierdzenie zakresu współpracy z osobą: Alicja Wrona. Obserwowałam trzy przeglądy
+integracyjne oraz jedno przekazanie wersji. Alicja przygotowywała listę zmian i numery
+nagrań, lecz zadania dotyczące mechaniki przekazywała konstruktorowi. Nie uczestniczyłam w
+jej wcześniejszych wdrożeniach u klientów. Moja perspektywa obejmuje tylko zadania, w
+których uczestniczyły obie strony; nie jest to całościowa rekomendacja zawodowa.
+Kandydat opisuje projekt następująco: „W projekcie Korytarz-7 połączyłam lokalizację lidarową
+ze sterownikiem podwozia. Dodałam odtwarzanie nagrań z utratą pakietów i wykazałam, że
+część zatrzymań wynikała z niespójnego czasu sensorów. Po poprawce przeprowadziliśmy 40
+przejazdów po tej samej trasie i porównaliśmy logi przed zmianą oraz po niej.”. Materiały
+omawialiśmy w zespole, a końcowe ustalenia zapisywano w dokumentacji etapu. Nie wszystkie
+elementy były wykonywane samodzielnie przez jedną osobę i z tego powodu rozdzielam udział
+w projekcie od odpowiedzialności za cały rezultat.
+W dokumentach roboczych pojawiały się określenia ROS 2 oraz Robot Operating System 2.
+Przy porównywaniu zapisów należy ustalić, czy odnoszą się do tej samej umiejętności i tej
+samej wersji narzędzia. Sama nazwa nie określa poziomu samodzielności. Nie weryfikuję w tej
+opinii certyfikatów, wszystkich wcześniejszych stanowisk ani pełnej listy umiejętności z CV. W
+obszarach, których nie obserwowano, nie przypisuję ani oceny pozytywnej, ani negatywnej.
+Joanna Biel
+koordynatorka odbiorów
+040201 | Materiał syntetyczny do ćwiczenia SIR
+1

@@ -1,0 +1,35 @@
+UGV
+Autor
+Jan Kozioł
+koordynator
+odbiorów
+Gliwice, 10
+listopada 2026 r.
+Informacja o zakresie prac
+Eliza Kurek
+Potwierdzenie zakresu współpracy z osobą: Eliza Kurek. Pracowałem z Elizą
+przy dwóch wersjach obudowy. Moja rola ograniczała się do sprawdzenia
+rozmieszczenia złączy. Obie wersje powstawały w CATIA, ale nie
+sprawdzałem jej umiejętności w Siemens NX. Moja perspektywa obejmuje
+tylko zadania, w których uczestniczyły obie strony; nie jest to całościowa
+rekomendacja zawodowa.
+Kandydat opisuje projekt następująco: „W projekcie Kaseta-R
+zaprojektowałam wysuwany moduł elektroniki. Wspólnie z zespołem
+embedded ustaliłam promienie gięcia przewodów i kolejność wypinania
+złączy. Wersja próbna ujawniła kolizję podczas otwierania pokrywy, którą
+usunęłam przed wykonaniem obudowy z blachy.”. Materiały omawialiśmy w
+zespole, a końcowe ustalenia zapisywano w dokumentacji etapu. Nie
+wszystkie elementy były wykonywane samodzielnie przez jedną osobę i z
+tego powodu rozdzielam udział w projekcie od odpowiedzialności za cały
+rezultat.
+W dokumentach roboczych pojawiały się określenia CATIA oraz modelowanie
+parametryczne CAD. Przy porównywaniu zapisów należy ustalić, czy odnoszą
+się do tej samej umiejętności i tej samej wersji narzędzia. Sama nazwa nie
+określa poziomu samodzielności. Nie weryfikuję w tej opinii certyfikatów,
+wszystkich wcześniejszych stanowisk ani pełnej listy umiejętności z CV. W
+obszarach, których nie obserwowano, nie przypisuję ani oceny pozytywnej,
+ani negatywnej.
+Jan Kozioł
+koordynator odbiorów
+040205 | Materiał syntetyczny do ćwiczenia SIR
+1

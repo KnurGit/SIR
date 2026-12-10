@@ -1,0 +1,31 @@
+OPINIA / REFERENCJE ZAWODOWE
+Ocena współpracy przy wdrożeniu
+Osoba oceniana: Filip Zieliński
+Autor opinii: Barbara Kowal, przełożona / przełożony projektu (fikcyjnie)
+Znam Filip Zieliński z pracy przy projekcie „Uruchomienie floty 24 AMR” w firmie FleetBridge
+Operations, gdzie byłam osobą odpowiedzialną za ocenę rezultatów zespołu. Mieliśmy styczność
+przede wszystkim z tematami dotyczącymi Scrum, backlog, FAT/SAT, koordynacja zmian i analiza ryzyk
+na obiektach klienta. W szczególności mogę potwierdzić, że potrafi ułożyć plan wdrożenia z ludźmi o
+odmiennych interesach i wyraźnie eskaluje blokery. W trakcie wspólnych przeglądów zwracał uwagę na
+możliwość odtworzenia wyniku testu, a pytania o niejasności zapisywał jako osobne zadania. Takie
+postępowanie pomagało uniknąć nieporozumień pomiędzy osobami mającymi inne obowiązki
+techniczne.
+Ważnym przykładem jest zadanie polegające na tym, aby przygotowanie harmonogramu odbiorów
+zmianowych i uzgadnianie okien testowych z utrzymaniem ruchu. Dzięki zaangażowaniu kandydata lub
+kandydatki zmniejszył liczbę otwartych zadań odbiorowych przez codzienny przegląd blokad
+operacyjnych. Z mojej perspektywy był to rezultat cierpliwej pracy, a nie pojedynczego efektownego
+pomysłu. Doceniam zdolność do powracania do wcześniejszych założeń po pojawieniu się nowych
+danych i gotowość wyjaśnienia zespołowi, skąd wynikała konkretna zmiana. Takie zachowanie jest
+szczególnie pomocne w robotyce, w której mechanika, software i eksploatacja spotykają się przy
+jednym urządzeniu.
+Oceniam tę kandydaturę pozytywnie w zakresie czynności, które mogłem lub mogłam bezpośrednio
+obserwować. Nie oznacza to automatycznie potwierdzenia wszystkich twierdzeń z dokumentów
+aplikacyjnych; szczegółowy zakres odpowiedzialności warto standardowo zweryfikować w rozmowie i
+w repozytorium projektu. Gdybym ponownie kompletowała zespół do podobnych zadań, chętnie
+rozważyłabym współpracę z Filip Zieliński. Za szczególnie przydatne uważam doświadczenie związane z
+„Procedura powrotu po awarii”, gdzie również ważne były testy, dokumentacja i współpraca z
+pozostałymi specjalizacjami.
+Barbara Kowal, przełożona / przełożony projektu (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

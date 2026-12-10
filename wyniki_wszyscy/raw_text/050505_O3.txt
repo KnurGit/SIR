@@ -1,0 +1,16 @@
+Opinia – dr inż. Paweł Malec, adiunkt, Katedra Automatyki i Robotyki AGH
+Kraków, 05.11.2026
+Współpracuję z Tomaszem Kowalczykiem od 2024 roku jako współautor publikacji dotyczącej
+estymacji poślizgu kół z wykorzystaniem rozszerzonego filtru Kalmana oraz jako opiekun
+laboratorium robotów mobilnych, w którym znajduje się platforma Husky.
+Chciałbym przedstawić kilka obiektywnych faktów. Eksperymenty na platformie Husky odbyły się
+w ramach dwóch kampanii pomiarowych (łącznie ok. 12 dni w 2024 i 2025 r.); przygotowanie
+robota i oprogramowania ROS do eksperymentów wykonywali w większości inżynierowie
+laboratorium, Tomasz dostarczał parametry i algorytmy w postaci skryptów. Większość jego
+badań opiera się na symulacjach. W publikacji MMAR Tomasz był odpowiedzialny za część
+teoretyczną i analizę danych, ja za eksperymenty.
+Tomasz jest osobą punktualną i uprzejmą, dobrze pisze teksty naukowe po angielsku. W pracy
+zespołowej bywa zdystansowany, preferuje samodzielną pracę. Nie posiada jeszcze stopnia
+doktora – stopień zostanie nadany po obronie rozprawy. Nie mam zastrzeżeń co do jego
+uczciwości naukowej; ocena przydatności do projektu przemysłowego wykracza poza moją
+wiedzę.

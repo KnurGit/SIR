@@ -1,0 +1,49 @@
+Osoba oceniana
+Proponowana rola
+Okres współpracy
+Autor opinii
+KARTA OPINII O KANDYDACIE
+Magdalena Wrona
+Inżynier integracji i testów
+11.2024 – 12/2025
+Ireneusz Kozioł – koordynator testów
+Kryterium
+komunikacja techniczna
+samodzielność
+rozwiązywanie problemów
+planowanie pracy
+dokładność i jakość
+reagowanie na informację zwrotną
+Ocena (1–5)
+5
+3
+4
+3
+1
+3
+Opinia opisowa
+Opinia dotyczy osoby: Magdalena Wrona, ktora w okresie od 11.2024 do 12/2025 pracowala w firmie
+Warehouse Dynamics S.A. Moja rola w tamtym czasie: koordynator testow. Mam wyrobione zdanie o pracy tej
+osoby, choc nie wszystkie obszary obserwowalem w rownym stopniu, dlatego prosze traktowac ja jako opinie
+czastkowa.
+Zadania powierzone jej w projekcie „Automatyczne testy regresji w pytest” (zestaw testów węzłów ROS 2
+uruchamianych po każdej zmianie w repozytorium) były wykonywane na poziomie zgodnym z oczekiwaniami.
+Nie były to jednak zadania wymagające rozwiązań wykraczających poza przyjęte standardy, więc trudno mi
+ocenić, jak ona poradziłaby sobie z problemem nietypowym.
+W dokumentach aplikacyjnych Magdalena wskazuje ze kierowala projektem „Stanowisko HIL do testow
+sterownika”. W mojej ocenie byla to rola wykonawcy wybranych zadan, a decyzje organizacyjne podejmowal
+kierownik projektu. Moglo tu dojsc do nieporozumienia w nazewnictwie rol ale chcialem to wyraznie
+zaznaczyc.
+Do mocnych stron zaliczyłbym to, że Magdalena spokojnie i systematycznie podchodzi do awarii i szybko
+znajduje przyczynę. Z drugiej strony zdarza się jej pomijać szczegóły, przez co potrzebne były poprawki. Na tle
+zespołu Magdalena wyróżniała się raczej solidnością niż błyskotliwością, a wyniki były stabilne i
+przewidywalne.
+Laczny staz zawodowy tej osoby oceniam na 4 lata, choc w dokumentach morze to wygladac nieco inaczej.
+Wydaje mi sie tez, ze Magdalena sprawdza sie lepiej w obszarze: Inzynier danych i symulacji niz w roli:
+Inzynier integracji i testow, co warto wziac pod uwage.
+Nie mam podstaw, by jednoznacznie polecic lub odradzic te osobe. Wiele zalezy od zespolu i zakresu
+obowiazkow: przy jasno okreslonych zadaniach Magdalena sprawdzi sie dobrze, przy wiekszej autonomii
+potrzebny bedzie nadzor. Opinie wystawiam 20.9.2026 na prosbe zainteresowanej. Kontakt: (48) 724837134.
+Podpis: Ireneusz Kozioł
+koordynator testów
+tel. (48) 724837134

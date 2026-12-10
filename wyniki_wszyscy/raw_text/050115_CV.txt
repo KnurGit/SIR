@@ -1,0 +1,36 @@
+Curriculum Vitae
+Krzysztof Wróbel
+Nr ID: 050115 // Status zawodowy: Freelancer // Stanowisko docelowe: Game Designer (GD)
+Wiek: 35 lat | Portfolio: https://portfolio.gamedev.pl/15
+Adres e-mail: krzysztof.wrobel.vision@gmail.com | Telefon: +48 799 001 122 / 0048 799 001 122
+Lokalizacja: Kraków, Polska
+I. PODSUMOWANIE ZAWODOWE I DOROBEK
+Główny twórca sukcesu gry z Top 100 sprzedaży na Steam (ocena Metacritic 9.2), biegły w architekturze systemów i C#.
+Główny gatunek: MMO/RPG // Staż w branży: 4,5 lat // Tytuły komercyjne: 2
+Gry niezależne (Indie): 2 // Największy zespół: 15 os. // Średnia Metacritic: 5,4/10
+Hity Top 100: Nie // Nagrody: Nie // Zatrudnienie: obecne/ostatnie studio: 2021 - 2025; poprzedni projekt: maj 2019 - grudzien
+2020
+II. Edukacja i certyfikaty
+Wykształcenie: Średnie – kierunek: Ogólnokształcące (Uczelnia branżowa GameDev: Nie) // Certyfikat (silnik / metodologia):
+Brak // Cert. graficzny: Brak
+Szkolenia VR/AR: Nie // Szkolenia z bezpieczeństwa i accessibility gracza: Nie
+III. PSYCHOMETRIA I STYL PRACY ZESPOŁOWEJ
+Wielka Piątka – cechy osobowości (1-5): Otwartość: 2 / 5 | Ugodowość: 1 / 5 | Sumienność: 2 / 5 | Ekstrawersja: 5 / 5 |
+Neurotyczność: 4 / 5 | Odporność na stres: 2 / 5 // Komunikacja: Bezpośredni // Stosunek do krytyki: Defensywne
+Wolę pracować w zespole: Mały Indie // Języki komunikacji: PL, EN.
+IV. Kompetencje twarde
+Główne środowisko pracy: Unreal Engine 5 (w projektach także: UE5, Unrela 5, silnik Epica) // Programowanie: Brak //
+Oprogramowanie graficzne: Brak
+Samoocena (1-5): Matematyka 3D: 1 / 5, Fizyka: 1 / 5, Shadery: 1 / 5, Optymalizacja: 1 / 5, CI/CD: 1 / 5, Wersjonowanie: 1 / 5,
+Architektura: 2 / 5, AI w grach: 1 / 5.
+Matematyka 3D: 1 / 5 Fizyka: 1 / 5
+Shadery: 1 / 5 Optymalizacja: 1 / 5
+CI/CD: 1 / 5 Wersjonowanie: 1 / 5
+Architektura: 2 / 5 AI w grach: 1 / 5
+V. Dostępność, finanse i BHP
+Forma współpracy: Kontrakt // Tryb pracy: Zdalnie (CET) // Chęć relokacji: Nie
+Akceptacja crunchu: 1 / 5 // Wypowiedzenie: 0 miesięcy // Dostępność: 6 miesięcy
+Oczekiwania płacowe: 17000 PLN/mies. (netto) // Sprzęt własny: Nie (brak_mocnego_hardware = True) // Stan wzroku: Brak
+Kręgosłup: 3 / 5 // Cieśń nadgarstka: 2 / 5 // Lęki / fobie: Brak
+Schorzenia przewlekłe: 2 / 5 // Fotosensywność w testach: False // Ograniczenia NDA: Konkurencja, Były Pracodawca
+Wymagania ergonomiczne: Brak.

@@ -1,0 +1,48 @@
+Marta Dąbrowska-Lis
+Wrocław
+tel. 601 472 388
+marta.dabrowska.lis@poczta-mail.pl
+Zespół Rekrutacyjny
+Projekt R&D – autonomiczna platforma mobilna AMR
+Wrocław, 28.10.2026 r.
+Dotyczy: aplikacji na stanowisko Inżyniera Elektroniki Wbudowanej (Embedded)
+Szanowni Państwo,
+z dużym zainteresowaniem przeczytałam ogłoszenie dotyczące budowy zespołu projektowego,
+który ma opracować nową autonomiczną platformę mobilną AMR. Chciałabym zgłosić swoją
+kandydaturę na stanowisko Inżyniera Elektroniki Wbudowanej, ponieważ jest to dokładnie obszar,
+w którym pracuje od kilku lat i w którym czuje sie najpewniej. Od maja 2023 roku pracuje w firmie
+LogiBot Systems, gdzie odpowiadam za firmware sterowników napędów oraz modułu BMS w robotach
+transportowych klasy 600 kg.
+Na codzien zajmuje sie oprogramowaniem mikrokontrolerow z rodziny STM32 pracujacych
+pod kontrola systemu czasu rzeczywistego, a takze projektowaniem i diagnostyka sieci CAN oraz
+EhterCAT. Duza czesc mojej pracy to szukanie bledow na styku elektroniki i oprogramowania –
+zakłócenia na wiązce, gubione ramki, niestabilne zasilanie. Lubie te momenty, kiedy po kilku
+godzinach z oscyloskopem i analizatorem magistrali udaje sie znalezc przyczyne problemu, ktory
+wczesniej wszyscy uznawali za „losowy”.
+W poprzedniej firmie (Termasys, 2019-2023) pisałam oprogramowanie dla sterowników pomp
+ciepła w C i C plus plus, implementowałam Modbus RTU i magistralę CAN, a także uczestniczyłam
+w przygotowaniu dokumentacji do deklaracji zgodności CE. Dzięki temu wiem jak ważne są normy i
+powtarzalne procedury testowe – ta wiedza bardzo przydała mi się później przy integracji obwodów
+bezpieczeństwa robota (E-STOP, skanery laserowe, Safety PLC). W sumie mam za sobą ponad 5 lat
+pracy przy robotach i napędach a uczestniczyłam we wdrożeniu ponad dwudziestu robotów u
+klientów w Polsce i w Czechach.
+Wiem, że w Państwa projekcie elektronika pokładowa będzie ściśle współpracować z warstwą
+Robot Operating System 2. Mam doświadczenie w tworzeniu węzłów ROS łączących magistralę CAN
+z resztą systemu – jestem autorką małej biblioteki open-source, która tłumaczy ramki CANopen na
+wiadomości ROS2. Programuję w CPP17 na poziomie eksperckim, dobrze znam też Pytom, którego
+używam głównie do narzędzi testowych i automatyzacji stanowisk pomiarowych. W domu mam
+własne stanowisko do prototypowania – stację lutowniczą na gorące powietrze, mikroskop i zasilacz
+laboratoryjny – więc szybkie zmontowanie i uruchomienie prototypu PCB nie jest dla mnie problemem.
+Zdaję sobie sprawę, że praca przy wdrożeniach wymaga mobilności. Jestem gotowa na wyjazdy
+do zakładów klientów nawet w 50% czasu, posiadam prawo jazdy kat. B oraz uprawnienia SEP do 1 kV.
+Napewno ważne jest dla mnie także to, że zespół będzie pracował częściowo w trybie hybrydowym –
+najlepiej pracuje mi się w laboratorium, przy sprzęcie, ale dokumentację i analizy wolę przygotowywać
+w spokoju z domu. Mój okres wypowiedzenia wynosi jeden miesiąc, więc mogłabym dołączyć do
+zespołu od 01/12/2026.
+Uważam się za osobę sumienną i dokładną: dokumentuję każdy pomiar, piszę testy jednostkowe
+dla sterowników i nie lubię zostawiać rozwiązań „na słowo honoru”. Chętnie opowiem więcej o
+swoich projektach podczas rozmowy i pokażę działające prototypy. Dziękuję za poświęcony czas i
+rozpatrzenie mojej kandydatury.
+Z wyrazami szacunku,
+Marta Dąbrowska-Lis
+tel: 0048601472388

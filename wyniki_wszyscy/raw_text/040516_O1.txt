@@ -1,0 +1,16 @@
+WYDZIAŁ ELEKTRONIKI I TECHNIK INFORMACYJNYCH
+Warszawa, 25.10.2026
+Opinia
+Pani Patrycja Wieczorek od 2023 roku prowadzi dział infrastruktury w zespole „WarsAuto”,
+którego jestem opiekunem. W tym czasie całkowicie zmieniła sposób pracy zespołu – wprowadziła
+konteneryzację, ciągłą integrację i uporządkowane zarządzanie danymi z przejazdów. Przed jej
+przyjściem przygotowanie środowiska dla nowego członka zajmowało kilka dni, obecnie zajmuje
+około godziny.
+Pani Patrycja jest osobą bardzo samodzielną, odpowiedzialną i zorganizowaną. Rozwiązania,
+które wprowadza, są dobrze udokumentowane i przemyślane pod kątem utrzymania. Na zawodach
+odpowiadała za infrastrukturę i nagrywanie danych, a jej praca była dla zespołu kluczowa.
+Z pełnym przekonaniem rekomenduję Panią Patrycję na stanowisko związane z DevOps i
+infrastrukturą danych w zespole projektowym pojazdu autonomicznego.
+dr inż. Michał Gadomski
+opiekun naukowy zespołu „WarsAuto”
+Wydział Elektroniki i Technik Informacyjnych

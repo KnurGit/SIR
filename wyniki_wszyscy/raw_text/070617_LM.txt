@@ -1,0 +1,32 @@
+List motywacyjny – Aleksandra Kamińska
+W dokumentacji stosuję zamiennie oznaczenia: Doker / Do
+W dokumentacji stosuję zamiennie oznaczenia: Doker / Doker, Kubernetes / K8s.
+Szanowni Państwo,
+aplikuję na stanowisko Inżynier MLOps. Poniżej najważniejsze informacje:
+• Doświadczenie: 4 lat w obszarze wdrażaniem modeli, konteneryzacją i utrzymaniem pipeline'ów ML
+• Obecne zatrudnienie: DataPipeline Sp. z o.o.
+• Osiągnięcia:
+– wdrożenie 15 modeli ML w produkcji
+– skrócenie czasu deploymentu z 2h do 5min
+• Technologie: Docker, Docker / Doker, Kubernetes / K8s, Python, C++, Linux, Git, Docker
+• Wykształcenie: UWr, mgr
+• Kontakt: 614 715 816 / +48 614-715-816, a.kaminska@mlops.pl
+Chętnie odpowiem na dodatkowe pytania podczas rozmowy.
+Z poważaniem,
+Aleksandra Kamińska
+Chętnie dzielę sie wiedzą z młodszymi kolegami i uczę się od osób z dłuższym doświadczeniem.
+Regularnie śledzę nowinki branżowe i czytam dokumentację, aby nieustannie rozwijać kompetencje.
+Moje podejście opiera się na rzetelności, transparentności i konsekwencji w dążeniu do celu.
+Pracę w zespole traktuję jako okazję do wymiany wiedzy i wspólnego rozwiązywania problemów.
+Znam wagę dokumentacji technicznej i prowadzę ją na bieżąco, aby kolejne osoby mogły kontynuować
+pracę.
+Uważam, że każdy projekt to okazja do nauki — zarówno z sukcesów, jak i z porażek.
+Gotów jestem podjąć dodatkowe wyzwania i rozwijać się w obszarach wymagających uzupełnienia
+kompetencji.
+W codziennej pracy stawiam na konkret i mierzalne rezultaty, a nie na deklaracje bez pokrycia.
+Jestem gotów zaangażować się w długofalowy rozwój firmy, nie tylko w pojedyncze projekty.
+Dobra inżynieria wymaga cierpliwości, pokory wobec złożoności i gotowości do iteracji.
+Cenię jasną komunikację i czytelne rozdzielenie odpowiedzialności między członkami projektu.
+Potrafię pracować samodzielnie i w zespole wielodyscyplinarnym, dostosowując styl do potrzeb.
+Uważam, że odpowiedzialność za końcowy produkt spoczywa na całym zespole, nie na pojedynczej osobie.
+Kontakt dodatkowy: 614 715 816 / +48 614-715-816. Daty: 03.2021, marzec 2021, 2021-03.

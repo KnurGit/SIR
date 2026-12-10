@@ -1,0 +1,20 @@
+Od: Joanna Brzezińska <joanna.brzezinska@aerocontrollabs.example>
+Do: rekrutacja@navigator-projekt.example
+Data: 2026-10-02
+Temat: Opinia – Natalia Woźniak
+Dzień dobry,
+Opinia została sporządzona na potrzeby procesu rekrutacyjnego i ma charakter informacyjny.
+Przedstawiam w niej fakty dotyczące udziału kandydatki: Natalia Woźniak w realizowanych
+przez nas pracach, bez formułowania rekomendacji.
+Natalia pracowała w wymiarze 0,6 etatu, łącząc pracę z doktoratem. Realizowała zadania
+związane z regulatorami w dwóch projektach. W ciągu ostatniego roku zrealizowała 14 z 17
+zaplanowanych zadań; pozostałe przesunięto z uwagi na terminy konferencyjne. Dokumentacja
+jej rozwiązań była szczegółowa pod względem matematycznym. Uczestniczyła w spotkaniach
+zespołu w wyznaczonych dniach obecności w biurze. W okresie współpracy nie odnotowano
+naruszeń zasad bezpieczeństwa informacji ani procedur obowiązujących w organizacji.
+Ogólnie współpracę oceniam jako poprawną. Szczegółowe pytania techniczne warto skierować
+do osób, które pracowały bezpośrednio przy kodzie lub sprzęcie.
+Pozdrawiam,
+Joanna Brzezińska
+Kierownik projektu | AeroControl Labs sp. z o.o.
+Okres współpracy: 2022-02 – 2026-06

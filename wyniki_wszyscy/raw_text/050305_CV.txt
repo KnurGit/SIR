@@ -1,0 +1,103 @@
+Katarzyna Lis
+Konstruktor mechanik
+Kontakt
+k.lis@outlook.com
++48678231117
+Lublin
+Szkolenia i uprawnienia
+• Szkolenie Robot Operating System
+2 – ukończone (2025)
+• Kurs CAD- – w trakcie
+• Szkolenie z elektroniki i systemów
+wbudowanych – ukończone (2026)
+• Uprawnienia elektryczne SEP E1
+do 1 kV – ważne do 2030
+• Szkolenie BHP – ukończone (2024)
+• Certyfikat testowy ISTQB
+Foundation – ukończone (2023)
+Języki
+• polski (ojczysty)
+• angielski C1
+• angielski B1
+Mocne strony
+• Planowanie pracy
+• Dokładność i jakość
+• Reagowanie na informację zwrotną
+Portfolio i publikacje
+• github.com/klis-dev
+Podsumowanie zawodowe
+Konstruktor mechanik z 5 lat doswiadczenia w projektach robotyki mobilnej (AMR/AGV).
+Specjalizacja: mechanika. Poziom ekspercki: analizy MES. Szukam roli w zespole
+projektowym, w ktorym bede mogla laczyc praktyke inzynierska z praca zespolowa. Rola
+alternatywna: Inzynier integracji i testow.
+Doświadczenie zawodowe
+Inżynier, AutoMove Systems Lublin
+luty 2025 – do dziś
+(cid:127) Chwytak do palet: konstrukcja mechanizmu podnoszącego z siłownikiem liniowym oraz
+dokumentacja CAD 3D do produkcji
+(cid:127) Obudowa modułu LiDAR: konstrukcja obudowy z tłumieniem drgań i dostępem
+serwisowym oraz wydruk prototypów w druku 3D.
+Specjalista, Warehouse Dynamics S.A. Lublin
+11.2022 – 1.2025
+(cid:127) Analiza wytrzymałościowa ramy: symulacje MES w Ansys i optymalizacja masy
+konstrukcji o 12%
+(cid:127) Rama i zawieszenie platformy AMR: projekt ramy z profili aluminiowych i zawieszenia kół
+napędowych w SolidWorks wraz z dokumentacją wykonawczą.
+Projekty inżynierskie
+Chwytak do palet
+(cid:127) Rola: wykonawca. Konstrukcja mechanizmu podnoszącego z siłownikiem liniowym oraz
+dokumentacja CAD do produkcji.
+Obudowa modułu LiDAR
+(cid:127) Rola: wykonawca. Konstrukcja obudowy z tłumieniem drgań i dostępem serwisowym oraz
+wydruk prototypów w druku 3D.
+Analiza wytrzymałościowa ramy
+(cid:127) Rola: lider projektu. Symulacje MES w Anysys i optymalizacja masy konstrukcji o 12%.
+Rama i zawieszenie platformy AMR
+(cid:127) Rola: wykonawca. Projekt ramy z profili aluminiowych i zawieszenia kół napędowych w
+SolidWroks wraz z dokumentacją wykonawcza.
+Wykształcenie
+Politechnika Krakowska, kierunek: Mechanika i budowa maszyn
+ukończone 2021-02
+(cid:127) Studia i stopnia (inżynier). Praca dyplomowa z zakresu: mechanika.
+Umiejętności techniczne
+ROS 2 ★★★☆☆
+Pyhton 3 ★★★☆☆
+Lunix i narzedzia developerskie ★★★☆☆
+CAD 3D / SolidWorks ★★★★★
+SLAN i lokalizacja (lidar) ★★★☆☆
+Testowanie i diagnostyka ★★★☆☆
+Narzędzia dodatkowe: SolidWorks, CAD, analiza MES (Ansys), druk 3D, tolerancje i
+pasowania, dobór napędów.
+Doświadczenie aplikacyjne
+Projekty ukończone
+AMR/AGV
+Wdrożenia ROS 2
+Integracje sprzęt–software
+SLAM / percepcja
+Prototypy PCB
+Projekty CAD zrealizowane
+Udokumentowane testy
+7
+podstawowe
+podstawowe
+podstawowe
+podstawowe
+średnie
+średnie
+brak
+Dostępność i informacje dodatkowe
+Dostępne godziny tygodniowo
+Możliwy start
+Forma współpracy
+Praca w laboratorium
+Testy terenowe
+Wyjazdy
+Ograniczenia
+40 h
+2027-02-23
+pełny etat
+tak, po uzgodnieniu terminów
+tak
+tak
+wymagam stanowiska z ergonomicznym fotelem
+i drugim monitorem

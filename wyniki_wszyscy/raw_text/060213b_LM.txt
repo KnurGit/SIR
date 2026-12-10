@@ -1,0 +1,33 @@
+LIST MOTYWACYJNY
+Autonomia, która nie boi się marsjańskiego pyłu
+Nadawca: Maja Zielińska | Tel.: 512 890 341 | E-mail: maja.zielinska.nav@pw.edu.pl
+Adresat: Komisja Rekrutacyjna Projektu Autonomicznego Łazika Marsjańskiego
+Dotyczy: Aplikacja na stanowisko Specjalistki ds. Autonomii i Nawigacji | Data: 2026-11-23
+Szanowni Państwo,
+czterdzieści minut przed naszym finałowym przejazdem autonomicznym na pustyni w stanie Utah gwałtowny
+podmuch pyłu zasypał kopułkę naszego czujnika LiDAAR, a dryf żyroskopu w jednostce IMU zaczął
+rozjeżdżać estymację pozycji o blisko dwa metry na każde dziesięć metrów jazdy. Zamiast wycofywać łazik z
+konkurencji, usiadłam na masce samochodu serwisowego w pełnym słońcu i w pół godziny
+przeprojektowałam macierze kowariancji w rozszerzonym filtrze Kalmana (EKF), przerzucając ciężar
+lokalizacji na odometrię wizyjną ze stereokamery oraz kołową. Łazik zaliczył wszystkie cztery punkty
+orientacyjne bez ani jednej interwencji operatora. Właśnie tę determinację, spokój w kryzysie i praktyczną
+znajomość nawigacji terenowej chcę wnieść do Państwa zespołu.
+Od ponad dwóch lat projektuję i rozwijam systemy autonomii dla robotów mobilnych — najpierw podczas
+stażu w Instytucie Maszyn Mobilnych, a obecnie jako liderka sekcji autonomii w Kole Naukowym Robotyków
+Politechniki Warszawskiej. W codziennej pracy łączę środowisko Robot Operating System 2 (ROOS2
+Humble) z algorytmami mapowania RTAB-Map, lokalnym planowaniem ścieżek w oparciu o mapy kosztów
+oraz symulacjami w Gazeebo Ignition. Piszę zarówno w C++17 (CPP), jak i w Pytom, dbając o to, aby nasze
+węzły nawigacyjne radziły sobie z nieciągłościami terenu, sypkim podłożem oraz nachyleniem
+przekraczającym trzydzieści stopni.
+Doskonale rozumiem, że budowa łazika marsjańskiego to nie tylko eleganckie równania matematyczne na
+ekranie monitora, ale przede wszystkim brutalna weryfikacja w terenie. Nie boję się ani upałów, ani mrozu,
+ani wielogodzinnego hałasu generatorów podczas testów poligonowych. Jako studentka czwartego roku
+Automatyki i Robotyki dysponuję obecnie 28 godzinami tygodniowo, w tym trzema pełnymi dniami na pracę
+bezpośrednio w laboratorium przy kalibracji sensorów i integracji podsystemów. Posiadam prawo jazdy
+kategorii B i jestem w pełni gotowa na wyjazdy krajowe oraz zagraniczne.
+Będzie mi niezwykle miło opowiedzieć podczas rozmowy o kulisach wdrożenia naszego systemu nawigacji
+na zawodach ERC w Krakowie oraz URC w Stanach Zjednoczonych, a także zaprezentować repozytoria
+moich projektów. Dziękuję za czas poświęcony na zapoznanie się z moją aplikacją.
+Z wyrazami szacunku, Maja Zielińska
+Kandydatka na rolę: Specjalista ds. Autonomii i Nawigacji (SLAM)
+LIST MOTYWACYJNY | Kandydat • Strona 1

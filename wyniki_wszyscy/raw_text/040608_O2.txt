@@ -1,0 +1,25 @@
+Od:
+Do:
+Data:
+Temat:
+Adrian Wilk <aian.wilk@example.com>
+rekrutacja@kestrel-dynamics.example.com
+2026-10-27
+Re: Prośba o opinię – Natalia Krawczyk
+Dzień dobry,
+współpracuję z Natalią przy integracji modeli z robotami. Poproszono mnie o opinię i
+postaram się być obiektywny, choć moja ocena jest raczej krytyczna.
+Model detekcji palet, który Natalia przedstawia jako swoje osiągnięcie, to w dużej mierze
+gotowa implementacja PointNet++ z publicznego repozytorium, dostrojona na naszych
+danych. Samodzielne projektowanie architektury czy debugowanie problemów z
+treningiem sprawia jej trudność – gdy model przestawał się uczyć, zwykle prosiła mnie o
+pomoc. Nie nazwałbym tego poziomem eksperckim w uczeniu maszynowym.
+Integracja z ROS2 również była po mojej stronie; Natalia przygotowywała wyłącznie plik z
+wagami modelu. Do tego bardzo źle znosi presję – przed terminami zamyka się w sobie i
+przestaje komunikować postępy. Pracuje dokładnie, ale potrzebuje dużego wsparcia
+technicznego. Nie wykluczam, że z czasem to się zmieni.
+Pozdrawiam,
+Adrian Wilk
+--
+Adrian Wilk
+Senior Robotics Engineer, Vistula Robotics Lab

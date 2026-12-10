@@ -1,0 +1,23 @@
+Marta Mazur
+marta.mazur@example.com
+Bydgoszcz, 12.11.2026
+Zespół projektowy – rekrutacja
+Dotyczy: aplikacja na stanowisko Inżynier Elektronik / Embedded
+Szanowni Państwo, w odpowiedzi na ogłoszenie na stanowisko Inżyniera Elektronika / Embedded
+składam swoją kandydaturę. Od pięciu lat pracuję z systemami wbudowanymi, a ostatnio z
+elektroniką dla robotów mobilnych, więc zadania opisane w ogłoszeniu są mi bliskie. Mam
+nadzieję, że będę mogła wnieść do zespołu nie tylko umiejętności techniczne, lecz także rzetelność
+i otwartość na uwagi innych.
+W MobileBot zaprojektowałam elektronikę robota mobilnego: sterowanie napędami, system
+zarządzania baterią (BMS) oraz płytkę łączącą czujniki. Napisałam do nich firmware w CPP z
+użyciem systemu operacyjnego czasu rzeczywistego Zephyr RTOS. Wcześniej, w SmartSense,
+projektowałam węzły czujnikowe zasilane z baterii, które pracują do osiemnastu miesięcy bez
+wymiany ogniw. Dzięki temu znam zarówno tematy związane z niskim poborem energii, jak i z
+niezawodnością w trudnych warunkach pracy. Zależy mi na tym, aby elektronika była
+zaprojektowana tak, by dało się ją łatwo diagnozować, a każdy etap miał jasno opisany sposób
+testowania.
+Lubie prace na styku sprzetu i oprogramowania i chetnie przejde przez caly proces: od schematu,
+przez plytke, do uruchomienia na robocie w terenie. Jestem dostępna od 15 stycznia 2027, przy
+miesięcznym okresie wypowiedzenia. Dziękuję za rozważenie mojej aplikacji i chętnie spotkam się
+na rozmowie.
+Z poważaniem, Marta Mazur, tel. +48 790-501-332

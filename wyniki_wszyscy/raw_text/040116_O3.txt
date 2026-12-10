@@ -1,0 +1,23 @@
+Normatech Szkolenia Techniczne Sp. z o.o.
+ul. Wrocławska 52, 44-100 Gliwice
+Opinia o uczestniczce szkolenia „ISO 13849 w praktyce”
+Gliwice, 21 października 2026
+Pani Joanna Kalinowska uczestniczyła w prowadzonym przeze mnie szkoleniu „ISO 13849 w
+praktyce” w listopadzie 2025 roku. Szkolenie trwało cztery dni i obejmowało wyznaczanie
+wymaganego poziomu PLr, dobór kategorii architektury , obliczenia w programie SISTEAM oraz
+walidację według ISO13849-2. Grupa liczyła dwanaście osób, w większości konstruktorów
+maszyn i automatyków.
+Pani Kalinowska była jedną z dwóch osób w grupie, które przyszły z branży motoryzacyjnej. Od
+pierwszego dnia porównywała pojęcia normy maszynowej z ISO 26262 i pytała o miejsca, w
+których obie normy się rozchodzą, na pżykład o relację między wartością PFHd a metrykami
+sprzętowymi. Pytania były przygotowane, choć część z nich wykraczała poza program, więc
+omawialiśmy je w przerwach.
+W ćwiczeniu końcowym uczestnicy wyznaczali poziom PL dla funkcji zatrzymania awaryjnego
+przenośnika taśmowego. Pani Kalinowska wyznaczyła PLr z grafu ryzyka i przygotowała
+czytelną dokumentację obliczeń. Przy doborze kategorii i ocenie pokrycia diagnostycznego
+korzystała z podpowiedzi prowadzącego co w tej grupie było typowe. Test wiedzy na
+zakończenie zaliczyła, uzyskując 27 punktów z 30 możliwych.
+Opinie wystawiam na prosbe uczestniczki. Dotyczy ona wylacznie przebiegu szkolenia, a nie
+pracy zawodowej Pani Kalinowskiej, ktorej nie mialem okazji obserwowac.
+dr inż. Bogdan Rzepecki
+Trener i ekspert ds. bezpieczeństwa maszyn

@@ -1,0 +1,29 @@
+OPINIA / REFERENCJE ZAWODOWE
+Rekomendacja z projektu AMR
+Osoba oceniana: Piotr Wójcik
+Autor opinii: Elżbieta Kurcz, przełożona / przełożony projektu (fikcyjnie)
+Znam Piotr Wójcik z pracy przy projekcie „Obudowa czujnika głębokości” w firmie ProtoMechanika
+AMR, gdzie byłam osobą odpowiedzialną za ocenę rezultatów zespołu. Mieliśmy styczność przede
+wszystkim z tematami dotyczącymi Fusion 360, podstawy SolidWorks, dokumentacja 2D, druk 3D i
+montaż prototypów. W szczególności mogę potwierdzić, że szybko przygotowuje alternatywne modele
+i chętnie nanosi poprawki po testach. W trakcie wspólnych przeglądów zwracał uwagę na możliwość
+odtworzenia wyniku testu, a pytania o niejasności zapisywał jako osobne zadania. Takie postępowanie
+pomagało uniknąć nieporozumień pomiędzy osobami mającymi inne obowiązki techniczne.
+Ważnym przykładem jest zadanie polegające na tym, aby opracowanie modelu osłony z korektami dla
+druku 3D i prostym uchwytem montażowym. Dzięki zaangażowaniu kandydata lub kandydatki wykrył
+kolizję dwóch elementów w modelu przed wysłaniem do druku. Z mojej perspektywy był to rezultat
+cierpliwej pracy, a nie pojedynczego efektownego pomysłu. Doceniam zdolność do powracania do
+wcześniejszych założeń po pojawieniu się nowych danych i gotowość wyjaśnienia zespołowi, skąd
+wynikała konkretna zmiana. Takie zachowanie jest szczególnie pomocne w robotyce, w której
+mechanika, software i eksploatacja spotykają się przy jednym urządzeniu.
+Oceniam tę kandydaturę pozytywnie w zakresie czynności, które mogłem lub mogłam bezpośrednio
+obserwować. Nie oznacza to automatycznie potwierdzenia wszystkich twierdzeń z dokumentów
+aplikacyjnych; szczegółowy zakres odpowiedzialności warto standardowo zweryfikować w rozmowie i
+w repozytorium projektu. Gdybym ponownie kompletowała zespół do podobnych zadań, chętnie
+rozważyłabym współpracę z Piotr Wójcik. Za szczególnie przydatne uważam doświadczenie związane z
+„Rama demonstratora”, gdzie również ważne były testy, dokumentacja i współpraca z pozostałymi
+specjalizacjami.
+Elżbieta Kurcz, przełożona / przełożony projektu (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

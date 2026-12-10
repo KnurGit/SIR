@@ -1,0 +1,25 @@
+Informacja o zakresie prac
+Renata Król
+Autor: Jan Górka
+Warszawa, 10 listopada 2026 r.
+Potwierdzenie zakresu współpracy z osobą: Renata Król. Uczestniczyłem w przeglądach
+architektury prowadzonych przez Renatę. Koordynowała uzgodnienia interfejsów i kontakt z
+klientem. Nie miałem dostępu do całej struktury organizacyjnej programu. Moja perspektywa
+obejmuje tylko zadania, w których uczestniczyły obie strony; nie jest to całościowa
+rekomendacja zawodowa.
+Kandydat opisuje projekt następująco: „W programie UGV-Most przygotowałam plan integracji
+z demonstracjami częściowymi. Zamiast czekać na gotowość wszystkich podsystemów,
+ustaliliśmy wersje interfejsów i małe stanowiska zastępcze. Spory o zakres rozstrzygaliśmy w
+rejestrze decyzji z właścicielem i datą ponownego przeglądu.”. Materiały omawialiśmy w
+zespole, a końcowe ustalenia zapisywano w dokumentacji etapu. Nie wszystkie elementy były
+wykonywane samodzielnie przez jedną osobę i z tego powodu rozdzielam udział w projekcie od
+odpowiedzialności za cały rezultat.
+W dokumentach roboczych pojawiały się określenia ROS 2 oraz Robot Operating System. Przy
+porównywaniu zapisów należy ustalić, czy odnoszą się do tej samej umiejętności i tej samej
+wersji narzędzia. Sama nazwa nie określa poziomu samodzielności. Nie weryfikuję w tej opinii
+certyfikatów, wszystkich wcześniejszych stanowisk ani pełnej listy umiejętności z CV. W
+obszarach, których nie obserwowano, nie przypisuję ani oceny pozytywnej, ani negatywnej.
+Jan Górka
+koordynator odbiorów
+040217 | Materiał syntetyczny do ćwiczenia SIR
+1

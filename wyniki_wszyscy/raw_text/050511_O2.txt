@@ -1,0 +1,22 @@
+Formularz opinii o kandydacie
+Kandydat
+Autor opinii
+Stanowisko / relacja
+Data wystawienia
+Agnieszka Wrońska
+mgr inż. Szymon Dąbrowski
+dyrektor techniczny, AutoNav Systems Sp. z o.o.
+23 października 2026
+Treść opinii:
+Z przyjemnością rekomenduję Panią Agnieszkę Wrońską, która od września 2022 roku pracuje w naszej
+firmie na stanowisku inżyniera percepcji i nawigacji. W tym czasie stała się jedną z kluczowych osób w
+projekcie robota dostawczego. Samodzielnie zaprojektowała nasz stos lokalizacji oparty na fuzji lidara i
+IMU oraz zintegrowała go z Nav2, a jej rozwiązania znacząco poprawiły niezawodność robota w mieście.
+Szczególnie cenię jej podejście do testów: każdy problem opisuje, nagrywa w rosbagach i wraca do niego,
+aż znajdzie przyczynę. Jest bardzo dokładna, odpowiedzialna i potrafi jasno przedstawić wyniki zarówno
+inżynierom, jak i zarządowi. Uczestniczyła w licznych testach terenowych w trudnych warunkach
+pogodowych i nigdy nie narzekała na logistykę wyjazdów.
+W relacjach z zespołem jest koleżeńska i otwarta, chętnie mentoruje młodszych inżynierów. W naszej
+firmie rzeczywiście przez ostatni rok kierowała pięcioosobowym zespołem percepcji i wywiązała się z
+tego zadania bardzo dobrze. Z pełnym przekonaniem polecam ją do każdego zespołu zajmującego się
+autonomią robotów mobilnych.

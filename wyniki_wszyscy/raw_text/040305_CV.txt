@@ -1,0 +1,51 @@
+~$ whoami
+Agnieszka Lis
+> mechanical design engineer (junior) / Formula Student
+# agnieszka.lis.mech@gmail.com
+# +48 735-220-118
+# Kraków / gotowa do przeprowadzki
+# portfolio: agnlis.github.io/cad
+$ cat profil.md
+Świeżo upieczona absolwentka Mechatroniki (AGH). 4 lata w zespole Formula Student – odpowiadałam za
+zawieszenie i elementy z kompozytów. Lubię prototypowanie: od modelu w SolidWorks / Solid Works do
+części z drukarki 3D albo frezarki CNC w jeden tydzień.
+$ cat experience.md
+Junior Design Engineer [2025-10 → teraz]
+@ Rapid Proto Kraków sp. z o.o.
+modele 3D i rysunki wykonawcze uchwytów i oprzyrządowania
+przygotowanie plików do druku 3D (SLS, MJF) i obróbki CNC
+proste analizy statyczne w SW Simulation
+Praktyki [2024-07 → 2024-09]
+@ Krakowskie Zakłady Automatyki, Kraków
+dokumentacja techniczna stanowisk montażowych
+inwentaryzacja części w PDM
+$ cat skills.md
+cad: [SolidWorks (zaawansowany), Fusion 360, CATIA – podstawy]
+cae: [Ansys Workbanch – statyka, modalna; SW Simulation]
+manufacturing: [druk 3D FDM/SLS, CNC 3-osiowe (obsługa), laminowanie włókna węglowego, spawanie TIG –
+kurs]
+other: [GD&T – podstawy, Python (skrypty), MATLAB, KeyShot]
+$ cat edukacja.md
+Mechatronika, inż. [2021 → 2025]
+@ AGH, Wydział Inżynierii Mechanicznej i Robotyki
+średnia 4,38; praca: "Projekt i analiza MES zwrotnicy bolidu FS"
+Mechatronika, II st. [2025 → (przerwane)]
+@ AGH
+studia zawieszone od 02.2026
+$ cat projekty_studenckie.md
+AGH Racing (Formula Student) 2021–2025 – lider podzespołu zawieszenia (2024), zwrotnice, wahacze,
+mocowania amortyzatorów; zawody FS East, FS Czech
+ramię robota 6DOF (praca zespołowa) – konstrukcja mechaniczna, przekładnie cykloidalne drukowane 3D
+$ cat certyfikaty.md
+CSWA – Certified SolidWorks Associate (2023)
+prawo jazdy kat. B
+$ cat languages.md
+EN – C1 (CAE 2022)
+DE – A2
+PL – native
+$ cat misc.md
+dostępna od zaraz (2 tyg. wypowiedzenia)
+oczekiwania: 8 500 – 9 000 zł brutto
+lubię testy w terenie, nie mam ograniczeń zdrowotnych
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z
+Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO).

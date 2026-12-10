@@ -1,0 +1,14 @@
+KOLEŻANKA Z ROKU, WSPÓŁAUTORKA PROJEKTU
+Rzeszów, 1 listopada 2026
+Opinia o Ewie Sikorze
+Z Ewą studiuję na jednym roku i robiłyśmy razem projekt z przedmiotu Systemy operacyjne –
+prosty system monitorowania serwerów. Ewa odpowiadała za konfigurację serwera i skrypty, ja za
+aplikację w Pythonie. Swoją część zrobiła szybko i dobrze, a w razie problemów była dostępna nawet
+późnym wieczorem.
+Czasem Ewa zbyt szybko zakłada, że coś „na pewno działa”, i nie sprawdza do końca – raz przed
+prezentacją okazało się, że skrypt kopii zapasowych nie miał uprawnień do zapisu. Poprawiła to w
+kilka minut. Bywa też, że bierze na siebie dużo różnych zadań i potem musi je odkładać.
+Generalnie dobrze mi się z nią współpracowało, choć nie mogę powiedzieć, że wszystko było
+idealne. Ewa jest otwarta, pomocna i ma dużo zapału, ale wymaga jeszcze nabrania doświadczenia.
+Hanna Bober
+koleżanka z roku, współautorka projektu

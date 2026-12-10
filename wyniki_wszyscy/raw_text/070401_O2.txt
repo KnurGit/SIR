@@ -1,0 +1,25 @@
+Od:
+Do:
+Data:
+Temat:
+dr hab. inż. Jerzy Ostrowski, prof. uczelni <j.ostrowski@uczelnia.example>
+rekrutacja@autonotech.example
+Wrocław, dnia 15 października 2026 r.
+Opinia o absolwencie - mgr inż. M. Wróblewski
+Z przyjemnością rekomenduję Pana mgr. inż. Michała Wróblewskiego, którego miałem okazję
+prowadzić podczas realizacji pracy magisterskiej poświęconej fuzji danych z LiDAR-u i
+jednostki inercyjnej w lokalizacji robota terenowego. Praca została oceniona na ocenę bardzo
+dobrą, a jej wyniki przedstawiliśmy wspólnie na krajowej konferencji robotycznej.
+Pan Wróblewski wyróżniał się dużą samodzielnością i umiejętnością przekładania teorii na
+działający system. Samodzielnie zbudował stanowisko pomiarowe, przeprowadził kampanię
+pomiarową w terenie (również przy złej pogodzie) i przygotował porządne, powtarzalne
+narzędzia do analizy danych w Pythonie. Był też jednym z filarów studenckiego zespołu łazika
+marsjańskiego, odpowiadając za nawigację autonomiczną.
+Cenię go za rzetelność, pracowitość i kulturę osobistą. Jestem przekonany, że doskonale
+odnajdzie się w zespole budującym autonomiczną platformę terenową i będzie wartościowym
+członkiem każdego zespołu inżynierskiego zajmującego się robotyką mobilną. Rekomenduję go
+bez zastrzeżeń.
+--
+dr hab. inż. Jerzy Ostrowski, prof. uczelni
+promotor pracy magisterskiej
+Katedra Cybernetyki i Robotyki

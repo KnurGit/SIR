@@ -1,0 +1,24 @@
+OPINIA / REFERENCJE ZAWODOWE
+Rekomendacja inżynierska
+Osoba oceniana: Celina Wójcik
+Autor opinii: Karol Rybicki, kierownik działu firmware
+Celina Wójcik pracowała w moim zespole przy rozwoju sterowników dla urządzeń mobilnych i
+stanowisk testowych. Wyróżniała się dokładnością przy przeglądaniu kodu i umiejętnością wiązania
+obserwowanego zachowania sprzętu z konkretnym fragmentem oprogramowania. Nie ograniczała się
+do sprawdzenia, czy mikrokontroler działa w warunkach nominalnych. Regularnie proponowała testy
+restartu, zaniku komunikacji i niepełnych danych wejściowych, dzięki czemu część problemów
+wykrywaliśmy wcześniej niż na etapie integracji końcowej.
+Podczas prac nad SafeStart MCU Celina pomogła uporządkować warunki zezwalające na uruchomienie
+napędów i opisać reakcję watchdog na błędne stany. Jej notatki z pomiarów były staranne, a opisy
+zmian kodu zrozumiałe dla innych programistów. Doceniałem również spokojne podejście do
+incydentów, w których informacje od operatora były niepełne. Zamiast zbyt szybko wskazywać
+przyczynę awarii, potrafiła przygotować krótką listę hipotez i zaplanować sposób ich sprawdzenia.
+Polecam Celinę jako doświadczoną inżynierkę embedded, szczególnie do zadań związanych z
+diagnostyką MCU, RTOS i testami komunikacji. Nie była odpowiedzialna za każdą decyzję
+architektoniczną całego produktu, ale w swoim obszarze działała rzetelnie i pomagała zespołowi
+uzyskać powtarzalne wyniki. Jej wkład przyczynił się do poprawy jakości procedur testowych i
+dokumentacji firmware.
+Karol Rybicki, kierownik działu firmware
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

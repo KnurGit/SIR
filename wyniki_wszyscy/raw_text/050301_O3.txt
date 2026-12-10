@@ -1,0 +1,34 @@
+NOTATKA SŁUŻBOWA
+Dotyczy: opinia o pracowniku/kandydacie Jakub Wiśniewski
+Od: dr inż. Weronika Rogalska
+Data: 2026-09-20
+Opinia dotyczy osoby: Jakub Wisniewski, ktory w okresie od 11.2020 do marca 2024
+pracowal w firmie Carbonix Engineering. Moja rola w tamtym czasie: kolega z
+sasiedniego zespolu. Mam wyrobione zdanie o pracy tej osoby, choc nie wszystkie
+obszary obserwowalam w rownym stopniu, dlatego prosze traktowac ja jako opinie
+czastkowa.
+Zadania powierzone jemu w projekcie „Refaktoryzacja architektury robota
+magazynowego” (podzial monolitycznego wezla na komponenty lifecycle, konfiguracja
+QoS i przeniesienie parametrow do plikow YAML) byly wykonywane na poziomie zgodnym
+z oczekiwaniami. Nie byly to jednakrze zadania wymagajace rozwiazan wykraczajacych
+poza przyjete standardy, wiec trudno mi ocenic, jak on poradzilby sobie z problemem
+nietypowym.
+W dokumentach aplikacyjnych Jakub wskazuje, ze kierowal projektem „Wezly sterujace
+platforma AMR”. W mojej ocenie byla to rola wykonawcy wybranych zadan, a decyzje
+organizacyjne podejmowal kierownik projektu. Moglo tu dojsc do nieporozumienia w
+nazewnictwie rol, ale chcialam to wyraznie zaznaczyc.
+Do mocnych stron zaliczylabym to ze Jakub planuje prace z wyprzedzeniem i
+dotrzymuje terminow. Z drugiej strony rzadko wychodzi poza wlasna dziedzine i uwagi
+innych zespolow traktuje jako przeszkode. W relacjach z klientem Jakub byl
+poprawny, choc niezawsze potrafil wyjasnic ograniczen technicznych w prosty sposob
+Laczny staz zawodowy tej osoby oceniam na 9 lat, choc w dokumentach moze to
+wygladac nieco inaczej. Wydaje mi sie tez, ze Jakub sprawdza sie lepiej w obszarze:
+Inzynier integracji i testow niz w roli: Inzynier ROS 2 i oprogramowania co warto
+wziac pod uwage.
+Nie mam podstaw, by jednoznacznie polecic lub odradzic te osobe. Wiele zalezy od
+zespolu i zakresu obowiazkow: przy jasno okreslonych zadaniach Jakub sprawdzi sie
+dobrze, przy wiekszej autonomii potrzebny bedzie nadzor. Opinie wystawiam
+2026-09-20 na prosbe zainteresowanego. Kontakt: +48734186290.
+dr inż. Weronika Rogalska
+kolega z sąsiedniego zespołu
+tel. +48734186290

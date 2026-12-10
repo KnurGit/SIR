@@ -1,0 +1,15 @@
+FORMULARZ OCENY KANDYDATA: OPINIA O4 – KANDYDAT 050115
+Kandydat: Krzysztof Wróbel | Kod: 050115 | Rola: Game Designer | Status weryfikacji: [X] ZAKOŃCZONO
+DRUGA OPINIA KRYTYCZNA (Audyt Techniczny i BHP)
+Kandydat: Krzysztof Wróbel (Identyfikator: 050115) | Stanowisko: Game Designer
+Raport końcowy z ewaluacji kompetencji twardych, ergonomii oraz dopasowania do warunków
+brzegowych zespołu tworzącego gry. W trakcie audytu zweryfikowano znajomość matematyki 3D
+(1/5), fizyki (1/5), tworzenia shaderów (1/5), optymalizacji (1/5), sztucznej inteligencji w grach (1/5)
+oraz potoków CI/CD (1/5). Kandydat posługuje się w dokumentacji niejednolitym nazewnictwem
+technologii, używając zamiennie terminów UE5, Unrela 5, silnik Epica oraz Brak. W obszarze
+medycyny pracy i BHP odnotowano: wzrok – Brak, schorzenia przewlekłe – 2/5,
+fotosensywność/epilepsja przy testach migających obrazów (ograniczenia_wzrokowe_testy) – False,
+wymagania ergonomiczne: Brak. UWAGA AUDYTORA: Profil wykazuje istotne ryzyko dla warunków
+brzegowych zespołu (Team Constraints) oraz spójności danych z CV.
+Podpisano elektronicznie: Komisja Oceniająca
+Sygnatura pliku: 050115_O4.pdf | Szablon graficzny: Academic LaTeX Serif | Liczba znaków: 920

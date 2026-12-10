@@ -1,0 +1,39 @@
+Pawel Lewandowski
+pawel_lewandowski.test@example.com
+0048 694 551 380
+Do: Projekt NAVIGATOR – zespol R&D pojazdu autonomicznego
+Temat: Aplikacja – Inzynier integracji i testow poligonowych
+Data: 28.X.2026
+Dzien dobry,
+Pisze, poniewaz projekt pojazdu autonomicznego z czujnikami LiDAR, kamerami i
+sterownikiem bezpieczenstwa to dokladnie ten rodzaj pracy, w ktorym widze swoje
+miejsce. Aplikuje na stanowisko: Inzynier integracji i testow poligonowych. Na torze
+spedzam srednio osiem tygodni w roku i to tam najlepiej widac, czy system dziala.
+Chcialbym zajac sie integracja i testami Panstwa pojazdu od pierwszego
+uruchomienia az po kampanie torowe – planowaniem scenariuszy,
+prowadzeniem pojazdu i analiza danych.
+Obecnie pracuje w TestTrack Polska sp. z o.o. na stanowisku: Inzynier testow
+pojazdow. Odpowiadam tam przede wszystkim za planowanie i prowadzenie
+kampanii testowych ADAS na torze oraz konfigurowanie stanowisk HIL dSPACE i
+prowadzenie testow regresyjnych. Wczesniej, w FlowLogic Automation sp. z o.o.,
+odpowiadalem za uruchamianie linii montazowych z robotami KUKA. W kampanii
+testow hamowania awaryjnego w 2024 roku przygotowalem i przeprowadzilem
+120 scenariuszy z pieszym i rowerzysta. Napisalem tez skrypty w Pythonie, ktore po
+kazdym przejezdzie automatycznie wyciagaly z logow MF4 kluczowe sygnaly i
+generowaly raport, dzieki czemu analiza dnia testow skracala sie z kilku godzin do
+kilkunastu minut.
+Pracuje z magistrala CAN i CAN-FD na co dzien, analizuje logi w Vector CANoe, a
+testy hardware-in-the-loop prowadze samodzielnie na sprzecie dSPACE.
+Posiadam uprawnienia SEP oraz szkolenie z pracy przy ukladach wysokiego
+napiecia, wiec moge samodzielnie pracowac przy instalacji pojazdu.
+Nie mam przeciwwskazan zdrowotnych do jazd testowych i jestem gotowy na
+wielodniowe wyjazdy oraz prace w weekendy. Moge rozpoczac prace z
+miesiecznym wyprzedzeniem.
+Cenie prace w interdyscyplinarnym zespole, w ktorym mechanik, elektronik i
+programista rozumieja wzajemne ograniczenia. W projekcie pojazdu
+autonomicznego decyzje dotyczace jednego podzespolu szybko wplywaja na
+pozostale, dlatego zalezy mi na jasnych interfejsach i regularnej komunikacji.
+Chetnie spotkam sie na rozmowie technicznej lub wykonam zadanie rekrutacyjne.
+Dziekuje za uwage i pozostaje do dyspozycji.
+Z powazaniem
+Pawel Lewandowski

@@ -1,0 +1,34 @@
+Rzeszo´w, data 02-11-2026 r.
+Rus(cid:32)lan Nurku(cid:32)low
+Telefon: 692-019-481
+Email: ruslan.nurkulov.qa@gmail.kz
+DoSzanowniP an´stwoDyrekcjaKomisjaRekrutacyjnaP rojektuRobotycznegoP olitechnikaRzeszowska
+LIST MOTYWACYJNY
+Aplikowanie na stanowisko: Inz˙ynier test´ow i walidacji
+Szanowne Panstwo i Kierownictwo Projekta,
+Ja pisze ten list motywacyjny z wielki che´c aplikowania na stanowisko Inz˙ynier testo´w i
+walidacji w Pan´stwa bardzo ciekawy projekt budowy robota autonomicznego. Ja przyjecha´c
+do Polska z Kazachstan po´(cid:32)ltora roku temu i ja bardzo chcie´c kontynuowa´c moja kariere
+inz˙ynierska w Rzeszowie.
+Moje wcze´sniejsze do´swiadczeniach w praca jest zwiazane z weryfikacja i walidacja
+oprogramowania dla automatyka i roboty. W Kazachstanie ja pracowa(cid:32)lem w KazRobotics
+Lab, gdzie robi(cid:32)lem testy manualne i automatyczne. W Polsce ja pracowa(cid:32)lem w firma
+AutoTech-Test, gdzie robi(cid:32)lem sprawdzanie kodu w jezyka C++, CPP oraz C plus plus. Ja
+znam bardzo dobrze metodologii testowania wed(cid:32)lug normy ISTQB i ja zawsze staram sie
+wyszukiwa´c b(cid:32)ledy w kodzie napisane przez programist´ow. Ja uz˙ywam w praca narzedzia
+takie jak PyTest, GoogleTest i Robot Framework. Sprawdza(cid:32)lem tez˙ skrypty w Pytom i
+dzia(cid:32)lanie system´ow na Linuxx oraz ROS (Robot Operating System) i RROS2.
+Ja musze uczciwie napisa´c, z˙e moja jezyk polski nie jest jeszcze bardzo perfekcyjny
+i ja czasami robie b(cid:32)ledy w pisaniu dokumentacja techniczna albo niedok(cid:32)ladnie rozumie´c
+z(cid:32)loz˙one polecenia po polsku na spotkaniach. Ale ja bardzo ciez˙ko pracuje nad m´oj jezyk
+i codziennie sie ucze nowa s(cid:32)lowa. Niekiedy z tego powodu powstawa´c drobne pomylki
+w raportach z testo´w, ale ja jestem bardzo dok(cid:32)ladny w sprawdzaniu dzia(cid:32)lanie robota na
+poligonie testowym. Ja nie mam leku przed praca na wysoko´sci oraz praca w ha(cid:32)las i
+jestem gotowy do czeste wyjazdy s(cid:32)luz˙bowe i testy w terenie.
+Ja bardzo prosze dacie mi szansa w tym projekcie. Ja jestem bardzo pracowity
+cz(cid:32)lowiek, gotowy pracowa´c po godziny i robi´c wszystkie testy walidacyjne dla robot, aby
+on dzia(cid:32)la(cid:32)l bezpiecznie i bez awarii. Moja wiedza techniczna i znajomo´s´c norm ISTQB
+pozwoli dobrze weryfikowa´c praca ca(cid:32)lego zespo(cid:32)lu inz˙yniero´w.
+Z powaz˙aniem i szacunkiem,
+Rus(cid:32)lan Nurku(cid:32)low
+1

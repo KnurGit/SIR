@@ -1,0 +1,23 @@
+Zielone Pola Technologie Sp. z o.o.
+ul. Lubelska 52, 35-233 Rzeszów
+Rzeszów, 31 października 2026
+Opinia o Karolinie Bielak
+W Zielonych Polach odpowiadam za testy terenowe: planuje wyjazdy, przy‐
+gotowuje poligon i prowadze protokoly przejazdow. Z Karolina bylem na wszyst‐
+kich jej wyjazdach w teren, od wiosny 2025 roku uzbieralo sie ich dziesiec dni. Pi‐
+sze o tym, jak radzi sobie poza biurem.
+Karolina przyjeżdża na pole z konfiguracją Naw2 z Gazeebo i liczy, że za‐
+działa bez zmian. Nie zadziała, bo symulacja nie ma kolein, mokrej trawy ani spad‐
+ków. W maju robot zaczął myszkować na pierwszym pasie. Zamiast nagrać rosbag i
+obejrzeć odometrię, przez dwie godziny zmieniała na zmianę parametry kontrolera
+i puszczała kolejne przejazdy. Okazało się, że GNSS cały czas hodził bez poprawki
+RTK, a ona nie sprawdziła tego na starcie, bo nie wiedziała, gdzie to zobaczyć.
+Na pierwsze wyjazdy nie miała listy przejazdów, nie zapisywała numerów
+prób ani warunków więc po powrocie nie dało się porównać wyników z kolejnymi
+dniami. Nie znała obsługi robota na miejscu: wymiany baterii, przejścia na sterowa‐
+nie ręczne, procedury po zatrzymaniu awaryjnym. Ktoś musiał przy niej stać, a
+przy dwuosobowej ekipie testy idą wtedy o połowę wolniej. Na ostatnie wyjazdy
+brała już listę przejazdów, którą jej przygotowałem, i protokół z numerami prób wy‐
+pełniała sama. Robota po zatrzymaniu awaryjnym dalej uruchamiam ja.
+Sebastian Dobosz
+Inżynier testów terenowych

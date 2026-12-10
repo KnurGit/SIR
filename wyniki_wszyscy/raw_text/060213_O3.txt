@@ -1,0 +1,11 @@
+Jestem współautorem projektu detekcji znaków drogowych w kole KNSI i muszę sprostować pewne
+rzeczy, bo wiem, jak ten projekt wyglądał od środka. Architekturę modelu, trening, augmentacje i
+dobór hiperparametrów przygotowałem ja, a Weronika przygotowała zbiór danych i prostą aplikację
+w Streamlit. To była potrzebna praca, ale nie jest to autorstwo modelu detekcji. W trakcie projektu
+często korzystała z gotowych fragmentów kodu z tutoriali i repozytoriów, bez próby ich zrozumienia,
+i gdy trzeba było coś zmienić, np. dodać nową klasę znaków, zgłaszała się do mnie.
+Dodatkowo miała problem z terminami: obiecywała, że etykietowanie 500 zdjęć będzie gotowe w
+tydzień, a skończyła po trzech. Nie lubi przyznawać się do tego, że czegoś nie rozumie, i w takich
+sytuacjach milczy zamiast pytać. Jeśli miałaby pracować w zespole łazika, musiałaby nauczyć się
+szybko informować o trudnościach i brać odpowiedzialność za zrozumienie narzędzi, których używa.
+Adam Lewicki, współautor projektu KNSI, 2026-11-06

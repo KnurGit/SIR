@@ -1,0 +1,53 @@
+Krzysztof Dudek
+Konstruktor mechanik / mechatronik – CAD 3D, prototypowanie
+693 551 820 · kdudek.cad@interia-poczta.pl · Nowy Targ, woj. małopolskie
+Profil
+Konstruktor mechatronik z doświadczeniem w projektowaniu obudów, chwytaków i
+modułów wykonawczych dla robotów mobilnych oraz maszyn specjalnych. Ekspert w CAD
+3D (SolidWorks, Creo) – od koncepcji po dokumentację wykonawczą. Własny warsztat
+prototypowy (druk 3D, frezarka CNC). Szukam pracy przy nowej platformie robotycznej.
+Doświadczenie zawodowe
+06.2024 – Konstruktor mechatronik (B2B, zdalnie) – RoboFab Kraków, Kraków /
+obecnie
+zdalnie
+– Projekt obudów i nadwozi robotów dostawczych do budynków
+(SolidWorks), dokumentacja 2D.
+– Chwytak podciśnieniowy do manipulatora mobilnego – projekt,
+wydruki 3D, testy.
+– Uruchomienie 5 robotów u klienta (szpital w Krakowie).
+2022/03 – Konstruktor – Tatra-Maszyny Sp. j., Nowy Targ
+2024/05 – Maszyny specjalne dla przemysłu drzewnego (Creo Parametric),
+obliczenia MES w SimulationXpress.
+– Dobór siłowników, napędów i czujników; współpraca z elektrykiem
+przy szafach sterowniczych.
+– Programowanie prostych sterowników Arduino/STM32 do stanowisk
+testowych.
+Wykształcenie
+2021 – 2023 Studia II stopnia – Mechatronika (mgr inż.)
+Politechnika Krakowska
+2017 – 2021 inżynier – Mechatronika
+Politechnika Krakowska, Wydział Mechaniczny
+Praca inżynierska: projekt chwytaka adaptacyjnego dla robota
+współpracującego.
+Projekty
+2025 Nadwozie robota dostawczego RF-2
+Obudowa z kompozytu i blachy, mocowania czujników lidar/kamera,
+IP54.
+2023 Własna frezarka CNC 3-osiowa
+Konstrukcja ramy, napędy śrubowe, sterowanie GRBL – używana do
+prototypów.
+2021 Chwytak adaptacyjny (praca inż.)
+Palce z mechanizmem różnicowym, druk 3D, sterowanie serwami.
+Umiejętności
+CAD / CAE SolidWorks (ekspert), PTC Creo (ekspert), SimulationXpress / MES
+(dobry), KeyShot (dobry)
+Wytwarzanie Druk 3D (FDM, SLA) (ekspert), CNC, obróbka (zaawansowany), Blachy,
+spawanie – dokumentacja (zaawansowany)
+Elektronika i Arduino / STM32 (dobry), Pyton (średniozaawansowany), ROS
+programowanie (średniozaawansowany)
+Języki angielski – B1/B2; niemiecki – A2
+Inne Prawo jazdy kat. B (samochód z przyczepką); CSWA – Certified
+SolidWorks Associate (2020)
+Zainteresowania skitouring, budowa dronów FPV, stolarstwo
+Wyrażam zgodę na przetwarzanie moich danych osobowych zawartych w dokumentach aplikacyjnych na potrzeby
+procesu rekrutacji zgodnie z RODO.

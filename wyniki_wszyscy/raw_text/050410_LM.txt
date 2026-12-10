@@ -1,0 +1,31 @@
+Adam Mazur
+Inżynier Integracji i Testów Poligonowych
+Kielce · adam.mazur@poligonpoludnie.pl · +48 609 330 178
+Kielce, 20 maja 2026
+Zespół projektowy
+platformy autonomicznej
+Aplikacja — inżynier integracji i testów poligonowych
+Szanowni Państwo,
+chcę jeździć u Was jako inżynier integracji i testów poligonowych. Od maja 2014, w CV także jako
+2014-05-06 i 06.05.2014, robię kampanie w Poligonie Południe. Nie szukam biurka. Szukam toru, logu i
+osoby, która następnego dnia poprawi to, co w logu widać.
+Build percepcji odbieram tak, żeby dało się go oblać. Obok mnie jest ROS, w protokole Robot
+Operating System. Produkcyjnego C++17 nie piszę. Jak w bilecie stoi CPP albo C plus plus, niosę to do
+właściwej osoby razem z rosbagiem, nie z opinią. W dzienniku zmiany zostawiam skrót RROS2, bo tak
+podpisujemy paczkę na pojeździe. Logi odpalam na Linuxx. Przy magistrali, gdy test tego wymaga,
+siadam do CANoee. Prawo jazdy kategorii B mam. Zgoda na poligon jest u mnie podstawą etatu, nie
+dodatkiem. W CV jest zdanie: nie mam choroby lokomocyjnej. Wpisuję je, bo na nierównym torze
+spędzam większość sezonu i nie chcę, żeby ktoś zgadywał.
+Kampania zimowa 2025 jest tym, co chcę pokazać. Śnieg, log co godzinę, trzy usterki percepcji
+opisane tak, że zeszły do poprawki w tydzień, a nie do opowieści na stołówce. Szablon, który ułożyłem
+po próbie, ma trzy pola: co jechało, co odpadło, który plik jest właściwy. Bez tego poligon jest drogim
+spacerem.
+Jestem zatrudniony, wypowiedzenie 30 dni. Oczekuję 18–22 tys. zł brutto, UoP, pełny etat. Weekendy
+w sezonie biorę. Paszport ważny. Kielce zostają bazą, relokacja tylko pod kampanię. Angielski B2. Na
+rozmowie mogę pokazać fragment dziennika, nie slajd.
+Napewno nie będę udawał architekta. Chcę wogole zostać przy torze. Moje doswiadczenie jest w
+jeździe, rowniez na nierownosci, i tam proszę mnie sprawdzać. Na rozmowę mogę przywieźć jeden
+dzień z dziennika zimowego, z godziną, plikiem i tym, co następnego ranka poprawiliśmy. Bez tego
+opisu poligon jest tylko drogim wyjazdem. Drugi numer: 609-330-178.
+Z poważaniem
+Adam Mazur

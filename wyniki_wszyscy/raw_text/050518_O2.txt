@@ -1,0 +1,24 @@
+Od:
+Łukasz Pawlik (inżynier testów, Mobilne Systemy Autonomiczne S.A.)
+Do:
+Zespół rekrutacyjny – robot mobilny
+Data:
+2.11.2026
+Temat: Opinia o kandydacie: Krzysztof Mazur
+Dzień dobry,
+Z Krzysztofem współpracuję od około trzech lat i zanim ktoś zdecyduje się powierzyć mu
+odpowiedzialność w terenie, powinien znać kilka faktów. W swoim CV deklaruje on gotowość do
+pracy w terenie w każdych warunkach, ale w praktyce od dłuższego czasu unika pracy w terenie
+nierównym i na dłuższych dystansach, powołując się na kwestie zdrowotne. W ostatnim roku z
+planowanych dwunastu wyjazdów terenowych uczestniczył w dwóch, a resztę pracy w terenie
+przejęli młodsi koledzy.
+Jego doświadczenie jest również nieco inne, niż wynikałoby z opisu: ma około ośmiu lat stażu, a
+nie dwanaście, o których pisze w CV. Do tego dochodzi nadmierne trzymanie się własnych metod.
+Nowe narzędzia, takie jak kontenery Docker w testach, wdraża z oporem, a kiedy zespół
+proponuje zmiany, bywa mało elastyczny.
+Nie chcę umniejszać jego wiedzy: dobrze rozumie systemy i ma doświadczenie z robotami. Jednak
+wiedza ta bywa przestarzała, a w sytuacjach kryzysowych, kiedy wszyscy muszą pracować w
+terenie po kilkanaście godzin, nie może liczyć na jego udział. Na stanowisko integratora i testera
+terenowego w projekcie robota nie polecam go bez zastrzeżeń.
+Pozdrawiam,
+Łukasz Pawlik

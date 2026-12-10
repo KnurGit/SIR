@@ -1,0 +1,70 @@
+CV | MICHAŁ KRAWCZYK
+Stanowisko docelowe: Level Designer (LD) | Status zawodowy: Zatrudniony | Nr ID: 050108
+Wiek: 26 lat
+Lokalizacja: Katowice, Polska | Telefon: 505 606 707 / +48-505-606-707
+Adres e-mail: m.krawczyk.levels@gmail.com | Portfolio: https://portfolio.gamedev.pl/08
+A) PSYCHOMETRIA I STYL PRACY ZESPOŁOWEJ
+Wielka Piątka – cechy osobowości (1-5):
+Otwartość: 4 z 5 | Ugodowość: 4 z 5 | Sumienność: 3 z
+5 | Ekstrawersja: 3 z 5 | Neurotyczność: 2 z 5 |
+Odporność na stres: 3 z 5
+Komunikacja: Wizualny
+Stosunek do krytyki: Konstruktywne
+Wolę pracować w zespole: Średni AA
+Języki komunikacji: PL, EN.
+C) Edukacja i certyfikaty
+Wykształcenie: Inżynier – kierunek: Grafika
+Komputerowa i Projektowanie Gier (Uczelnia
+branżowa GameDev: tak)
+Certyfikat (silnik / metodologia): Unity
+Cert. graficzny: Brak
+Szkolenia VR/AR: nie
+Szkolenia z bezpieczeństwa i accessibility
+gracza: nie
+E) Dostępność, finanse i BHP
+Forma współpracy: UoP
+Tryb pracy: Hybrydowo (CET)
+Chęć relokacji: nie
+Akceptacja crunchu: 3 z 5
+Wypowiedzenie: 1 mies.
+Dostępność: 18 mies.
+Oczekiwania płacowe: 11000.00 PLN netto/mies.
+Sprzęt własny: tak
+Stan wzroku: Krótkowzroczność
+Kręgosłup: 2 z 5
+Cieśń nadgarstka: 2 z 5
+Lęki / fobie: Ciasne Pomieszczenia
+Schorzenia przewlekłe: 1 z 5
+Fotosensywność w testach: False
+Ograniczenia NDA: Brak
+Wymagania ergonomiczne: Praca w
+przestronnym, dobrze oświetlonym pomieszczeniu z
+oknem.
+B) PODSUMOWANIE ZAWODOWE I DOROBEK
+Specjalista od projektowania mrocznych,
+klaustrofobicznych podziemi, tuneli oraz
+zamkniętych kompleksów laboratoryjnych.
+Główny gatunek: FPS
+Staż w branży: 3.0 lat
+Tytuły komercyjne: 2
+Gry niezależne (Indie): 5
+Największy zespół: 25 osób
+Średnia Metacritic: 7.6/10
+Hity Top 100: nie
+Nagrody: nie
+Zatrudnienie: [2023-02 - 2026-03] obecne/ostatnie
+studio, [10.2021 - 01/2023] poprzedni projekt
+D) Kompetencje twarde
+Główne środowisko pracy: Unity (w projektach
+także: Unity 3D, Untiy, silnik Unity (ProBuilder))
+Programowanie: C#arp, wizualne skryptowanie
+Bolt/Blueprints
+Oprogramowanie graficzne: Blender, Substance
+Matematyka 3D: 4 z 5
+Fizyka: 3 z 5
+Shadery: 2 z 5
+Optymalizacja: 3 z 5
+CI/CD: 2 z 5
+Wersjonowanie: 3 z 5
+Architektura: 3 z 5
+AI w grach: 3 z 5

@@ -1,0 +1,30 @@
+OPINIA / REFERENCJE ZAWODOWE
+List referencyjny przełożonego
+Osoba oceniana: Roksana Baran
+Autor opinii: Irena Konopka, przełożona / przełożony projektu (fikcyjnie)
+Znam Roksana Baran z pracy przy projekcie „Konsola zarządzania wyjątkami” w firmie ErgoRobot
+Design, gdzie byłam osobą odpowiedzialną za ocenę rezultatów zespołu. Mieliśmy styczność przede
+wszystkim z tematami dotyczącymi badania kontekstowe, ergonomia pracy zmianowej, Figma, testy
+obciążenia poznawczego i interfejsy HMI. W szczególności mogę potwierdzić, że zadaje precyzyjne
+pytania i potrafi zauważyć problem ukryty pod pozornie pozytywną oceną użytkownika. W trakcie
+wspólnych przeglądów zwracała uwagę na możliwość odtworzenia wyniku testu, a pytania o niejasności
+zapisywała jako osobne zadania. Takie postępowanie pomagało uniknąć nieporozumień pomiędzy
+osobami mającymi inne obowiązki techniczne.
+Ważnym przykładem jest zadanie polegające na tym, aby przebudowa procesu eskalacji nietypowych
+stanów robota w centrach logistycznych. Dzięki zaangażowaniu kandydata lub kandydatki ujawniła błąd
+interpretacji alarmu, który powodował niepotrzebne zatrzymania zmiany. Z mojej perspektywy był to
+rezultat cierpliwej pracy, a nie pojedynczego efektownego pomysłu. Doceniam zdolność do powracania
+do wcześniejszych założeń po pojawieniu się nowych danych i gotowość wyjaśnienia zespołowi, skąd
+wynikała konkretna zmiana. Takie zachowanie jest szczególnie pomocne w robotyce, w której
+mechanika, software i eksploatacja spotykają się przy jednym urządzeniu.
+Oceniam tę kandydaturę pozytywnie w zakresie czynności, które mogłem lub mogłam bezpośrednio
+obserwować. Nie oznacza to automatycznie potwierdzenia wszystkich twierdzeń z dokumentów
+aplikacyjnych; szczegółowy zakres odpowiedzialności warto standardowo zweryfikować w rozmowie i
+w repozytorium projektu. Gdybym ponownie kompletowała zespół do podobnych zadań, chętnie
+rozważyłabym współpracę z Roksana Baran. Za szczególnie przydatne uważam doświadczenie
+związane z „Standard ikon ostrzegawczych”, gdzie również ważne były testy, dokumentacja i
+współpraca z pozostałymi specjalizacjami.
+Irena Konopka, przełożona / przełożony projektu (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

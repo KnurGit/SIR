@@ -1,0 +1,51 @@
+Osoba oceniana
+Proponowana rola
+Okres współpracy
+Autor opinii
+KARTA OPINII O KANDYDACIE
+Katarzyna Lis
+Konstruktor mechanik
+03/2019 – lutego 2021
+Sebastian Kozioł – opiekun Studenckiego Koła Naukowego Robotyki
+Kryterium
+komunikacja techniczna
+samodzielność
+rozwiązywanie problemów
+planowanie pracy
+dokładność i jakość
+reagowanie na informację zwrotną
+Ocena (1–5)
+3
+4
+3
+5
+5
+5
+Opinia opisowa
+W okresie od 03/2019 do lutego 2021 Katarzyna Lis pracowala pod moim nadzorem na Politechnice
+Krakowskiej. Moja rola to: opiekun Studenckiego Kola Naukowego Robotyki. Ponizej przedstawiam
+swoje obserwacje dotyczace pracy w roli: Konstruktor mechanik.
+Pod wzgledem technicznym Katarzyna wyróżnia się znajomością takich obszarów jak SolidWorks,
+CAD- 3D, analiza MES (Ansys), co przełożyło się na realne wyniki w projekcie „Chwytak do palet”, w
+którym wykonano: konstrukcja mechanizmu podnoszącego z siłownikiem liniowym oraz
+dokumentacija CAD do produkcji. Szczególnie cenię to, że Katarzyna planuje prace z wyprzedzeniem
+i dotrzymuje terminów. Równie ważne jest to że bardzo dba o jakość i sprawdza swoją pracę przed
+oddaniem
+Podczas awarii zawieszenia na poligonie Katarzyna wprowadziła poprawkę konstrukcyjną i
+przygotowała nowy element w ciągu jednej nocy. Takie sytuacje pokazują, że można na niej polegać,
+gdy stawka jest wysoka, a czas ograniczony.
+Zakres zadań realizowanych w projekcie „Obudowa modułu LiDAR” obejmował: konstrukcja obudowy
+z tłumieniem drgań i dostępem serwisowym oraz wydruk prototypów w druku 3D. Wszystko zostało
+oddane w terminie i bez istotnych uwag. W trakcie współpracy zauważyłem również ze Katarzyna
+dobrze reaguje na informację zwrotną i wprowadza poprawki od razu co dobrze wpływa na atmosferę
+w zespole.
+Gdybym miał wskazać obszar do rozwoju, byłoby nim to, że Katarzyna ma skłonność do
+lakonicznych raportów i trzeba było dopytywać o szczegóły, choc w ostatnim czasie widać wyraźną
+poprawe. Nie wpłynęło to jednakrze na ogólną, bardzo wysoką ocenę jej pracy, a doszwiadczenie
+szacuję na około 6 lat.
+Z pełnym przekonaniem polecam ją na stanowisko: Konstruktor mechanik w zespole projektowym
+zajmującym się autonomicznymi robotami mobilnymi. Jestem przekonany, że ona szybko stanie się
+wartościowym członkiem każdego zespołu. W razie pytań pozostaję do dyspozycji, tel. 760 82 36 75
+Podpis: Sebastian Kozioł
+opiekun Studenckiego Koła Naukowego Robotyki
+tel. 760 82 36 75

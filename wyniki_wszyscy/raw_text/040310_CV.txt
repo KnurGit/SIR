@@ -1,0 +1,55 @@
+O L I W I A K A C Z M A R E K
+Junior Data Scientist / Computer Vision – absolwentka AI
+Miejscowość: Rzeszów ◆ Tel.: 600 431 278 ◆ E-mail: oliwia.kaczmarek01@gmail.com ◆ Data urodzenia:
+07/03/2002 ◆ GitHub: github.com/okaczmarek
+Absolwentka kierunku Informatyka (specjalność Sztuczna Inteligencja) na Politechnice Rzeszowskiej.
+Interesuję się widzeniem komputerowym i uczeniem głębokim – w pracy inżynierskiej stworzyłam system
+rozpoznawania znaków drogowych w czasie rzeczywistym. Szybko się uczę, chcę rozwijać się w zespole
+R&D przy pojazdach autonomicznych.
+03.2025 –
+obecnie
+07.2024 –
+09.2024
+~ D O Ś W I A D C Z E N I E ~
+Junior Data Scientist
+DataPodkarpacie sp. z o.o., Rzeszów
+przygotowanie i czyszczenie danych, analizy w Pythonie (pandas, scikit-learn)
+klasyfikacja zdjęć produktów (TensorFlow/Keras)
+raporty i dashboardy w Power BI
+Stażystka AI
+Software House IT-Rzeszów
+etykietowanie danych, trenowanie modelu YOLO do wykrywania kasków BHP
+2020 – 2024
+2024 – 2026
+(niedokończone)
+~ W Y K S Z T A Ł C E N I E ~
+Informatyka, inż., specjalność: Sztuczna Inteligencja
+Politechnika Rzeszowska, WEiI
+Średnia: 4,62. Praca: "System detekcji znaków drogowych z wykorzystaniem sieci
+YOLO"
+Informatyka, mgr
+Politechnika Rzeszowska
+przerwane ze względu na pracę
+~ U M I E J Ę T N O Ś C I ~
+Uczenie głębokie — TensorFlow, Keras – zaawansowane; PyTorch – podstawy; CNN, transfer learning
+Computer Vision — OpenCV, YOLOv5/v8, Open CV DNN, augmentacja danych (Albumentations)
+Programowanie — Python (bardzo dobrze), C# (dobrze), SQL, trochę C++
+Inne — Git, Jupyter, Docker – podstawy, Linux – podstawy, Power BI
+~ P R O J E K T Y ~
+Detekcja znaków drogowych – YOLOv5 na Raspberry Pi 4 + Coral, 12 FPS, zbiór GTSRB +
+własne zdjęcia z Rzeszowa
+Rozpoznawanie emocji z twarzy – projekt zaliczeniowy – CNN w Keras, dokładność 68% na FER-
+2013
+Hackathon "AI dla Podkarpacia" 2023 – wyróżnienie za aplikację do rozpoznawania gatunków
+drzew
+~ C E R T Y F I K A T Y I U P R A W N I E N I A ~
+Certyfikat TensorFlow Developer (2024)
+Prawo jazdy kat. B (2020)
+angielski – B2
+francuski – A2
+~ J Ę Z Y K I O B C E ~
+~ Z A I N T E R E S O W A N I A I D O S T Ę P N O Ś Ć ~
+Zainteresowania: fotografia, wspinaczka na ściance, planszówki
+Dostępność: od 01.02.2027, pełen etat, stacjonarnie lub hybrydowo
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem
+Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO).

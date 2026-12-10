@@ -1,0 +1,41 @@
+Kandydat: Agnieszka Kowalczyk
+Stanowisko: Inżynier ROS 2 i oprogramowania
+Data: 01.11.2026
+Dzień dobry,
+Pisze do Panstwa, poniewarz szukam miejsca, w ktorym bede moglla rozwijac sie jako
+Inzynier ROS i oprogramowania. Zespol projektowy pracujacy nad autonomicznym
+robotem mobilnym (AMR) to dokladnie ten kontekst, ktory mnie interesuje. Jestem
+absolwentka kierunku Automatyka i robotyka (Politechnika Lodzka) i obecnie pracuje
+jako inzynier w firmie Mielec Robotics. Od lat fascynuje mnie to, jak z wielu
+niezaleznych wezlow powstaje spojnie dzialajacy robot, i chce zajmowac sie wlasnie ta
+warstwa.
+Mam 3 lata doświadczenia zawodowego, zdobywanego między innymi w firmach
+NaviTech S.A. oraz Mielec Robotics. W ramach pracy zajmowałam się głównie
+projektowaniu węzłów ROS 2 Humble, komunikacji miedzy modulami oraz integracji
+oprogramowania robota. Dotychczas ukończyłam 4 projektów robotycznych, a w
+obszarze AMR/AGV mam podstawowe doświadczenie. Jako rolę alternatywną, w której
+rownież mogę pomóc zespołowi, wskazuje: Inżynier danych i symulacji.
+Do najważniejszych osiągnięć zaliczam projekt „Pipeline CI dla pakietów ROS-2”, w
+którym zrealizowałam następujący zakres: budowanie w docker, testy gtest i pytest
+oraz automatyczne raporty pokrycia kodu. Równie ważny był dla mnie projekt
+„Refaktoryzacja architektury robota magazynowego” – podział monolitycznego węzła
+na komponenty lifecycle, konfiguracja QoS i przeniesienie parametrów do plików
+YAML. W projekcie „Węzły sterujące platformą AMR” kierowałam zespołem i
+odpowiadałam za podział zadań oraz kontakt z klientem.
+Na co dzien pracuje z nastepujacymi narzedziami i technologiami: ROS-2, Cpp, Pytom
+3, linux, Docker. Moja znajomosc C++ oceniam na poziomie eksperckim. Z
+formalnych kwalifikacji moge wymienic: Szkolenie ROS – w trakcie; Szkolenie BHP –
+w trakcie.
+Mogę poświęcić na projekt 20 godzin tygodniowo, a do pracy mogę przystąpić od
+03/12/2026. Gotowość do wyjazdów na testy robota: tak. Jeśli chodzi o ograniczenia
+organizacyjne i zdrowotne, bez ograniczeń zdrowotnych i organizacyjnych. Pozostałe
+warunki pracy w laboratorium i na prototypie są dla mnie w pełni akceptowalne
+Chętnie dzielę się wiedzą i prowadzę wewnętrzne warsztaty. Cenię informację
+zwrotną i wprowadzam poprawki od razu. Jestem też świadoma swoich ograniczeń:
+zdarza mi się za długo szukać rozwiązania na własną rękę zamiast poprosić o pomoc.
+Planuję pracę z wyprzedzeniem i dotrzymuję ustalonych terminów.
+Dziekuje za rozwazenie mojej kandydatury. Chetnie opowiem o swoich projektach
+podczas rozmowy kwalifikacyjnej. Pozostaje do dyspozycji pod numerem +48 607 531
+150 lub adresem a.kowalczyk@proton.me.
+Agnieszka Kowalczyk
++48 607 531 150

@@ -1,0 +1,18 @@
+Opinia o wspolpracowniku – Michal W.
+20.10.2026
+Zostalem poproszony o szczera opinie, wiec ja przedstawiam. Z Michalem pracuje od trzech lat i
+jako osoba odpowiedzialna za code review w zespole widze spory rozjazd miedzy tym, jak
+przedstawia swoje umiejetnosci, a tym co trafia do repozytorium.
+Michal ma wyrazne braki w podstawach C++. Myli semantyke kopiowania i przenoszenia,
+naduzywa surowych wskaznikow, kilkukrotnie wprowadzil wycieki pamieci i bledy typu
+use-after-free, ktore wychodzily dopiero na robotach. Szablonow i programowania
+wspolbieznego unika – trudniejsze fragmenty po prostu przepisywal w Pythonie, przez co node'y
+nie miescily sie w budzecie czasowym petli sterowania. Plugin kontrolera, ktory ma w CV, w duzej
+czesci przepisalem ja.
+Nie twierdze, ze jest zlym inzynierem – swietnie zna narzedzia ROS i potrafi szybko
+skonfigurowac system. Ale okreslenie 'ekspert C++17' jest moim zdaniem mocno na wyrost i
+przy projekcie z wymaganiami bezpieczenstwa bylbym ostrozny z powierzaniem mu krytycznego
+kodu bez scislego review.
+Adrian Kostrzewa
+Senior C++ Developer
+LogiBot Systems

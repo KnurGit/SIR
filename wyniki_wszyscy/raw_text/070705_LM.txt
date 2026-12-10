@@ -1,0 +1,21 @@
+List motywacyjny –
+Michał Zielinski
+Zgłaszam swoją kandydaturę do zespołu zajmującego się
+rozwojem oprogramowania robotów i systemów
+mechatronicznych. W poprzednich projektach pracowałem nad
+modułami sterowania, integracją kamer i czujników oraz
+automatyzacją testów. Interesuje mnie tworzenie
+oprogramowania współpracującego z rzeczywistym
+urządzeniem i działającego stabilnie w różnych warunkach.
+Bardzo dobrze znam Python, pracowałem również z C++, ROS i
+systemem Linux. Korzystam z kontroli wersji Git i rozumiem
+znaczenie przeglądów kodu oraz testów integracyjnych. W
+pracy dzielę większe zadania na mniejsze części, aby łatwiej
+kontrolować postępy i szybciej wykrywać błedy. Mam także
+doświadczenie ze studenckiego koła robotyki. Chciałbym
+dołączyć do zespołu rozwijającego nowoczesne rozwiązania i
+dającego możliwość wymiany wiedzy. Jestem otwarty na nowe
+technologie i chętnie podejmuję zadania wymagające
+samodzielnego poszukiwania rozwiązań. Wiem jednak, że w
+pracy zespołowej ważne jest uzgadnianie zmian i dbanie o
+czytelność kodu.

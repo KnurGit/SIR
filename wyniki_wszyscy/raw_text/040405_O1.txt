@@ -1,0 +1,11 @@
+OPINIA O KANDYDACIE
+Dotyczy: Michał Kamiński
+Data: 12.11.2026
+Michał jest filarem naszego zespołu bezpieczeństwa funkcjonalnego. Jego znajomość normy ISO
+26262 jest bardzo dobra, a dokumentację przygotowuje starannie i z dużą dbałością o szczegóły.
+Safety Case, który stworzył, przeszedł audyt bez uwag krytycznych, co w naszej branży nie
+zdarza się często. Dobrze współpracuje z konstruktorami i programistami, potrafi tłumaczyć
+wymagania normy w prosty sposób. Jest lojalny, rzetelny i zawsze dotrzymuje terminów. Z
+pełnym przekonaniem rekomenduję go na stanowisko inżyniera bezpieczeństwa.
+Z poważaniem,
+Dariusz Pawlak, kierownik zespołu Safety w AutoSafe Polska

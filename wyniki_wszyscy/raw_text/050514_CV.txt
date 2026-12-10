@@ -1,0 +1,29 @@
+Piotr Zawadzki
+Doktor nauk technicznych – automatyka, sterowanie, estymacja stanu | piotr.zawadzki@example.com | +48 505 000 105 |
+Warszawa | https://github.com/pzawadzki-control
+Doktor automatyki specjalizujący się w modelowaniu dynamiki, syntezie regulatorów (PID, LQR, MPC) oraz estymacji stanu
+(filtr Kalmana). Doświadczenie akademickie i przemysłowe. Wdrożyłem regulator MPC na fizycznym robocie mobilnym.
+Dostępność: 40 h tygodniowo.
+Wykształcenie
+Politechnika Warszawska, Wydział Elektryczny — studia doktoranckie, dr nauk technicznych w dyscyplinie
+automatyka, elektronika i elektrotechnika (2017 – 2021)
+– Rozprawa: Predykcyjne sterowanie trajektorią robota mobilnego z ograniczeniami (obrona 11.2021)
+Politechnika Warszawska — Automatyka i Robotyka, mgr inż. (2015–2017)
+Politechnika Warszawska — Automatyka i Robotyka, inż. (2011-2015)
+Doświadczenie
+Instytut Automatyki Stosowanej, Warszawa — adiunkt / inżynier badawczy (2022 – dziś)
+– modelowanie i identyfikacja robotów mobilnych różnicowych i czterokołowych
+– projekt regulatorów: PID, LQR, MPC (sterowanie predykcyjne)
+– estymacja stanu: EKF (rozszerzony filtr Kalmana), UKF
+– wdrożenie regulatora MPC na fizycznym robocie, nie tylko w symulacji
+Staż w firmie Dynamix Control — inżynier sterowania (2019 – 2021)
+– strojenie regulatorów PID napędów serwo
+– narzędzia w Matlba / Simulink do automatycznego generowania kodu
+Umiejętności
+Sterowanie: regulator PID, LQR, MPC / model predictive control, sterowanie odporne, analiza stabilności
+Estymacja: filtr Kalmana (EKF/UKF), fuzja sensorów IMU + odometria
+Narzędzia: MATLAB/Simulink – ekspert, Python (NumPy, SciPy, control) – dobry, C++ – średni
+Analiza sygnałów: analiza widmowa, filtracja cyfrowa, identyfikacja modeli
+Inne: ROS 2 (podstawy), LaTeX, Git
+Publikacje i granty
+9 publikacji (w tym 3 w czasopismach z listy JCR); Kierownik grantu młodego naukowca (2023); Język angielski – C1.

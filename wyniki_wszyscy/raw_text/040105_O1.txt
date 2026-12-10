@@ -1,0 +1,23 @@
+Opinia o współpracy z Dawidem Kaczmarkiem
+Warszawa, 9 listopada 2026
+Jestem inżynierem nawigacji w Orion Vision. Nasz zespół odpowiada za oprogramowanie
+robota w ROS2: lokalizację, planowanie pżejazdu i integrację danych z czujników. Z
+Dawidem Kaczmarkiem współpracuję od 2022 roku przy wdrażaniu jego modeli na
+maszynach klientów.
+Węzeł detekcji który publikuje maski segmentacji i chmury punktów w układzie robota,
+napisaliśmy w zespole nawigacji, głównie ja i jeden kolega. Dawid przekazywał nam model
+w formacie ONNX z opisem wejścia i wyjścia. Resztą, czyli odbiorem obrazów z kamery,
+uruchomieniem modelu, rzutowaniem maski na grunt i publikacją w ramce robota,
+zajmowaliśmy się my.
+Klopot w tym, ze Dawid tej strony systemu nie znal i sam o nia nie dopytywal. Kiedy latem
+2024 roku maski zaczely sie przesuwac o kilkanascie centymetrow wzgledem rzedow, nie
+umial sprawdzic, czy winny jest model, czy transformacja miedzy kamera a robotem, bo nie
+wiedzial, jak odczytac drzewo ramek tf2 ani odtworzyc nagrania z rosbag. Przez tydzien
+wymienialismy maile, az kolega znalazl blad w transformacji kamery po wymianie uchwytu.
+O ile wiem, Dawid nigdy nie zbudowal u siebie naszego obszaru roboczego RROS2.
+Do dziś wygląda to tak samo: Dawid przysyła mailem model w ONNX z opisem wejścia i
+wyjścia , a na robocie uruchamia go i sprawdza ramki ktoś z nas.
+Monika Bartosik
+Inżynier nawigacji
+Orion Vision Sp. z o.o.
+ul. Wiertnicza 45, 02-952 Warszawa

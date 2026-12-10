@@ -1,0 +1,15 @@
+Pan Jakub Wieczorek był moim magistrantem w roku akademickim 2024/2025. Jego
+praca magisterska dotyczyła segmentacji semantycznej terenu na obrazach z robota
+terenowego z wykorzystaniem sieci typu U-Net i architektur opartych na
+transformerach i została oceniona na bardzo dobry z wyróżnieniem. Pan Jakub
+samodzielnie przygotował zbiór danych (ponad 4000 ręcznie oznaczonych obrazów),
+przeprowadził systematyczne porównanie architektur i uzyskał wynik mIoU na
+poziomie 0,78, co jest rezultatem porównywalnym z literaturą w tej dziedzinie. Wyniki
+zostały uzyskane na stacji roboczej z kartą graficzną klasy konsumenckiej, co
+wyraźnie opisał w ograniczeniach pracy.
+Wyróżnia się rzetelnością naukową, doskonałą dokumentacją eksperymentów i
+umiejętnością jasnego przedstawiania wyników. Chętnie współpracuje z innymi,
+pomagał młodszym kolegom w przygotowaniu danych i konfiguracji środowiska. Z
+pełnym przekonaniem polecam go na stanowisko inżyniera AI w zespole łazika,
+gdzie jego kompetencje w wizji komputerowej będą miały duże znaczenie.
+Prof. dr hab. Rafał Domański, Wydział MIM UW, 2025-06-20

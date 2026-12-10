@@ -1,0 +1,19 @@
+Opinia o p. Marku Pawlaku
+21.10.2026
+Pracuję w dziale konstrukcyjnym RADMASZ od pięciu lat, pod kierownictwem pana Marka.
+Poproszono mnie o szczerą opinię, której udzielam z pewnymi oporami, ponieważ pan Marek jest
+bardzo doświadczonym inżynierem i wiele się od niego nauczyłem.
+Problem polega na tym, że pan Marek pracuje prawie wyłącznie w AutoCAD na rysunkach 2D.
+Modele 3D w Inventorze i SolidWorksie przygotowują dla niego młodsi konstruktorzy na
+podstawie jego szkiców, a pan Marek tylko je sprawdza. Nie korzysta z narzędzi do obliczeń MES
+– opiera się na obliczeniach ręcznych i doświadczeniu.
+Bywa też oporny wobec zmian: wprowadzenie systemu PDM w dziale trwało dwa lata, bo
+blokował nowe procedury. Młodsi pracownicy nie zawsze czują się wysłuchani.
+Muszę też wspomnieć, że od kilku lat ma problemy z kręgosłupem i lekarz zakazał mu
+podnoszenia ciężarów powyżej 10 kg; na halę prób wychodzi rzadko, a wyjazdy do klientów
+przejęli inni.
+Uważam go za świetnego praktyka z ogromną wiedzą, ale w nowoczesnym zespole robotycznym
+mógłby mieć trudności z narzędziami i tempem pracy.
+Łukasz Jóźwiak
+Konstruktor, członek działu konstrukcyjnego
+RADMASZ S.A.

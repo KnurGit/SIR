@@ -1,0 +1,43 @@
+Kacper Lewandowski
+ul. Kamieńskiego 140/22, 30-660 Kraków
+733-210-987
+kacper.lewandowski.cv@poczta.example
+Kraków, 25.10.2026
+AutonoTech Robotics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 12
+30-701 Kraków
+Dotyczy: Inżynier ROS – percepcja (TERRA-X)
+Szanowni Państwo,
+chciałbym zgłosić swoją kandydaturę na stanowisko Inżyniera ROS w projekcie TERRA-X, ze
+szczególnym uwzględnieniem obszaru percepcji. Od siedmiu lat zajmuję się wizją
+komputerową i uczeniem głębokim dla robotów i pojazdów, a od kilku lat skupiam się na
+percepcji w terenie – tam, gdzie drogi nie mają pasów, a przeszkodą może być zarówno
+kamień, jak i wysoka trawa, przez którą da się przejechać.
+W VisionDrive AI odpowiadam za detekcję i śledzenie obiektów 3D na podstawie fuzji danych
+z kamer i LiDAR-ów oraz za wdrożenie modeli na komputerach NVIDIA Jetson. Moje modele
+działają w czasie rzeczywistym w ramach systemu opartego o Robot Operating System 2.
+Wcześniej w AgriSense Robotics budowałem systemy segmentacji roślin dla robotów
+rolniczych, gdzie nauczyłem się, jak bardzo warunki polowe różnią się od zbiorów danych z
+laboratorium.
+Z myślą o robotach terenowych przygotowałem i udostępniłem zbiór danych OffroadSeg oraz
+model segmentacji terenu przejezdnego. To podejście – klasyfikowanie terenu pod kątem
+możliwości przejazdu zamiast wykrywania wyłącznie obiektów – wydaje mi się kluczowe dla
+platformy takiej jak TERRA-X.
+Rozumiem, że w projekcie zgodnym z ISO 26262 komponenty oparte na uczeniu maszynowym
+są szczególnym wyzwaniem. Interesuje mnie, jak udokumentować ograniczenia modelu,
+zdefiniować warunki działania i zaprojektować monitorowanie pewności predykcji tak, aby
+system bezpieczeństwa mógł z niego korzystać. Chętnie będę współpracował w tym zakresie
+z zespołem Safety.
+Mam doświadczenie w prowadzeniu niewielkiego zespołu – dbam o wspólne standardy kodu,
+przeglądy i powtarzalność eksperymentów. Lubię dzielić się wiedzą i pomagać młodszym
+inżynierom wejść w temat uczenia maszynowego.
+Jeśli chodzi o termin rozpoczęcia pracy – obowiązuje mnie trzymiesięczny okres
+wypowiedzenia, jednak jestem otwarty na rozmowę o jego skróceniu z obecnym pracodawcą.
+Jestem gotowy do wyjazdów na testy terenowe.
+Będę wdzięczny za zaproszenie na rozmowę. Chętnie pokażę wyniki swoich modeli na
+nagraniach z testów w terenie.
+W załączeniu przesyłam CV oraz link do repozytorium projektu OffroadSeg, w którym można
+zobaczyć zarówno kod, jak i przykładowe wyniki segmentacji terenu z różnych pór roku.
+Z wyrazami szacunku,
+Kacper Lewandowski

@@ -1,0 +1,23 @@
+Formularz opinii o kandydacie
+Kandydat
+Autor opinii
+Stanowisko / relacja
+Data wystawienia
+Karolina Szymańska
+Marek Lewandowski
+tester, współpracownik z ElektroNova Sp. z o.o.
+02.11.2026 r.
+Treść opinii:
+Z Karoliną miałem do czynienia w testach płytek jej autorstwa. Mam wobec jej pracy kilka istotnych
+zastrzeżeń. Płytki przekazywane do testów regularnie miały błędy, które powinny zostać wychwycone na
+etapie projektowania: odwrócona polaryzacja złącza zasilania, brakujące kondensatory odsprzęgające i
+nieuwzględnione pady testowe. Każda taka pomyłka oznaczała tydzień opóźnienia, bo zamówienie nowej
+partii płytek trwało.
+W kodzie na STM32 zdarzały się problemy z obsługą przerwań i brak obsługi błędów magistrali CAN, co
+objawiało się zawieszaniem sterownika w trakcie jazdy. Gdy zgłaszałem usterki, odpowiadała po dłuższym
+czasie, a niektóre uwagi bagatelizowała. Nie przygotowała procedury uruchomienia, więc kolejne osoby
+miały kłopot z włączeniem układu.
+Co do lutowania SMD, wielokrotnie widziałem zimne luty i zwarcia pod układami w obudowach QFN, a
+naprawy zlecała koledze. Nie sądzę, aby posiadała uprawnienia elektryczne; nigdy nie widziałem, by
+pracowała przy zasilaniu wysokoprądowym samodzielnie. Moim zdaniem jej poziom odpowiada raczej
+juniorowi niż samodzielnemu inżynierowi elektronikowi.

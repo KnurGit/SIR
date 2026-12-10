@@ -1,0 +1,35 @@
+Od:
+Do:
+Temat:
+Data:
+mgr inż. Dorota Maciejewska <d.maciejewska@firma-robotyka.pl>
+rekrutacja-amr@projekt.edu.pl
+Opinia o kandydacie: Karolina Szymańska
+23/09/2026
+Dzień dobry,
+Zostałam poproszona o opinię o osobie: Karolina Szymańska, z którą pracowałam od
+2025-08 do dziś w firmie Warehouse Dynamics S.A. jako współpracownik z zespolu.
+Postaram się opisać swoje doswiadczenia rzeczowo, choć muszę uprzedzić, że nie
+wszystkie były pozytywne.
+Z tego co wiem, w swoim CV Karolina określa się jako ekspert w zakresie: Pythno,
+tymczasem w praktyce nie znała podstaw: pętle po ramce danych zamiast operacji
+wektorowych, brak funkcji i obsługi wyjątków, a skrypty były nieczytelne. Trudno mi
+pogodzić te deklarację z tym co widziałam na co dzień, a dotyczy to także zadań, które
+powinny być dla osoby na takim poziomie podstawą.
+Scenariusze symulacyjne tworzone przez nia czesto nie odzwierciedlaly warunkow z
+poligonu co obnizalo ich wartosc. Podobne sytuacje powtarzaly sie w kolejnych
+miesiacach, mimo zwracania uwagi.
+Zauważyłam też, że Karolina niechętnie dzieli się wiedzą, wiele rozwiązań zostaje
+wyłącznie w jej głowie . Ponadto z trudem znosi zmiany planu i potrzebuje czasu na
+przestawienie się. W rozmowach ona zwykle zgadzała się z uwagami, ale zmiany w
+sposobie pracy nie były widoczne w kolejnych tygodniach
+Nie twierdze, ze Karolina jest zlym inzynierem, potrafi bowiem w dobrych momentach
+pokazac ze bardzo dba o jakosc i sprawdza swoja prace przed oddaniem. Uwazam
+jednakrze, ze przed powierzeniem jej zadan wymagajacych samodzielnosci nalezaloby
+dokladnie zweryfikowac umiejetnosci praktyczne. Opinia wyraza moje subiektywne
+odczucia, lecz opiera sie na faktach z kilkunastu miesiecy wspolnej pracy. Kontakt: +48
+715 698 223.
+Pozdrawiam,
+mgr inż. Dorota Maciejewska
+współpracownik z zespołu
+tel. +48 715 698 223

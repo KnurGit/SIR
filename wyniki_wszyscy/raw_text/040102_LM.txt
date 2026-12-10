@@ -1,0 +1,49 @@
+Magdalena Szewczyk
+magdalena.szewczyk@example.org
+513-000-102
+Wrocław
+13 listopada 2026
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Aplikacja na stanowisko kierownika technicznego i inżyniera
+systemowego
+Szanowni Państwo,
+Przez dziewięć miesięcy wdrożenia systemu MES w zakładzie
+mleczarskim rozmawiałam z kierownikiem produkcji kilka razy w
+tygodniu, a linie przełączaliśmy po kolei, w weekendy, żeby żadna
+nie musiała stanąć.
+Wszystkie trzy uruchomiliśmy bez zatrzymania produkcji, z
+zespołem siedmiu osób. Takie projekty, w których obok
+oprogramowania pracuje maszyna, chcę prowadzić dalej, dlatego
+interesuje mnie stanowisko kierownika technicznego i inżyniera
+systemowego przy Państwa autonomicznym robocie rolniczym.
+Na co dzień, w Vistula Software House we Wrocławiu, mam trzy
+projekty naraz i zespoły od pięciu do dziewięciu osób. Zależnie od
+projektu pracujemy w Scrumie albo w Kanbanie, zadania śledzimy
+w Jirze, harmonogramy prowadzę w Microsoft Project. Klient co
+dwa tygodnie dostaje ode mnie raport bez upiększeń (co
+zrobiliśmy, co się przesunęło i dlaczego), a średnie opóźnienie
+sprintów trzymam ponirzej 8%.
+Dużą część mojej pracy stanowi zbieranie wymagań. Siadam z
+klientem, najczęściej z kierownikiem produkcji i z działem
+utrzymania ruchu, spisuję czego potrzebują, a potem przekładam
+to na specyfikację z diagramami SysML w Enterprise Architect.
+Wymagania śledzę w Jirze, więc w każdej chwili wiem, które są
+pokryte zadaniami, a które jeszcze czekają. Myślę, że właśnie ta
+część mojego doświadczenia najlepiej pasuje do roli inżyniera
+systemowego.
+Do robotyki ciagnie mnie to, co zobaczylam w MetroLogic. Przez
+dwa i pol roku bylam tam asystentka kierownika projektu przy
+automatyzacji pomiarow, prowadzilam dokumentacje, zamowienia i
+dostawy, i pierwszy raz zobaczylam, jak jeden spozniony czujnik
+zatrzymuje caly harmonogram.
+W projekcie robota takich zależności między częściami jest dużo
+więcej niż przy wdrożeniu oprogramowania. Mechanikę i
+elektronikę znam słabo, więc na przeglądach technicznych będę na
+początku więcej pytać , niż decydować.
+Mam certyfikaty PRINCE2 Foundation i Professional Scrum Master
+I. Pierwszą rzeczą, którą chciałabym u Państwa przygotować, jest
+wspólny harmonogram mechaniki, elektroniki i oprogramowania, z
+terminami dostaw części wpisanymi jako osobne zadania w Jirze.
+Z poważaniem,
+Magdalena Szewczyk

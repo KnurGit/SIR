@@ -1,0 +1,22 @@
+Rzeszo´w, 2024.11.12
+OPINIA NEUTRALNA
+Dotyczy kandydata: Jan Kowalski
+Pan Jan Kowalski pracowa(cid:32)l w firmie AutoBotics Sp. z o.o. na stanowisku programisty
+oprogramowania uk(cid:32)ladowego i robotycznego. W ramach swoich obowiazk´ow odpowiada(cid:32)l
+za pisanie modu(cid:32)lo´w w jezyku CPP oraz ROS2 (Robot Operating System). Od strony
+czysto technicznej i dostarczania zadan´ indywidualnych, Pan Jan wywiazywa(cid:32)l sie z przydzielonych
+mu celo´w w wyznaczonych terminach, wykazujac sie duz˙a szybko´scia pisania kodu.
+Nalez˙y jednak zauwaz˙y´c, z˙e wspo´(cid:32)lpraca z Panem Janem wymaga(cid:32)la od kadry zarzadczej
+specyficznego podej´scia. Jest to pracownik o bardzo m(cid:32)lodym wieku i wyrazistym, niekiedy
+zbyt porywczym charakterze. Czesto podwaz˙a(cid:32)l przyjete w organizacji standardy kodowania
+oraz kwestionowa(cid:32)l decyzje starszych architekt´ow, preferujac w(cid:32)lasne rozwiazania. Chociaz˙
+jego kod w C plus plus zazwyczaj dzia(cid:32)la(cid:32)l poprawnie, to brak w nim by(cid:32)lo dba(cid:32)lo´sci o
+ujednolicone dokumentowanie oraz testy jednostkowe w PyTest.
+Podsumowujac, Jan Kowalski jest programista sprawnym technicznie i bardzo pewnym
+swoich umiejetno´sci, ale potrzebuje ´scis(cid:32)lego nadzoru w zakresie pracy zespo(cid:32)lowej i przestrzegania
+procedur firmy. Jego ocena jest neutralna – z potencja(cid:32)lem na rozwo´j w odpowiednio
+ukierunkowanym ´srodowisku.
+mgr inz˙. Tomasz Adamczyk
+Kierownik Dzia(cid:32)lu R&D
+AutoBotics Sp. z o.o.
+1

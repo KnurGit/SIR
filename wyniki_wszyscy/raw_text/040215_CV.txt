@@ -1,0 +1,45 @@
+Olga Kania
+Inżynier Integracji i Testów Poligonowych
+Rzeszów | ur. 1994 | kandydat15@example.com | tel. 000 040 215
+Języki: polski: ojczysty; angielski: B2; niemiecki: A2
+Podsumowanie
+Chcę połączyć planowanie prób z bieżącą diagnostyką podsystemów UGV. Dobrze czuję się w
+terenie, ale równie ważne jest dla mnie doprowadzenie zgłoszenia do odtwarzalnego przypadku
+w laboratorium. Badania medycyny pracy są aktualne na 10.11.2026.
+Kompetencje testowe
+ROS 2 4/5; Python 4/5; C++ 3/5; Linux 4/5; systemy wbudowane 3/5; sterowanie 3/5; percepcja
+3/5; SLAM 3/5; fuzja 3/5. Narzędzia używane w projektach: rosbagg. CAD: Fusion 360, poziom
+2/5. PCB: KiCad. Metody safety: FMEA.
+Praktyka poligonowa
+styczeń 2018 - nadal | Poligon Etap | senior. Organizuję sesje testowe i zarządzam defektami.
+Wcześniej wykonywałam pomiary w terenie i prowadziłam dziennik konfiguracji prototypów.
+2017.03 - 12/2017 | Próba Mobilna | poprzedni etap praktyki zawodowej. Zadania pomocnicze
+przy dokumentacji i uruchomieniach. Łączny staż obejmuje także wcześniejsze stanowiska: 8 lat,
+w tym 6 w robotyce.
+Kampania testowa
+W kampanii Trasa-12 ustaliłam kolejność prób na nawierzchni utwardzonej i luźnej. Każdy
+przejazd miał identyfikator wersji, konfiguracji i operatora. Po zmianie opon powtórzyliśmy część
+scenariuszy, aby nie porównywać wyników z różnych warunków bez wyraźnego oznaczenia.
+Wdrożenia
+Wdrożenia produkcyjne: 5; publikacje: 0; patenty: 0; open source: okazjonalny. Największy
+zespół: 9 osób. Domeny: logistyka / AMR, rolnictwo precyzyjne. Doświadczenie poligonowe: tak.
+Portfolio: https://example.com/portfolio/040215.
+Wykształcenie i przygotowanie
+Politechnika Rzeszowska | inżynier, mechatronika | 2013-2018. Studia ukończone; średnia 4.2.
+Projekt inżynierski obejmował stanowisko badawcze napędu. Ukończyłam kurs pierwszej pomocy
+i szkolenie z przygotowania planów testowych.
+Uprawnienia operatora
+ISO 26262: szkolenie wewnętrzne; ISTQB Advanced; IPC-A-610: nie. Prawo jazdy: B, B+E; SEP:
+E do 1 kV; UAV: A1/A3; aktualny kurs pierwszej pomocy: tak.
+Gotowość do wyjazdów
+Preferowana współpraca: umowa o pracę; oczekiwania 15500 PLN brutto miesięcznie. Wymiar
+1/1; model stacjonarny. Dostępność od 01.12.2026, okres wypowiedzenia 2 tygodnie. Wyjazdy
+krajowe: do 12 dni w miesiącu. Relokacja: nie. Własny samochód: tak; ważny paszport: tak. Praca
+zmianowa: tak; dyżury weekendowe: tak; nadgodziny: okazjonalnie.
+Warunki pracy w terenie
+Deklaracja warunków pracy: aktualne badania medycyny pracy; praca w terenie możliwa.
+Ograniczenia ruchowe: brak; prawidłowe rozróżnianie barw: tak. Choroba lokomocyjna: brak.
+Maksymalny dźwigany ciężar: 20 kg. Lęk wysokości: nie; klaustrofobia: nie; nadwrażliwość na
+hałas: nie. Dopuszczenie do pracy na wysokości: tak; alergie środowiskowe: brak deklarowanych.
+ID 040215 | CV | dane syntetyczne do ćwiczenia
+1

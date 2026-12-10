@@ -1,0 +1,46 @@
+ANNA GÓRSKA
+Inżynier Systemów & Lider Projektów Robotycznych
+Warszawa, Polska | tel.: +48 509 442 118 | e-mail: anna.gorska.sys@gmail.com | linkedin.com/in/anna-gorska-sys
+PODSUMOWANIE ZAWODOWE: Magister inżynier mechatroniki (specjalność: inżynieria systemów) z
+3,5-letnim doświadczeniem w koordynacji interdyscyplinarnych zespołów R&D oraz integracji podsystemów
+autonomicznych robotów mobilnych. Certyfikowana znajomość standardów kosmicznych ESA (norma
+ECSS-E-ST-10C) i cyklu życia projektu w modelu V. Poszukuję roli koordynatora technicznego projektu łazika
+planetarnego w wymiarze ok. 30 godzin tygodniowo (preferowana umowa o pracę, oczekiwane wynagrodzenie: 9500
+PLN brutto miesięcznie przy pełnym etacie, proporcjonalnie do wymiaru).
+DOŚWIADCZENIE PROJEKTOWE I ZAWODOWE
+Przewodnicząca i Główny Inżynier Systemów — Studenckie Koło Astronautyczne (Sekcja
+Robotyczna)
+2022-10-01 – maj '24 | Politechnika Warszawska
+Koordynacja 20-osobowego interdyscyplinarnego zespołu (mechanika, elektronika, oprogramowanie ROS, nauka)
+budującego analog łazika marsjańskiego. Wdrożenie inżynierii systemów opartej o V-model oraz przeglądy projektowe
+zgodne z ECSS. Zbudowałam bezkonfliktową kulturę pracy w 20-osobowym zespole, osiągając pełną zgodność co do
+podziału obowiązków i harmonogramu kamieni milowych.
+Młodszy Inżynier ds. Integracji Systemów — SpaceTech Systems Sp. z o.o.
+06.2024 – obecnie | Warszawa (tryb hybrydowy / laboratorium)
+Zarządzanie wymaganiami technicznymi, definiowanie interfejsów między podsystemami oraz nadzór nad testami
+środowiskowymi komponentów satelitarnych i robotycznych. Prowadzenie dokumentacji weryfikacyjnej według
+standardów kosmicznych ESA.
+Koordynator Misji Naukowej i Testów — Projekt Autonomicznego Robota Inspekcyjnego
+wiosna 2025 | Projekt badawczy uczelniano-przemysłowy
+Integracja podsystemów nawigacji, manipulacji i telemetrii na platformie mobilnej. Organizacja kampanii testów
+terenowych oraz weryfikacja procedur bezpieczeństwa podczas prób poligonowych.
+UDZIAŁ W ZAWODACH ROBOTYCZNYCH I PORTFOLIO
+• University Rover Challenge (URC 2024, Utah, USA) — Koordynator zespołu i Systems Engineer (6. miejsce w
+klasyfikacji generalnej).
+• European Rover Challenge (ERC 2023, Kielce) — Lider podsystemu integracji i misji naukowej (3. miejsce).
+• System Zarządzania Wymaganiami Łazika (SysML / Polarion) — Architektura wymagań i matryca śledzenia
+(github.com/agorska-sys/rover-sysml).
+• Stanowisko Integracji Podsystemów Telemetrycznych — Projekt interfejsów i procedur testowych
+(github.com/agorska-sys/telemetry-vmodel).
+WYKSZTAŁCENIE, SZKOLENIA I DYSPOZYCYJNOŚĆ
+Politechnika Warszawska — Magister inżynier, Mechatronika (Inżynieria Systemów), ukończono 2024.
+Polit. Warszawska — Inżynier, Automatyka i Robotyka, ukończono 2022.
+Kompetencje i skale zaawansowania: Certyfikaty, bezpieczeństwo i logistyka:
+• Systems Engineering / Model V: biegły (5/5) • Szkolenie z norm ECSS (ESA): ukończone
+• Integracja podsystemów robota: 4/5 • Aktualne szkolenie BHP: ważne do 15.10.2027
+• Zarządzanie czasem i zespołem: poziom ekspercki • Kurs pierwszej pomocy PCK: ważny do 20.05.2027
+(5/5) • Prawo jazdy: kat. B | Obywatelstwo / praca w PL: TAK
+• Komunikatywność i praca w grupie: 5/5 • Dostępność: 30 h/tyg. (3 dni/tyg. w laboratorium +
+• Testy środowiskowe i diagnostyka: zaawansowany teren)
+(3/5) • Wyjazdy zagraniczne i praca w izolacji / niskich temp.:
+• Język angielski techniczny: C1 pełna gotowość

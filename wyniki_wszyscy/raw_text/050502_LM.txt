@@ -1,0 +1,33 @@
+Oksana Kovalenko
+Lwów / Lviv · +48 572 104 663 (polski numer) · oksana.kovalenko.cv@ukr.net
+Lwów, 07.11.2026
+Szanowni Państwo,
+chciałabym zaaplikować na stanowisko Inżyniera autonomii, nawigacji i percepcji w
+zespole, który projektuje robota mobilnego. Nazywam się Oksana Kovalenko, jestem z
+Ukrainy, obecnie mieszkam we Lwowie, ale razem z mężem planujemy przeprowadzkę do
+Krakowa w przyszłym roku. Język polski uczę się od trzech lat i mam certyfikat B2, dlatego
+proszę wybaczyć jeśli w liście są jakieś błędy.
+Od siedem lat pracuję z robotami mobilnymi. W firmie SkyField Robotics w Charkowie
+budowaliśmy robota gąsienicowego dla rolnictwa. Ja odpowiadałam za lokalizacje i mapę –
+używałam SLAM (Cartographer, slam_toolbox) i fuzji GNSS z IMU przez filtr Kalmana. To
+było dla mnie bardzo ciekawe, bo pole nie ma ścian ani charakterystycznych punktów, i
+trzeba było szukać innych metod, na przykład śledzić rzędy roślin kamerą. Po wybuchu
+wojny firma przeniosła się i część zespołu straciła pracę, wtedy zaczęłam pracować zdalnie
+dla polskiej firmy AgroVision.
+W AgroVision robię percepcję – detekcję chwastów sieciami neuronowymi, przetwarzanie
+chmur punktów z lidaru oraz konfiguruje Nav2 dla robota polowego. Bardzo dobrze znam
+Python, a także CPP w stopniu który pozwala mi pisać nody w ROS 2. Lubię pracować z
+prawdziwymi danymi z sensorów i rozumieć, dlaczego robot „gubi się” na mapie.
+Państwa projekt jest dla mnie interesujący bo chcecie budować robota od początku. Myślę,
+że moje doświadczenie z robotami w terenie bardzo pomoże w części nawigacji: mogę
+zaprojektować architekturę lokalizacji, dobrać sensory (lidar 2D lub 3D, kamera, IMU) i
+przygotować testy terenowe. Lubię pracę w zespole międzynarodowym i nie mam
+problemu z komunikacją po angielsku, a po polsku też coraz lepiej.
+Na początku mogę pracować zdalnie, w pełnym wymiarze godzin (40 h), a od kwietnia
+2027 również na miejscu w Krakowie lub w okolicy. Mogę wyjeżdżać na testy terenowe do
+10 dni. Proszę również wziąć pod uwagę, że mój status pobytowy w Polsce jest w trakcie
+formalności (ochrona czasowa), ale nie przeszkadza to w podjęciu pracy.
+Bardzo dziękuję za przeczytanie mojego listu i mam nadzieje na rozmowę – może być po
+polsku lub angielsku.
+Z poważaniem,
+Oksana Kovalenko

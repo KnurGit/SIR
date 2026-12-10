@@ -1,0 +1,20 @@
+WIADOMOŚĆ E-MAIL (WYDRUK Z SYSTEMU REKRUTACYJNEGO GAMEDEV)
+Od: komisja-rekrutacyjna@gamedev-studio.pl | Do: hr@zespol-0501.pl
+Temat: OPINIA O1 – KANDYDAT 050114 | Załącznik: O1_050114.pdf
+OPINIA POZYTYWNA (Przełożony / Lead Projektu)
+Kandydat: Zuzanna Lewandowska (ID referencyjne: 050114) | Rola: Game Designer (GD)
+Okres współpracy: 2022/11 - teraz | Kontakt weryfikacyjny: 519-876-543
+Mam ogromną przyjemność wystawić bardzo pozytywną rekomendację dla specjalisty Zuzanna
+Lewandowska, z którym współpracowałem przy produkcji wymagających tytułów z gatunku
+Strategiczna w zespole liczącym do 35 osób. Kandydat wykazał się świetnym przygotowaniem
+kierunkowym (Inżynier – Matematyka Stosowana) oraz biegłością w obsłudze głównego narzędzia,
+jakim był Unity (oraz Untiy 3D). Jego umiejętności w obszarze technologii C#, Python oraz
+znajomość architektury (3/5) i wersjonowania (3/5) wielokrotnie ratowały harmonogram sprintów. W
+codziennej komunikacji prezentuje styl analityczny, wyróżnia się wysoką kulturą osobistą i dostarcza
+zadania zgodnie z założeniami jakościowymi, co przełożyło się na wysokie oceny naszych gier
+(średnia 8.0/10 na Metacritic). Z pełnym przekonaniem polecam zatrudnienie tej osoby na
+stanowisku Game Designer.
+ZATWIERDZONO FORMALNIE
+Dział Audytu i HR GameDev
+Nr rej.: 0501/14/2026
+Sygnatura pliku: 050114_O1.pdf | Szablon graficzny: Art Deco Burgundy | Liczba znaków: 1047

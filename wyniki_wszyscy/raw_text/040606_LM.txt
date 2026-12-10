@@ -1,0 +1,37 @@
+Julia Mazur
+Gdańsk
+julia.mazur@example.com
+Gdańsk, 2 listopada 2026
+Kestrel Dynamics Sp. z o.o.
+Dział Rekrutacji
+ul. Logistyczna 7, 40-100 Katowice
+Dotyczy: aplikacji na stanowisko Inżynier ds. oprogramowania i walidacji robotów
+mobilnych
+Szanowni Państwo,
+z ogromnym zainteresowaniem przeczytałam ofertę pracy na stanowisku inżyniera ds.
+oprogramowania i walidacji robotów mobilnych w zespole AURA. Walidacja robotów to
+obszar, któremu poświęciłam całą dotychczasową karierę – od ponad 10 lat zajmuję się
+testowaniem oprogramowania, a od początku pracy zawodowej koncentruję się na robotach
+mobilnych.
+W Baltic Mobility Labs przeszłam drogę od QA Engineera do Senior Test Automation
+Engineera. Zbudowałam od zera framework testów regresyjnych dla floty robotów AMR,
+który obejmuje dziś ponad tysiąc przypadków testowych uruchamianych automatycznie w
+symulacji i na stanowiskach sprzętowych. Dzięki temu czas pełnej regresji przed wydaniem
+skrócił się z kilku dni do kilku godzin. Na co dzień pracuję z ROS2, piszę testy w Pythonie i
+CPP, a scenariusze odwzorowujące sytuacje z prawdziwych magazynów buduję w Gazebo.
+Szczególnie interesuje mnie wykorzystanie modeli językowych w testowaniu. Obecnie
+rozwijam generator scenariuszy, który na podstawie zgłoszeń z produkcji proponuje nowe
+przypadki testowe i warunki brzegowe. Wierzę, że takie podejście pozwala znaleźć błędy, o
+których zespół by nie pomyślał.
+Jestem osobą spokojną, dokładną i odporną na presję. Dobrze odnajduję się w roli łącznika
+między programistami, inżynierami sprzętu i osobami biznesowymi. Mentoruję młodszych
+testerów i lubię dzielić się wiedzą na wewnętrznych prezentacjach.
+W zespole AURA szczególnie zainteresował mnie nacisk na testy w rzeczywistych
+magazynach. Z doświadczenia wiem, że najwięcej błędów ujawnia się na styku symulacji i
+świata fizycznego, dlatego chciałabym pomóc zbudować proces, w którym wyniki testów na
+hali automatycznie wracają do symulacji jako nowe scenariusze.
+Interesuje mnie praca w trybie hybrydowym w pełnym wymiarze czasu. Jestem związana z
+Trójmiastem i nie rozważam przeprowadzki poza Polskę. Moje oczekiwania finansowe to 17
+000 zł netto miesięcznie. Będę wdzięczna za możliwość rozmowy.
+Z wyrazami szacunku
+Julia Mazur

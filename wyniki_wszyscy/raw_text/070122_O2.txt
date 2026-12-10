@@ -1,0 +1,19 @@
+Kinetica Robots
+Dział Oprogramowania
+ul. Targowa 35, 90-043 Łódź
+Łódź, 31 października 2026
+OPINIA
+Julię znam z codziennej współpracy przy wdrażaniu interfejsów jej projektu w naszym oprogramowaniu.
+Jej projekty są dopracowane wizualnie i dobrze uzasadnione badaniami, ale współpraca z nią od strony
+technicznej bywa trudna.
+Julia przedstawia się jako osoba, która prototypuje w Pythonie i ROS2, jednak w praktyce nie udało jej
+się samodzielnie uruchomić żadnego węzła – wszystkie „prototypy” podłączone do robota przygotowywał
+ktoś z mojego zespołu. Jej kod w Pythonie to pojedyncze skrypty przerobione z tutoriali. Uważam, że w
+CV powinna to opisać uczciwiej.
+Projekty często nie uwzględniały ograniczeń sprzętu: rozdzielczości panelu, wydajności procesora,
+czasu odświeżania danych z robota. Zmiany w makietach pojawiały się w ostatniej chwili, już po
+rozpoczęciu implementacji, co kilka razy przesunęło wydanie. Brakowało mi też większej dyscypliny
+w dokumentowaniu decyzji. Polecam Julię do pracy koncepcyjnej i badawczej, ale nie jako osobę
+samodzielnie łączącą UI z oprogramowaniem robota.
+Adrian Sowa
+Lead Software Engineer

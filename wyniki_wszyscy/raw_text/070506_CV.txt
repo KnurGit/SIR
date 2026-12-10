@@ -1,0 +1,40 @@
+RUSL(cid:32) AN NURKUL(cid:32) OW
+Inz˙ynier Testo´w i Walidacja Oprogramowani Robot´ow
+Ur. 14 marzec 1997 — Tel: +48-692-019-481 — E-mail: ruslan.nurkulov.qa@gmail.kz — Rzeszow, Polska
+PODSUMOWANI PROFILU
+Ja jestem inz˙ynier z Kazachstan, wyksztal(cid:32)cenie techniczny. Mam do´swiadczenias w testowani oprogramowani
+i walidacji robotyczny systemy. Bardzo mocno orientowany na znalezienie bugi i bl(cid:32)ady w kodach. Z
+powodu niedawno zamieszkanie w Polska moje polski jezyk jest jeszcze w procesie uczenia, ale ja robie
+bardzo staranie i chcie´c pracowa´c w dynamiczny zesp´ol(cid:32) inz˙ynieria. Znajacy ´srodowiska ROS, Robot
+Operating System, ISTQB normy i narzedzia do testow.
+WYKSZTAL(cid:32) CENIE
+Almaty Institute of Power Engineering and Telecommunications (Kazachstan) 2015 – 2019
+Kierunek: Automatyzacja i Sterowanie w Systemach Technicznych
+Tytu(cid:32)l: Licencjat Inz˙ynierii (B.Sc.)
+´
+DOSWIADCZENIE PROFESJONALNE
+KazRobotics Lab (Al(cid:32)maty, Kazachstan)
+Junior Test Engineer / Tester Oprogramowania
+09.2019 – 02/2023
+(cid:136) Robienie skrypty testowi w jezykach Pytom i C plus plus dla sprawdzanie roboty mobilne.
+(cid:136) Prowadzienie walidacja czujniki laserowe LiDAR i kamera wizyjny.
+(cid:136) Pisanie dokumentacja przypadki testowe w narzedziach Jira i TestLink.
+AutoTech-Test Sp. z o.o. (Rzesz´ow, Polska)
+Inz˙ynier Test´ow i Walidacji
+15.03.2023 – 30.10.2024
+(cid:136) Testowani integracyjne i systemowy dla sterowniki robotyczne w RROS2 oraz Linuxx.
+(cid:136) Uz˙ywanie PyTest, Robot Framework i GoogleTest dla sprawdzanie poprawnosc kodow C++.
+(cid:136) Pisanie raporty z bl(cid:32)edy i konfigurowani ´srodowisko testowe w Docker.
+´
+UMIEJETNOSCI I TEKNOLOGIE
+(cid:136) Certyfikaty: ISTQB Foundation Level (zdane po rosyjsku w 2021 r.), Prawo jazdy Kat. B
+(cid:136) Testowanie narzedzi: PyTest, GoogleTest, Seleniumm, Robot Framework, Postman
+(cid:136) Jezyk programowania: Python, Pytom, C++, CPP, C plus plus (pisanie prosty skrypt testowy)
+(cid:136) System operacyjny: Linuxx, Windows, RTOS (podstawy)
+(cid:136) Jezyki obce: Jezyk rosyjski (ojczysty), Jezyk kazachski (ojczysty), Jezyk angielski (B2), Jezyk polski
+(A2/B1 - sl(cid:32)abo pisany)
+´ ´
+DYSPOZYCYJNOSC I ZDROWIE
+Gotowo´s´c do praca stacjonarny w Rzesz´ow. Posiadam badania lekarskie do praca na wysoko´sci powyz˙ej
+3 metry oraz praca w hal(cid:32)as. Brak leku wysoko´sci (brak akrofobia).
+1

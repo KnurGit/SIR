@@ -1,0 +1,52 @@
+Izabela Gajda
+Inżynier elektronik (projekty PCB, zasilanie)
+izabela.gajda@example.com | +48514000112 | Białystok
+O MNIE
+Projektuje plytki i uklady zasilania do urzadzen pomiarowych: schematy, layout, uruchomienia i testy. Od pieciu
+lat w jednej firmie, wczesniej staz przy elektronice maszyn rolniczych. Uklady bateryjne duzej mocy to dla mnie
+nowy obszar, ktory chce poznac.
+PRACA ZAWODOWA
+Inżynier elektronik 07.2021 – obecnie
+MetroLogic Sp. z o.o., Białystok
+• Płytki wielowarstwowe (4–6 warstw) w KiCad i
+Altium Designer: moduły pomiarowe i zasilające.
+• Zasilanie impulsowe 12/24 V do 500 W: projekt,
+symulacje w LTspice, testy obciazeniowe.
+• Uruchomienia prototypuw, diagnozowanie
+zakłóceń EMI, pomiary w laboratorium.
+• Dokumentacja produkcyjna (BOM, Gerber),
+współpraca z montarzownią.
+Staż 2020-07 – 2020-09
+Zielone Pola Technologie Sp. z o.o., Białystok
+• Pomiary i naprawy elektroniki w maszynach
+rolniczych.
+EDUKACJA
+Politechnika Białostocka 10/2019 - 6/2021
+Elektronika i telekomunikacja, studia II stopnia (mgr
+inż.)
+Politechnika Białostocka 10/2015 - 6/2019
+Elektronika i telekomunikacja, studia I stopnia (inż.)
+PROJEKTY WŁASNE
+Ładowarka akumulatorów 24 V
+Projekt własny: ładowarka do akumulatorów
+kwasowo-ołowiowych z regulacją prądu płytka i
+firmware.
+KiCAd, STM23, C
+KOMPETENCJE
+Elektronika
+projektowanie PCB, zasilacze impulsowe,
+przetwornice DC-DC, pomiary analogowe, EMI
+(podstawy)
+Narzędzia
+Altium Designer, KiCad, LTspice, oscyloskop, Python3
+(automatyzacja pomiarów)
+Protokoły
+I2C, SPI, CAN (podstawy)
+KURSY I UPRAWNIENIA
+• Kurs IPC-A-610 (akceptowalność zespołów
+elektronicznych), 2022
+ZNAJOMOŚĆ JĘZYKÓW
+• Angielski: B2
+HOBBY
+Kajaki, szycie.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji (RODO).

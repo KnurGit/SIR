@@ -1,0 +1,50 @@
+PAWEŁ LEWANDOWSKI
+Inżynier testów pojazdów
+tel: 694 551 380
+mail: pawel.lewandowski.test@example.com
+miasto: Gliwice
+[ PROFIL ]
+------------------------------------------------------------
+Inżynier testów z doświadczeniem w kampaniach torowych systemów ADAS i testach HIL.
+Łączę pracę przy biurku z pracą kierowcy testowego. Brak przeciwwskazań do pracy w
+pojeździe i w terenie.
+[ PRACA ]
+------------------------------------------------------------
+06/2021 – obecnie Inżynier testów pojazdów @ TestTrack Polska sp. z o.o., Pyskowice
+- planowanie i prowadzenie kampanii testowych ADAS na torze
+- konfigurowanie stanowisk HIL dSPACE i prowadzenie testów regresyjnych
+- analizowanie logów CAN w CANoe i raportowanie usterek
+- pełnienie roli kierowcy testowego i safety drivera
+03/2017 – 05/2021 Inżynier uruchomień @ FlowLogic Automation sp. z o.o., Katowice
+- uruchamianie linii montażowych z robotami KUKA
+- programowanie sterowników PLC Siemens S7-1500
+- prowadzenie testów odbiorczych u klienta
+[ NAUKA ]
+------------------------------------------------------------
+X 2013 – II 2017 Politechnika Śląska, Wydział Mechaniczny Technologiczny
+Mechatronika (inż.)
+Praca dyplomowa: Stanowisko do badania czujników przyspieszenia w pojazdach
+[ PROJEKTY ]
+------------------------------------------------------------
+* Kampania AEB 2024: 120 scenariuszy hamowania awaryjnego, 3 tygodnie na torze
+* Automatyzacja raportów: skrypty Python do analizy logów MF4
+* Stanowisko HIL dla sterownika ACC: modele w Simulinku, testy regresyjne
+[ SKILLS ]
+------------------------------------------------------------
+testy: HIL / SIL (dSPACE SCALEXIO) – samodzielnie / CANoe, CANalyzer / CAN, CAN FD, LIN
+programowanie: Python / CAPL / Matlab Simulnik (podstawy)
+automatyka: PLC Siemens TIA Portal / roboty KUKA
+[ JĘZYKI ]
+------------------------------------------------------------
+- angielski – B2
+- niemiecki – A2
+[ INNE ]
+------------------------------------------------------------
+- ISTQB Foundation Level (2020)
+- Szkolenie kierowcy testowego – poziom 2 (2022)
+- Prawo jazdy kat. B, C
+- Świadectwo kwalifikacyjne SEP E do 1 kV
+- Uprawnienia do prac przy pojazdach wysokonapięciowych (HV2)
+- hobby: kolarstwo szosowe, track days
+Zgodnie z art. 6 ust. 1 lit. a RODO wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia
+rekrutacji na aplikowane przeze mnie stanowisko.

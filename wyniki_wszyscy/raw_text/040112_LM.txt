@@ -1,0 +1,38 @@
+Izabela Gajda
+izabela.gajda@example.com
++48514000112
+Białystok, 13 listopada 2026
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Aplikacja na stanowisko inżyniera elektronika (zasilanie, BMS, okablowanie)
+Szanowni Państwo,
+Chciałabym dołączyć do Państwa zespołu jako inżynier elektronik. Od ponad
+pięciu lat projektuję płytki i zasilacze do urządzeń pomiarowych w MetroLogic w Bia‐
+łymstoku i coraz częściej łapię się na tym, że ciągnie mnie do elektroniki, która pracu‐
+je poza laboratorium. Robot rolniczy jest właśnie takim urządzeniem, a zasilanie i
+okablowanie to część, przy której mogę od pierwszego dnia zrobić coś pożytecznego.
+Na co dzień prowadzę projekty od schematu po uruchomienie. Rysuję płytki
+cztero- i sześciowarstwowe w KiCadzie i Altium Desginer, projektuję zasilacze impul‐
+sowe 12 i 24 V do 500 W symuluję je w LTspice i sama robię testy obciążeniowe. Przy‐
+gotowuję też dokumentację produkcyjną, czyli BOM i pliki Gerber, i dogaduję się z
+montażownią, kiedy coś nie pasuje. Najwięcej nauczyłam się przy szukaniu zakłóceń
+EMI na prototypach: jedna przelotka w złym miejscu potrafi zepsuć pomiar, który ma
+mieć rozdzielczość mikrowoltów.
+Po godzinach zaprojektowałam własną ładowarkę do akumulatorów kwasowo-
+ołowiowych 24 V z regulacją prądu. Zrobiłam płytkę w KiCadzie i napisałam w C
+firmware na STM23, który pilnuje prądu i napięcia w kolejnych fazach ładowania.
+Przy tym projekcie zobaczyłam, jak wygląda praca z akumulatorem od środka: pomiar
+prądu, zabezpieczenia, zachowanie akumulatora w zimnym gararzu i w upale. Wiem,
+że pakiety litowo-jonowe dużej mocy i Battery Management System to kolejny poziom,
+ale mam już podstawy, na których mogę budować, i chcę się tego uczyć przy prawdzi‐
+wej maszynie.
+Z rolnictwem zetknelam sie na stazu w Zielonych Polach Technologie, gdzie
+przez wakacje mierzylam i naprawialam elektronike z maszyn rolniczych. Pamietam
+sterownik siewnika, w ktorym zielony nalot na zlaczu powodowal bledy co kilka mi‐
+nut. Od tamtej pory wiem, ze w maszynie polowej szczelne zlacza i porzadne wiazki
+sa tak samo wazne jak dobrze zaprojektowana plytka.
+Dobrze czuję się w zespole i lubię, kiedy ludzie z różnych działów rozmawiają ze
+sobą, zanim coś pójdzie do produkcji. Jeśli czegoś nie wiem , mówię o tym od razu i
+szukam kogoś, kto wie. Chętnie opowiem więcej o swoich projektach na spotkaniu.
+Z wyrazami szacunku,
+Izabela Gajda

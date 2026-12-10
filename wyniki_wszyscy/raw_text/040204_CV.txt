@@ -1,0 +1,46 @@
+Damian Borek
+Konstruktor Mechanik
+Mielec | ur. 1992 | kandydat04@example.com | tel. 000 040 204
+Języki: polski: ojczysty; angielski: B2; niemiecki: A2
+Projekt konstrukcyjny
+Dla podwozia Mewa opracowałem wymienny wspornik lidaru. Porównałem trzy warianty sztywności,
+masy i dostępu serwisowego. Po próbie na nierównej nawierzchni zmieniłem układ żeber, ponieważ
+drgania wpływały na powtarzalność kalibracji. Dokumentacja zawierała tolerancje i sekwencję montażu.
+Warsztat narzędziowy
+SolidWorks i Inventor: 5/5. Obliczenia mocowań i dokumentacja 2D. C++ 1/5; Python 2/5; ROS 2 1/5;
+Linux 2/5; sterowanie 3/5; embedded 2/5; wizja, SLAM i fuzja po 1/5. Narzędzia używane w projektach:
+SolidWroks. CAD: SolidWorks, Inventor, poziom 5/5. PCB: brak. Metody safety: FMEA.
+Praktyka inżynierska
+2016-01 - obecnie | Rama Północ | senior. Projektuję ramy, osłony oraz mocowania sensorów.
+Konsultuję dostęp do śrub i przewodów z montażystami. Wcześniej wykonywałem modele przyrządów
+oraz rysunki wykonawcze krótkich serii.
+2015.03 - 12/2015 | Detal Prototypy | poprzedni etap praktyki zawodowej. Zadania pomocnicze przy
+dokumentacji i uruchomieniach. Łączny staż obejmuje także wcześniejsze stanowiska: 10 lat, w tym 4
+w robotyce.
+Przygotowanie zawodowe
+Politechnika Rzeszowska | magister inżynier, mechanika i budowa maszyn | 2011-2016. Studia
+ukończone; średnia 4.3. Praca dyplomowa obejmowała konstrukcję lekkiego wózka terenowego. Na
+praktykach wykonywałem dokumentację warsztatową i pomiary geometrii po spawaniu.
+Sylwetka konstruktora
+Chcę projektować konstrukcję razem z elektronikami i specjalistami od percepcji. Mocowanie sensora
+jest dla mnie częścią toru pomiarowego, a nie tylko detalem, który dobrze wygląda w modelu. Analizy
+MES wykonuję w pełni samodzielnie, łącznie z doborem warunków brzegowych.
+Wdrożenia i dorobek
+Wdrożenia produkcyjne: 4; publikacje: 0; patenty: 1; open source: brak. Największy zespół: 6 osób.
+Domeny: logistyka / AMR, rolnictwo precyzyjne. Doświadczenie poligonowe: tak. Portfolio:
+https://example.com/portfolio/040204.
+Uprawnienia
+ISO 26262: brak; ISTQB: brak; IPC-A-610: nie. Prawo jazdy: B; SEP: brak; UAV: brak; aktualny kurs
+pierwszej pomocy: tak.
+Warunki zatrudnienia
+Preferowana współpraca: umowa o pracę; oczekiwania 15500 PLN brutto miesięcznie. Wymiar 1/1;
+model stacjonarny. Dostępność od 01.12.2026, okres wypowiedzenia 2 tygodnie. Wyjazdy Europa: do 5
+dni w miesiącu. Relokacja: nie. Własny samochód: tak; ważny paszport: tak. Praca zmianowa: nie;
+dyżury weekendowe: nie; nadgodziny: okazjonalnie.
+Praca przy prototypie
+Deklaracja warunków pracy: aktualne badania medycyny pracy; praca w terenie możliwa. Ograniczenia
+ruchowe: brak; prawidłowe rozróżnianie barw: tak. Choroba lokomocyjna: brak. Maksymalny dźwigany
+ciężar: 20 kg. Lęk wysokości: nie; klaustrofobia: nie; nadwrażliwość na hałas: nie. Dopuszczenie do
+pracy na wysokości: nie; alergie środowiskowe: brak deklarowanych.
+ID 040204 | CV | dane syntetyczne do ćwiczenia
+1

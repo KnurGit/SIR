@@ -1,0 +1,34 @@
+Rafał Michalski Gliwice, 22 listopada 2026 r.
+E-mail: rafal.michalski.qa@outlook.com | Tel.: 512- Stanowisko: Inżynier Testów, Walidacji i Bezpieczeństwa
+904-731 (QA)
+List motywacyjny
+Szanowni Państwo,
+z dużym zainteresowaniem zapoznałem się z ogłoszeniem rekrutacyjnym na stanowisko Inżyniera
+Testów, Walidacji i Bezpieczeństwa w zespole projektującym autonomiczny łazik marsjański. Jestem
+magistrem inżynierem Automatyki i Robotyki po Politechnice Śląskiej i przez ostatnie pięć lat
+rozwijałem swoją karierę w obszarze zapewnienia jakości (Quality Assurance) oraz bezpieczeństwa
+funkcjonalnego w branży motoryzacyjnej. Choć dotychczas nie pracowałem bezpośrednio przy
+robotach mobilnych, uważam, że rygorystyczne procedury weryfikacji wypracowane zgodnie z normą
+ISO 26262 stanowią doskonały fundament do budowy niezawodnych systemów ekspedycyjnych.
+W swojej codziennej praktyce inżynieryjnej odpowiadałem za przygotowywanie kompleksowych planów
+testów, projektowanie scenariuszy walidacyjnych na stanowiskach Hardware-in-the-Loop (HIL) oraz
+prowadzenie długotrwałych badań środowiskowych w komorach klimatycznych i na stołach
+wibracyjnych. Potrafię systematycznie identyfikować słabe punkty na styku elektroniki, zasilania oraz
+oprogramowania wbudowanego pod systemem Linux, wykorzystując skrypty automatyzujące w
+Pythonie i narzędzia diagnostyczne C/C++. Szczególną wagę przykładam do dokumentacji
+technicznej, identyfikowalności wymagań oraz rzetelnej analizy przyczyn źródłowych każdej usterki.
+Przejście z sektora automotive do projektu łazika marsjańskiego traktuję jako naturalny krok
+rozwojowy, pozwalający wykorzystać moje doświadczenie w testach wytrzymałościowych i odporności
+na wibracje w ambitnym środowisku badawczo-rozwojowym. Jestem świadomy, że nie posiadam
+jeszcze certyfikacji ze standardów kosmicznych ECSS, jednak jestem w pełni gotowy do szybkiego
+uzupełnienia wiedzy w tym zakresie oraz pogłębienia znajomości środowiska ROS 2.
+Mogę zaangażować się w projekt w wymiarze 30 godzin tygodniowo w oparciu o kontrakt B2B przy
+oczekiwanym wynagrodzeniu na poziomie około 18–19 tys. zł miesięcznie lub stawce godzinowej do
+negocjacji. Posiadam aktualne uprawnienia elektryczne SEP do 1 kV, ważne szkolenie BHP, kurs
+pierwszej pomocy oraz prawo jazdy kategorii B. Chętnie omówię podczas rozmowy, jak moje
+doświadczenie w zapewnieniu jakości może zabezpieczyć Państwa zespół przed awariami podczas
+integracji prototypu.
+Z poważaniem,
+Rafał Michalski
+List motywacyjny (Rafał Michalski)
+Page 1 of 1

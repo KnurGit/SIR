@@ -1,0 +1,35 @@
+Jakub Piotrowski
+Katowice
+jakub.piotrowski@example.com
+Katowice, 8.11.2026
+Kestrel Dynamics Sp. z o.o.
+Dział Rekrutacji
+ul. Logistyczna 7, 40-100 Katowice
+Dotyczy: aplikacji na stanowisko Inżynier ds. oprogramowania i walidacji robotów mobilnych
+Szanowni Państwo,
+przesyłam swoją aplikację na stanowisko inżyniera ds. oprogramowania i walidacji robotów
+mobilnych. Od kilku lat tworzę oprogramowanie, które działa „najbliżej metalu” w robotach
+mobilnych, i chciałbym poszerzyć swoją odpowiedzialność o walidację całego systemu, a nie tylko
+jego najniższej warstwy.
+W Silesia Motion Systems odpowiadam za firmware kontrolerów napędów i zasilania. Kilka lat temu
+przekonałem zespół do stopniowego przejścia z CPP na Rust-lang w nowych modułach. Dzięki temu
+znacząco spadła liczba błędów związanych z pamięcią, które wcześniej ujawniały się dopiero po
+tygodniach pracy robotów u klienta. Zbudowałem też środowisko testowe w Renode, pozwalające
+uruchamiać firmware bez sprzętu w ramach CI, a na końcu łańcucha – testy integracyjne z Robot
+Operating System 2.
+Walidacja jest dla mnie naturalnym przedłużeniem pracy programisty. Zanim napiszę kod,
+zastanawiam się, jak go przetestuję, a każdą zgłoszoną usterkę traktuję jako brakujący przypadek
+testowy. Lubię projektować scenariusze graniczne: zaniki zasilania, zakłócenia na magistrali CAN,
+nagłe restarty mikrokontrolera.
+Projekt AURA jest dla mnie atrakcyjny również dlatego, że roboty magazynowe pracują w trybie
+ciągłym, często przez wiele lat bez wymiany sprzętu. Oznacza to, że aktualizacje oprogramowania
+muszą być bezpieczne, odwracalne i dokładnie przetestowane. Mam doświadczenie w projektowaniu
+mechanizmów bezpiecznej aktualizacji i chętnie wykorzystam je w Państwa zespole.
+Jestem osobą spokojną i odporną na stres. Najlepiej pracuję w skupieniu, ale chętnie uczestniczę w
+przeglądach kodu i dzielę się wiedzą – napisałem artykuł o doświadczeniach z Rust w produkcji,
+który spotkał się z dobrym odbiorem.
+Chętnie pracowałbym w modelu hybrydowym, przyjeżdżając do biura nawet cztery dni w tygodniu,
+żeby mieć bezpośredni kontakt z robotami. Moje oczekiwania finansowe to 18–20 tys. zł brutto.
+Zapraszam do kontaktu.
+Z pozdrowieniami
+Jakub Piotrowski

@@ -1,0 +1,36 @@
+Kandydat: Tomasz Grabowski
+Stanowisko: Inżynier elektroniki i systemów wbudowanych
+Data: 31.10.2026
+Szanowni Państwo,
+W odpowiedzi na ogloszenie dotyczące naboru do zespołu projektowego budującego autonomicznego robota
+mobilnego (AMR) składam swoją aplikację na stanowisko: Inżynier elektroniki i systemów wbudowanych.
+Jestem absolwentem kierunku Elektronika i telekomunikacja (Politechnika Krakowska) i obecnie pracuję
+jako główny inżynier w firmie Aerotronik Sp. z o.o. Lubię pracę tuż przy sprzęcie: od schematu, przez
+lutowanie, po pierwszy ruch silnika uruchomionego z własnego firmware.
+Mam 12 lat doświadczenia zawodowego, zdobywanego między innymi w firmach Mobilna Fabryka Sp. z o.o.
+oraz Aerotronik Sp. z o.o. W ramach pracy zajmowałem się głównie projektowaniu sterowników silników,
+układów zasilania i oprogramowania mikrokontrolerów. Dotychczas ukończyłem 14 projektów
+robotycznych, a w obszarze AMR/AGV mam eksperckie doszwiadczenie. Jako rolę alternatywną, w której
+również mogę pomóc zespołowi, wskazuję: Inżynier bezpieczeństwa funkcjonalnego.
+Do najważniejszych osiągnięć zaliczam projekt „Układ wyłącznika awaryjnego”, w którym zrealizowałem
+następujący zakres: obwód E-stop z redundancją i przekaźnikami bezpieczeństwa. Równie ważny był dla
+mnie projekt „Płytka rozszerzeń dla Raspbery Pi” – projekt w Kicadd, trzy rewizje prototypu oraz lutowanie i
+uruchomienie. W projekcie „Mikrokontroler jako most do RROS2” kierowałem zespołem i odpowiadałem za
+podział zadań oraz kontakt z klientem.
+Na co dzień pracuję z następującymi narzędziami i technologiami: STM 32, KiCad, C, sterowniki silników
+BLDC, zasilanie i BMS. Moją znajomość projektowania PCB oceniam na poziomie eksperckim. Z
+formalnych kwalifikacji mogę wymienić: Szkolenie ROS 2 – ukończone (2026); Kurs CAD- (SolidWorks) –
+ukończone (2021); Szkolenie z elektroniki i systemów wbudowanych – ukończone (2026).
+Chętnie dzielę się wiedzą i prowadzę wewnętrzne warsztaty. Lubię pracę na styku dyscyplin i ustalanie
+interfejsów razem z mechanikami oraz elektronikami. Jestem też świadomy swoich ograniczeń: zmiany planu
+w ostatniej chwili wymagają ode mnie chwili na przestawienie sie. W sytuacjach awaryjnych staram się
+zachować spokój i szukać przyczyny krok po kroku.
+Mogę poświęcić na projekt 16 godzin tygodniowo, a do pracy mogę przystąpić od 3 lutego 2027. Gotowość
+do wyjazdów na testy robota: tak. Jeśli chodzi o ograniczenia organizacyjne i zdrowotne, potrzebuję jednego
+dnia pracy zdalnej w tygodniu. Pozostałe warunki pracy w laboratorium i na prototypie są dla mnie w pełni
+akceptowalne.
+Dziękuję za rozważenie mojej kandydatury. Chętnie opowiem o swoich projektach podczas rozmowy
+kwalifikacyjnej. Pozostaję do dyspozycji pod numerem 743-474-901 lub adresem
+t.grabowski@student.edu.pl.
+Tomasz Grabowski
+743-474-901

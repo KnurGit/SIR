@@ -1,0 +1,18 @@
+FORMULARZ OCENY KANDYDATA: OPINIA O4 – KANDYDAT 050104
+Kandydat: Anna Zielińska | Kod: 050104 | Rola: QA Tester | Status weryfikacji: [X] ZAKOŃCZONO
+OPINIA NEUTRALNA (Zewnętrzny Audytor Projektowy)
+Kandydat: Anna Zielińska (Identyfikator: 050104) | Stanowisko: QA Tester
+Raport końcowy z ewaluacji kompetencji twardych, ergonomii oraz dopasowania do
+warunków brzegowych zespołu tworzącego gry. W trakcie audytu zweryfikowano znajomość
+matematyki 3D (2/5), fizyki (2/5), tworzenia shaderów (1/5), optymalizacji (3/5),
+sztucznej inteligencji w grach (2/5) oraz potoków CI/CD (4/5). Kandydat posługuje się
+w dokumentacji niejednolitym nazewnictwem technologii, używając zamiennie terminów
+TestRail, TestRial, system zarządzania testami TestRail i Jira oraz Pyton, C-Sharp
+(podstawy skryptów testowych). W obszarze medycyny pracy i BHP odnotowano: wzrok –
+Brak, schorzenia przewlekłe – 1/5, fotosensywność/epilepsja przy testach migających
+obrazów (ograniczenia_wzrokowe_testy) – False, wymagania ergonomiczne: Brak
+specjalnych wymagań. Wniosek końcowy: Profil mieści się w normach branżowych i może
+zostać rekomendowany do dalszego etapu rekrutacji pod warunkiem akceptacji widełek
+finansowych.
+Podpisano elektronicznie: Komisja Oceniająca
+Sygnatura pliku: 050104_O4.pdf | Szablon graficzny: Cyber Terminal Mono | Liczba znaków: 1043

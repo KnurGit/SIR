@@ -1,0 +1,29 @@
+Od:
+Firma:
+Data:
+Temat:
+Michał Hryniewicz, Starszy inżynier sterowania
+SkyLoop Dynamics Sp. z o.o.
+5 listopada 2026
+Opinia o współpracy z Pauliną Lis
+Jestem starszym inżynierem sterowania w SkyLoop Dynamics i odpowiadam za algorytmy
+sterowania naszego multirotora 25 kg. Paulina Lis pracowała ze mną przy strojeniu
+regulatorów wysokości i położenia które zakończyliśmy w 2024 roku.
+Podział pracy był następujący. Strukturę regulatorów kaskadowych i nastawy regulator PID
+dobierałem ja, na podstawie modelu i charakterystyk częstotliwościowyh. Paulina
+prowadziła loty testowe z kolejnymi zestawami nastaw i analizowała logi. Skrócenie czasu
+ustalania wysokości o 30% wynikało ze zmiany struktury pętli i z nastaw, które
+przygotowałem po trzecim tygodniu testów. Udział Pauliny w tym wyniku polegał na
+zebraniu i opracowaniu danych.
+Pod koniec 2024 roku zmienilismy rame i rozklad masy, wiec poprosilem Pauline, zeby
+sama zaproponowala nastawy petli wysokosci. Po dwoch tygodniach przyniosla zestaw
+dobrany metoda prob na symulatorze, bez analizy zapasu fazy i bez uzasadnienia wartosci
+wzmocnien. Pierwszy lot na tych nastawach przerwalismy z powodu oscylacji. Nowa rama
+lata dzis na nastawach, ktore wyznaczylem od nowa z charakterystyk czestotliwosciowych
+po tamtym przerwanym locie. Logi z oscylacjami opracowala Paulina i na nich
+sprawdzalem model nowej ramy.
+Michał Hryniewicz
+Starszy inżynier sterowania
+SkyLoop Dynamics Sp. z o.o.
+ul. Bojkowska 37, 44-100 Gliwice
+Gliwice

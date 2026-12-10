@@ -1,0 +1,17 @@
+inż. Bogdan Rataj
+Scrum master sąsiedniego zespołu, BremSys
+19 września 2026
+Zespół projektowy platformy autonomicznej
+Sprostowanie w sprawie Scruma
+Przez rok próbowałem ułożyć wspólny rytm z zespołem safety, w którym Jakub Dąbrowski jest
+najgłośniejszy. Jego CV mówi coś, czego nie widziałem.
+Certyfikat Scrum wygasł w 2019 i nie został odnowiony. Sprawdzałem to przy wspólnym szkoleniu,
+bo chciał wejść jako osoba z aktualnym certyfikatem, a w rejestrze widniała data z września 2019 bez
+przedłużenia. Od tego czasu certyfikatu nie ma. Zdanie „odnowiony i ważny” jest nieprawdziwe.
+Druga sprawa, ważniejsza w codzienności: zwinnego safety case u niego nie ma. Jest waterfall i
+podpis na każdym kroku. Sprint, który zderza się z jego bramką, jest zatrzymywany w całości, nie
+tylko w punkcie, który naprawdę jest dziurawy. Dwa razy w 2025 zespół stał tydzień przez jeden
+brakujący podpis, który mógł iść równolegle. Bezpieczeństwo na tym nie zyskało. Kalendarz stracił.
+Nie odbieram mu umiejętności safety case. Odbieram opis metody. Do roli, która ma być zwinna i
+ma mieć aktualny Scrum, nie wystawiałbym tego CV bez skreślenia. Do roli klasycznego safety
+managera przy bramce — to już inna rozmowa, bez tego zdania.

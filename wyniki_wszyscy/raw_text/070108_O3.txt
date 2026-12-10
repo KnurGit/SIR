@@ -1,0 +1,26 @@
+OPINIA / REFERENCJE ZAWODOWE
+Informacja z projektu interdyscyplinarnego
+Osoba oceniana: Hubert Pawlak
+Autor opinii: Monika Sarna, osoba odpowiedzialna za testy i dokumentację (fikcyjnie)
+Moja współpraca z Hubert Pawlak miała ograniczony zakres i dotyczyła głównie obszaru projektu
+„Recovery Planner”. Nie byłam bezpośrednią przełożoną tej osoby. Z dostępnych mi informacji wynika,
+że w omawianym czasie zakres prac obejmował zaprojektowanie procedur odzyskiwania pozycji po
+przesunięciu ładunku lub blokadzie przejazdu. W codziennych kontaktach brałam udział w testach
+terenowych i mogę potwierdzić jego analizę trajektorii, nie znam jednak wszystkich zmian w kodzie.
+Wspominam ten kontekst, ponieważ ocena zdolności do pracy przy robotach AMR powinna rozróżniać
+kompetencje bezpośrednio obserwowane od informacji uzyskanych z drugiej ręki.
+Zasadniczo kontakt odbywał się przez krótkie przeglądy wyników, zadania w systemie zgłoszeń i
+wymianę informacji o zmianach. Zdarzały się momenty, kiedy brakowało danych do jednoznacznej
+oceny, lecz nie zawsze był to błąd pojedynczej osoby. Kandydat potrafił przedstawić założenia robocze
+i zaproponować późniejszą weryfikację. Nie mam jednak podstaw, by samodzielnie potwierdzić
+wszystkie deklaracje dotyczące Lokalizacja w hali z regałami metalowymi. Część zadań realizował cały
+zespół, a autorstwo poszczególnych decyzji należałoby sprawdzić w protokołach przeglądu.
+Moja końcowa opinia pozostaje neutralna. Dostrzegam przydatne doświadczenie w temacie SLAM,
+LiDAR, Nav2, Python 3, filtracja pomiarów i symulacja Gazebo, ale skala samodzielności wymaga
+dodatkowego potwierdzenia. W rozmowie rekrutacyjnej warto poprosić o omówienie konkretnego
+dokumentu oraz o wskazanie, jak kandydat reagował na krytyczne wyniki testów. Równocześnie nie
+należy wyciągać daleko idących wniosków z faktu, że nie uczestniczyłem w każdym etapie projektu.
+Monika Sarna, osoba odpowiedzialna za testy i dokumentację (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

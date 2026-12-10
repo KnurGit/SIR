@@ -1,0 +1,35 @@
+Natalia 📞 Kubiak
+512 908 331
+natalia.kubiak@student.prz.edu.pl
+Rzeszów, 05.11.2026
+Dotyczy: stanowiska Inżynier ROS (junior) – projekt pojazdu autonomicznego
+Szanowni Państwo,
+piszę do Państwa w odpowiedzi na ogłoszenie o naborze do zespołu projektowego
+budującego autonomiczny pojazd terenowy. Jestem studentką drugiego stopnia
+Automatyki i Robotyki na Politechnice Rzeszowskiej i od kilku lat rozwijam się w
+obszarze robotyki mobilnej, a praca przy prawdziwym pojeździe autonomicznym to dla
+mnie naturalny kolejny krok.
+Najwięcej nauczyłam się w kole naukowym, gdzie od trzech lat budujemy łaziki na
+zawody European Rover Challenge. Odpowiadałam tam za podsystem autonomicznej
+nawigacji: od integracji LiDARu i IMU, przez konfigurację slam_toolbox, aż po strojenie
+Nav2 tak, aby łazik radził sobie na sypkim, nierównym podłożu. W 2024 roku nasz
+zespół awansował do finału międzynarodowego, a ja na żywo przekonałam się, jak
+bardzo warunki terenowe różnią się od symulacji w Gazebo.
+Od lipca 2025 pracuje na pół etatu w firmie AgroBotics Solutions, gdzie rozwijam
+oprogramowanie robota rolniczego w ROS 2. Integruje odbiornik GNSS RTK z pakietem
+robot_localization i regularnie biorę udział w testach polowych – niezależnie od pogody.
+Ta praca nauczyła mnie dyscypliny, pisania testów i tego, że dobra dokumentacja
+oszczędza mnóstwo czasu przy debugowaniu w terenie.
+Jestem świadoma, że mam mniej doświadczenia niż kandydaci seniorscy, ale nadrabiam
+to zaangażowaniem i szybkim uczeniem się. Programuje głównie w Pytonie, C plus plus
+znam na poziomie pozwalającym pisać proste węzły i czytać cudzy kod; chętnie rozwinę
+te umiejętności pod okiem bardziej doświadczonych kolegów. Aktywnie udzielam się w
+open source – mój pakiet do nawigacji po punktach GPS jest używany przez kilka innych
+zespołów studenckich.
+Mogę pracować w trybie stacjonarnym lub hybrydowym w Rzeszowie, jestem gotowa na
+wyjazdy na poligon i dyżury w trakcie testów. Moje oczekiwania finansowe to 9500 zł
+brutto. Jestem dostępna od marca 2027 r., a do czasu obrony pracy magisterskiej
+mogłabym pracować w wymiarze 3/4 etatu. Pozostaje do dyspozycji pod nr tel.
++48512908331.
+Z wyrazami szacunku
+Natalia Kubiak

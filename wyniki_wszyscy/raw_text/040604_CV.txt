@@ -1,0 +1,58 @@
+CURRICULUM VITAE
+INFORMACJE OSOBISTE
+Adres
+E-mail
+Data urodzenia
+Narodowość
+Podsumowanie
+DOŚWIADCZENIE
+ZAWODOWE
+09.2021 – obecnie
+07.2019 – 08.2019
+WYKSZTAŁCENIE
+2016 – 2021
+2012 – 2016
+UMIEJĘTNOŚCI
+UPRAWNIENIA
+PROJEKTY
+JĘZYKI
+Katarzyna Lewandowska
+Hardware / Embedded Engineer
+Kraków
+k.lewandowska@example.com
+11.01.1997
+polska
+Inżynierka elektroniki z pięcioletnim doświadczeniem w projektowaniu PCB i
+programowaniu mikrokontrolerów. Certyfikowana specjalistka IPC-A-610 –
+lutowanie ręczne SMD/THT na najwyższym poziomie.
+Hardware / Embedded Engineer
+Orbis Embedded Sp. z o.o., Kraków
+Projekty PCB w Altuim Designer (do 6 warstw), firmware w C++ na STM32 i
+nRF52, prototypowanie i lutowanie, druk 3D obudów, testy EMC wstępne.
+Praktykantka
+ElektroMax Serwis, Kraków
+Naprawy elektroniki, lutowanie THT.
+Magister inżynier – Elektronika i Telekomunikacja
+AGH w Krakowie
+Specjalność: systemy wbudowane.
+Technikum Elektroniczne nr 1
+Kraków
+Tytuł technika elektronika.
+Altium Designer, KiCad – projektowanie PCB (zaawansowane)
+Programowanie embedded: C++ (STM32, nRF52), Python do testów
+Lutowanie SMD/THT – certyfikat IPC-A-610
+Fusion 360 – obudowy, druk 3D (FDM, SLA)
+LTspice – symulacje układów analogowych
+Git – podstawy pracy zespołowej; ROS – podstawy
+SEP E1 do 1 kV
+Prawo jazdy kat. A i B
+Moduł BMS dla robota AGV – projekt PCB i firmware (zakończony)
+Płytka sterownika czujników ToF dla robota mobilnego (w trakcie)
+angielski – C1
+hiszpański – A2
+INFORMACJE
+DODATKOWE
+Preferuję pracę stacjonarną w Krakowie, od 7:00. Nie planuję przeprowadzki.
+Alergia na pyłki traw – bez wpływu na pracę. Oczekiwania: 15 500 zł brutto.
+Wyrażam zgodę na przetwarzanie moich danych osobowych zawartych w niniejszym dokumencie do realizacji procesu rekrutacji zgodnie z art. 6 ust. 1 lit. a
+RODO.

@@ -1,0 +1,45 @@
+Osoba oceniana
+Proponowana rola
+Okres współpracy
+Autor opinii
+KARTA OPINII O KANDYDACIE
+Marcin Zalewski
+Inżynier ROS 2 i oprogramowania
+2.2026 – chwili obecnej
+dr Grzegorz Nowicki – współpracownik z zespołu
+Kryterium
+komunikacja techniczna
+samodzielność
+rozwiązywanie problemów
+planowanie pracy
+dokładność i jakość
+reagowanie na informację zwrotną
+Ocena (1–5)
+3
+1
+1
+4
+2
+2
+Opinia opisowa
+Zostałem poproszony o opinię o osobie: Marcin Zalewski, z którym pracowałem od 2.2026 do chwili obecnej w
+firmie Warehouse Dynamics S.A. jako współpracownik z zespołu. Postaram się opisać swoje doświadczenia
+rzeczowo, choć muszę uprzedzić, że nie wszystkie były pozytywne.
+Z tego, co wiem, w swoim CV Marcin określa się jako ekspert w zakresie: C++, tymczasem w praktyce
+regularnie wychodziły braki w podstawach, np. brak zrozumienia czasu życia obiektów i przekazywanie
+surowych wskaznikow między wątkami. Trudno mi pogodzić tę deklarację z tym co widziałem na co dzień, a
+dotyczy to także zadań, które powinny być dla osoby na takim poziomie podstawa.
+Kilkukrotnie zdarzylo sie, ze Marcin zmienil interfejs wiadomosci bez uprzedzenia pozostalych, przez co
+integracja modulow stanela na caly dzien. Podobne sytuacje powtarzaly sie w kolejnych miesiacach, mimo
+zwracania uwagi.
+Zauwazylem tez, ze Marcin w sytuacjach awaryjnych dziala chaotycznie i zmienia wiele rzeczy naraz. Ponadto
+czesto oczekuje szczegolowych instrukcji i zwleka z samodzielnymi decyzjami. W rozmowach on zwykle
+zgadzal sie z uwagami, ale zmiany w sposobie pracy nie byly widoczne w kolejnych tygodniach.
+Nie twierdzę, że Marcin jest złym inzynierem, potrafi bowiem w dobrych momentach pokazać, że planuje
+pracę z wyprzedzeniem i dotrzymuje terminów. Uważam jednak że przed powierzeniem jemu zadań
+wymagających samodzielności należałoby dokładnie zweryfikować umiejętności praktyczne. Opinia wyraża
+moje subiektywne odczucia, lecz opiera się na faktach z kilkunastu miesięcy wspólnej pracy. Kontakt: tel. 668
+986 376.
+Podpis: dr Grzegorz Nowicki
+współpracownik z zespołu
+tel. tel. 668 986 376

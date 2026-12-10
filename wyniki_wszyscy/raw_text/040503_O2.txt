@@ -1,0 +1,17 @@
+Opinia promotora
+Rzeszów, 29.X.2026
+Pan Bartosz Kmieć realizował pod moim kierunkiem pracę magisterską w latach
+2023–2024. Muszę stwierdzić, że współpraca przebiegała z dużymi trudnościami. Ze
+względu na obowiązki zawodowe kandydat bardzo rzadko pojawiał się na
+konsultacjach, a kolejne rozdziały pracy przesyłał ze znacznym opóźnieniem, w efekcie
+termin obrony został przesunięty o semestr.
+Część programistyczna pracy, dotycząca planowania ścieżki dla manipulatora, była
+wykonana na poziomie minimalnym. Kandydat korzystał głównie z gotowych bibliotek i
+miał trudności z wyjaśnieniem działania zastosowanego algorytmu A* oraz doboru
+heurystyki. Nie wykazał też znajomości środowiska ROS, które deklarował na początku
+współpracy.
+Doceniam praktyczne doświadczenie Pana Bartosza, ale w mojej ocenie ma on
+ograniczony czas i niewielką wiedzę algorytmiczną, co może być problemem w roli
+związanej z projektowaniem algorytmów planowania.
+mgr inż. Sylwia Jarosz
+promotor pracy magisterskiej

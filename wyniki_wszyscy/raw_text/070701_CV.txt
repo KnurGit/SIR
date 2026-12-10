@@ -1,0 +1,12 @@
+Adam Kowalski
+DANE KONTAKTOWE
+Telefon: 501-234-678 | adam.kowalski@example.com | Rzeszów
+PROFIL
+Inżynier robotyki (ROS). Projekt: mobilna platforma badawcza z mapowaniem otoczenia.
+WYKSZTAŁCENIE
+Politechnika Rzeszowska, Automatyka i Robotyka, inżynier (2018–2022).
+DOŚWIADCZENIE
+2022–2025 RoboMotion: integracja czujników, testowanie platform mobilnych, rozwój węzłów ROS.
+Praktyki w dziale prototypowania w 2021 r.
+UMIEJĘTNOŚCI
+ROS2 4/5; Pythom 4/5; Linux 4/5; Gitt; podstawy CAD.

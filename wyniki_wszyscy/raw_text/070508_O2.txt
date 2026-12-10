@@ -1,0 +1,21 @@
+Rzeszo´w, 2024.09.15
+OPINIA NEUTRALNA
+Dotyczy kandydata: Katarzyna Wi´sniewska
+Pani Katarzyna Wi´sniewska realizowa(cid:32)la w firmie MechRobotics zadania konstruktora
+mechanika odpowiedzialnego za elementy ramy i obudowy robot´ow mobilnych. W ramach
+swoich obowiazk´ow przygotowywa(cid:32)la modele tr´ojwymiarowe oraz dokumentacje p(cid:32)laska dla
+dzia(cid:32)lu obr´obki CNC.
+Od strony czysto technicznej i rysunkowej wykonanie powierzonych jej prac by(cid:32)lo
+poprawne i zgodne z normami branz˙owymi. Pani Katarzyna posiada zadowalajaca znajomo´s´c
+oprogramowania SolidWorks. Nalez˙y jednak zauwaz˙y´c, z˙e w codziennej pracy Pani
+Katarzyna wykazuje pewien brak elastyczno´sci przy konieczno´sci wprowadzania szybkich
+zmian w projektach na wniosek zespo(cid:32)lu programisto´w ROS. Kaz˙da zmiana w konstrukcji
+ramy wymaga(cid:32)la d(cid:32)luz˙szego czasu na przeliczenie w ANSYS, co niekiedy wywo(cid:32)lywa(cid:32)lo
+zastoje.
+Podsumowujac, Pani Katarzyna Wi´sniewska jest poprawnym i rzetelnym konstruktorem,
+kto´ry dobrze sprawdza sie przy powtarzalnych zadaniach projektowych, lecz wymaga
+wyra´znego okre´slenia ram czasowych przy wprowadzaniu poprawek.
+mgr Tomasz Cichy
+Kierownik Projektu
+MechRobotics Rzesz´ow
+1

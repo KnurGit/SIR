@@ -1,0 +1,21 @@
+Formularz opinii o kandydacie
+Kandydat
+Autor opinii
+Stanowisko / relacja
+Data wystawienia
+Natalia Kaczmarek
+Marta Zielińska
+opiekun praktyk, InfoSystem Sp. z o.o.
+10 października 2025
+Treść opinii:
+Natalia odbyła u nas praktyki studenckie w terminie od lipca do września 2025 roku na stanowisku
+juniora programisty Python. W tym okresie zajmowała się pisaniem skryptów do automatyzacji testów
+oraz przygotowywaniem dokumentacji. Wykonywane przez nią zadania były na ogół poprawne, a Natalia
+chętnie przyjmowała uwagi. Zdarzało się jednak, że do prostych problemów potrzebowała wsparcia
+starszych programistów.
+Pod względem postawy zasługuje na uznanie: była punktualna, uprzejma, pytała o rzeczy, których nie
+rozumiała, i nie ukrywała błędów. Na tle innych praktykantów nie wyróżniała się wiedzą, ale wyróżniała
+się zaangażowaniem. Jej dokumentacja była przejrzysta, choć czasem zbyt zwięzła.
+Nie mam informacji o jej pracy z robotami czy ROS 2, ponieważ u nas nie zajmowała się tą tematyką. Jeśli
+chodzi o jej przyszły rozwój, sądzę, że wszystko zależy od mentora i tempa, w jakim będzie zdobywać
+doświadczenie. Jest to osoba z potencjałem, ale w tej chwili zdecydowanie na poziomie początkującym.

@@ -1,0 +1,15 @@
+Opinia o: Dawid Wójcik
+mgr inż. Sebastian Jaworski
+kierownik działu testów, FieldTest Robotics Sp. z o.o.
+29.10.2026
+Dawid pracuje w moim dziale od marca 2021 roku i w tym czasie stał się jednym z filarów zespołu
+testowego. Odpowiada za integrację i testowanie robotów mobilnych: od uruchomienia nowych
+komputerów pokładowych po testy regresyjne po każdej zmianie oprogramowania. Jego raporty z
+testów są szczegółowe, zawierają logi i jednoznaczne wnioski, dzięki czemu programiści i
+elektronicy szybko wiedzą, co należy poprawić.
+Dużo czasu spędza w terenie i dobrze znosi trudne warunki. Jest samodzielny w diagnozowaniu
+usterek, a gdy napotyka problem, którego nie umie rozwiązać, od razu sygnalizuje to i prosi o
+pomoc. To cecha, którą bardzo cenię w pracy z prototypami.
+Jest lubiany w zespole, spokojny i punktualny. W razie potrzeby bierze udział w wyjazdach
+trwających kilka tygodni, a przy tym nie traci jakości pracy. Z pełnym przekonaniem polecam go do
+zespołu budującego robota mobilnego na stanowisko inżyniera integracji i testów.

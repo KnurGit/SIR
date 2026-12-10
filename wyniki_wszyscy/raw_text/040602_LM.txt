@@ -1,0 +1,26 @@
+Wrocław, 5.11.2026
+List motywacyjny – Inżynier ds. oprogramowania i walidacji robotów mobilnych
+Szanowni Państwo,
+piszę w odpowiedzi na ogłoszenie dotyczące stanowiska inżyniera ds. oprogramowania i walidacji
+robotów mobilnych w Państwa zespole AURA. Od początku studiów fascynuje mnie to, jak sztuczna
+inteligencja zmienia sposób, w jaki ludzie komunikują się z maszynami, a autonomiczne roboty
+magazynowe są dla mnie idealnym miejscem, w którym te dwa światy się spotykają.
+W pracy inżynierskiej, obronionej na Politechnice Wrocławskiej, zbudowałam asystenta głosowego,
+który pozwala sterować edukacyjnym ramieniem robota za pomocą zwykłych poleceń. System łączył
+rozpoznawanie mowy, duży model językowy tłumaczący polecenia na sekwencję akcji oraz węzły
+Robot Operating System 2 odpowiedzialne za wykonanie ruchu. Najwięcej nauczyłam się przy
+projektowaniu zabezpieczeń – model językowy potrafi być bardzo kreatywny, a robot musi być
+przewidywalny, więc każda komenda przechodziła walidację przed wysłaniem do sterownika.
+Obecnie pracuję jako Junior ML Engineer w firmie Datalis, gdzie trenuję modele klasyfikacji
+obrazów i buduję potoki przetwarzania danych w Py. Dzięki tej pracy nauczyłam się dbać o jakość
+danych, wersjonowanie eksperymentów i rzetelne raportowanie wyników, co – jak sądzę – przekłada
+się bezpośrednio na walidację oprogramowania robotów.
+Jestem osobą otwartą i komunikatywną. Lubię prezentować wyniki prac i tłumaczyć złożone
+zagadnienia osobom spoza branży; na studiach prowadziłam warsztaty z ML dla licealistów. Dobrze
+odnajduję się w pracy zespołowej i szybko się uczę – jeżeli czegoś nie wiem, po prostu siadam i to
+rozpracowuję.
+Rozumiem, że praca przy fizycznych robotach wymaga obecności w laboratorium, dlatego jestem
+gotowa codziennie pracować stacjonarnie w Państwa biurze. Chętnie opowiem więcej o swoich
+projektach podczas rozmowy i pokażę nagrania z działania asystenta głosowego.
+Z poważaniem
+Anna Wiśniewska

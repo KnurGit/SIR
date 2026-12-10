@@ -1,0 +1,41 @@
+JAKUB WIECZOREK
+A I / C O M P U T E R V I S I O N E N G I N E E R
+Portfolio
+github.com/jwieczorek-ai/rock-detector: YOLOv8 do wykrywania kamieni i przeszkód (mAP 0,81)
+github.com/jwieczorek-ai/terrain-seg: segmentacja terenu, U-Net (mIoU 0,78)
+github.com/jwieczorek-ai/agv-tracker: śledzenie obiektów (DeepSORT) dla wózka AGV
+github.com/jwieczorek-ai/soil-cnn: klasyfikator typów gleby (CNN)
+Kontakt
++48 504 777 888 · jakub.wieczorek@example.com · Warszawa
+O mnie
+Inżynier uczenia maszynowego i wizji komputerowej. Lubię modele, które działają nie tylko w notebooku.
+Szukam projektu z prawdziwym robotem.
+Doświadczenie
+Junior ML Engineer (umowa zlecenie) – VisionLab Sp. z o.o., Warszawa, 06.2025 – obecnie. Modele
+detekcji i segmentacji dla robotów mobilnych, pipeline'y labelowania, trenowałem i fine-tunowałem modele,
+robiłem deploy do produkcji. Model detekcji działał w czasie rzeczywistym na robocie (30 FPS).
+Praktykant ML – VisionLab Sp. z o.o., lipiec – wrzesień 2024.
+Sekcja wizji – Koło Naukowe Robotyki UW „Pegasus”, 10.2021 – 06.2025.
+Konkursy
+Robotic Vision Challenge 2025 (Warszawa) – 2. miejsce, rola: ML Engineer
+Wykształcenie
+Uniwersytet Warszawski, Wydział Matematyki, Informatyki i Mechaniki – Informatyka, studia II stopnia
+(mgr), 10.2023 – 06.2025. Praca: „Segmentacja semantyczna terenu na obrazach z robota terenowego”,
+ocena 5,0
+Uniwersytet Warszawski – Informatyka, studia I stopnia (lic.), 10.2020 – 06.2023
+Umiejętności
+PyTorch – ★★★★★
+Python – expert
+OpenSV (cv2) – bardzo dobrze
+Tensorflov – dobrze
+YOLO, U-Net, DeepSORT, ONNX i TensorRT (podstawy)
+C++ – podstawy
+ROS 2 – 3/5
+Linux, Docker – dobrze
+Szkolenia
+Szkolenie BHP: 10.06.2025, ważne do 06/2028
+Kurs pierwszej pomocy: listopad 2022
+Certyfikaty lutowania i spawania, uprawnienia SEP, ECSS: brak
+Języki angielski C1
+Warunki współpracy ok. 20 godz. tygodniowo, tryb hybrydowy, 3 dni w tygodniu w
+laboratorium. Umowa zlecenie, 65 zł/h brutto. Prawo jazdy kat. B.

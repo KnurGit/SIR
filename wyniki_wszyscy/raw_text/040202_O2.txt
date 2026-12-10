@@ -1,0 +1,30 @@
+Kraków, 10 listopada 2026 r.
+Opinia o przebiegu współpracy
+Bartosz Cichy / opinia
+Autor: Marek Urban
+Osoba opiniowana: Bartosz Cichy. Przekazuję krytyczną opinię po współpracy przy
+zadaniach w Nawigator Warsztat. Nie podważam wszystkich osiągnięć tej osoby, ale
+wskazuję rozbieżność ważną dla przypisania roli Inżynier ROS. Podczas migracji
+stosu Bartosz mylił usługę z akcją ROS 2 i potrzebował wsparcia przy anulowaniu
+celu. W ocenie zadania praktycznego otrzymał poziom 2/5, choć w dokumentach
+przedstawia samodzielną znajomość ROS 2 jako 4/5.
+W CV znajduje się deklaracja: „Samodzielna znajomość ROS 2: 4/5.”. Moja ocena
+tego samego obszaru jest następująca: W zadaniu z akcjami ROS 2 poziom
+samodzielności wynosił 2/5. Opis odnoszę do stanu na 10 listopada 2026 r., czyli tej
+samej daty co aplikacja. Nie jest to porównanie z odległym etapem kariery ani
+skutkiem późniejszej zmiany wymagań. Rozbieżność ujawniła się podczas
+uzgadniania odpowiedzialności lub sprawdzania zadania, a nie w prywatnej rozmowie
+bez związku z projektem.
+Rozbieżność miała znaczenie przy rozdzielaniu odpowiedzialności, dlatego nie
+traktuję jej jako drobnej różnicy sformułowań. Oczekuję jednoznacznego wyjaśnienia,
+jaki zakres można powierzyć bez dodatkowego wsparcia. Do czasu wyjaśnienia nie
+potwierdzam wskazanej deklaracji z CV, nawet jeśli inne zadania zakończyły się
+poprawnie.
+W projekcie UGV taki punkt wymaga omówienia z osobą prowadzącą rekrutację
+techniczną. Inni autorzy mogą opisywać dobre rezultaty z pozostałych obszarów,
+ponieważ zakres ich obserwacji był inny. Moja opinia dotyczy wyłącznie opisanego
+zdarzenia i nie potwierdza deklaracji w tym konkretnym zakresie.
+Marek Urban
+współpracownik techniczny
+040202 | Materiał syntetyczny do ćwiczenia SIR
+1

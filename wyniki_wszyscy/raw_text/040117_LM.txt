@@ -1,0 +1,42 @@
+Od:
+Do:
+Data:
+Temat:
+Rafał Dudek (rafal.dudek.testy@example.com)
+Zespół projektowy robota rolniczego, Dział rekrutacji R&D
+13 listopada 2026
+Aplikacja na stanowisko inżyniera integracji i testów poligonowych
+Szanowni Państwo,
+Przez ostatnie osiem lat spędziłem w polu ponad 300 dni, testując maszyny
+autonomiczne, z których trzy (ciągnik sadowniczy, opryskiwacz i kosiarka) weszły do
+produkcji. Integracja i testy poligonowe Państwa robota rolniczego to ta sama praca, tyle
+że zaczęta wcześniej przed pierwszym wyjazdem do rolnika. Dzień na poligonie sporo
+kosztuje, więc układam go tak, żeby zespół wracał z danymi potrzebnymi do następnej
+zmiany w oprogramowaniu.
+W AutoAgro Solutions w Plocku kieruje zespolem czterech testerow polowych. Ukladam
+plan kampanii na caly sezon, robie ocene ryzyka, umawiam gospodarstwa i ludzi, a
+potem jade razem z zespolem. Przy autonomicznym ciagniku sadowniczym bylem
+kierownikiem testow od pierwszego prototypu do sprzedazy: 140 dni w sadach,
+homologacja i szkolenia dla serwisu. Opryskiwacz z autonomiczna nawigacja
+testowalismy w dziewieciu gospodarstwach, a ja pisalem raporty dla dzialu safety i dla
+klienta.
+Zanim maszyna wyjedzie w pole, sterowniki autonomii przechodzą u nas testy SIL i HIL.
+Sam integrowałem z platformą i siecią CAN ciągnika odbiorniki GNSS RTK, LiDRA-y i
+kamery, więc wiem, gdzie szukać, kiedy pozycja zaczyna skakać albo ramki gubią się przy
+pełnym obciążeniu magistrali. Buduję też potoki CI w Jenkinsie i GitLba CI, które po
+każdej zmianie w oprogramowaniu uruchamiają testy regresji. Dzięki temu do sadu nie
+jedzie wersja, która nie przeszła stanowiska. Logi z rosbaguw analizuję w Pythonie i to z
+nich powstają moje raporty.
+Mam to, czego potrzebuje ktoś pracujący przy maszynie w polu: prawo jazdy kategorii B i
+T, uprawnienia SEP do 1 kV w grupie eksploatacji , aktualne BHP i uprawnienia operatora
+drona w kategorii A1/A3. Drona używam przed testem, żeby mieć świeże zdjęcie poletka i
+przeszkód. Wcześniej przez prawie sześć lat w Mazowieckim Serwisie Automatyki
+uruchamiałem linie produkcyjne i budowałem stanowiska testowe, więc warsztat i
+miernik też nie są mi obce. Chciałbym ułożyć sposób testowania tego robota i
+poprowadzić ludzi, którzy będą go stosować. Wyjazdy mi nie przeszkadzają, w sezonie i
+tak większość tygodni spędzam poza domem. Na początek pojadę z zespołem na
+Państwa poligon i oblecę go dronem, zanim napiszę plan testów na pierwszy sezon.
+Z poważaniem,
+Rafał Dudek
+tel. 605-774-319
+Płock

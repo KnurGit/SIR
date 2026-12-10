@@ -1,0 +1,21 @@
+SkyFarm Robotics sp. z o.o.
+ul. Sadowa 2, 02-001 Warszawa
+Warszawa, 2026/10/20
+OPINIA O STAŻYSTCE
+Pani Julia Szymańska odbyła u nas płatny staż na stanowisku Junior Robotics Developer w
+okresie od czerwca 2023 do stycznia 2024 roku, czyli przez około osiem miesięcy. Poproszono
+mnie o opinię, którą przedstawiam w sposób możliwie obiektywny.
+Pani Julia ma bardzo dobre przygotowanie teoretyczne, natomiast w warunkach startupu miała
+trudności z realizacją zadań w wymaganym tempie. Często poświęcała dużo czasu na
+dopracowywanie rozwiązań wykraczających poza zakres zadania, a pilne poprawki pozostawały
+niedokończone. Dwukrotnie nie dotrzymała terminu przed testami w sadzie, co przesunęło
+wyjazd całego zespołu.
+Konfiguracja slam_toolbox i Nav2, o której wspomina, była w dużej części oparta na pracy
+naszego seniora; Pani Julia przygotowywała węzły akwizycji danych z kamer. Kod był poprawny,
+choć słabo udokumentowany.
+Zauważyłem też, że niechętnie przyjmowała krytykę podczas code review i w takich sytuacjach
+wycofywała się z dyskusji zespołowych. Na testach w terenie była natomiast zaangażowana.
+Nie zdecydowaliśmy się na przedłużenie współpracy po zakończeniu stażu. Uważam, że lepiej
+odnajdzie się w środowisku badawczym niż w zespole produktowym z presją terminów.
+Daniel Kurek
+CTO / współzałożyciel

@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+Wojciech Michalak <w.michalak@agroautonomy.example>
+rekrutacja@autonotech.example
+22/10/2026
+opinia - Bartek Z.
+Dzien dobry,
+zostalem poproszony o opinie o Bartku jako osoba, ktora na co dzien wspolpracuje z nim przy
+testach systemu percepcji. Chce byc uczciwy, wiec opisze tez rzeczy, ktore mi przeszkadzaly.
+Bartek jest bardzo zaangazowany, ale ma tendencje do skracania procedur, gdy goni czas –
+zdarzylo sie, ze przeprowadzil przejazd autonomiczny bez pelnej strefy wykluczenia, co skonczylo
+sie formalnym upomnieniem. Raporty bywaja pisane w pospiechu, a skrypty do analizy logow, o
+ktorych pisze, w wiekszosci przygotowal nasz praktykant, Bartek glownie je uruchamia.
+Druga sprawa: montaz czujnikow na maszcie (ok. 4 m) zawsze zlecal innym. Kiedys przyznal, ze
+ma lek wysokosci i na drabinie powyzej dwoch metrow nie czuje sie pewnie. Nie mam z tym
+problemu, ale uwazam, ze przy rekrutacji na poligon warto to wiedziec.
+Podsumowujac: dobry organizator i kolega, ale wymaga nadzoru w zakresie bezpieczenstwa
+testow i dokumentacji. Pozdrawiam.
+Dodam jeszcze, ze na testach Bartek zawsze dba o dobra atmosfere i ludzie chetnie z nim jezdza.
+Moje uwagi dotycza glownie formalnej strony testow i podzialu zadan.
+--
+Wojciech Michalak
+Inzynier systemow percepcji
+AgroAutonomy sp. z o.o.

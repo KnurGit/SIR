@@ -1,0 +1,44 @@
+natalia szymańska
+// perception & sensor fusion engineer
+Trondheim, Norge · +47 948 12 345 · (PL) +48 501 77 09 12 · natalia.szymanska@protonmail.com · natsz.dev
+o mnie
+Inzynier robotyki z 5-letnim doswiadczeniem w fuzji danych sensorycznych i
+nawigacji pojazdów autonomicznych (morskich i ladowych). Pracuje na co dzien w
+Cpp i ROS2 Iron. Szukam w pelni zdalnej roli w polskim zespole – pelny etat, 40h/tydz.
+doświadczenie
+2021.08 → now
+Perception & Sensor Fusion Engineer · Fjordbotics AS, Trondheim
+fuzja IMU + DVL + GNNS + USBL dla podwodnych dronów inspekcyjnych
+(ROV/AUV), EKF/UKF
+SLAM/Nav2 – advanced, wdrozenie produkcyjne nawigacji pojazdów
+sterowniki czujnikow w ROS 2, kalibracja (IMMU, kamera, sonar)
+testy na fiordzie – kampanie morskie 2–3 dni
+06/2020 – 07/2021
+Research Assistant · NTNU, Department of Engineering Cybernetics (part-time)
+lipiec 2018 – wrzesień 2018
+Praktykantka · AutoNav Systems, Łódź – testy lokalizacji wózków AGV, skrypty
+Python
+edukacja
+stack
+projekty
+języki
+inne
+2019 – 2021
+MSc Cybernetics and Robotics · NTNU Trondheim — with distinction. Thesis:
+„Tightly-coupled DVL-aided inertial navigation for AUVs”
+2015 – 2019
+inż. Automatyka i Robotyka · Politechnika Łódzka (+ Erasmus NTNU 2018/19)
+modern cpp (17/20), eigen, ceres – zaawansowany · rust – hobby · ros2
+(humble), Robot Operating System – zaawansowany · py (numpy, jax) –
+zaawansowany · filtr Kalmann / EKF / UKF / factor graphs (GTSAM) –
+ekspert · slam_toolbox, nav2 – advanced · fedora/ubuntu, podman, git ·
+matlab – dobry · sensory: IMU, DVL, GNSS-RTK, lidar, sonar, kamera stereo ·
+sterowanie: PID, LQR (podstawy)
+fjord-nav – modul nawigacji inercyjnej dla AUV, dokladnosc dryfu <0.3% przebytej
+drogi
+ros2_dvl_driver (open source) – sterownik DVL dla ROS 2
+Publikacja: Szymańska N., Olsen K., „DVL-aided INS for low-cost AUVs”, IEEE
+OCEANS 2022
+polski – ojczysty · angielski – C2 · norweski – B1
+prawo jazdy kat. B (PL) · dostępność: od 01.2027, praca tylko zdalna, mozliwe krotkie
+wyjazdy do PL (max 3 dni) · certyfikat: Basic Offshore Safety Induction (BOSIET)

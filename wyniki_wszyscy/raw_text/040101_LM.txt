@@ -1,0 +1,40 @@
+Tomasz Wrona
+t.wrona@example.net · 0048 502 000 101 · Kraków
+12 listopada 2026
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Aplikacja na stanowisko kierownika technicznego i inżyniera systemowego
+Szanowni Państwo,
+Od rysunku koncepcyjnego do serii pilotażowej pięciu maszyn: tyle drogi przeszedł robot
+polowy RP-5, którego od 2020 roku jestem kierownikiem technicznym w Polfield Robotics.
+Państwa zespół buduje podobną maszynę, autonomicznego robota rolniczego, i szuka do niej
+kierownika technicznego i inżyniera systemowego. Wiem z pierwszej ręki, ile pracy kosztuje
+doprowadzenie maszyny do stanu, w którym rolnik może ją zostawić na polu bez opieki , i
+chętnie zrobię to jeszcze raz.
+W Polfield Robotics kieruje dwunastoosobowym zespolem mechanikow, elektronikow i
+programistow. Zaczynalismy od kilku zalozen klienta zapisanych na jednej stronie, a
+skonczylismy na serii pilotazowej pieciu maszyn, ktora wyjechala do gospodarstw zgodnie z
+planem. Architekture systemu prowadze w SysML w Cameo: podzial na podsystemy,
+interfejsy CAN i Ethernet, budzet masy i mocy. Co szesc tygodni robimy przeglad projektu, na
+ktorym kazdy podsystem pokazuje stan swoich wymagan i ryzyk z Jiry. Budzet 4,2 mln zl
+zamknelismy z odchyleniem ponizej pieciu procent.
+Drugą rzeczą, którą mogę wnieść, jest doświadczenie z certyfikacją. Przy RP-5
+współpracowałem z jednostką notyfikowaną nad analizą zgodności z ISO13849 i Dyrektywą
+Maszynową. Nie jestem specjalistą od bezpieczeństwa funkcjonalnego, ale wiem, jak ułożyć
+harmonogram, żeby analiza ryzyka nie wypadła na tydzień przed odbiorem. Wcześniej przez
+siedem lat pracowałem w Kraft Automation w Tarnowie, najpierw jako automatyk przy
+sterownikach Siemensa, potem jako inżynier systemowy. Prowadziłem odbiory FAT i SAT linii
+z robotami ABB, równierz u klienta w Niemczech, gdzie spędzałem do czterdziestu dni w
+roku. Zostało mi z tamtych lat przyzwyczajenie, że każde wymaganie musi mieć sposób
+sprawdzenia, zanim ktokolwiek zacznie projektować.
+Z oprogramowaniem robota mam kontakt przez przeglądy architektury i cotygodniowe
+rozmowy z programistami. W RROS2 sam kodu nie pisałem, więc przy szczegółach
+konfiguracji węzłów zdaję się na zespół oprogramowania (tak jest dziś przy RP-5). Prywatnie
+żegluję, a od kilku lat prowadzę w fundacji zajęcia z robotyki dla młodzieży; tłumaczenie
+techniki ludziom spoza branży mam przez to przećwiczone. Mój okres wypowiedzenia wynosi
+trzy miesiące. Wyjazdy na poligon i do klientów, do jednej trzeciej czasu pracy nie są dla mnie
+problemem. Na początek chciałbym razem z Państwa zespołem rozpisać w modelu SysML
+podział maszyny na podsystemy i interfejsy między nimi, zanim mechanika, elektronika i
+oprogramowanie zaczną projektować każde swoją część.
+Z poważaniem,
+Tomasz Wrona

@@ -1,0 +1,21 @@
+AutoDrive Components S.A. — Dział Walidacji i Bezpieczeństwa Funkcjonalnego
+List referencyjny dotyczący kandydata: mgr inż. Rafał Michalski
+Rekomendacja przełożonego działu Quality Assurance
+Z przyjemnością udzielam rekomendacji Panu mgr. inż. Rafałowi Michalskiemu, z którym
+współpracowałem bezpośrednio przez ponad dwa lata w AutoDrive Components S.A., nadzorując zespół
+odpowiedzialny za walidację systemów wspomagania kierowcy zgodnie z normą ISO 26262.
+Rafał dał się poznać jako inżynier o wyjątkowej skrupulatności, analitycznym umyśle i
+bezkompromisowym podejściu do jakości dokumentacji technicznej. Wielokrotnie prowadził złożone
+testy środowiskowe na stołach wibracyjnych oraz w komorach klimatycznych, potrafiąc wychwycić
+subtelne niestabilności zasilania i zakłócenia komunikacji na magistralach sprzętowych, które umykały
+innym członkom zespołu. Jego raporty z badań HIL oraz analizy przyczyn źródłowych (Root Cause
+Analysis) stanowiły wzór dla całego działu podczas audytów zewnętrznych.
+Jest osobą niezwykle zorganizowaną, terminową i samodzielną w planowaniu kampanii testowych w
+warunkach laboratoryjnych. Posiada również aktualne uprawnienia elektryczne SEP do 1 kV i dba o
+najwyższe standardy bezpieczeństwa na stanowiskach pomiarowych. Z pełnym przekonaniem polecam
+Rafała do projektów wymagających rygorystycznej weryfikacji sprzętowo-programowej.
+mgr inż. Andrzej Majewski
+Functional Safety & Validation Manager, AutoDrive Components S.A.
+Data wystawienia: 2026-11-18
+Referencja byłego przełożonego
+Page 1 of 1

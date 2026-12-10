@@ -1,0 +1,28 @@
+List motywacyjny – Joanna Pawlak
+Szanowni Państwo,
+nazywam sie Joanna Pawlak i jestem studentką V roku Automatyki i Robotyki na Politechnika Warszawska.
+Piszę w sprawie stanowiska Inżynier Embedded Systems — to obszar, który rozwijam od pierwszego roku
+studiów, głównie w kole naukowym i podczas projektów własnych.
+Choć nie mam jeszcze doświadczenia zawodowego, mam za sobą konkretne projekty: projekt dyplomowy:
+sterownik silnika BLDC na STM32 oraz koło naukowe – 2. miejsce w konkursie. W każdym z nich
+odpowiadałam za część techniczną i dokumentację. Szczególnie bliska jest mi tematyka programowaniem
+mikrokontrolerów, systemami RTOS i debugowaniem na sprzęcie.
+Znam CANN na poziomie średniozaawansowanym, a także CAN / CANbus, RTOS / system czasu
+rzeczywistego. Programuję w Pythonie i C++, pracuję w Linuksie i Gitcie. Angielski na poziomie B2.
+Bardzo zależy mi na rozwoju w środowisku, w którym mogę się uczyć od doświadczonych inżynierów.
+Jestem zmotywowana, cierpliwa i gotowa do ciężkiej pracy.
+Będę wdzięczna za możliwość rozmowy.
+Z poważaniem,
+Joanna Pawlak
+W codziennej pracy stawiam na konkret i mierzalne rezultaty, a nie na deklaracje bez pokrycia.
+Cenię jasną komunikację i czytelne rozdzielenie odpowiedzialności między członkami projektu.
+Gotów jestem podjąć dodatkowe wyzwania i rozwijać się w obszarach wymagających uzupełnienia
+kompetencji.
+Uważam, że każdy projekt to okazja do nauki — zarówno z sukcesów, jak i z porażek.
+W dokumentacji stosuję zamiennie oznaczenia: CAN / CANbus, RTOS / system czasu rzeczywistego.
+Jestem gotów zaangażować się w długofalowy rozwój firmy, nie tylko w pojedyncze projekty.
+W projektach inżynierskich zwracam uwagę nie tylko na wynik, ale i na proces, który do niego prowadzi.
+W kontaktach z interesariuszami staram się być rzeczowy i konkretny, unikając zbędnego żargonu.
+Wierzę, że dobre rozwiązania powstają wtedy, gdy wymagania są jasne, a decyzje techniczne weryfikowane
+eksperymentalnie.
+Kontakt dodatkowy: 608 709 810 / +48 608-709-810. Daty: 03.2021, marzec 2021, 2021-03.

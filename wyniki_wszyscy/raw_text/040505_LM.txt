@@ -1,0 +1,34 @@
+Kacper Lis
+Tel: 698 112 554
+Mail: kacper.lis.elektronika@example.pl
+Wiek: 22 lata
+Rzeszów 01.11.2026
+List motywacyjny – Inżynier sterowania
+Dzień dobry
+nazywam się Kacper Lis, studiuje elektronikę na Politechnice Rzeszowskiej i chciałbym dołączyć
+do zespołu jako inżynier sterowania. Sterowaniem interesuje się od technikum, kiedy pierwszy
+raz zbudowałem robota balansującego na dwóch kołach. Wtedy pierwszy raz zrozumiałem jak
+działa regulator PID i od tamtej pory wiem, że chcę się tym zajmować.
+W kole naukowym „Ślimak” zaprojektowałem sterownik silnika bezszczotkowego BLDC na
+mikrokontrolerze STM32. Zaimplementowałem w nim kaskadowy regulator PID prędkości i
+położenia, dobrałem nastawy i przetestowałem go na stanowisku. Uważam że dobrze znam
+teorie sterowania, regulatory PID oraz LQR, i chce teraz przejść od sterowania pojedynczym
+silnikiem do sterowania całym pojazdem. Wiem że w tym celu będę musiał nauczyć się ROS-a i
+lepiej poznać Pythona, ale jestem gotowy na to poświęcić czas.
+Moją mocną stroną jest praktyka – potrafię zaprojektować płytkę, polutować ją, uruchomić i
+napisać do niej oprogramowanie. Mam uprawnienia SEP do 1 kV, więc mogę pomagać przy
+instalacji elektrycznej pojazdu. Uważam się za osobę bardzo komunikatywną i dobrze
+pracującą w zespole, lubię pracować z ludźmi.
+Mogę poświęcić na projekt nawet 20 godzin w tygodniu, mam wolne weekendy i chętnie
+pojadę na zawody. Muszę zaznaczyć, że mam lęk wysokości, więc nie chciałbym pracować przy
+montażu na wysokości, np. masztu z czujnikami na dachu pojazdu. W czasie sesji mogę mieć
+mniej czasu bo mam kilka trudnych egzaminów.
+W kole nauczyłem się też że dobry regulator to nie wszystko, ważne są też czujniki i to jak
+szybko dostajemy z nich dane. Dlatego dużo czasu spędziłem na oscyloskopie sprawdzając
+opóźnienia na magistrali CAN. Chciałbym w zespole zająć się sterowaniem niskopoziomowym
+– czyli regulacją prędkości, momentu i układu skrętu – bo tu najlepiej wykorzystam swoje
+doświadczenie z elektroniki. Jestem też otwarty na naukę modeli dynamiki pojazdu, które
+znam na razie słabo.
+Dziekuje za przeczytanie mojego listu, mój numer telefonu to +48698112554.
+Pozdrawiam
+Kacper Lis

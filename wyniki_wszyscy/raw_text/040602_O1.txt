@@ -1,0 +1,20 @@
+Marek Olszewski
+Head of Data Science, Datalis Sp. z o.o.
+10 listopada 2026 r.
+Opinia o współpracy
+Mam przyjemność wystawić opinię Pani Annie Wiśniewskiej, która od października
+2024 roku pracuje w moim zespole jako Junior ML Engineer.
+Ania bardzo szybko weszła w projekty produkcyjne. Już po trzech miesiącach
+samodzielnie prowadziła eksperymenty z modelami klasyfikacji obrazów, a
+przygotowany przez nią pipeline do czyszczenia danych używamy dziś w trzech
+projektach. Wyróżnia ją świetne wyczucie modeli językowych – zbudowała
+wewnętrzne narzędzie, które na podstawie opisu błędu w języku naturalnym
+podpowiada fragmenty logów do analizy, co realnie skróciło czas diagnozy
+incydentów.
+Na uwagę zasługują także jej umiejętności komunikacyjne. Ania prowadzi nasze
+cotygodniowe prezentacje wyników dla klientów i robi to z dużą swobodą. Jest osobą
+pogodną, energiczną, z dużą liczbą pomysłów, które potrafi przekuć w działający
+prototyp. Z czystym sumieniem polecam ją do pracy w zespole łączącym AI z
+robotyką.
+Z poważaniem
+Marek Olszewski

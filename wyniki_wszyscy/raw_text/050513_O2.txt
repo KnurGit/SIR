@@ -1,0 +1,20 @@
+prof. dr hab. inż. Lech Wysocki
+promotor pracy magisterskiej, Politechnika Gdańska
+1 lipca 2022
+OPINIA
+dotyczy: Karolina Szymańska
+Pani Karolina Szymańska była moją dyplomantką w latach 2020–2022. Jej praca magisterska
+dotyczyła konstrukcji bezprzewodowego węzła pomiarowego z mikrokontrolerem ESP32 i
+zasilaniem akumulatorowym. Realizacja została wykonana bardzo starannie: Pani Karolina sama
+zaprojektowała schemat i płytkę, zamówiła elementy, zlutowała prototyp i przeprowadziła
+szczegółowe pomiary poboru energii.
+Wyróżniała się wśród dyplomantów solidnością oraz dociekliwością. Potrafiła samodzielnie znaleźć
+przyczynę niestabilnej pracy układu, wykorzystując oscyloskop oraz analizator stanów logicznych,
+a następnie wprowadzić poprawkę do projektu. Jej firmware pisany w C był przejrzysty i dobrze
+skomentowany. Na uwagę zasługuje także dokumentacja, zawierająca zestawienie materiałów i listę
+wykonanych testów.
+W trakcie studiów zdobyła uprawnienia SEP do 1 kV, o czym świadczy zaświadczenie, które
+widziałem. Jest pracowita, uczciwa i nie boi się nowych wyzwań. Wiem, że pozostała w kontakcie z
+laboratorium i chętnie uczestniczy w warsztatach dla młodszych studentów. Jestem przekonany, że
+sprawdzi się w zespole budującym robota mobilnego.
+— prof. dr hab. inż. Lech Wysocki

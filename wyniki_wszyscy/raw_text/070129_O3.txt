@@ -1,0 +1,23 @@
+Wrocław, 15 X 2026
+Opinia o absolwentce
+Na prośbę Pani Marty Dąbrowskiej-Lis przedstawiam opinię dotyczącą jej studiów
+magisterskich na kierunku Elektronika, które ukończyła pod moim kierunkiem w 2020
+roku.
+Pani Marta realizowała pracę dyplomową pt. „Rozproszony sterownik napędu
+BLDC z interfejsem CANopen dla mobilnej platformy transportowej”. Praca miała
+charakter praktyczny: obejmowała zaprojektowanie płytki sterownika, oprogramowanie
+mikrokontrolera oraz testy na stanowisku laboratoryjnym. Część wyników została później
+opublikowana we wspólnym artykule konferencyjnym. Praca została oceniona na ocenę
+dobrą plus – recenzent docenił część sprzętową, natomiast zwrócił uwagę na skromną
+analizę wyników i zbyt ogólne wnioski.
+W trakcie realizacji pracy Pani Marta wykazywała się samodzielnością i rzetelnością w
+pracy laboratoryjnej, regularnie przychodziła na konsultacje z przygotowanymi pomiarami.
+Termin złożenia pracy był jednak dwukrotnie przesuwany, głównie ze względu na równoległą
+pracę zawodową. W kontaktach z prowadzącymi była uprzejma, choć raczej powściągliwa, a
+w zajęciach projektowych wolała przejmować zadania indywidualne niż koordynować pracę
+grupy.
+Nie posiadam wiedzy o przebiegu jej późniejszej kariery zawodowej, dlatego niniejsza
+opinia ogranicza się do okresu studiów.
+dr inż. Andrzej Wolański
+promotor pracy dyplomowej
+Politechnika Wrocławska

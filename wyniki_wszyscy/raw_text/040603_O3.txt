@@ -1,0 +1,17 @@
+Monika Dudek
+inżynierka QA, Mobiq Systems
+3 listopada 2026
+Rekomendacja
+Pracuję z Tomaszem w Mobiq od niespełna trzech lat, głównie przy przeglądach scenariuszy testowych,
+które on przygotowuje dla symulacji. Mam do jego pracy kilka istotnych zastrzeżeń.
+Scenariusze Tomasza są bardzo rozbudowane i ciekawe od strony badawczej, ale trudno je utrzymać.
+Często brakuje w nich jasnych kryteriów zaliczenia testu, a parametry są zaszyte w kodzie zamiast w
+plikach konfiguracyjnych. Kiedy zgłaszałam te problemy, odpowiedzią zwykle był długi wywód
+teoretyczny zamiast poprawki. Zdarzało się, że scenariusze przestawały działać po aktualizacji ROS 2, a
+naprawa trwała tygodniami.
+Komunikacja z Tomaszem bywa trudna: jest uprzejmy, ale zamknięty i niechętnie przyjmuje uwagi od
+osób bez doktoratu. Nie jestem przekonana, czy dobrze odnalazłby się w zespole, w którym walidacja
+musi być szybka, powtarzalna i zrozumiała dla wszystkich. Doceniam natomiast jego ogromną wiedzę
+teoretyczną.
+Z poważaniem
+Monika Dudek

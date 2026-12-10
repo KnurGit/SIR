@@ -1,0 +1,38 @@
+Marek Pawlak
+44-100 Gliwice, ul. Zwycięstwa 31/8
+tel. kom. 0 602 113 870
+Gliwice, 01.11.2026
+List motywacyjny – stanowisko: Inżynier sterowania i planowania ruchu
+Szanowni Państwo,
+zwracam się z prośbą o rozpatrzenie mojej kandydatury na stanowisko inżyniera
+sterowania i planowania ruchu w zespole budującym autonomiczny pojazd
+terenowy. Przez ostatnie osiem lat projektowałem algorytmy sterowania dla
+funkcji wspomagania kierowcy w samochodach osobowych i uważam, że
+naturalnym kolejnym krokiem w moim rozwoju jest praca nad pełną autonomią, i
+to w wymagającym środowisku terenowym.
+W firmie SilesiaDrive Engineering, realizującej projekty dla niemieckiego
+producenta samochodów, odpowiadam za algorytmy sterowania poprzecznego i
+wzdłużnego. Projektowałem regulatory MPC i LQR dla systemów utrzymania pasa
+ruchu oraz automatycznego parkowania, budowałem modele dynamiki pojazdu i
+przeprowadzałem pełen cykl weryfikacji: od testów w pętli z modelem, przez SIL,
+po testy na stanowisku HIL dSPACE i w pojeździe testowym na torze. Znam realia
+pracy w procesie ASPICE i w projektach z wymaganiami bezpieczeństwa
+funkcjonalnego na poziomie ASIL B.
+Pojazd terenowy stawia przed sterowaniem zupełnie inne wymagania niż
+samochód na autostradzie: zmienna przyczepność, duże przechyły, poślizgi i
+ograniczona dokładność lokalizacji. Chciałbym zmierzyć się z projektowaniem
+sterowania odpornego na te zjawiska, np. z wykorzystaniem nieliniowego MPC z
+estymacją parametrów podłoża w czasie rzeczywistym. Mam doświadczenie z
+bibliotekami acados i CasADi, które pozwalają uruchomić takie regulatory na
+komputerze pokładowym.
+Programuje w C plus plus w standardzie C++17 oraz w MATLAB/Simulink.
+Swobodnie komunikuje sie po angielsku i po niemiecku, co ułatwiało mi codzienną
+współpracę z zespołami klienta w Stuttgarcie. Chętnie podzielę się też wiedzą z
+młodszymi członkami zespołu – przez dwa lata prowadziłem zajęcia z teorii
+sterowania na Politechnice Śląskiej.
+Jestem zainteresowany zatrudnieniem w pełnym wymiarze, w trybie hybrydowym,
+z gotowością do wyjazdów na poligon. Moje oczekiwania finansowe wynoszą 26
+000 zł brutto. Mogę rozpocząć pracę po trzymiesięcznym okresie wypowiedzenia,
+tj. od 1 lutego 2027. Kontakt: 602-113-870.
+Z poważaniem
+Marek Pawlak

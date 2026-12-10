@@ -1,0 +1,17 @@
+Opinia o Pani Katarzynie Wróbel, wystawiona w związku z jej aplikacją do zespołu
+projektowego.
+Pani Katarzyna Wróbel była moją dyplomantką w roku akademickim 2025/2026. Jej
+praca inżynierska dotyczyła projektu podwozia małego łazika w układzie rocker-bogie i
+została oceniona na bardzo dobry. Wyróżniała się konsekwencją oraz umiejętnością
+doprowadzania koncepcji do postaci gotowej dokumentacji. Modele w SolidWorks były
+uporządkowane, a rysunki wykonawcze nie wymagały praktycznie żadnych poprawek
+formalnych. Analizę wytrzymałościową ramy wykonała metodą elementów
+skończonych w programie Ansys, a wyniki porównała z pomiarami na prototypie, co
+zdarza się u studentów rzadko.
+Szczególnie cenię jej rzetelność w kontakcie z promotorem: zawsze przychodziła z
+gotowymi wariantami rozwiązań i uzasadnieniem wyboru. Potrafi przyjąć krytykę i
+wprowadzić zmiany bez urazy. Z czystym sumieniem polecam ją na stanowisko
+konstruktora mechanika w zespole łazika. Jestem przekonany, że szybko stanie się
+jednym z filarów zespołu, a jej przygotowanie merytoryczne i etyka pracy pozwolą jej
+samodzielnie prowadzić kolejne zadania konstrukcyjne.
+Dr inż. Piotr Lenartowicz Katedra Robotyki i Mechatroniki, AGH, 2026-02-14

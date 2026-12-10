@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+dr Ryszard Kozieł <ryszard.koziel@example.com>
+rekrutacja@kestrel-dynamics.example.com
+24 października 2026 r.
+Re: Prośba o opinię – Kamil Król
+Szanowni Państwo,
+zostałem poproszony o opinię dotyczącą mojego byłego dyplomanta, Pana Kamila Króla.
+Chciałbym, aby była ona rzetelna, dlatego zwracam uwagę na kilka spraw.
+Pan Kamil nie miał w trakcie studiów żadnej styczności z robotyką. Na naszym kierunku
+nie prowadzimy zajęć z ROS ani z robotów mobilnych, a jego praca dyplomowa dotyczyła
+wyłącznie bota edukacyjnego. Sformułowanie o „doświadczeniu w testowaniu
+oprogramowania robotów w symulacji”, które – jak rozumiem – pojawia się w jego CV, nie
+znajduje potwierdzenia w niczym, co realizował pod moim kierunkiem.
+Praca dyplomowa była oddana w ostatniej chwili, po dwukrotnym przesunięciu terminu,
+a jej część testowa była bardzo skromna. Pan Kamil jest inteligentny i sympatyczny, ale
+brakuje mu systematyczności. Na stanowisko związane z walidacją oprogramowania
+robotów, wymagające skrupulatności i znajomości dziedziny, nie mogę go w tej chwili
+polecić.
+Z poważaniem,
+Ryszard Kozieł
+--
+dr Ryszard Kozieł
+promotor pracy licencjackiej, Uniwersytet Opolski

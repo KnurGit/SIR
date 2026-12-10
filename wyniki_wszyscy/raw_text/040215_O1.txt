@@ -1,0 +1,24 @@
+Rekomendacja zawodowa
+Olga Kania
+Autor: Marta Bąk
+Rzeszów, 10 listopada 2026 r.
+Osoba, której dotyczy rekomendacja: Olga Kania. Współpraca obejmowała prace zespołu
+Poligon Etap. Znam zakres obowiązków kandydatki z przeglądów i odbiorów, a poniższa opinia
+dotyczy zakończonego etapu projektu. Olga zatrzymała serię prób, gdy zauważyła rozbieżne
+numery konfiguracji w pojeździe i w formularzu. Ustaliła faktyczny stan, oznaczyła
+wcześniejsze nagrania i dopiero potem wznowiła zbieranie danych. Dzięki temu raport nie
+łączył nieporównywalnych przejazdów.
+W opisie projektu kandydat podaje: „W kampanii Trasa-12 ustaliłam kolejność prób na
+nawierzchni utwardzonej i luźnej. Każdy przejazd miał identyfikator wersji, konfiguracji i
+operatora. Po zmianie opon powtórzyliśmy część scenariuszy, aby nie porównywać wyników z
+różnych warunków bez wyraźnego oznaczenia.”. Zwracam uwagę na powiązanie wykonanej
+pracy z możliwością sprawdzenia jej przez kolejną osobę. W zespole budującym pojazd liczy się
+również to, czy rezultat można przekazać do integracji i opisać jego ograniczenia.
+Pozytywnie oceniam sposób dzielenia się informacją o problemie i doprowadzenie poprawki do
+stanu możliwego do sprawdzenia. Współpraca nie kończyła się na wysłaniu pliku: pojawiało się
+także wyjaśnienie, co się zmieniło i jak to skontrolować. To zachowanie jest dla mnie podstawą
+rekomendacji do kolejnego projektu.
+Marta Bąk
+kierowniczka prac
+040215 | Materiał syntetyczny do ćwiczenia SIR
+1

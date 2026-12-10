@@ -1,0 +1,20 @@
+KATEDRA AUTOMATYKI I ROBOTYKI
+Rzeszów, 28.10.2026
+Opinia o studencie Michale Wróblu
+Pana Michała znam od października 2022 roku, najpierw jako studenta na
+moich zajęciach z podstaw robotyki, a od wiosny 2023 roku jako członka, a
+następnie lidera działu planowania ruchu w kole naukowym, którego jestem
+opiekunem. Z pełnym przekonaniem mogę go polecić do zespołu
+projektowego.
+Pan Michał wyróżnia się bardzo dobrym zrozumieniem algorytmów
+planowania – potrafi nie tylko je zaimplementować, ale też uzasadnić wybór
+metody i świadomie dobrać parametry heurystyki. Jego planer Hybrid A* jest
+dziś podstawą oprogramowania bolidu koła. Jest samodzielny, nie trzeba go
+pilnować, a zadania oddaje w terminie. Podczas zawodów w 2025 roku
+pracował w trudnych warunkach, do późnej nocy, zachowując spokój.
+Jako lider działu potrafi rozdzielić zadania i dba o to, aby nowi członkowie
+szybko wchodzili w projekt. Uważam, że będzie wartościowym członkiem
+każdego zespołu inżynierskiego zajmującego się autonomią.
+dr inż. Henryk Zawada
+opiekun naukowy Koła „Torus”
+Katedra Automatyki i Robotyki

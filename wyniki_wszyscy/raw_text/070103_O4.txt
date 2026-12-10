@@ -1,0 +1,24 @@
+OPINIA / REFERENCJE ZAWODOWE
+Informacja o współdziałaniu przy prototypach
+Osoba oceniana: Celina Wójcik
+Autor opinii: Radosław Malec, koordynator zakupów technicznych
+Z Celiną Wójcik miałem kontakt podczas zamawiania elementów do stanowisk prototypowych i
+ustalania terminów dostępności sprzętu. Jej opisy potrzebnych podzespołów były zazwyczaj
+precyzyjne, co zmniejszało liczbę niejasności przy zamówieniach. Potrafiła uzasadnić, dlaczego do
+konkretnego testu potrzebna jest określona płytka, interfejs lub sonda pomiarowa. Nie pracowałem
+przy projektowaniu kodu ani złącz komunikacyjnych, dlatego nie mogę w sposób wiarygodny ocenić jej
+doświadczenia z Controller Area Network czy EtherCAT.
+W kilku sytuacjach zmieniała wymagania dotyczące sprzętu po rozpoczęciu procesu zakupowego, co
+wpływało na harmonogram. Część tych zmian wynikała z nowych wyników testów, część zaś z późnego
+doprecyzowania scenariusza. Nie był to problem wyjątkowy dla naszego działu, ale wymagał
+dodatkowej komunikacji. Celina zwykle starała się poinformować o przyczynach decyzji i nie ignorowała
+kosztów opóźnienia. Na tle innych inżynierów jej współpraca z administracją projektu była
+przewidywalna.
+Moja opinia pozostaje neutralna. Potrafię potwierdzić dokładność przy specyfikacji wyposażenia i
+gotowość do wyjaśnień technicznych, ale nie poziom seniority ani zakres odpowiedzialności za
+końcowe rozwiązania. W dalszym procesie rekrutacyjnym sugeruję połączyć rozmowę o projektach z
+krótką analizą dokumentacji konkretnego sterownika.
+Radosław Malec, koordynator zakupów technicznych
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

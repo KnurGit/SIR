@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+Filip Duda <filip.duda@example.com>
+rekrutacja@kestrel-dynamics.example.com
+21.10.2026
+Re: Prośba o opinię – Zuzanna Kubiak
+Dzień dobry,
+kierowałem sekcją elektroniki w kole naukowym w czasie, gdy Zuzanna była jego
+członkinią, i to ja projektowałem moduł IMU łazika. Proszę potraktować moją opinię jako
+sprostowanie.
+Zuzanna zajmowała się w tym projekcie montażem i lutowaniem płytek oraz pomagała w
+testach. Schemat, layout PCB i firmware przygotowałem ja wspólnie z drugim seniorem
+sekcji. Zuzanna nie pisała kodu dla tego modułu – nauczyła się jedynie wgrywać
+firmware i uruchamiać testy. Określenie „zaprojektowałam moduł” jest więc
+nieprawdziwe.
+Doceniam jej staranność przy montażu, ale jeśli chodzi o projektowanie i programowanie
+systemów wbudowanych, jej umiejętności w czasie pracy w kole były na poziomie
+podstawowym. W sytuacjach stresowych, np. na zawodach, często się wycofywała i
+potrzebowała wsparcia. Nie wiem, jak bardzo rozwinęła się od tamtej pory.
+Pozdrawiam,
+Filip Duda
+--
+Filip Duda
+lider sekcji elektroniki w kole naukowym (2022–2024)

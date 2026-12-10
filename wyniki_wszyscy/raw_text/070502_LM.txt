@@ -1,0 +1,62 @@
+ZBIGNIEW BRZ(cid:134)CZYSZYKIEWICZ
+LIST MOTYWACYJNY
+Zbigniew Brzƒczyszykiewicz
+Krak(cid:243)w
+zbigniew.brzeczykiewicz@mail.pl
+03 listopada 2026 r.
+List motywacyjny
+Szanowni Pa«stwo,
+z prawdziwym zainteresowaniem pragnƒ zg“osi¢ swoj¡ kandydaturƒ do zespo“u
+odpowiedzialnego za budowƒ robota. Mo»liwo–¢ uczestniczenia w przedsiƒwziƒciu, w
+kt(cid:243)rym precyzja in»ynierska spotyka siƒ z pomys“owo–ci¡ konstrukcyjn¡, stanowi dla
+mnie szczeg(cid:243)lnie atrakcyjne wyzwanie. Wierzƒ, »e dobrze zaprojektowany uk“ad elek-
+troniczny jest nie tylko zbiorem odpowiednio dobranych komponent(cid:243)w, lecz przede
+wszystkim przemy–lanym systemem, kt(cid:243)rego ka»dy element powinien wsp(cid:243)“pracowa¢
+z pozosta“ymi w spos(cid:243)b przewidywalny i niezawodny.
+Jestem absolwentem kierunku In»ynieria elektroniczna i komputerowa na Poli-
+technice Krakowskiej. W trakcie studi(cid:243)w rozwija“em zainteresowania zwi¡zane z elek-
+tronik¡ cyfrow¡, systemami mikroprocesorowymi oraz automatyk¡. Szczeg(cid:243)ln¡ satysfak-
+cjƒ sprawia“o mi przechodzenie od teoretycznego schematu do dzia“aj¡cego urz¡dzenia.
+Mo»liwo–¢ obserwowania, jak starannie zaprojektowany obw(cid:243)d o»ywa po pod“¡czeniu
+zasilania, jest dla mnie jednym z najbardziej fascynuj¡cych aspekt(cid:243)w pracy in»yniera.
+W dotychczasowej pracy zawodowej zajmowa“em siƒ przygotowywaniem schema-
+t(cid:243)w elektronicznych, projektowaniem p“ytek PCB, uruchamianiem prototyp(cid:243)w oraz wy-
+konywaniem pomiar(cid:243)w kontrolnych. Pracowa“em z mikrokontrolerami STM32 i ESP32,
+a tak»e z interfejsami komunikacyjnymi UART, SPI, I2C oraz CAN. Pos“ugujƒ siƒ jƒ-
+zykami C i C++, wykorzystujƒ r(cid:243)wnie» Python do przygotowywania prostych narzƒdzi
+wspomagaj¡cych analizƒ danych pomiarowych. Nie uwa»am jednak, »e sama znajomo–¢
+narzƒdzi przes¡dza o warto–ci in»yniera. R(cid:243)wnie istotna jest umiejƒtno–¢ rozpoznawania
+ogranicze« projektu, przewidywania potencjalnych usterek i cierpliwego wery(cid:28)kowania
+przyjƒtych za“o»e«.
+W projekcie robota chcia“bym odpowiada¢ przede wszystkim za elektronikƒ oraz
+uk“ady sterowania. Interesuje mnie opracowanie niezawodnego systemu zasilania, dob(cid:243)r
+i integracja czujnik(cid:243)w, przygotowanie obwod(cid:243)w steruj¡cych silnikami oraz zapewnienie
+poprawnej komunikacji pomiƒdzy poszczeg(cid:243)lnymi modu“ami. Zdajƒ sobie sprawƒ, »e
+nawet najbardziej zaawansowany algorytm nawigacyjny nie bƒdzie m(cid:243)g“ dzia“a¢ prawi-
+d“owo, je»eli dane pomiarowe bƒd¡ zak“(cid:243)cone, zasilanie niestabilne, a sygna“y steruj¡ce
+nieodpowiednio dopasowane do zastosowanych podzespo“(cid:243)w.
+1
+ZBIGNIEW BRZ(cid:134)CZYSZYKIEWICZ
+LIST MOTYWACYJNY
+W pracy kierujƒ siƒ zasad¡, »e dok“adno–¢ nie jest dodatkowym atutem, lecz pod-
+stawowym obowi¡zkiem osoby odpowiedzialnej za rozwi¡zania techniczne. Przywi¡zujƒ
+du»¡ wagƒ do czytelnych schemat(cid:243)w, uporz¡dkowanej dokumentacji, jednoznacznego
+nazewnictwa sygna“(cid:243)w oraz starannego opisywania wprowadzanych zmian. Uwa»am, »e
+dobrze przygotowana dokumentacja pozwala unikn¡¢ wielu nieporozumie« i znacz¡co
+u“atwia p(cid:243)„niejsze testowanie oraz rozwijanie urz¡dzenia.
+Ceniƒ wsp(cid:243)“pracƒ z lud„mi reprezentuj¡cymi r(cid:243)»ne specjalizacje. Konstruktor me-
+chanik, programista, specjalista od nawigacji i elektronik patrz¡ na ten sam problem z
+odmiennych perspektyw. W“a–nie w takim zr(cid:243)»nicowaniu dostrzegam najwiƒksz¡ war-
+to–¢ zespo“u in»ynierskiego. Chƒtnie konsultujƒ swoje rozwi¡zania, przyjmujƒ meryto-
+ryczne uwagi i staram siƒ przedstawia¢ argumenty oparte na pomiarach, a nie wy“¡cznie
+na przypuszczeniach.
+Mam –wiadomo–¢, »e jako m“ody in»ynier wci¡» poszerzam swoje do–wiadczenie.
+Nie traktujƒ tego jako ograniczenia, lecz jako naturalny etap rozwoju zawodowego.
+Jestem got(cid:243)w podejmowa¢ odpowiedzialno–¢ za powierzone zadania, systematycznie
+rozwija¢ kompetencje i dzieli¢ siƒ wiedz¡ z pozosta“ymi cz“onkami zespo“u.
+Bƒdzie mi niezmiernie mi“o, je–li bƒdƒ m(cid:243)g“ uczestniczy¢ w realizacji projektu
+i przyczyni¢ siƒ do stworzenia konstrukcji, kt(cid:243)ra bƒdzie nie tylko funkcjonalna, lecz
+r(cid:243)wnie» starannie zaprojektowana, bezpieczna i niezawodna.
+Z wyrazami szacunku,
+Zbigniew Brzƒczyszykiewicz
+2

@@ -1,0 +1,86 @@
+Kontakt
+Miasto
+Warszawa, Polska
+E-mail
+karolina.wojcik.ld@artmail.com
+Portfolio online
+https://portfolio.gamedev.pl/07
+Wiek
+30 lat
+Kontakt tel.
++48 665 432 109 / 665-432-109
+WYKSZTAŁCENIE I CERTYFIKATY
+Edukacja: Magister
+Kierunek: Architektura i
+Urbanistyka
+Uczelnia branżowa GameDev:
+TAK
+Certyfikacja silnika lub
+metodyki: UE5
+Certyfikat graficzny: Brak
+Kursy VR / AR: TAK
+Kursy: bezpieczeństwo i
+accessibility gracza: TAK
+PROFIL PSYCHOMETRYCZNY I
+PRACA W ZESPOLE
+Wielka Piątka (1-5)
+Otwartość:
+Ugodowość:
+Sumienność:
+Ekstrawersja:
+Neurotyczność:
+Odporność na stres:
+5/5
+4/5
+4/5
+4/5
+2/5
+4/5
+Styl komunikacji: Wizualny
+Podejście do krytyki:
+Konstruktywne
+Preferowany zespół: Duży AAA
+Języki: PL, EN.
+CURRICULUM VITAE – KAROLINA WÓJCIK
+Obecny status: Zatrudniony // Stanowisko: Level Designer (LD) // ID kandydata: 050107
+WARUNKI WSPÓŁPRACY, FINANSE I ZDROWIE
+Rodzaj umowy: B2B
+Model pracy: Hybrydowo (CET)
+Relokacja: TAK
+Tolerancja crunchu: 3/5
+Okres wypowiedzenia: 1 miesiąc
+Dostępność projektowa: 24 miesiące
+Oczekiwania finansowe: 15000.00 PLN netto/mies.
+Posiadany własny sprzęt: TAK
+Wzrok: Brak
+Dolegliwości kręgosłupa: 2/5
+Ryzyko cieśni nadgarstka: 2/5
+Fobie: Brak
+Schorzenia przewlekłe (skala): 1/5
+Fotosensywność przy testach: False
+Zobowiązania NDA: Były Pracodawca
+Wymagania stanowiskowe: Tablet graficzny Wacom i duży monitor ultrawide.
+TWARDE KOMPETENCJE TECHNICZNE
+Główny silnik / narzędzie: Unreal Engine 5 (w projektach także: UE5, silnik Epica, Unrela Engine 5,
+Unreal Editor)
+Języki / technologie programistyczne: Blueprinty (Visual Scripting), Pyton
+Grafika – narzędzia: Blender, Maya
+Samoocena umiejętności (1-5): Matematyka 3D: 4/5, Fizyka: 3/5, Shadery: 3/5, Optymalizacja: 4/5,
+CI/CD: 2/5, Wersjonowanie: 4/5, Architektura: 3/5, AI w grach: 4/5.
+Matematyka 3D: 4/5 Fizyka: 3/5
+Shadery: 3/5 Optymalizacja: 4/5
+CI/CD: 2/5 Wersjonowanie: 4/5
+Architektura: 3/5 AI w grach: 4/5
+PROFIL ZAWODOWY I DOROBEK
+Ekspertka w samodzielnym programowaniu logiki zadań w C++ oraz optymalizacji niskopoziomowej
+renderowania poziomów.
+Gatunek dominujący: RPG
+Doświadczenie w branży: 6,0 lat
+Wydane gry komercyjne: 4
+Gry Indie: 6
+Maks. wielkość zespołu: 90 os.
+Metacritic (średnia): 8,7/10
+Tytuły z Top 100: TAK
+Nagrody branżowe: TAK
+Historia zatrudnienia: obecne/ostatnie studio: 2021/04 - obecnie; poprzedni projekt: wrzesien 2018 -
+03.2021

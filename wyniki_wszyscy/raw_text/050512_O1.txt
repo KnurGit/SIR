@@ -1,0 +1,22 @@
+Formularz opinii o kandydacie
+Kandydat
+Autor opinii
+Stanowisko / relacja
+Data wystawienia
+Tomasz Błaszczyk
+dr inż. Henryk Zając
+promotor pracy inżynierskiej, PRz
+12.02.2024
+Treść opinii:
+Pan Tomasz Błaszczyk wykonywał pod moim kierunkiem pracę inżynierską dotyczącą projektu podwozia
+czterokołowego robota mobilnego. Był to jeden z najlepiej przygotowanych projektów w mojej grupie
+dyplomowej. Model w programie CAD był kompletny, poprawnie sparametryzowany, a dokumentacja
+wykonawcza zawierała tolerancje i pasowania dobrane z rozwagą. Pan Tomasz sam wykonał część
+elementów w pracowni, co pozwoliło mu zweryfikować założenia konstrukcyjne w praktyce.
+Student wykazał się dużą dokładnością i samodzielnością. Potrafił uzasadnić każdy wybór materiałowy, a
+analiza wytrzymałościowa ramy była przeprowadzona starannie i krytycznie omówiona. Terminy
+dotrzymywał, a uwagi wprowadzał szybko i bez dyskusji. Cenię jego kulturę pracy i skromność, które
+sprawiają, że łatwo z nim współpracować.
+Jestem przekonany, że Pan Tomasz poradzi sobie w zespole budującym prototyp robota, zwłaszcza jako
+konstruktor odpowiedzialny za podwozie i mocowania. Posiada uprawnienia i doświadczenie
+warsztatowe, więc nie będzie wymagał długiego wdrażania. Gorąco rekomenduję.

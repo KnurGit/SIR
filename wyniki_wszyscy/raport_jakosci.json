@@ -1,0 +1,348 @@
+{
+ "meta": {
+  "data_generowania": "2026-12-08T21:38:46",
+  "backend_ekstrakcji": "nim:nvidia/nemotron-3.5-lightning-30b-a3b",
+  "liczba_kandydatow": 294,
+  "pominiete_pliki": [
+   {
+    "plik": "070509_01.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070509_02.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070509_03.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070509_04.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070510_01.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070510_02.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070510_03.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070510_04.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070511_01.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070511_02.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070511_03.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070511_04.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070512_01.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070512_02.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070512_03.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070512_04.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070513_01.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070513_02.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070513_03.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070513_04.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070514_01.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070514_02.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070514_03.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070514_04.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070515_01.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070515_02.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070515_03.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070515_04.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070516_01.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070516_02.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070516_03.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070516_04.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070517_01.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070517_02.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070517_03.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070517_04.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070518_01.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070518_02.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070518_03.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070518_04.pdf",
+    "powod": "nazwa pliku poza schematem NNNNNN_CV|LM|On.pdf"
+   },
+   {
+    "plik": "070510_CV.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070510_LM.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070511_CV.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070511_LM.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070512_CV.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070512_LM.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070513_CV.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070513_LM.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070514_CV.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070514_LM.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070515_CV.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070515_LM.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070516_CV.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070516_LM.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070517_CV.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070517_LM.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070518_CV.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   },
+   {
+    "plik": "070518_LM.pdf",
+    "powod": "niekompletny zestaw kandydata (brak CV, LM lub opinii)"
+   }
+  ],
+  "niezgodnosci_sentymentu_llm_vs_reguly": 561,
+  "liczba_opinii": 1150,
+  "kandydaci_bez_odpowiedzi_llm": [
+   {
+    "kandydat": "050111",
+    "powod": "RuntimeError(\"niezgodność ze schematem: 'lata_w_robotyce_autonomicznej' is a required property\")"
+   }
+  ],
+  "bledy_przetwarzania": [],
+  "schemat": "profil_schema_nullable.json (profil_schema.json z zajęć 1 + null dla braków)",
+  "miary_odleglosci": "Levenshtein (ratio, zamiana=2) i Jaro-Winkler, próg 80%"
+ },
+ "metryki": {
+  "Kompletność": {
+   "przed_proc": 63.6,
+   "po_proc": 62.3,
+   "przed": "3179/4998",
+   "po": "3116/4998"
+  },
+  "Poprawność formatu pól profilu": {
+   "przed_proc": 87.5,
+   "po_proc": 100.0,
+   "przed": "3298/3767",
+   "po": "3704/3704"
+  },
+  "Poprawność zapisu nazw technologii": {
+   "przed_proc": 77.0,
+   "po_proc": 100.0,
+   "przed": "1828/2375",
+   "po": "2375/2375"
+  },
+  "Spójność danych identyfikacyjnych między dokumentami": {
+   "przed_proc": 81.7,
+   "po_proc": 85.5,
+   "przed": "721/882",
+   "po": "754/882"
+  },
+  "Wykryte sprzeczności CV–opinia (reguły na danych surowych vs po korekcie)": {
+   "przed": 53,
+   "po": 59
+  }
+ },
+ "korekty": {
+  "razem": 2537,
+  "wg_metody": {
+   "fuzzy": 206,
+   "normalizacja": 821,
+   "wielkosc_liter": 487,
+   "slownik_reczny": 232,
+   "synonim": 790,
+   "uzupelnienie_po_korekcie_nazw": 1
+  }
+ },
+ "flagi": {
+  "razem": 770,
+  "wg_typu": {
+   "NIEJEDNOLITY_FORMAT": 251,
+   "BRAK_POLSKICH_ZNAKOW": 333,
+   "UWAGA_KRYTYKA": 89,
+   "SPRZECZNOSC_CV_OPINIA": 59,
+   "NIEPELNA_DATA": 20,
+   "NIEZGODNY_EMAIL": 18
+  },
+  "sprzecznosci_wg_wagi": {
+   "srednia": 25,
+   "wysoka": 34
+  },
+  "kandydaci_z_sprzecznoscia": 48
+ },
+ "schemat": {
+  "profile_zgodne_ze_schematem": 294,
+  "liczba_profili": 294
+ },
+ "sentyment_opinii": {
+  "O1:negative": 22,
+  "O1:neutral": 39,
+  "O1:positive": 232,
+  "O2:negative": 94,
+  "O2:neutral": 82,
+  "O2:positive": 118,
+  "O3:negative": 44,
+  "O3:neutral": 127,
+  "O3:positive": 116,
+  "O4:negative": 57,
+  "O4:neutral": 122,
+  "O4:positive": 97
+ },
+ "ocena_wzgledem_klucza": {
+  "T1": {
+   "wstrzyknieto": 20,
+   "poprawiono": 20,
+   "proc": 100.0
+  },
+  "T4": {
+   "wstrzyknieto": 21,
+   "poprawiono": 17,
+   "proc": 81.0
+  },
+  "T5": {
+   "wstrzyknieto": 12,
+   "wykryto": 11,
+   "proc": 91.7
+  },
+  "T2_brak_znakow": {
+   "kandydaci_z_usterka_w_kluczu": 12,
+   "kandydaci_z_flaga": 181
+  }
+ }
+}

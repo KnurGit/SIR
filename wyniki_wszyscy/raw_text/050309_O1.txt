@@ -1,0 +1,51 @@
+Osoba oceniana
+Proponowana rola
+Okres współpracy
+Autor opinii
+KARTA OPINII O KANDYDACIE
+Oliwia Mazur
+Inżynier percepcji i SLAM
+03.2021 – 2.2023
+mgr Andrzej Cieślak – promotor pracy dyplomowej
+Kryterium
+komunikacja techniczna
+samodzielność
+rozwiązywanie problemów
+planowanie pracy
+dokładność i jakość
+reagowanie na informację zwrotną
+Ocena (1–5)
+4
+4
+2
+3
+4
+5
+Opinia opisowa
+Niniejszym wystawiam opinię o osobie: Oliwia Mazur. Współpracowałem z nią od 03.2021 do 2.2023
+na Politechnice Poznańskiej, pelniac funkcję: promotor pracy dyplomowej, dzięki czemu miałem
+możliwość bezpośredniej obserwacji jej pracy w roli: Inżynier percepcji i SLAM.
+Pod względem technicznym Oliwia wyróżnia się znajomoscia takich obszarów jak LiDAR,
+Simultaneous Localization and Mapping, OpenCV co przełożyło się na realne wyniki w projekcie
+„Rozpoznawanie znaczników do dokowania”, w którym wykonano: znaczniki ArUco do dokowania
+robota do stacji ładowania. Szczególnie cenię to, że Oliwia szybko adaptuje się do zmian priorytetów
+i nowych narzędzi. Równie ważne jest to, że z własnej inicjatywy prowadzi krotkie szkolenia dla
+zespołu.
+Mapa hali przygotowana przez nią miała dryf poniżej metra na całej trasie co wcześniej uznawano za
+nieosiągalne. Takie sytuacje pokazują, że można na niej polegać, gdy stawka jest wysoka, a czas
+ograniczony.
+Zakres zadań realizowanych w projekcie „Mapowanie hali magazynowej” obejmował: SLAM 2D z
+uzyciem Lidar i Cartographe oraz ewaluacja dryfu na trasie 300 m. Wszystko zostało oddane w
+terminie i bez istotnych uwag. W trakcie współpracy zauważyłem rownież, że Oliwia dobrze reaguje
+na informację zwrotną i wprowadza poprawki od razu, co dobrze wpływa na atmosferę w zespole.
+Gdybym mial wskazać obszar do rozwoju, byłoby nim to, że Oliwia w sytuacjach awaryjnych działa
+chaotycznie i zmienia wiele rzeczy naraz, choć w ostatnim czasie widać wyraźną poprawę. Nie
+wpłynęło to jednak na ogólną, bardzo wysoką ocenę jej pracy, a doświadczenie szacuję na około 1
+rok.
+Z pełnym przekonaniem polecam ją na stanowisko: Inżynier percepcji i SLAM w zespole projektowym
+zajmującym się autonomicznymi robotami mobilnymi. Jestem przekonany, że ona szybko stanie się
+wartościowym członkiem każdego zespołu. W razie pytań pozostaję do dyspozycji, tel. (48)
+776884964.
+Podpis: mgr Andrzej Cieślak
+promotor pracy dyplomowej
+tel. (48) 776884964

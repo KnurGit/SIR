@@ -1,0 +1,18 @@
+Od: Tomasz Lipski <t.lipski@psl-gdansk.pl>
+Do: rekrutacja@roverdynamics.pl
+Data: 4 lis 2026
+Temat: Re: prośba o opinię – Paweł Szymański
+Dzień dobry,
+pracuję z Pawłem w jednym zespole od trzech lat. Postaram się napisać obiektywnie.
+Paweł świetnie radzi sobie z diagnostyką i utrzymaniem systemu w produkcji – to jego najmocniejsza
+strona. Jeśli chodzi o ROS 2, to zna go dobrze w zakresie, w jakim używamy go w firmie: nawigacja w
+znanym, płaskim środowisku z mapą. Nie miał natomiast do czynienia z lokalizacją bez mapy, GNSS
+ani jazdą po nierównym terenie. MoveIt2 używał w jednym projekcie, w którym głównym programistą
+manipulatora był ktoś inny.
+W C++ pisze poprawnie, choć w starszym stylu. Testów jednostkowych pisze mało. Jest koleżeński, ale
+raczej małomówny i woli pracować sam. Na pewno odnajdzie się w zespole technicznym, natomiast nie
+widzę go w roli osoby prowadzącej rozmowy z klientem czy partnerami zagranicznymi.
+Pozdrawiam, Tomek
+--
+Tomasz Lipski
+Senior Robotics Engineer (wspolpracownik), Pomorskie Systemy Logistyczne

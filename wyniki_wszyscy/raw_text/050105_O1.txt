@@ -1,0 +1,19 @@
+WIADOMOŚĆ E-MAIL (WYDRUK Z SYSTEMU REKRUTACYJNEGO GAMEDEV)
+Od: komisja-rekrutacyjna@gamedev-studio.pl | Do: hr@zespol-0501.pl
+Temat: OPINIA O1 – KANDYDAT 050105 | Załącznik: O1_050105.pdf
+OPINIA POZYTYWNA (Przełożony / Lead Projektu)
+Kandydat: Piotr Dąbrowski (ID referencyjne: 050105) | Rola: QA Tester (QA)
+Okres współpracy: 2023.08 - 2025.11 | Kontakt weryfikacyjny: 609-887-654
+Mam ogromną przyjemność wystawić bardzo pozytywną rekomendację dla specjalisty Piotr
+Dąbrowski, z którym współpracowałem przy produkcji wymagających tytułów z gatunku Strategiczna
+w zespole liczącym do 30 osób. Kandydat wykazał się świetnym przygotowaniem kierunkowym
+(Inżynier – Automatyka i Robotyka) oraz biegłością w obsłudze głównego narzędzia, jakim był Jira +
+TestRail (oraz Jirra). Jego umiejętności w obszarze technologii Python oraz znajomość architektury
+(2/5) i wersjonowania (3/5) wielokrotnie ratowały harmonogram sprintów. W codziennej komunikacji
+prezentuje styl bezpośredni, wyróżnia się wysoką kulturą osobistą i dostarcza zadania zgodnie z
+założeniami jakościowymi, co przełożyło się na wysokie oceny naszych gier (średnia 7.5/10 na
+Metacritic). Z pełnym przekonaniem polecam zatrudnienie tej osoby na stanowisku QA Tester.
+ZATWIERDZONO FORMALNIE
+Dział Audytu i HR GameDev
+Nr rej.: 0501/05/2026
+Sygnatura pliku: 050105_O1.pdf | Szablon graficzny: Modern Navy Sidebar | Liczba znaków: 1037

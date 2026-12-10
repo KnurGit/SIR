@@ -1,0 +1,15 @@
+Pracowałam z Natalią w jednym zespole przy projekcie nawigacji TurtleBota na
+zajęciach z robotyki. Natalia jest sympatyczna i ogarnia Pythona lepiej niż większość
+z nas, więc początkowo wydawało się, że świetnie sprawdzi się przy kodzie.
+Przydzieliliśmy jej moduł kontrolera ruchu w cpp, bo tak wymagało prowadzenie
+projektu, i tu zaczęły się kłopoty. Przez trzy tygodnie nie miałam od niej żadnego
+działającego kodu, a na moje pytania odpowiadała, że jest «prawie gotowe». Gdy w
+końcu przekazała kod tydzień przed oddaniem projektu, nie kompilował się, a po
+poprawieniu kilku błędów okazało się, że robot jedzie w złą stronę. Moduł przepisał
+od zera Michał z naszego zespołu, bo nie było już czasu na poprawki.
+Nie potrafi przyznać się do tego, że czegoś nie umie, i zamiast prosić o pomoc,
+unika tematu. W sytuacji, gdy zespół czeka na jej część, to bardzo utrudnia pracę.
+Nie mam do niej nic osobistego, ale w zespole z twardymi terminami musiałaby
+nauczyć się szybciej zgłaszać problemy i nie obiecywać rzeczy, których nie jest w
+stanie dowieźć.
+Dominika Skrzypek, studentka Politechniki Śląskiej, 8 listopada 2026

@@ -1,0 +1,19 @@
+FORMULARZ OCENY KANDYDATA: OPINIA O2 – KANDYDAT 050105
+Kandydat: Piotr Dąbrowski | Kod: 050105 | Rola: QA Tester | Status weryfikacji: [X] ZAKOŃCZONO
+OPINIA KRYTYCZNA / NEGATYWNA (Współpracownik z zespołu produkcyjnego)
+Dotyczy kandydata: Piotr Dąbrowski (Rola w projekcie: QA Tester)
+Weryfikacja za okres: luty 2022 - lipiec 2023
+Niniejsza opinia ma na celu rzetelne ostrzeżenie przyszłego pracodawcy przed rozbieżnościami
+pomiędzy tym, co Piotr Dąbrowski wpisuje w swoim oficjalnym CV, a realiami codziennej pracy w
+zespole GameDev. W CV Piotr deklaruje gotowość do testowania każdego gatunku, w tym horrorów.
+W praktyce podczas testów naszego projektu dark fantasy odmówił wejścia do dwóch kluczowych
+lokacji, ponieważ cierpi na skrajną arachnofobię (fobia na pająki) oraz hemofobię (widok krwi
+wywołuje u niego mdłości). Musieliśmy w ostatniej chwili przesuwać go do testowania interfejsu w
+grze strategicznej. Ponadto współpraca na linii zespołowej bywała mocno utrudniona – styl
+komunikacji (Bezpośredni) często przeradzał się w niepotrzebne tarcia, a reakcja na uwagi podczas
+przeglądów jakościowych pokazała poważne braki w samokrytyce. Należy również wziąć pod uwagę
+ograniczenia stanowiskowe i zdrowotne kandydata (problem z kręgosłupem na poziomie 2/5, ryzyko
+cieśni nadgarstka 1/5, fobie: Krew, Pająki, flaga ograniczeń wzrokowych przy testach: False), które
+bezpośrednio wpływały na tempo dowożenia zadań w fazie polishingu i crunchu.
+Podpisano elektronicznie: Komisja Oceniająca
+Sygnatura pliku: 050105_O2.pdf | Szablon graficzny: Academic LaTeX Serif | Liczba znaków: 1298

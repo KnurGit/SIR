@@ -1,0 +1,50 @@
+Osoba oceniana
+Proponowana rola
+Okres współpracy
+Autor opinii
+KARTA OPINII O KANDYDACIE
+Michał Jabłoński
+Inżynier percepcji i SLAM
+listopada 2019 – września 2023
+inż. Waldemar Zawadzki – koordynator testów
+Kryterium
+komunikacja techniczna
+samodzielność
+rozwiązywanie problemów
+planowanie pracy
+dokładność i jakość
+reagowanie na informację zwrotną
+Ocena (1–5)
+2
+3
+3
+4
+4
+3
+Opinia opisowa
+Opinia dotyczy osoby: Michal Jablonski ktory w okresie od listopada 2019 do wrzesnia 2023 pracowal w firmie
+Carbonix Engineering. Moja rola w tamtym czasie: koordynator testow. Mam wyrobione zdanie o pracy tej
+osoby, choc nie wszystkie obszary obserwowalem w rownym stopniu, dla tego prosze traktowac ja jako opinie
+czastkowa.
+Zadania powierzone jemu w projekcie „Mapowanie hali magazynowej” (SALM 2D z uzyciem LiDAR i
+Cartographe oraz ewaluacja dryfu na trasie 300 m) byly wykonywane na poziomie zgodnym z oczekiwaniami.
+Nie byly to jednak zadania wymagajace rozwiazan wykraczajacych poza przyjete standardy, wiec trudno mi
+ocenic, jak on poradzilby sobie z problemem nietypowym.
+W dokumentach aplikacyjnych Michal wskazuje, ze kierowal projektem „Rozpoznawanie znacznikow do
+dokowania”. W mojej ocenie byla to rola wykonawcy wybranych zadan, a decyzje organizacyjne podejmowal
+kierownik projektu. Moglo tu dojsc do nieporozumienia w nazewnictwie rol, ale chcialem to wyraznie
+zaznaczyc.
+Do mocnych stron zaliczyłbym to, że Michał bardzo dba o jakość i sprawdza swoją pracę przed oddaniem. Z
+drugiej strony ma skłonność do lakonicznych raportów i trzeba było dopytywać o szczegóły. W okresie
+największego obciążenia zespołu Michał wywiązał się z powierzonych zadań, jednak nie zgłaszał sie na
+ochotnika do dodatkowych prac.
+Laczny staz zawodowy tej osoby oceniam na 5 lat, choc w dokumentach moze to wygladac nieco inaczej.
+Wydaje mi sie tez, ze Michal sprawdza sie lepiej w obszarze: Inzynier planowania ruchu i sterowania niz w roli:
+Inzynier percepcji i SLAM, co warto wziac pod uwage.
+Nie mam podstaw, by jednoznacznie polecić lub odradzić tę osobę. Wiele zależy od zespołu i zakresu
+obowiązków: przy jasno określonych zadaniach Michał sprawdzi się dobrze, przy większej autonomii
+potrzebny będzie nadzór. Opinię wystawiam 30 września 2026 na prośbę zainteresowanego. Kontakt:
+0048669547943.
+Podpis: inż. Waldemar Zawadzki
+koordynator testów
+tel. 0048669547943

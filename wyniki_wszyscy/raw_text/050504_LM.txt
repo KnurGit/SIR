@@ -1,0 +1,31 @@
+Paulina Dąbrowska
+tel. 512903774 · p.dabrowska.embedded@gmail.com
+Gdańsk, 10/11/2026
+Szanowni Państwo,
+piszę w odpowiedzi na informację o tworzeniu zespołu projektującego i budującego robota
+mobilnego. Chciałabym dołączyć do niego jako Inżynier elektroniki i systemów wbudowanych.
+Elektronika i mikrokontrolery są moją pasją od czasów technikum, a od czterech lat zajmuję się nimi
+zawodowo.
+Obecnie w Baltic Embedded Systems tworzę firmware sterowników silników BLDC dla lekkich
+pojazdów elektrycznych. Pracuję głównie na mikrokontrolerach STM32 z rodziny G4, piszę w czystym
+C (C99), a w nowszych modułach w CPP17. Implementowałam sterowanie polowo zorientowane
+(FOC), obsługę enkoderów, komunikację CANopen i bootloader z aktualizacją przez magistralę CAN.
+Uczestniczę także w projektowaniu płytek PCB – od schematu, przez dobór elementów, po
+uruchomienie prototypu i pomiary. Nie boję się lutownicy: w poprzedniej pracy naprawiałam i
+uruchamiałam dziesiątki płytek, także z elementami SMD w obudowach 0402 i QFN.
+Robot mobilny to dla mnie naturalny kolejny krok. Na studiach w kole naukowym SKALP pracowałam
+przy elektronice łazika, a w pracy magisterskiej zaprojektowałam sterownik napędu dla robota z
+dwoma silnikami BLDC, komunikujący się z komputerem nadrzędnym przez CAN. Dlatego dobrze
+rozumiem, jak ważny jest stabilny interfejs między niskopoziomowym sterowaniem a
+oprogramowaniem wyższego poziomu. Chętnie nauczę się więcej o micro-ROS i integracji
+mikrokontrolerów z ROS 2 – znam podstawy i uruchomiłam prosty węzeł na ESP32.
+W zespole mogę odpowiadać za architekturę elektroniki robota: zasilanie i dystrybucję energii z
+akumulatora, BMS, sterowniki silników, płytki czujników i magistrale komunikacyjne, a także za
+firmware tych modułów. Zależy mi na dobrej dokumentacji i testach, dlatego w obecnej firmie
+wprowadziłam testy HIL dla sterowników.
+Mogę rozpocząć pracę od lutego 2027 r. w pełnym wymiarze godzin. Mieszkam w Gdańsku, preferuję
+pracę hybrydową; na testy terenowe mogę wyjeżdżać, choć wolałabym krótsze wyjazdy, do 4–5 dni.
+Posiadam prawo jazdy kat. B oraz uprawnienia SEP.
+Dziękuję za uwagę i liczę na możliwość rozmowy.
+Z poważaniem
+Paulina Dąbrowska

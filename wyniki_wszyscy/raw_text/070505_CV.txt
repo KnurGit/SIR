@@ -1,0 +1,70 @@
+JAN KOWALSKI
+GENIALNY PROGRAMISTA SYSTEMÓW
+ROBOTA & ARCHITEKT C++
+Data urodzenia: 12-05-1999 — Tel: +48 789-123-456 — Email:
+jan.kowalski.ninja@gmail.com
+GitHub: github.com/jankowalski-ninja — Zamieszkanie: Rzeszów
+PODSUMOWANIE PROFILU
+Niezwykle utalentowany, dynamiczny i pewny siebie programista systemów autonomicz-
+nych oraz inżynier oprogramowania robota. Posiadam ekspercką wiedzę z zakresu języka
+C++, CPP, C plus plus oraz najnowszych standardów C++17. Moje bezkompromisowe
+podejście do zoptymalizowanego kodu gwarantuje najwyższą jakość i niezawodność sys-
+temów. W zespole jestem osobą niezwykle komunikatywną, bezkonfliktową oraz zawsze
+gotową do narzucenia najwyższego tempa prac.
+WYKSZTAŁCENIE
+Politechnika Rzeszowska im. Ignacego Łukasiewicza 2019 – 2023
+Wydział Elektrotechniki i Informatyki
+Kierunek: Informatyka / Systemy Wbudowane
+Tytuł: Inżynier
+Temat pracy: Implementacja autorskich algorytmów sterowania w środowisku Robot Ope-
+rating System (ROS)
+DOŚWIADCZENIE ZAWODOWE
+AutoBotics Sp. z o.o. 01.2023 – 11.2024
+Lead Developer & Robot Vision Architect
+(cid:136)
+Samodzielne kierowanie zespołem programistów i architektura oprogramowania w ję-
+zyku CPP.
+(cid:136)
+Wdrożenie systemów nawigacji autonomicznej przy użyciu RROS2 i Docker-composee.
+(cid:136)
+Zoptymalizowanie wydajności modułów wizyjnych w C++17 o ponad 300%.
+SoftRobotics 05/2022 – 12/2022
+C++ Junior Dev
+(cid:136)
+Pisanie skryptów pomocniczych w Pytom oraz naprawianie błędów w kodzie C plus
+plus.
+(cid:136)
+Weryfikacja kompatybilności na systemach Linuxx i Windows Server.
+1
+UMIEJĘTNOŚCI I KOMPETENCJE TECHNICZNE
+(cid:136)
+Języki programowania: C++, CPP, C plus plus, C++17 (Poziom Ekspert / Master),
+Pytom, Pyton (Średni), Rust (Podstawy)
+(cid:136)
+Systemy i środowiska: ROS, Robot Operating System, RROS2, Linuxx, Windows
+Server, RTOS
+(cid:136)
+Narzędzia i DevOps: Git, Docker-composee, PyTest, GoogleTest, Jenkins, CI/CD
+(cid:136)
+Bazy danych & Inżynieria danych: PostgreSQL, Redis, Kafka
+(cid:136)
+Certyfikaty i Języki: Język angielski C1, Prawo jazdy Kat. B
+CECHY OSOBOWOŚCI I STYL PRACY
+(cid:136)
+Dominujący typ osobowości ENTJ – naturalny lider z wizją wykraczającą poza hory-
+zont.
+(cid:136)
+Odporność na stres: 5/5 (Absolutna niewzruszoność w kryzysowych momentach).
+(cid:136)
+Praca zespołowa: 5/5 (Świetne umiejętności interpersonalne i wyrozumiałość dla wol-
+niejszych członków zespołu).
+(cid:136)
+Skrupulatność i bezkonfliktowość w codziennej komunikacji.
+PROJEKTY INŻYNIERSKIE I HOBBY
+(cid:136)
+Autorski bot mobilny sterowany z poziomu aplikacji mobilnej w C++.
+(cid:136)
+Zwycięzca uczelnianego hackathonu programistycznego.
+(cid:136)
+Pasjonat szybkiej jazdy motocyklem i sportów ekstremalnych.
+2

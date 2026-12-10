@@ -1,0 +1,19 @@
+VisionDrive AI sp. z o.o.
+ul. Lea 112, 30-133 Kraków
+Kraków, dn. 18 października 2026
+OPINIA O PRACOWNIKU
+Pan Kacper Lewandowski pracuje w VisionDrive AI od stycznia 2021 roku jako Senior Perception
+Engineer. Jest jednym z najbardziej kompetentnych specjalistów od wizji komputerowej w
+naszej firmie.
+Kacper opracował nasz potok detekcji i śledzenia obiektów 3D, który dziś jest podstawą
+produktu dla klientów z branży logistyki. Jego prace nad optymalizacją modeli pozwoliły
+uruchomić system w czasie rzeczywistym na komputerach pokładowych o ograniczonej mocy.
+Bardzo cenię jego otwartość na dzielenie się wiedzą. Prowadzi wewnętrzne seminaria z uczenia
+maszynowego i nieformalnie wspiera kilku młodszych inżynierów, którzy szybko się przy nim
+rozwijają.
+Jest także aktywny w społeczności – jego projekt OffroadSeg przyciągnął uwagę środowiska
+akademickiego i przemysłowego, co pozytywnie wpłynęło na rozpoznawalność naszej firmy.
+Polecam Pana Lewandowskiego na stanowiska związane z percepcją robotów i pojazdów
+autonomicznych. Jestem przekonana, że będzie dużą wartością dla każdego zespołu.
+Łucja Fijałkowska
+VP of Engineering

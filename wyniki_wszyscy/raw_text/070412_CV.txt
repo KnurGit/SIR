@@ -1,0 +1,48 @@
+Ewa Jankowska
+Technical Program Manager – lotnictwo, drony, systemy wbudowane
++48 668 012 774 | ewa.jankowska.pm@poczta.example | Rzeszów | in/ewa-jankowska-tpm
+PODSUMOWANIE
+Menedżerka programów technicznych z 14-letnim doświadczeniem, w tym 5 lat jako programistka
+C++ systemów wbudowanych. Prowadziłam programy rozwoju bezzałogowych statków powietrznych i
+awioniki o budżecie do 30 mln zł. Łączę zwinne metody pracy z wymaganiami certyfikacyjnymi
+(DO-178C, DO-254). Dostępna od zaraz.
+KARIERA ZAWODOWA
+Technical Program Manager, AeroSky Systems S.A., Rzeszów
+– prowadzenie programu rozwoju BSP klasy taktycznej (budżet 30 mln zł, 18 osób)
+– koordynacja prac software, hardware, testów i certyfikacji
+– SAFe / Scrum of Scrums
+– raportowanie do zarządu i klienta instytucjonalnego
+IV 2020 – obecnie
+Project Manager, AvioTech Components, Mielec
+– projekty modułów awioniki (DO-178C / DO-254)
+– zarządzanie podwykonawcami
+Programistka C++ / Embedded, AvioTech Components, Mielec
+– oprogramowanie modułów awioniki w C++
+– testy jednostkowe i integracyjne
+IX 2015 – III 2020
+VII 2012 – VIII 2015
+KLUCZOWE OSIĄGNIĘCIA
+– Wprowadzenie BSP klasy taktycznej do produkcji – 4 miesiące przed terminem kontraktowym
+– Zbudowanie od zera zespołu 18 inżynierów (software, hardware, testy)
+– Uzyskanie certyfikatu typu dla modułu awioniki (DO-254 DAL C)
+WYKSZTAŁCENIE
+2007 – 2012 Politechnika Rzeszowska — Informatyka, mgr inż.
+2018 – 2019 Akademia Leona Koźmińskiego — Executive MBA (niedokończone)
+CERTYFIKATY
+– PRINCE2 Practitioner (2016)
+– SAFe 6 Release Train Engineer (2023)
+– PSM II (2021)
+UMIEJĘTNOŚCI
+Zarządzanie: PRINCE2, SAFe, Scrum, zarządzanie ryzykiem, budżetowanie, EVM
+Techniczne: C++ (5 lat), systemy wbudowane, DO-178C, DO-254, ARP4754A
+Narzędzia: Jira Align, MS Projekt, Confluance, Polarion
+JĘZYKI OBCE
+– angielski – C2
+– hiszpański – A2
+INFORMACJE DODATKOWE
+– prawo jazdy kat. B
+– gotowość do podróży służbowych
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z
+Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w
+związku z przetwarzaniem danych osobowych (RODO). Wyrażam również zgodę na przetwarzanie moich danych w kolejnych
+procesach rekrutacyjnych prowadzonych przez pracodawcę przez okres 12 miesięcy.

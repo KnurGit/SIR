@@ -1,0 +1,24 @@
+OPINIA / REFERENCJE ZAWODOWE
+Ocena rozwoju kompetencji
+Osoba oceniana: Bartosz Malinowski
+Autor opinii: Filip Bukowski, mentor projektu studenckiego
+Bartosz współpracował ze mną podczas projektu poświęconego odtwarzaniu danych z sensorów
+robota mobilnego. Pomagałem grupie w doborze metryk i weryfikacji wyników. Bartosz był aktywny
+podczas spotkań oraz chętnie pokazywał kolejne wersje narzędzi do analizy logów. Umiał opisać
+różnicę pomiędzy błędem lokalizacji a błędem wynikającym z porównania dwóch map. Zauważyłem też,
+że preferował szybki eksperyment i korektę założeń zamiast długiego projektowania abstrakcyjnego
+rozwiązania.
+Nie mam dostępu do aktualnych informacji o jego pracy komercyjnej po 2024 r. i nie mogę potwierdzić
+liczby wdrożonych robotów. Jego prace z okresu studenckiego dotyczyły głównie symulacji i
+przetwarzania danych offline. Na tamtym etapie silną stroną była inicjatywa, a słabą - porządkowanie
+kodu przed przekazaniem go innym osobom. Z czasem poprawiał dokumentację i zaczął lepiej oddzielać
+eksperymentalne skrypty od części przeznaczonej do ponownego użycia.
+Uważam, że Bartosz ma realne zainteresowanie nawigacją i przydatny warsztat analityczny. Nie
+formułuję jednak jednoznacznej rekomendacji co do seniority, ponieważ w ostatnich latach nie
+pracowaliśmy razem przy produkcyjnym systemie. Warto ocenić jego umiejętności w praktycznym
+zadaniu wykorzystującym ROS 2, Pythona i dane LiDAR, a nie tylko na podstawie deklaracji
+zamieszczonych w dokumentach.
+Filip Bukowski, mentor projektu studenckiego
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

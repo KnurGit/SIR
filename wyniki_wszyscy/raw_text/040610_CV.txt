@@ -1,0 +1,73 @@
+CURRICULUM VITAE
+INFORMACJE OSOBISTE
+Adres
+E-mail
+Data urodzenia
+Podsumowanie
+DOŚWIADCZENIE
+ZAWODOWE
+09.2025 – obecnie
+06.2020 – 08.2025
+WYKSZTAŁCENIE
+2025 – 2026
+2020 – 2022
+2017 – 2020
+2013 – 2017
+UMIEJĘTNOŚCI
+JavaScript / TypeScript
+PHP
+Python
+Git
+ROS 2
+Gazebo
+Projektowanie scenariuszy
+testowych
+Figma
+LLM w programowaniu
+KURSY
+PROJEKTY
+Aleksandra Grabowska
+Full-stack Developer → Robotics Software
+Lublin
+ola.grabowska@example.com
+25.01.1998
+Programistka z 5-letnim doświadczeniem w aplikacjach webowych (JS,
+PHP), przebranżawiająca się na robotykę. Ukończone studia
+podyplomowe z robotyki. Projektuję scenariusze testowe dla robotów
+mobilnych.
+Freelance – aplikacje webowe dla robotyki
+Lublin (zdalnie)
+Panele operatorskie dla robotów (React, rosbridge), dashboardy
+telemetrii.
+Full-stack Developer
+Lubsoft Interactive, Lublin
+Aplikacje e-commerce (PHP/Laravel, Java Script/React), REST API, testy
+automatyczne, CI.
+Studia podyplomowe: Robotyka i systemy autonomiczne
+Politechnika Lubelska
+Magister – Informatyka
+UMCS w Lublinie
+Licencjat – Informatyka
+UMCS w Lublinie
+II LO im. Hetmana Jana Zamoyskiego
+Lublin
+■■■■■ (5/5)
+■■■■□ (4/5)
+■■■□□ (3/5)
+■■■■■ (5/5)
+■■□□□ (2/5)
+■■□□□ (2/5)
+■■■■□ (4/5)
+■■■□□ (3/5)
+■■■■□ (4/5)
+ROS 2 Basics – kurs online (2025)
+Docker w praktyce (2023)
+PREFERENCJE
+Panel webowy do monitorowania robotów – ROS 2, rosbridge, React
+(zakończony)
+TurtleBot 4 – scenariusze testów nawigacji, projekt dyplomowy (w
+trakcie)
+Praca zdalna, pełny etat. Relokacja w kraju do uzgodnienia, za granicę –
+nie. Oczekiwania: 11 000 zł brutto.
+Wyrażam zgodę na przetwarzanie moich danych osobowych zawartych w niniejszym dokumencie do realizacji procesu rekrutacji zgodnie z
+art. 6 ust. 1 lit. a RODO.

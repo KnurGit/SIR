@@ -1,0 +1,24 @@
+CV – Ewa Wiśniewska
+dr inż. Ewa Wiśniewska
+dr inż. Ewa Wiśniewska
+Projektowaniem układów elektronicznych, pcb i systemów zasilania oraz testami prototypów.
+Kontakt: e.wisniewska@pwr.edu.pl, tel. 600-700-800
+WYKSZTAŁCENIE
+Politechnika Wrocławska — dr inż., Automatyka i Robotyka.
+W dokumentacji stosuję zamiennie oznaczenia: PCB / Printed Circuit Board, KiCad / KiCAD.
+DOŚWIADCZENIE BADAWCZE I ZAWODOWE
+Instytut Technologii Elektronicznej — Inżynier elektroniki (od 2020)
+Zakres: projektowaniem układów elektronicznych, PCB i systemów zasilania oraz testami prototypów.
+Osiągnięcia:
+1) zaprojektowanie 6-warstwowej PCB do modułu zasilania
+2) 3 publikacje w IEEE, 2 patenty
+KOMPETENCJE TECHNICZNE
+1) KiCad — poziom zaawansowany
+2) PCB / Printed Circuit Board, KiCad / KiCAD
+3) Python, C++, MATLAB, Git
+DOROBEK
+• Publikacje i wdrożenia z obszaru Inżynier elektroniki
+• Udział w recenzjach wewnętrznych
+DANE KONTAKTOWE
+tel. 600-700-800 / +48 600 700 800
+Kontakt dodatkowy: 600-700-800 / +48 600 700 800. Daty: 03.2021, marzec 2021, 2021-03.

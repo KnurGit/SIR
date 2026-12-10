@@ -1,0 +1,55 @@
+Marek Pawlak
+Inżynier sterowania i planowania ruchu – automotive / ADAS
+KARTA KANDYDATA
+wer. 1.0
+str. 1
+DANE
+Pole 1
+Pole 2
+Pole 3
+Pole 4
+OPIS
+Podsumowanie
+44-100 Gliwice, ul. Zwycięstwa 31/8
+tel. kom. 0 602 113 870
+marek.pawlak.control@gmail.com
+ur. 15.08.1985 r.
+Inżynier sterowania z 12-letnim doświadczeniem, w tym 8 lat w branży automotive przy
+funkcjach ADAS (Lane Keeping, Adaptive Cruise Control, automatyczne parkowanie).
+Specjalizacja: sterowanie predykcyjne MPC, LQR, planowanie trajektorii, modelowanie dynamiki
+pojazdu. Zaawansowana znajomość C++17 oraz MATLAB/Simulink z generacją kodu.
+DOŚWIADCZENIE ZAWODOWE
+10.2018 – nadal Senior Control Engineer — SilesiaDrive Engineering sp. z o.o., Katowice (dla OEM z Niemiec)
+algorytmy sterowania poprzecznego i wzdłużnego (MPC, LQR, Pure Pursuit, Stanley)
+modele dynamiki pojazdu (model rowerowy, Pacejka) w Simulinku
+generacja kodu (Embedded Coder), testy MIL/SIL/HIL na dSPACE
+kontakty techniczne z klientem w Niemczech, wyjazdy do Stuttgartu
+2014 – 09.2018
+2012 – 2014
+Inżynier sterowania — Automatyka Śląska S.A., Gliwice
+regulatory PID i sterowanie kaskadowe dla napędów przemysłowych
+PLC + Simulink, uruchomienia na obiektach
+Asystent — Politechnika Śląska, Katedra Automatyki
+zajęcia laboratoryjne z teorii sterowania
+WYKSZTAŁCENIE
+2004 – 2009
+2010 – 2013
+Automatyka i Robotyka, mgr inż. — Politechnika Śląska w Gliwicach specjalność: Systemy
+sterowania; praca: "Sterowanie predykcyjne wahadlem odwroconym"
+Studia doktoranckie (niezakończone) — Politechnika Śląska otwarty przewód, rozprawa
+nieobroniona
+UMIEJĘTNOŚCI TECHNICZNE
+Teoria sterowania MPC (liniowe i nieliniowe, acados, CasADi), LQR, PID, filtry Kalmana
+Narzędzia Matlab/Simulnik, Stateflow, Embedded Coder, DSpace, Vector CANoe
+Programowanie C++ 17 (zaawansowany), C, Python, MISRA C
+Procesy ASPICE, ISO 26262 – udział w projektach ASIL B, Polarion
+UWAGI
+Certyfikaty i uprawnienia
+Znajomość języków
+Informacje dodatkowe
+Prawo jazdy kat. B; Szkolenie ISO 26262 – podstawy (TÜV, 2019) – bez egzaminu
+angielski – C1; niemiecki – B2 (Goethe-Zertifikat B2, 2017)
+Oczekiwania: 26 tys. PLN brutto (UoP) / możliwy B2B; Preferowana praca hybrydowa, gotowość
+do delegacji 4–6 dni/mies.; Okres wypowiedzenia: 3 miesiące
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu
+Europejskiego i Rady (UE) 2016/679 (RODO).

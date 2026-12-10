@@ -1,0 +1,39 @@
+Adam Mazur
+Inżynier Integracji i Testów Poligonowych
+Kampanie poligonowe, logi, jazda w terenie
+Kielce · adam.mazur@poligonpoludnie.pl · +48 609 330 178
+Kampanie i etaty
+Inżynier testów poligonowych, Poligon Południe
+2014-05-06 – obecnie · Kielce
+– Kampanie zimowe i letnie, telemetria, logi z jazd i z prób zderzeniowych na torze.
+– Prawo jazdy kat. B, praca na poligonie, zgoda na teren. Start: 06.05.2014.
+– Odbiór buildów percepcji, opis usterki tak, żeby ROS mógł ją powtórzyć.
+– Narzędzia logu na Linuxx, czasem CANoee przy magistrali, skrót RROS2 w dzienniku zmiany.
+Projekty inżynierskie
+Kampania zimowa 2025
+2025–2026
+– Jazdy na śniegu, log co godzinę, trzy usterki percepcji opisane tak, że zeszły do poprawki w
+tydzień.
+Procedura logu po próbie
+2023
+– Jeden szablon: co jechało, co odpadło, który rosbag jest właściwy.
+Umiejętności
+– Testy poligonowe — 5/5
+– Prawo jazdy kat. B — tak
+– Telemetria — 4/5
+– Angielski — B2
+– Integracja HW/SW — 4/5
+Dyspozycja
+– Status: zatrudniony. Wypowiedzenie: 30 dni. Oczekiwania: 18–22 tys. zł brutto.
+– Poligon: tak, powyżej 50% czasu. Weekendy: tak. Paszport ważny.
+– Relokacja: ograniczona, Kielce jako baza. Umowa: UoP, pełny etat, stacjonarnie.
+– SEP: nie. ISO 26262: nie. Niemiecki: A2. Dojazd do 40 minut.
+Wykształcenie
+Inżynier, mechanika i budowa maszyn
+Politechnika Świętokrzyska. Uczelnia techniczna.
+2007–2012
+Profil
+Jeżdżę kampanie i składam z nich log, z którego da się zrobić poprawkę, nie anegdotę. Obok mnie
+pracuje ROS, w protokole Robot Operating System. Sam nie utrzymuję produkcyjnego C++17. Jak w
+bilecie jest CPP albo C plus plus, wiem, do kogo to zanieść. Nie mam choroby lokomocyjnej.
+1

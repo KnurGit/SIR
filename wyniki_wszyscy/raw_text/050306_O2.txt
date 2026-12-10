@@ -1,0 +1,35 @@
+Od:
+Do:
+Temat:
+Data:
+mgr Jerzy Kubiak <j.kubiak@firma-robotyka.pl>
+rekrutacja-amr@projekt.edu.pl
+Opinia o kandydacie: Tomasz Grabowski
+20 października 2026
+Dzień dobry,
+Zostałem poproszony o opinię o osobie: Tomasz Grabowski, z ktorym pracowałem od
+czerwca 2021 r. do chwili obecnej w firmie Aerotronik Sp. z o.o. jako kolega z projektu.
+Postaram się opisać swoje doświadczenia rzeczowo, choć muszę uprzedzić, że nie
+wszystkie były pozytywne.
+Z tego, co wiem, w swoim CV Tomasz określa sie jako ekspert w zakresie: projektowania
+PCB, tymczasem w praktyce w projektach płytek regularnie brakowało podstaw:
+właściwej szerokości ścieżek zasilania, kondensatorów odsprzęgających i poprawnego
+planu masy. Trudno mi pogodzić tę deklarację z tym, co widziałem na co dzień, a dotyczy
+to także zadań, które powinny być dla osoby na takim poziomie podstawą.
+Dwie rewizje płytki wymagały poprawek ręcznych, poniewarz Tomasz nie sprawdził
+rozstawu złącz z kartą katalogową. Podobne sytuacje powtarzały się w kolejnych
+miesiącach, mimo zwracania uwagi
+Zauważyłem też, że Tomasz z trudem znosi zmiany planu i potrzebuje czasu na
+przestawienie się. Ponadto ma problem z szacowaniem czasu i zadania regularnie
+przesuwały się o kilka dni. W rozmowach on zwykle zgadzał się z uwagami ale zmiany w
+sposobie pracy nie były widoczne w kolejnych tygodniach.
+Nie twierdzę, że Tomasz jest złym inżynierem, potrafi bowiem w dobrych momentach
+pokazać że spokojnie i systematycznie podchodzi do awarii i szybko znajduje przyczynę.
+Uważam jednak, że przed powierzeniem jemu zadan wymagajacych samodzielności
+należałoby dokładnie zweryfikować umiejętności praktyczne. Opinia wyraża moje
+subiektywne odczucia, lecz opiera się na faktach z kilkunastu miesięcy wspólnej pracy.
+Kontakt: +48762356990.
+Pozdrawiam,
+mgr Jerzy Kubiak
+kolega z projektu
+tel. +48762356990

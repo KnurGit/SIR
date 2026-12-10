@@ -1,0 +1,21 @@
+Od: Rafał Kędzierski <rafal.kedzierski@lumenvision.ai>
+Do: rekrutacja@roverdynamics.pl
+Data: Mon, 2 Nov 2026 19:47
+Temat: feedback – dr J. Malinowska
+Dzień dobry,
+pracuję w zespole dr Malinowskiej od początku 2023 roku. Napiszę, jak to wygląda z perspektywy
+inżyniera, który wdraża modele na produkcję.
+Joanna ma ogromną wiedzę teoretyczną i świetnie orientuje się w literaturze. Problem polega na tym, że
+jej kod to w większości notebooki Jupyter bez testów, bez struktury pakietów i bez typowania.
+Przeniesienie jej prototypów do produkcji zawsze spada na resztę zespołu i zajmuje więcej czasu niż
+samo opracowanie modelu. Określenie „Python – ekspert” uważam za mocno przesadzone, jeśli chodzi o
+inżynierię oprogramowania – raczej poziom badacza.
+Druga kwestia: Joanna prawie nie bywa na testach polowych. Kilka razy zrezygnowała z wyjazdu w
+ostatniej chwili, przez co dane zbieraliśmy bez osoby, która rozumie wymagania modelu, i część
+kampanii trzeba było powtarzać. Rozumiem, że ma swoje powody, ale przy pojeździe terenowym może
+to być istotne.
+Jako szefowa jest uprzejma, choć decyzje podejmuje dość arbitralnie i rzadko tłumaczy priorytety.
+Rafał
+--
+Rafał Kędzierski
+Senior ML Engineer (podwładny w zespole), Lumen Vision AI

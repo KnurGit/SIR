@@ -1,0 +1,31 @@
+OPINIA / REFERENCJE ZAWODOWE
+Rekomendacja z projektu AMR
+Osoba oceniana: Damian Kozłowski
+Autor opinii: Joanna Rogalska, przełożona / przełożony projektu (fikcyjnie)
+Znam Damian Kozłowski z pracy przy projekcie „Moduł wymiany baterii” w firmie Axon Mobility Lab,
+gdzie byłam osobą odpowiedzialną za ocenę rezultatów zespołu. Mieliśmy styczność przede wszystkim
+z tematami dotyczącymi SolidWorks, Inventor, CAD 3D, analiza tolerancji i przygotowanie
+dokumentacji warsztatowej. W szczególności mogę potwierdzić, że spokojnie analizuje poprawki i
+wyjaśnia mechanikom, po co potrzebna jest konkretna tolerancja. W trakcie wspólnych przeglądów
+zwracał uwagę na możliwość odtworzenia wyniku testu, a pytania o niejasności zapisywał jako osobne
+zadania. Takie postępowanie pomagało uniknąć nieporozumień pomiędzy osobami mającymi inne
+obowiązki techniczne.
+Ważnym przykładem jest zadanie polegające na tym, aby zaprojektowanie uchwytów i prowadnic dla
+szybkiego demontażu pakietu z uwzględnieniem luzów montażowych oraz kolizji z okablowaniem.
+Dzięki zaangażowaniu kandydata lub kandydatki ograniczył liczbę poprawek po pierwszym montażu
+dzięki przeglądom tolerancji i konsultacjom z serwisem. Z mojej perspektywy był to rezultat cierpliwej
+pracy, a nie pojedynczego efektownego pomysłu. Doceniam zdolność do powracania do
+wcześniejszych założeń po pojawieniu się nowych danych i gotowość wyjaśnienia zespołowi, skąd
+wynikała konkretna zmiana. Takie zachowanie jest szczególnie pomocne w robotyce, w której
+mechanika, software i eksploatacja spotykają się przy jednym urządzeniu.
+Oceniam tę kandydaturę pozytywnie w zakresie czynności, które mogłem lub mogłam bezpośrednio
+obserwować. Nie oznacza to automatycznie potwierdzenia wszystkich twierdzeń z dokumentów
+aplikacyjnych; szczegółowy zakres odpowiedzialności warto standardowo zweryfikować w rozmowie i
+w repozytorium projektu. Gdybym ponownie kompletowała zespół do podobnych zadań, chętnie
+rozważyłabym współpracę z Damian Kozłowski. Za szczególnie przydatne uważam doświadczenie
+związane z „Stół wibracyjny dla elektroniki”, gdzie również ważne były testy, dokumentacja i
+współpraca z pozostałymi specjalizacjami.
+Joanna Rogalska, przełożona / przełożony projektu (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

@@ -1,0 +1,27 @@
+CarSoft Engineering sp. z o.o.
+OPINIA WSPÓŁPRACOWNIKA
+Dotyczy
+Wystawiający
+Relacja
+Okres współpracy
+Data
+Ewa Kwiatkowska
+Michal Gajda, Inzynier HIL
+wspolpracownik z laboratorium
+1/23 – 3/26
+27/09/26
+Na prosbe zespolu rekrutacyjnego przekazuje swoja opinie o wspolpracy z kandydatka: Ewa
+Kwiatkowska. Pracowalismy w jednym zespole, a ja wystepowalem w roli: wspolpracownik z
+laboratorium. Chce byc rzetelny, dlatego poza mocnymi stronami wskaze tez problemy, ktore realnie
+utrudnialy prace.
+Ewa swietnie automatyzuje testy, ale slabiej radzi sobie z warstwa sprzetowa. Przy awariach stanowiska
+HIL – przegrzewajacych sie kartach, bledach okablowania czy zakloceniach na magistrali – zwykle
+czekala, az ktos inny zdiagnozuje problem. Nie ma uprawnien SEP i nie zglaszala checi ich zdobycia, co
+ograniczalo jej samodzielnosc w laboratorium. Zdarzalo sie tez, ze raportowala bledy w
+oprogramowaniu, ktore okazywaly sie bledami konfiguracji testu, co generowalo niepotrzebna prace u
+programistow.
+Nie chce przekreslac jej kandydatury, jednak uczciwie musze napisac, ze w obecnej sytuacji nie
+powierzylbym jej samodzielnie kluczowego modulu bez wsparcia bardziej doswiadczonej osoby.
+Michal Gajda
+Inzynier HIL
+CarSoft Engineering sp. z o.o. | dokument wygenerowany na potrzeby procesu rekrutacyjnego

@@ -1,0 +1,18 @@
+DroneLab Lublin
+O P I N I A
+2026-11-02 18:30
+Dzień dobry,
+pracuję z Eweliną od początku jej pracy w DroneLab. Doceniam jej wiedzę z teorii sterowania, ale mam
+kilka zastrzeżeń, które warto znać.
+Sterowanie MPC, o którym Ewelina pisze, w rzeczywistości nigdy nie poleciało na produkcyjnym dronie.
+Testy MPC w locie zakończyły się na dwóch próbach w warunkach bezwietrznych, a w dronie do inspekcji
+linii działa ostatecznie klasyczny regulator kaskadowy PID z kompensacją feed-forward, który dostroił nasz
+starszy inżynier. MPC zostało w symulacji z powodu ograniczeń obliczeniowych autopilota.
+Implementacje w C++ w PX4 wymagały zwykle sporo poprawek z mojej strony – Ewelina pisze kod jak w
+MATLAB-ie: jedna długa funkcja, brak testów, dynamiczna alokacja pamięci w pętli sterowania. Kilka razy
+zdarzyło się, że nowa wersja algorytmu trafiła na lot testowy bez przeglądu kodu, bo „w symulacji działało”.
+Jest bardzo pracowita i świetnie pilotuje drony, ale jej doświadczenie z implementacją algorytmów w
+systemach produkcyjnych jest jeszcze ograniczone.
+Bogdan
+Bogdan Wilk
+Software Engineer (embedded, współpracownik)

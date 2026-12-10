@@ -1,0 +1,22 @@
+Od: Michał Ostrowski <m.ostrowski@navibots.pl>
+Do: rekrutacja – zespół robot mobilny
+Data: 2026-11-05 22:41
+Temat: RE: prośba o opinię – J. Wiśniewski
+Dzień dobry,
+odpowiadam na prośbę o opinię o Kubie. Piszę prywatnie i szczerze bo uważam że rekrutujący powinni
+znać pełny obraz. Pracujemy razem od 2022, ja jestem senior developerem w tym samym zespole.
+Kuba jest bardzo szybki w prototypowaniu, ale jego kod w Ce plus plus to niestety osobny temat.
+Wielokrotnie w code review musiałem poprawiać podstawowe rzeczy - surowe wskaźniki zamiast smart
+pointerow, brak RAII, wycieki pamięci w węźle od LiDAR-a, kopiowanie dużych wiadomości przez
+wartość. Nie rozumie dobrze const-correctness i szablonów, a przy błędach kompilacji zwykle prosi
+kogoś o pomoc. Najczęściej pisze prototyp w Pythonie i potem ktoś inny musi go przepisać na CPP.
+Nazywanie go ekspertem od cpp byłoby mocną przesadą.
+Druga sprawa to „przewodzenie zespołowi”. Kuba nigdy nie był team leaderem, zespołem kieruje Piotr
+Gajewski. Kuba koordynował jedną dwuosobową podgrupę od diagnostyki. Docker zna na poziomie
+uruchomienia gotowego obrazu – Dockerfile’e pisze u nas DevOps.
+Zdarzało mu się też wypychać zmiany bez testów prosto na gałąź główną, co dwa razy skończyło się
+zatrzymaniem robotów u klienta. Po rozmowie trochę się poprawił, ale nadal uważam że brakuje mu
+dyscypliny inżynierskiej. Ma za to dobre podejście do ludzi i umie tłumaczyć ROS juniorom.
+Pozdrawiam,
+Michał Ostrowski
+Senior C++ Developer, NaviBots

@@ -1,0 +1,20 @@
+AKADEMIA GÓRNICZO-HUTNICZA im. Stanisława Staszica w Krakowie
+Wydział Elektrotechniki, Automatyki, Informatyki i Inżynierii Biomedycznej
+Katedra Automatyki i Robotyki · al. Mickiewicza 30, 30-059 Kraków
+OPINIA PROMOTORA
+Kraków, 2 listopada 2026 r.
+Pan mgr inż. Tomasz Kowalczyk jest doktorantem Szkoły Doktorskiej AGH od października
+2023 roku, a ja pełnię funkcję jego promotora. Przygotowuje rozprawę doktorską z zakresu
+predykcyjnego sterowania robotami mobilnymi; otwarcie przewodu i obrona planowane są na
+rok 2027, po uzyskaniu wymaganego dorobku.
+Pan Tomasz jest jednym z najzdolniejszych młodych badaczy, z jakimi pracowałem. Posiada
+głęboką wiedzę z teorii sterowania, metod optymalizacji i estymacji stanu. Samodzielnie
+sformułował model dynamiki robota skid-steer z uwzględnieniem poślizgu, który stanowi
+oryginalny wkład do dziedziny. Jest współautorem trzech publikacji, w tym artykułu w
+czasopiśmie z listy ministerialnej. Bardzo dobrze prowadzi zajęcia laboratoryjne – studenci
+oceniają go wysoko w ankietach.
+Cechuje go dociekliwość, rzetelność i umiejętność krytycznej analizy wyników. Zdarza mu się
+jednak zbyt długo dopracowywać szczegóły teoretyczne. Jestem przekonany, że jego wiedza
+będzie dużą wartością dla zespołu budującego robota mobilnego, zwłaszcza w zakresie
+regulatorów i estymacji.
+prof. dr hab. inż. Ryszard Nowicki

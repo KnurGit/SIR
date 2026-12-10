@@ -1,0 +1,15 @@
+Jestem z Pawłem w kole robotyki od pierwszej klasy i muszę przyznać, że ma
+gadane, ale umiejętności ma mniejsze, niż sam o sobie mówi. W CV pewnie napisał,
+że robił zasilanie do robota na 48 V. To prawda, że zlutował płytkę, ale schemat
+przepisał z noty aplikacyjnej bez przeliczania elementów i bez zabezpieczeń
+przeciążeniowych. Efekt był taki, że pierwsza wersja zasilacza spaliła się po kilku
+minutach, a druga, którą „poprawił” dwa tygodnie później, zabrała ze sobą kontroler
+silników za prawie 400 zł. Za każdym razem tłumaczył, że to wina przetwornicy z
+Aliexpress, a nie projektu.
+Problem polega na tym, że Paweł przecenia swoje możliwości i nie lubi się
+przyznawać do błędów. Jak ktoś zwracał mu uwagę, że prąd szczytowy jest za duży
+dla wybranych elementów, odpowiadał, że to „na pewno wytrzyma”. Nie chciałbym,
+żeby w zespole łazika powierzono mu samodzielne projektowanie zasilania bez
+nadzoru kogoś doświadczonego. W robotach i programowaniu jest dobry, tego nie
+zabieram.
+Tymoteusz Bąk, kolega z koła robotyki ZSE, 8 listopada 2026

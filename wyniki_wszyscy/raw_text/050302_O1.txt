@@ -1,0 +1,36 @@
+NOTATKA SŁUŻBOWA
+Dotyczy: opinia o pracowniku/kandydacie Agnieszka Kowalczyk
+Od: dr Agata Rogalska
+Data: 23.10.2026
+W okresie od lipca 2020 r. do 6.2022 Agnieszka Kowalczyk pracowała pod moim
+nadzorem na Politechnice Łódzkiej. Moja rola to: opiekun Studenckiego Koła
+Naukowego Robotyki. Poniżej przedstawiam swoje obserwacje dotyczące pracy w roli:
+Inżynier Robot Operating System 2 i oprogramowania.
+Pod względem technicznym Agnieszka wyróżnia się znajomością takich obszarów jak
+Robot Operating System 2, Cpp, Python co przełożyło się na realne wyniki w
+projekcie „Pipeline CI dla pakietów ROS 2”, w którym wykonano: budowanie w
+kontenery Docker, testy gtest i pytest oraz automatyczne raporty pokrycia kodu.
+Szczególnie cenię to, że Agnieszka z własnej inicjatywy prowadzi krótkie szkolenia
+dla zespołu. Równie ważne jest to, że dobrze reaguje na informację zwrotną i
+wprowadza poprawki od razu.
+Przy migracji z ROS 1 na Robot Operating System 2 Agnieszka poprowadziła caly
+zespół przez zmiany w API i nie opóźniła ani jednego kamienia milowego. Takie
+sytuacje pokazują, że można na niej polegać, gdy stawka jest wysoka, a czas
+ograniczony.
+Zakres zadań realizowanych w projekcie „Refaktoryzacja architektury robota
+magazynowego” obejmował: podział monolitycznego węzła na komponenty lifecycle,
+konfiguracja QoS i przeniesienie parametrów do plików YAML. Wszystko zostało oddane
+w terminie i bez istotnych uwag. W trakcie współpracy zauważyłam również że
+Agnieszka planuje pracę z wyprzedzeniem i dotrzymuje terminów co dobrze wpływa na
+atmosferę w zespole
+Gdybym miała wskazać obszar do rozwoju, byłoby nim to, że Agnieszka z trudem znosi
+zmiany planu i potrzebuje czasu na przestawienie się, choć w ostatnim czasie widać
+wyraźną poprawę. Nie wpłynęło to jednak na ogólną, bardzo wysoką ocenę jej pracy, a
+doswiadczenie szacuję na około 6 lat
+Z pełnym przekonaniem polecam ją na stanowisko: Inżynier ROS 2 i oprogramowania w
+zespole projektowym zajmujacym się autonomicznymi robotami mobilnymi. Jestem
+przekonana, że ona szybko stanie się wartościowym członkiem każdego zespołu. W
+razie pytań pozostaję do dyspozycji, tel. +48 755 163 386.
+dr Agata Rogalska
+opiekun Studenckiego Koła Naukowego Robotyki
+tel. +48 755 163 386

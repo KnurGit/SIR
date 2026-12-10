@@ -1,0 +1,29 @@
+W Studenckim Kole Naukowym Robotyki na Politechnice Poznańskiej
+OPINIA
+15 października 2026
+Opinia dotyczy osoby: Krzysztof Wójcik który w okresie od lipca 2025 r. do marca 2026 pracował w
+Studenckim Kole Naukowym Robotyki na Politechnice Poznańskiej. Moja rola w tamtym czasie: kolega z
+sąsiedniego zespołu. Mam wyrobione zdanie o pracy tej osoby, choć nie wszystkie obszary
+obserwowałem w równym stopniu, dla tego proszę traktować ją jako opinię cząstkową.
+Zadania powierzone jemu w projekcie „Lokalizacja AMCL z korekcją odometrii” (strojenie parametrów
+filtra cząsteczkowego i fuzja danych z IMU) były wykonywane na poziomie zgodnym z oczekiwaniami.
+Nie były to jednakrze zadania wymagające rozwiązań wykraczających poza przyjęte standardy, więc
+trudno mi ocenić, jak on poradziłby sobie z problemem nietypowym.
+W dokumentach aplikacyjnych Krzysztof wskazuje, że kierował projektem „Mapowanie hali
+magazynowej”. W mojej ocenie była to rola wykonawcy wybranych zadań, a decyzje organizacyjne
+podejmował kierownik projektu. Mogło tu dojść do nieporozumienia w nazewnictwie ról, ale chciałem to
+wyraźnie zaznaczyć.
+Do mocnych stron zaliczyłbym to, że Krzysztof planuje pracę z wyprzedzeniem i dotrzymuje terminów. Z
+drugiej strony często oczekuje szczegółowych instrukcji i zwleka z samodzielnymi decyzjami. W okresie
+największego obciążenia zespołu Krzysztof wywiązał się z powierzonych zadań, jednak nie zgłaszał się
+na ochotnika do dodatkowych prac
+Laczny staz zawodowy tej osoby oceniam na 3 lata, choc w dokumentach moze to wygladac nieco inaczej.
+Wydaje mi sie tez ze Krzysztof sprawdza sie lepiej w obszarze: Inzynier ROS-2 Humble i
+oprogramowania niz w roli: Inzynier percepcji i slam, co warto wziac pod uwage
+Nie mam podstaw, by jednoznacznie polecić lub odradzić tę osobę. Wiele zależy od zespołu i zakresu
+obowiązków: przy jasno okreslonych zadaniach Krzysztof sprawdzi sie dobrze, przy większej autonomii
+potrzebny będzie nadzór. Opinię wystawiam 15 października 2026 na prośbę zainteresowanego. Kontakt:
++48720890185.
+dr Maciej Jasiński
+kolega z sąsiedniego zespołu
+tel. +48720890185

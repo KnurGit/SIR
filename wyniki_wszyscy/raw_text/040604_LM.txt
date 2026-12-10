@@ -1,0 +1,37 @@
+Katarzyna Lewandowska
+Kraków · k.lewandowska@example.com
+LIST MOTYWACYJNY
+Kraków, 4 listopada 2026 r.
+Szanowni Państwo,
+w odpowiedzi na ogłoszenie dotyczące stanowiska inżyniera ds. oprogramowania
+i walidacji robotów mobilnych chciałabym przedstawić swoją kandydaturę.
+Robotykę zawsze postrzegałam „od strony płytki” – jako elektroniczka wiem, że
+najlepszy algorytm nawigacji nic nie da, jeśli zasilanie robota zawodzi albo
+czujnik zwraca zakłócony sygnał. Dlatego chciałabym wnieść do zespołu AURA
+perspektywę osoby, która rozumie sprzęt od środka.
+Moja droga zawodowa zaczęła się wcześnie. Po liceum ogólnokształcącym
+wybrałam studia na kierunku Elektronika i Telekomunikacja na AGH, gdzie
+specjalizowałam się w systemach wbudowanych. Od 2021 roku pracuję w firmie
+Orbis Embedded jako Hardware/Embedded Engineer. Projektuję tam
+wielowarstwowe płytki drukowane, piszę firmware w CPP dla mikrokontrolerów
+STM32 i nRF52, a także samodzielnie montuję i uruchamiam prototypy.
+Najbardziej jestem dumna z modułu BMS dla robota AGV. Zaprojektowałam cały
+układ – od schematu, przez layout, po oprogramowanie balansowania ogniw – i
+przeprowadziłam testy w komorze klimatycznej. Moduł pracuje dziś w
+kilkudziesięciu robotach u klienta. Projekt AURA interesuje mnie szczególnie
+dlatego, że roboty magazynowe pracują w trybie ciągłym, a każda awaria sprzętu
+przekłada się na przestój całego magazynu. Chciałabym pomóc zespołowi
+budować testy obejmujące także warstwę sprzętową – pomiary zasilania czy
+zachowanie czujników przy zakłóceniach. Obecnie kończę płytkę sterownika
+czujników ToF, która ma komunikować się z systemem Robot Operating System
+przez magistralę CAN.
+Jestem osobą bardzo zorganizowaną i wymagającą – przede wszystkim od siebie.
+Lubię jasne priorytety i szybkie decyzje. Bywam bezpośrednia, ale zawsze w
+trosce o jakość produktu. Wiem, że muszę jeszcze rozwinąć umiejętności
+prezentacyjne, dlatego od roku uczestniczę w wewnętrznych wystąpieniach
+technicznych.
+Zależy mi na pracy stacjonarnej w Krakowie, w pełnym wymiarze godzin –
+najlepiej zaczynając wcześnie rano. Będę wdzięczna za zaproszenie na rozmowę,
+podczas której chętnie pokażę zdjęcia i dokumentację moich projektów.
+Z poważaniem
+Katarzyna Lewandowska

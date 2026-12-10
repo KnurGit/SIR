@@ -1,0 +1,30 @@
+PROFILE / ENGINEERING
+CELINA WÓJCIK
+Inżynierka embedded | RTOS, CAN, EtherCAT
+Gdańsk / celina.wojcik@example.com / 000 000 303
+Projektuję i testuję oprogramowanie sterowników maszyn mobilnych. Interesuje mnie odporność systemu na
+awarie, diagnostyka magistral i bezpieczne uruchamianie urządzeń. Mam doświadczenie z C/C++, RTOS i
+procesem weryfikacji sprzętowej.
+HISTORIA ZAWODOWA
+Starsza inżynierka embedded | HarborControl Systems (fikcyjna)
+od XII 2022
+Oprogramowanie sterowników MCU i integracja CAN/EtherCAT. W CV: kierowałam pełną integracją EterCAT w
+sterowniku robota serwisowego.
+Inżynierka elektroniki i testów | PulseMech (fikcyjna)
+2020/04 - 11.2022
+Testy komunikacji pomiędzy sterownikami, diagnostyka magistrali CAN i przygotowanie stanowisk pomiarowych.
+Członkini zespołu sterowania | Koło projektowe automatyki
+2018–2020
+Prototypy płytek sterujących oraz dokumentacja prób środowiskowych.
+PROJEKTY TECHNICZNE
+SafeStart MCU: Zaprojektowanie procedury rozruchu, monitorowanie watchdog i raportowanie stanu sterownika.
+BusTrace: Stanowisko testowe komunikacji CAN i EtherCAT, skrypty porównujące przebiegi pomiarowe.
+KOMPETENCJE
+• Embedded MCU, FreeRTOS — 5/5; C++17 / CPP — 4/5
+• CAN bus, Controller Area Network; EtherCAT / EterCAT — 4/5
+• Analiza sygnałów; testy HIL; debugowanie STM32; obwody Safety — 4/5
+• Angielski B2; SEP E do 1 kV; laboratorium elektroniki w domu
+EDUKACJA / LICENCJE
+Politechnika Gdańska, mgr inż. Elektronika i Elektrotechnika (2019). Uprawnienia SEP E do 1 kV (2023).
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

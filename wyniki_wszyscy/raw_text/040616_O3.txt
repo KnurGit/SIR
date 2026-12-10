@@ -1,0 +1,19 @@
+Tomasz Grzelak
+Lead Developer, GameForge Kielce
+29.10.2026 r.
+Opinia o współpracy
+Alex pracował w naszym studiu GameForge w latach 2022–2024 jako Simulation
+Developer w zespole odpowiedzialnym za fizykę pojazdów w grze symulacyjnej. Na
+prośbę zainteresowanego przedstawiam krótką opinię.
+Alex dobrze radził sobie z zadaniami technicznymi związanymi z fizyką i
+wydajnością. Przygotował kilka systemów, które trafiły do wydanej wersji gry, w tym
+model zawieszenia pojazdów ciężarowych. Kod był poprawny, choć czasem wymagał
+uporządkowania przed scaleniem. W zespole był osobą cichą, ale pomocną – chętnie
+odpowiadał na pytania młodszych programistów.
+Pamiętam, że Alex bardzo chciał pracować z biura i narzekał na tryb zdalny, który
+wprowadziliśmy w 2023 roku – twierdził, że w domu trudno mu się skupić. Odejście
+do branży robotycznej było, z tego co wiem, jego świadomą decyzją. Nie znam
+szczegółów jego obecnej pracy, dlatego ograniczam się do opisu współpracy w
+naszym studiu.
+Z poważaniem
+Tomasz Grzelak

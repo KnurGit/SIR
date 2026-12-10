@@ -1,0 +1,20 @@
+WIADOMOŚĆ E-MAIL (WYDRUK Z SYSTEMU REKRUTACYJNEGO GAMEDEV)
+Od: komisja-rekrutacyjna@gamedev-studio.pl | Do: hr@zespol-0501.pl
+Temat: OPINIA O3 – KANDYDAT 050111 | Załącznik: O3_050111.pdf
+OPINIA NEUTRALNA (Raport Dzialu HR i Ocena Psychometryczna)
+Profil kandydata: Dawid Pawlowski | Aplikowana rola: 3D Character Artist (3D)
+Dane kontaktowe w bazie: +48 691-223-344 / dawid.pawlowski.mesh@gmail.com
+Podsumowanie weryfikacji formalnej oraz testow psychometrycznych przeprowadzonych w
+dziale kadr. Kandydat posiada laczny staz w branzy wynoszacy 3.5 lat (2 gier
+komercyjnych, 7 projektow indie). Wyniki kwestionariusza osobowosci przedstawiaja sie
+nastepujaco: otwartosc na doswiadczenia: 4/5, ugodowosc: 4/5, sumiennosc procesowa:
+4/5, ekstrawersja: 3/5, neurotycznosc: 2/5 oraz odpornosc na stres: 4/5. Kandydat
+deklaruje znajomosc narzedzi silnik Unity HDRP oraz jezykow C# (podstawy podpinania
+rigow), HLSL. Pod wzgledem formalno-prawnym odnotowano ograniczenia NDA: Brak.
+Oczekiwania finansowe wynosza 12000 PLN netto na kontrakcie B2B (tryb pracy: Zdalnie,
+wlasny sprzet: Nie - wymaga sprzetu od firmy). Ocena ogolna dzialu HR jest neutralna
+i wymaga dalszej weryfikacji technicznej przez lidera zespolu.
+ZATWIERDZONO FORMALNIE
+Dział Audytu i HR GameDev
+Nr rej.: 0501/11/2026
+Sygnatura pliku: 050111_O3.pdf | Szablon graficzny: Cyber Terminal Mono | Liczba znaków: 1022

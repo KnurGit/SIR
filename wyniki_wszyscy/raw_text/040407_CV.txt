@@ -1,0 +1,37 @@
+TZ
+Tomasz Zieliński
+Inżynier Integracji i Testów Poligonowych
+t.zielinski@example.com | +48 600 771 305 | Lublin
+PROFIL
+Inżynier integracji z 5-letnim doświadczeniem w uruchamianiu i
+testowaniu pojazdów bezzałogowych w terenie. Odpowiadam za
+scenariusze testowe, logowanie danych i raporty.
+DOŚWIADCZENIE
+2019 – obecnie
+Inżynier testów i integracji, DroneField Sp. z o.o.
+Planowanie i prowadzenie testów poligonowych (ponad 60
+wyjazdów)
+Integracja sensorów: GPS RTK, IMU, lidar
+Raporty z testów i analiza logów w Pythonie
+2018–2019
+Technik, Lubelskie Zakłady Mechaniczne
+Montaż i uruchamianie układów sterowania
+PROJEKTY
+Testy bezzałogowego pojazdu rolniczego
+Opracowanie 40 scenariuszy testowych, 25 wyjazdów w teren.
+Integracja lidara Ouster
+Kalibracja ekstrynsyczna z kamerą.
+UMIEJĘTNOŚCI
+Integracja sprzętu i oprogramowania –
+poziom ekspercki
+Pythn (analiza logów)
+Linux, SSH, Gitt
+ROS 2 – podstawowy
+Oscyloskop, analizator stanów logicznych
+WYKSZTAŁCENIE
+2014–2019
+Politechnika Lubelska, Mechatronika,
+mgr inż.
+JĘZYKI I INNE
+Angielski: B2
+Prawo jazdy kat. B, C

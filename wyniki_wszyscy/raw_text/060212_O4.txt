@@ -1,0 +1,13 @@
+Jako opiekun Koła Naukowego Robotyki UW Pegasus znam Jakuba Wieczorka od
+października 2021 roku, kiedy dołączył do sekcji wizji. Przez cztery lata był jej
+aktywnym członkiem i autorem kilku modeli wizyjnych wykorzystywanych w naszych
+projektach. Wyróżnia się sumiennością i chęcią dzielenia się wiedzą, a młodsi
+członkowie chętnie korzystają z jego pomocy przy przygotowywaniu danych.
+Jego modele były oceniane głównie offline, na zbiorach testowych i na stacjach
+roboczych z GPU. W kole nie był odpowiedzialny za wdrożenia na sprzęcie robota,
+więc nie mogę ocenić jego doświadczenia w pracy z ograniczeniami urządzeń
+brzegowych. W zespole nigdy nie pełnił roli lidera sekcji, preferując pracę nad
+własnymi modelami. Wystawiam opinię neutralną: bardzo dobry, rzetelny inżynier
+uczenia maszynowego, którego kompetencje w obszarze integracji z robotem nie
+zostały w naszym kole zweryfikowane.
+Dr inż. Bogdan Szczepaniak, opiekun koła, 8.11.2026

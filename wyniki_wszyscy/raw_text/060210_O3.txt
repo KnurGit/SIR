@@ -1,0 +1,14 @@
+Byłem w zespole ERC 2024 razem z Michałem, ja odpowiadałem za sekcję
+sterowania. Technicznie nie mam do niego zastrzeżeń: to dzięki jego modułowi
+SLAM nasz łazik w ogóle jechał prosto. Ale współpraca z nim była trudna. Pracował
+samotnie, nie przychodził na wspólne spotkania zespołu i nie odpisywał na
+wiadomości przez kilka dni. Przed zawodami mieliśmy w kalendarzu «tydzień
+integracji» i Michał zjawił się trzeciego dnia z kodem, który nie pasował do
+interfejsów uzgodnionych wcześniej, bo zmienił je po cichu. Musieliśmy nocami
+dopasowywać nasze moduły do jego wersji.
+Raz spóźnił się też na wyjazd na testy terenowe o ponad trzy godziny, przez co
+straciliśmy pół dnia przy dobrej pogodzie. Dla mnie to osoba, która ma ogromny
+potencjał, ale nie potrafi pracować w rytmie zespołu i planować własnego czasu. Nie
+wyobrażam sobie, żeby ktoś, kto ma być ważnym ogniwem w projekcie z wieloma
+zależnościami, pracował w ten sposób.
+Aleksander Brzoza, sekcja sterowania, zespół ERC 2024, 2026-11-07

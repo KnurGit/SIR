@@ -1,0 +1,25 @@
+W firmie LogiBot Polska
+OPINIA
+2026-10-28
+Zostalem poproszony o opinie o osobie: Oliwia Mazur, z ktora pracowalem od 07/2025 do dzis w firmie
+LogiBot Polska jako kolega z projektu . Postaram sie opisac swoje doswiadczenia rzeczowo, choc musze
+uprzedzic ze nie wszystkie byly pozytywne.
+Z tego, co wiem, w swoim CV Oliwia okresla sie jako ekspert w zakresie: SLAM, tymczasem w praktyce
+nie rozumiala roznicy miedzy odometria a lokalizacja na mapie i kazdy dryf tlumaczyla wada sensora.
+Trudno mi pogodzic te deklaracje z tym, co widzialem na co dzien, a dotyczy to takze zadan, ktore
+powinny byc dla osoby na takim poziomie podstawa.
+Parametry algorytmów były często zmieniane bez zapisania wersji, przez co nie dało się odtworzyc
+wyników z poprzedniego tygodnia. Podobne sytuacje powtarzały się w kolejnych miesiącach, mimo
+zwracania uwagi.
+Zauważyłem też że Oliwia ma problem z szacowaniem czasu i zadania regularnie przesuwały się o kilka
+dni. Ponadto rzadko wychodzi poza własną dziedzinę i uwagi innych zespołów traktuje jako przeszkodę.
+W rozmowach ona zwykle zgadzała się z uwagami, ale zmiany w sposobie pracy nie były widoczne w
+kolejnych tygodniach.
+Nie twierdzę, że Oliwia jest złym inżynierem, potrafi bowiem w dobrych momentach pokazać że dobrze
+reaguje na informację zwrotną i wprowadza poprawki od razu. Uważam jednakrze że przed
+powierzeniem jej zadań wymagających samodzielności należałoby dokładnie zweryfikować umiejętności
+praktyczne. Opinia wyraża moje subiektywne odczucia, lecz opiera się na faktach z kilkunastu miesięcy
+wspólnej pracy. Kontakt: 631 23 88 80.
+mgr Wojciech Cieślak
+kolega z projektu
+tel. 631 23 88 80

@@ -1,0 +1,46 @@
+Janusz Ba«ka
+Rzesz(cid:243)w, 03.11.2026 r.
+janusz.banka@protonmail.com
+List motywacyjny
+Szanowni Pa«stwo,
+Zg“aszam swoj¡ kandydaturƒ do zespo“u projektowego, poniewa» uwa»am, »e moje
+umiejƒtno–ci techniczne oraz do–wiadczenie znacz¡co przewy»szaj¡ standardowe wyma-
+gania stawiane kandydatom na podobne stanowiska. Od wielu lat zajmuje siƒ programo-
+waniem, robotyk¡, elektronik¡ oraz projektowaniem zaawansowanych system(cid:243)w informa-
+tycznych. Nie ograniczam siƒ do jednej specjalizacji, poniewa» uwa»am, »e wsp(cid:243)“czesny
+in»ynier powinien zna¢ praktycznie ka»d¡ dziedzinƒ techniki.
+Moimi najmocniejszymi stronami s¡ jƒzyki C++, Python oraz Java. W ka»dym z
+nich osi¡gn¡“em poziom ekspercki. Programowanie wielow¡tkowe, zarz¡dzanie pamiƒci¡,
+optymalizacja algorytm(cid:243)w czy projektowanie architektury oprogramowania nie stanowi¡
+dla mnie wiƒkszego problemu. Potra(cid:28)ƒ r(cid:243)wnie» pracowa¢ w –rodowiskach takich jak Li-
+nuxx, ROS2 oraz Docker. W praktyce stosuje r(cid:243)»ne technologie zamiennie, zale»nie od
+tego, kt(cid:243)ra z nich zapewnia najlepsz¡ wydajno–¢.
+Szczeg(cid:243)lnie interesuje mnie rozw(cid:243)j robot(cid:243)w autonomicznych. Mam do–wiadczenie
+w projektowaniu system(cid:243)w nawigacyjnych, integracji czujnik(cid:243)w LiDAR, kamer oraz jed-
+nostek IMU. Zajmowa“em siƒ r(cid:243)wnie» implementacj¡ algorytm(cid:243)w SLAM i system(cid:243)w ste-
+rowania. Uwa»am, »e robot nie powinien jedynie wykonywa¢ zaprogramowanych polece«,
+ale powinien posiada¢ zdolno–¢ do samodzielnej hiperadaptacji –rodowiskowej. W tym celu
+rozwija“em w“asne koncepcje kwantowej orkiestracji obiektowej oraz neuronowej synchro-
+nizacji wielow¡tkowej. S¡ to rozwi¡zania, kt(cid:243)re pozwalaj¡ mi patrze¢ na problem robotyki
+w spos(cid:243)b znacznie szerszy ni» tradycyjne podej–cie.
+Opr(cid:243)cz programowania interesujƒ siƒ elektronik¡ i konstrukcj¡ mechaniczn¡. Po-
+tra(cid:28)ƒ analizowa¢ schematy elektroniczne, projektowa¢ uk“ady sterowania, dobiera¢ pod-
+zespo“y oraz integrowa¢ je z oprogramowaniem. Uwa»am, »e znajomo–¢ wszystkich warstw
+projektu daje mi przewagƒ nad osobami, kt(cid:243)re specjalizuj¡ siƒ tylko w jednej dziedzinie.
+Jestem przekonany, »e m(cid:243)g“bym obj¡¢ jedn¡ z kluczowych r(cid:243)l w zespole, a w ra-
+zie potrzeby r(cid:243)wnie» koordynowa¢ pracƒ pozosta“ych specjalist(cid:243)w. Nie mam problemu z
+przejmowaniem odpowiedzialno–ci za trudne zadania. Czƒsto zdarza siƒ, »e potra(cid:28)ƒ sa-
+modzielnie rozwi¡za¢ problem, nad kt(cid:243)rym kilka os(cid:243)b pracuje przez d“u»szy czas. Nie
+1
+ukrywam, »e preferujƒ pracƒ z osobami posiadaj¡cymi odpowiedni poziom wiedzy tech-
+nicznej, poniewa» znacznie usprawnia to komunikacje i ogranicza konieczno–¢ t“umaczenia
+podstawowych zagadnie«.
+Chcia“bym wykorzysta¢ swoje kompetencje przy budowie robota, szczeg(cid:243)lnie w ob-
+szarze oprogramowania, system(cid:243)w autonomicznych i integracji sprzƒtowej. Jestem otwarty
+na nowe wyzwania, chocia» wiƒkszo–¢ technologii wykorzystywanych w projekcie jest mi
+ju» dobrze znana. Jestem pewien, »e moja obecno–¢ w zespole znacz¡co przy–pieszy re-
+alizacjƒ projektu i pozwoli osi¡gn¡¢ rezultaty na poziomie wy»szym ni» standardowe roz-
+wi¡zania dostƒpne obecnie na rynku.
+Z powa»aniem,
+Janusz Ba«ka
+2

@@ -1,0 +1,21 @@
+Opinia z integracji poligonowej
+28.09.2026
+Integruję buildy percepcji na pojeździe i z Anną Kowalską mijam się przy
+każdej kampanii od 2023 roku. Opinia dotyczy terminów i kompletności
+paczki, nie jej osoby prywatnie.
+Na plac build przychodzi u niej późno i często bez listy tego, co wolno
+ruszać. Dwa razy w sezonie 2025 dostałem węzeł lokalizacji w południe, a
+jazda była o 14:00. Logi z poprzedniej nocy nie były opisane, więc
+pierwsza godzina szła na zgadywanie, który rosbag jest właściwy. Jak coś
+nie wstaje, Anna jest dostępna telefonicznie i to doceniam, ale zespół
+poligonowy nie powinien być jej pierwszym testerem.
+Komunikacja na miejscu jest w porządku, nie kłóci się o dostęp do
+maszyny. Problem jest wcześniej: paczka, która u niej „już działa”, u nas
+jeszcze nie ma opisu zależności. Przez to kampania stoi, a okno na tor
+się nie przesuwa.
+Nie napiszę, że nie nadaje się do pracy przy pojeździe. Napiszę, że w
+obecnym rytmie integracja z nią jest droższa, niż wynika z CV. Do roli, w
+której percepcja ma być wpinana w kampanię bez osobnego opiekuna, miałbym
+zastrzeżenie.
+mgr inż. Igor Sowa
+Integrator poligonowy, Helios Mobility

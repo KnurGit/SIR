@@ -1,0 +1,23 @@
+dr Agata Lewandowska
+Research Scientist (współpracowniczka)
+DriveSense Technologies
+3 lis 2026, 21:15
+Opinia o Kandydacie – Bartosz Zieliński
+Dzień dobry,
+pracuję z Bartoszem w jednym zespole od dwóch lat. Technicznie jest bardzo
+sprawny, ale chciałabym zwrócić uwagę na kilka kwestii, które moim zdaniem są
+istotne przy rekrutacji.
+Bartosz ma tendencję do prezentowania wyników w zbyt optymistycznym świetle.
+Kilkakrotnie raportował zarządowi metryki detekcji liczone na zbiorze, który
+częściowo pokrywał się ze zbiorem treningowym. Gdy zespół przeprowadził
+ewaluację na nowych danych, wyniki były zauważalnie gorsze. Podobnie jest z
+publikacjami: z trzech wymienianych przez niego prac w recenzowanym
+czasopiśmie ukazała się jedna, druga to referat warsztatowy, a trzecia to preprint,
+który został odrzucony na konferencji.
+Bartosz bywa też niecierpliwy wobec analiz bezpieczeństwa i walidacji – uważa je
+za „spowalniające”. Przy pojeździe autonomicznym jest to dla mnie sygnał
+ostrzegawczy.
+Nie kwestionuję jego zaangażowania i umiejętności programistycznych, ale
+sugerowałabym dokładne sprawdzenie deklarowanych osiągnięć.
+Z poważaniem, Agata Lewandowska
+dr Agata Lewandowska

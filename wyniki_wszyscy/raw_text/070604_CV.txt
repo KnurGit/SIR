@@ -1,0 +1,23 @@
+Piotr Zieliński
+Inżynier Embedded Systems
+Piotr Zieliński
+Inżynier Embedded Systems
+Szanowni Państwo, niniejszym przedstawiam swoje curriculum vitae. W zawodzie pracuję od wielu lat i
+zawsze starałem sie wykonywać swoją pracę rzetelnie, z należytą starannością i szacunkiem dla drugiego
+człowieka.
+WYKSZTAŁCENIE
+Politechnika Śląska — mgr inż.. Zawsze lubiłem przedmioty techniczne, a szczególnie te, które wymagały
+myślenia.
+DOŚWIADCZENIE ZAWODOWE
+Zakłady Elektroniki Przemysłowej — Inżynier Embedded Systems (od 2020)
+W ramach obowiązków zajmuję się programowaniem mikrokontrolerów, systemami RTOS i debugowaniem
+na sprzęcie.
+Warto podkreślić: 20+ wdrożonych systemów wbudowanych oraz autor 4 artykułów w Elektronice
+Praktycznej.
+Kiedyś pracowało się inaczej, dziś wszystko trzeba mieć w Excelu, ale ja się dostosowuję.
+W dokumentacji stosuję zamiennie oznaczenia: Embedded / Embbeded, STM 32 / STM 32.
+UMIEJĘTNOŚCI
+STM32, Embedded / Embbeded, STM32 / STM 32, obsługa komputera, pakiet Office.
+KONTAKT
+tel. 511 411 211 / +48 511-411-211, e-mail: pzielinski@wp.pl
+Kontakt dodatkowy: 511 411 211 / +48 511-411-211. Daty: 03.2021, marzec 2021, 2021-03.

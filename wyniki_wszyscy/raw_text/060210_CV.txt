@@ -1,0 +1,54 @@
+# Michał Sikora
+Autonomy & SLAM Engineer · ROS 2 · Python · C++
+Lokalizacja: Gdańsk · e-mail: michal.sikora@example.com · tel. +48 733 444
+555 · GitHub: msikora-slam
+## About Inżynier robotyki specjalizujący się w SLAM i nawigacji autonomicznej robotów
+terenowych. Lubię problemy, w których sensory kłamią. Pracuję najlepiej samodzielnie.
+## Stack
+slam
+nawigacja
+ros2
+python
+c++
+linux
+cv
+narzędzia
+sensory
+: 5/5
+: expert
+: dobrze (Humble)
+: zaawansowany
+: 4/5
+: bardzo dobrze
+: podstawy
+: Cartographerr, slam_tolbox, Nav 2 (Navigation2), Rwiz2, Gazebo
+: lidar 3D (skaner laserowy), IMU, enkodery
+## Experience
+* 11.2024 – obecnie Junior Autonomy Engineer, NaviRobotics Sp. z o.o., Gdańsk (umowa o pracę)
+stos lokalizacji w ROS 2, estymator stanu (EKF), fuzja czujników
+* 10.2023 – 09.2025 Asystent badawczy, Laboratorium Robotyki Mobilnej, Politechnika Gdańska
+SLAM z lidarem 3D, eksperymenty terenowe, raporty techniczne
+* wrzesień 2024 European Rover Challenge 2024 – 6. miejsce (programista SLAM i lokalizacji, zespół PG)
+## Projects
+Wielosensorowe SLAM (LiDAR 3D + IMU) w terenie nieustrukturyzowanym (praca magisterska) – artykuł konferencyjny KKR 2025
+(współautor)
+Stos nawigacji łazika ERC: slam_tolbox + Nav 2, własny planer lokalny dla nierównego terenu
+Estymator stanu EKF dla robota mobilnego (NaviRobotics)
+kilka mniejszych projektów w symulatorze
+## Education
+Politechnika Gdańska, Wydział Elektrotechniki i Automatyki – Automatyka i Robotyka, studia
+II stopnia (mgr inż.), 03.2024 – 09.2025, praca: „Wielosensorowe SLAM w terenie
+nieustrukturyzowanym", ocena 5,0
+Politechnika Gdańska – Automatyka i Robotyka, studia I stopnia (inż.), 10.2020 – 02.2024
+## Soft skills
+Zarządzanie czasem: bardzo dobre
+Samodzielność: ekspert
+Praca w zespole: dobrze
+Komunikacja: dobrze
+## Certs
+Szkolenie BHP: 14.10.2025, ważne do 2028-10
+Kurs pierwszej pomocy: PCK, maj 2022
+Certyfikaty lutowania i spawania, uprawnienia SEP, ECSS: brak
+## Languages angielski C1, niemiecki A1
+## Availability ok. 25 godz. tygodniowo, tryb hybrydowy lub stacjonarny, 3 dni w tygodniu w laboratorium. Umowa
+zlecenie, 70 zł/h brutto. Prawo jazdy kat. B.

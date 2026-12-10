@@ -1,0 +1,33 @@
+Natalia Kaczmarek
+Rzeszów, 8 listopada 2026
+Zespół projektowy robota mobilnego (grupa 05, zespół 05)
+Aplikacja do zespołu – junior, programowanie ROS 2
+Szanowni Państwo,
+jestem studentką ostatniego roku informatyki na Politechnice Rzeszowskiej i z dużym
+zaciekawieniem przeczytalam ogloszenie o naborze do zespołu budującego autonomicznego
+robota mobilnego. Chciałabym dołączyć do projektu na stanowisku juniora w obszarze
+oprogramowania, najlepiej w roli związanej z ROS 2, a w drugiej kolejności z nawigacją i
+percepcją.
+Robotyką mobilną zajmuję się od około dwóch lat. Na zajęciach i w kole naukowym wykonałam
+kilka projektów: robota sprzątającego, który jeździł po symulowanym pokoju, robota śledzącego
+linię na Raspbery Pi oraz prosty system rozpoznawania obiektów z kamery z wykorzystaniem
+OpenCV i ROS 2. Wszystkie te projekty nauczyły mnie podstaw pracy z topikami, serwisami,
+launch-plikami i narzędziami do wizualizacji. Wiem że nadal brakuje mi doświadczenia w dużych
+systemach, ale chętnie nadrobie je w zespole, w którym mogę uczyć się od innych.
+Latem zeszłego roku odbyłam praktyki w firmie InfoSystem, gdzie jako junior pisałam skrypty w
+Pythonie do automatyzacji testów i dokumentację. Ta praca nauczyła mnie dyscypliny: pracy z
+repozytorium, przeglądów kodu i pilnowania terminów. Dużo czasu poświęcam też na
+samodzielną naukę, w tym przerabiam kurs poświęcony Nav2 i SLAM, żeby w przyszłości móc
+pracować przy nawigacji robota.
+Jestem osobą otwartą, sumienną i chętnie przyjmującą uwagi. Nie boję się zadawać pytań, kiedy
+czegoś nie wiem, i zawsze staram się najpierw samodzielnie przeanalizować problem, a dopiero
+potem prosić o pomoc. Cenię jasne cele i regularną informację zwrotną, bo dzięki nim szybciej
+się uczę i łatwiej wyciągam wnioski z własnych błędów. Mam świadomość, że w początkach
+pracy będę potrzebować wsparcia, ale obiecuję rzetelność, terminowość i stałe doskonalenie
+swoich umiejętności. Mogę pracować około 15 godzin tygodniowo w trakcie semestru i więcej
+w czasie wakacji, a dojazdy na spotkania zespołu na terenie Rzeszowa nie stanowią dla mnie
+problemu.
+Dziękuję za rozważenie mojego zgłoszenia. Kontakt: natalia.kaczmarek@example.org, tel.
+508/000/108.
+Z wyrazami szacunku,
+Natalia Kaczmarek

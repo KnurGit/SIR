@@ -1,0 +1,25 @@
+OPINIA / REFERENCJE ZAWODOWE
+Zastrzeżenia do deklarowanego zakresu prac
+Osoba oceniana: Celina Wójcik
+Autor opinii: Przemysław Urban, lider integracji EtherCAT
+Współpracowałem z Celiną Wójcik podczas integracji komunikacji EtherCAT w sterowniku urządzenia
+serwisowego. Zdecydowanie nie zgadzam się ze stwierdzeniem z jej CV, że kierowała pełną integracją
+tej magistrali. Liderem rozwiązania byłem ja, a Celina realizowała część testów i przygotowywała
+raporty z przebiegów. Nie zatwierdzała architektury sieci, nie wybierała topologii ani nie odpowiadała
+za końcową konfigurację mastera. Jej rola była potrzebna, ale opisana we własnych dokumentach w
+sposób, który moim zdaniem zawyża zakres odpowiedzialności.
+W trakcie projektu zdarzały się sytuacje, gdy raporty z testów nie uwzględniały wszystkich przypadków
+utraty ramki i należało powtarzać pomiary. Celina dobrze identyfikowała proste usterki w firmware, ale
+przy bardziej złożonych problemach synchronizacji potrzebowała wsparcia doświadczonego
+integratora. Zauważałem też, że nie zawsze rozróżniała awarię połączenia fizycznego od
+nieprawidłowej konfiguracji wymiany danych. W mojej opinii nazwanie jej samodzielną liderką integracji
+jest przedwczesne.
+Chciałbym podkreślić, że moje zastrzeżenia dotyczą przede wszystkim EtherCAT oraz wiarygodności
+deklarowanego zakresu obowiązków. Nie oceniam jej całej kariery i nie kwestionuję znajomości
+mikrokontrolerów. Przy zatrudnianiu na stanowisko odpowiedzialne za projektowanie komunikacji
+przemysłowej zalecam praktyczne zadanie obejmujące diagnostykę magistrali i omówienie decyzji
+architektonicznych.
+Przemysław Urban, lider integracji EtherCAT
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

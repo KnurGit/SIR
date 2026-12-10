@@ -1,0 +1,46 @@
+Filip Gajda
+Konstruktor Mechanik
+Lublin | ur. 2001 | kandydat06@example.com | tel. 000 040 206
+Języki: polski: ojczysty; angielski: B1; niemiecki: A1
+NAUKA
+Politechnika Lubelska | inżynier, mechanika i budowa maszyn | 2020-2024. Studia ukończone; średnia
+4.5. Projekt inżynierski: zawieszenie demonstratora czterokołowego. Samodzielnie przygotowałem
+model i rysunki, a obliczenia zmęczeniowe konsultowałem z opiekunem.
+CEL ZAWODOWY
+Chcę rozwijać warsztat konstruktora przy rzeczywistym pojeździe, który później trzeba naprawić w
+terenie. Mogę przejąć dokumentację detali i przygotowanie modeli próbnych, korzystając z przeglądów
+bardziej doświadczonej osoby. Poziom Inventor: zaawansowany 4/5.
+PROJEKT DYPLOMOWY I ZESPOŁOWY
+W zespole Łazik-P przygotowałem mechanizm napinania pasa. Pierwsza wersja utrudniała regulację po
+założeniu osłony. Po rozmowie z montażystą zmieniłem dostęp do śruby i dodałem znacznik położenia.
+Projekt zakończył się prototypem; nie był seryjnym wdrożeniem produkcyjnym.
+PROGRAMY, KTÓRE ZNAM
+Inventor 4/5; Fusion 360 3/5. C++ 1/5, Python 2/5, ROS 2 1/5, Linux 1/5. Sterowanie 2/5; embedded,
+wizja, SLAM i fuzja po 1/5. Narzędzia używane w projektach: Invetor. CAD: Inventor, Fusion 360, poziom
+4/5. PCB: brak. Metody safety: brak.
+DOTYCHCZASOWA PRAKTYKA
+styczeń 2024 - nadal | Koło Podwozia | junior. Wykonuję modele części i poprawiam rysunki po uwagach
+warsztatu. Pierwsze doświadczenie zdobywałem przy montażu wózków oraz pomiarach gotowych
+elementów.
+2023.03 - 12/2023 | Montaż Model | poprzedni etap praktyki zawodowej. Zadania pomocnicze przy
+dokumentacji i uruchomieniach. Łączny staż obejmuje także wcześniejsze stanowiska: 2 lat, w tym 1 w
+robotyce.
+DODATKOWE KWALIFIKACJE
+Brak certyfikatów ISO 26262, ISTQB i IPC-A-610. Prawo jazdy: B; SEP: brak; UAV: brak; aktualny kurs
+pierwszej pomocy: tak.
+MOJA AKTYWNOŚĆ
+Wdrożenia produkcyjne: 0; publikacje: 0; patenty: 0; open source: okazjonalny. Największy zespół: 4
+osób. Domeny: logistyka / AMR, rolnictwo precyzyjne. Doświadczenie poligonowe: tak. Portfolio:
+https://example.com/portfolio/040206.
+MOŻLIWOŚCI WSPÓŁPRACY
+Preferowana współpraca: umowa o pracę; oczekiwania 8500 PLN brutto miesięcznie. Wymiar 1/1;
+model stacjonarny. Dostępność od 01.12.2026, okres wypowiedzenia 2 tygodnie. Wyjazdy krajowe: do
+3 dni w miesiącu. Relokacja: nie. Własny samochód: tak; ważny paszport: tak. Praca zmianowa: nie;
+dyżury weekendowe: nie; nadgodziny: okazjonalnie.
+WARUNKI WYKONYWANIA ZADAŃ
+Deklaracja warunków pracy: aktualne badania medycyny pracy; praca w terenie możliwa. Ograniczenia
+ruchowe: brak; prawidłowe rozróżnianie barw: tak. Choroba lokomocyjna: brak. Maksymalny dźwigany
+ciężar: 20 kg. Lęk wysokości: tak; klaustrofobia: nie; nadwrażliwość na hałas: nie. Dopuszczenie do
+pracy na wysokości: nie; alergie środowiskowe: brak deklarowanych.
+ID 040206 | CV | dane syntetyczne do ćwiczenia
+1

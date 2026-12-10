@@ -1,0 +1,35 @@
+Zuzanna Kubiak
+Gliwice
+zuzanna.kubiak@example.com
+Gliwice, 12 listopada 2026
+Kestrel Dynamics Sp. z o.o.
+Dział Rekrutacji
+ul. Logistyczna 7, 40-100 Katowice
+Dotyczy: aplikacji na stanowisko Inżynier ds. oprogramowania i walidacji robotów mobilnych
+Szanowni Państwo,
+chciałabym przedstawić swoją kandydaturę na stanowisko inżyniera ds. oprogramowania i walidacji
+robotów mobilnych w zespole AURA. Mam 26 lat, jestem inżynierką elektroniki i od kilku lat buduję
+systemy wbudowane dla robotów – najpierw w kole naukowym, a obecnie zawodowo. Chciałabym
+rozwijać się w kierunku walidacji oprogramowania, bo wierzę, że to właśnie tam łączy się wiedza o
+sprzęcie i o kodzie.
+Na studiach na Politechnice Śląskiej należałam do koła naukowego, które buduje łazik marsjański na
+międzynarodowe zawody. W sekcji elektroniki przygotowałam moduł czujników inercyjnych – od
+schematu i projektu płytki w KiCadzie, przez lutowanie, po firmware w C plus plus. Moduł przetrwał
+testy terenowe w trudnych warunkach i dostarczał dane do systemu nawigacji łazika działającego w
+ROS.
+Od lutego 2025 roku pracuję jako Junior Embedded Developer w Silvatech Automation. Piszę
+firmware dla mikrokontrolerów STM32 z wykorzystaniem Zephyr RTOS, przygotowuję testy
+jednostkowe i uruchamiam prototypy. Po godzinach uczę się Rust-lang i piszę w nim sterownik
+silnika krokowego na frameworku Embassy. Uważam, że bezpieczeństwo pamięci, które oferuje ten
+język, ma ogromne znaczenie w robotach pracujących obok ludzi.
+Jestem osobą dokładną i cierpliwą w pracy przy sprzęcie. Lubię rozwiązywać problemy krok po
+kroku, z oscyloskopem i analizatorem w ręku. Wiem, że muszę popracować nad wystąpieniami i
+odpornością na stres, dlatego staram się brać udział w przeglądach projektów i prezentować wyniki
+swojej pracy na spotkaniach zespołu. Zespół AURA przyciąga mnie także tym, że mogłabym uczyć
+się od doświadczonych inżynierów walidacji i zobaczyć, jak testuje się roboty pracujące w
+prawdziwych magazynach.
+Ze względu na charakter pracy przy robotach najchętniej pracowałabym zdalnie, z okazjonalnymi
+wizytami w laboratorium. Moje oczekiwania finansowe to 9000 zł brutto. Będę bardzo wdzięczna za
+możliwość rozmowy i zaprezentowania swoich projektów.
+Z wyrazami szacunku
+Zuzanna Kubiak

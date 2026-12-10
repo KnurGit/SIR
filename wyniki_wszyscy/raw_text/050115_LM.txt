@@ -1,0 +1,37 @@
+Miejscowość: Kraków, Polska | Data złożenia: 2021
+LIST MOTYWACYJNY – KRZYSZTOF WRÓBEL (050115)
+Zwracam się z uprzejmą prośbą o rozpatrzenie mojej aplikacji na stanowisko Game Designer (GD) w
+Państwa zespole projektowym realizującym nowe produkcje z segmentu gier wideo. Nazywam się
+Krzysztof Wróbel, mam 35 lat i na co dzień mieszkam w lokalizacji Kraków, Polska (kontakt
+telefoniczny: +48 799 001 122 lub alternatywnie 0048 799 001 122, e-mail:
+krzysztof.wrobel.vision@gmail.com). Jako specjalista posiadający 4.5 lat udokumentowanego
+doświadczenia komercyjnego w branży GameDev (aktualny status zawodowy: Freelancer), z
+ogromnym entuzjazmem śledzę rozwój Państwa studia i chciałbym wnieść do zespołu zarówno moje
+twarde kompetencje inżynieryjno-projektowe, jak i praktyczną wiedzę zdobytą przy tworzeniu 2
+tytułów komercyjnych oraz 2 mniejszych projektów niezależnych i game jamowych.
+Moje wykształcenie (Średnie, kierunek: Ogólnokształcące, uczelnia profilowana pod GameDev: Nie)
+pozwoliło mi zbudować solidny fundament teoretyczny, w tym znajomość matematyki 3D na
+poziomie 1/5 oraz fizyki symulacyjnej na poziomie 1/5. W codziennej pracy moim głównym
+środowiskiem jest Unreal Engine 5 (w dokumentacji projektowej często określany przeze mnie
+zamiennie jako UE5, Unrela 5, silnik Epica). Biegle wykorzystuję technologie takie jak Brak oraz
+narzędzia wspierające (Brak). Szczególną wagę przywiązuję do architektury systemów (ocena
+własna 2/5), optymalizacji wydajności (1/5), kontroli wersji Git/Perforcee (1/5) oraz procesów CI/CD
+(1/5). Ponadto w swoim CV szczegółowo opisuję mój kluczowy atut: Główny twórca sukcesu gry z
+Top 100 sprzedaży na Steam (ocena Metacritic 9.2), biegły w architekturze systemów i C#.
+Moj dominujacy gatunek gier to MMO/RPG, a najwiekszy zespol, w ktorym mialem okazje pracowac,
+liczyl 15 osob (srednia ocen naszych gier na portalu Metacritic wyniosla 5.4/10). W pracy zespolowej
+preferuje styl komunikacji okreslany jako bezposredni, a moje podejscie do krytyki i feedbacku jest
+zawsze defensywne. Najlepiej odnajduje sie w strukturze typu Maly Indie. Pod wzgledem
+psychometrycznym moja otwartosc na nowe doswiadczenia oceniam na 2/5, sumiennosc procesowa
+na 2/5, ugodowosc na 1/5, natomiast tolerancje na stres i presje czasu na 2/5.
+Odnosząc się do kwestii organizacyjnych, higieny pracy oraz warunków zatrudnienia: interesuje
+mnie współpraca w oparciu o formę Kontrakt w trybie zdalnie (moja strefa czasowa to CET,
+gotowość do relokacji: Nie). Moje oczekiwania finansowe kształtują się na poziomie 17000.00 PLN
+netto miesięcznie, okres wypowiedzenia wynosi 0 mies., a deklarowana dostępność projektowa to
+minimum 6 miesięcy. Moja akceptacja nadgodzin (tzw. crunchu) w okresach przedpremierowych
+wynosi 1/5. Informuję również o moich uwarunkowaniach ergonomicznych i zdrowotnych: wada
+wzroku – Brak, dolegliwości kręgosłupa – 3/5, ryzyko cieśni nadgarstka – 2/5, fobie specyficzne –
+Brak, wymagania stanowiskowe: Brak. Jestem przekonany, że moje zaangażowanie pozwoli na
+terminowe dowiezienie najwyższej jakości gry. Z poważaniem, Krzysztof Wróbel.
+Podpisano elektronicznie: Krzysztof Wróbel
+Sygnatura pliku: 050115_LM.pdf | Szablon graficzny: Art Deco Burgundy | Liczba znaków: 2991

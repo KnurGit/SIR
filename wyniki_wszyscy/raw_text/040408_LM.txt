@@ -1,0 +1,21 @@
+Agnieszka Szymańska
+agnieszka.szymanska@example.com
+Rzeszów, 2026-11-12
+Zespół projektowy – rekrutacja
+Dotyczy: aplikacja na stanowisko Inżynier Integracji i Testów Poligonowych
+Dzień dobry, chciałabym zaproponować swoją kandydaturę na stanowisko Inżyniera Integracji i
+Testów Poligonowych. W ostatnich latach łączyłam pracę w laboratorium (testy HIL) z testami
+terenowymi platform bezzałogowych i uważam, że to połączenie jest bardzo wartościowe przy
+integracji złożonych systemów. Mam nadzieję, że będę mogła wnieść do zespołu nie tylko
+umiejętności techniczne, lecz także rzetelność i otwartość na uwagi innych.
+W firmie Terrain Robotics koordynuję zespół czterech techników i odpowiadam za przygotowanie
+platformy 6x6 do wyjazdów, kalibrację czujników oraz przygotowanie raportów po testach.
+Wprowadziłam także szablony raportów, dzięki którym konstruktorzy i programiści szybciej reagują
+na wnioski. Wcześniej zautomatyzowałam testy HIL w LabView, co skróciło ich czas o czterdzieści
+procent. Pracuję z magistralami Controller Area Network, UART i SPI, a w razie potrzeby sięgam po
+oscyloskop i analizator stanów logicznych. W pracy cenię jasną komunikację, dlatego po każdym
+wyjeździe przygotowuję krótkie podsumowanie z listą zadań dla poszczególnych osób.
+Chetnie zostane na poligonie wiecej niz jeden dzien, jezeli wymaga tego harmonogram testow.
+Cenie dobra organizacje pracy i jasne cele wyjazdu. Jestem dostępna od 15.01.2027. Jeśli uznają
+Państwo, że moja kandydatura jest interesująca, chętnie spotkam się w siedzibie firmy lub online.
+Pozdrawiam, Agnieszka Szymańska, tel. (+48)500-202-118

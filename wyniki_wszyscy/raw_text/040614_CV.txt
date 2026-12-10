@@ -1,0 +1,60 @@
+Ewelina
+Jabłońska
+Test Engineer – Robotics
+KONTAKT
+Białystok
+ewelina.jablonska@example.com
+DANE
+Data urodzenia: 09.05.1996
+Oczy: szare
+UMIEJĘTNOŚCI
+Projektowanie
+scenariuszy ●●●●●
+testowych
+Walidacja
+oprogramowania ●●●●○
+robotów
+Robot Framework /
+●●●●●
+pytest
+Python ●●●●○
+C# ●●●○○
+ROS 2 ●●●○○
+Git ●●●●○
+Symulacja
+●●●○○
+(Gazebo)
+CERTYFIKATY
+› ISTQB Certified Tester
+Foundation Level (2021)
+› Robot Framework – kurs
+zaawansowany (2022)
+› ISO 3691-4 – bezpieczeństwo
+wózków bezzałogowych (2025)
+Profil
+Inżynierka testów specjalizująca się w walidacji sterowników i oprogramowania
+wózków AGV. Autorka biblioteki ponad 1600 zautomatyzowanych testów i
+scenariuszy bezpieczeństwa wg ISO 3691-4.
+Doświadczenie zawodowe
+Test Engineer – Robotics
+NordAGV Sp. z o.o., Białystok | 04.2024 – obecnie
+Testy HIL i SIL sterowników AGV, scenariusze bezpieczeństwa (ISO 3691-4),
+automatyzacja w RobotFramework, testy integracyjne z ROS2, raportowanie do
+zespołów R&D.
+QA Automation Engineer
+Podlasie Tech Solutions, Białystok | 07.2021 – 03.2024
+Automatyzacja testów aplikacji desktopowych (C-sharp, Python), CI w Jenkins.
+Wykształcenie
+Magister inżynier – Automatyka i Robotyka
+Politechnika Białostocka | 2019 – 2021
+Inżynier – Automatyka i Robotyka
+Politechnika Białostocka | 2015 – 2019
+VI Liceum Ogólnokształcące
+Białystok | 2011 – 2015
+Projekty
+▪ Automatyzacja testów HIL sterownika AGV – Robot Framework (zakończony)
+▪ Biblioteka scenariuszy bezpieczeństwa ISO 3691-4 (w trakcie)
+Dodatkowe
+Hybrydowo, pełny etat, start pracy o 7:00. Przeprowadzka w kraju możliwa. Alergia
+na nikiel. Oczekiwania: 14 500 zł brutto.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu rekrutacji (RODO).

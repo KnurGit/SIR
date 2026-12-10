@@ -1,0 +1,15 @@
+Od: Radosław Kot, programista w DroneField
+Do: rekrutacja@zespol-projektowy.example.com
+Data: 12/11/2026
+Temat: Opinia o Tomasz Zieliński
+Dzień dobry,
+w odpowiedzi na prośbę o opinię przekazuję swoje uwagi dotyczące osoby: Tomasz Zieliński.
+Tomasz jest sprawnym organizatorem, jednak w CV pisze o poziomie eksperckim integracji
+sprzętu i oprogramowania, a w praktyce często nie potrafił samodzielnie uruchomić lidara ani
+skonfigurować sieci między komputerem pokładowym a sensorami. Wymagał ciągłej pomocy
+programistów, a jego logi bywały niekompletne. Kilka razy wyjazd testowy zakończył się bez
+użytecznych danych, bo zapomniał włączyć rejestrację. Na jego korzyść przemawia
+zaangażowanie i duża kultura osobista, ale oczekiwałbym od osoby na tym stanowisku większej
+samodzielności technicznej.
+Pozdrawiam,
+Radosław Kot, programista w DroneField

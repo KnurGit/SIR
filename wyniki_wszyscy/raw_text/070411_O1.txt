@@ -1,0 +1,28 @@
+Od:
+Do:
+Data:
+Temat:
+Ewa Kołodziej <e.kolodziej@smartgrid.example>
+rekrutacja@autonotech.example
+2026-10-16
+Opinia - Piotr Mazur (SmartGrid)
+Dzień dobry,
+potwierdzam, że Pan Piotr Mazur był zatrudniony w SmartGrid Devices od czerwca 2021 do
+lutego 2023 r. na stanowisku Junior Embedded Developer.
+Zajmował się firmware'em liczników energii elektrycznej na mikrokontrolerach STM32L4 z
+systemem FreeRTOS, głównie sterownikami peryferiów oraz testami jednostkowymi. Zadania
+realizował poprawnie, z typowym dla juniora zapotrzebowaniem na wsparcie przy bardziej
+złożonych problemach.
+Z inicjatywy Pana Piotra wprowadziliśmy testy jednostkowe w Ceedling w jednym z projektów;
+rozwiązanie zostało później przyjęte w całym dziale.
+W naszej firmie nie projektował płytek PCB – tym zajmował się zespół hardware.
+Odszedł z firmy z własnej inicjatywy. Nie mamy zastrzeżeń co do jego pracy. Opinię wydano na
+prośbę zainteresowanego.
+Dodatkowo informuję, że Pan Mazur uczestniczył w dwóch wewnętrznych szkoleniach: z
+bezpieczeństwa oprogramowania urządzeń pomiarowych oraz z normy MISRA C. Ukończył je z
+wynikiem pozytywnym. W razie potrzeby mogę przekazać więcej szczegółów telefonicznie, po
+uzyskaniu zgody Pana Mazura.
+--
+Ewa Kołodziej
+Kierownik działu R&D
+SmartGrid Devices sp. z o.o.

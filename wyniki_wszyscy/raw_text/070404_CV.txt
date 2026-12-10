@@ -1,0 +1,55 @@
+BARTOSZ ZIELIŃSKI
+Inżynier integracji i testów | HIL / SIL | testy terenowe pojazdów
++48 788 410 902 • bartosz.zielinski.test@poczta.example • Poznań • 05-11-1998
+Kilka słów o mnie
+Inżynier testów z 4-letnim doświadczeniem w integracji i walidacji pojazdów autonomicznych i maszyn
+rolniczych. Prowadzę testy HIL/SIL, kampanie testowe na torze i w terenie, analizuję logi CAN i ROS bag.
+Lubię pracę w terenie w każdych warunkach, nie mam żadnych ograniczeń zdrowotnych – mogę pracować
+na wysokości, w hałasie i w zmiennych temperaturach.
+Przebieg kariery
+2023.04 –
+obecnie
+Inżynier walidacji i testów terenowych
+AgroAutonomy sp. z o.o., Poznań
+› planowanie i prowadzenie kampanii testowych autonomicznego ciągnika (ponad 400 h
+testów w polu)
+› budowa stanowiska HIL dla sterownika napędu (dSPACE, CANoe)
+› analiza logów z rosbag i CAN, raporty z testów, zgłoszenia błędów w Jirze
+› montaż i kalibracja czujników LiDAR i kamer na maszcie pojazdu
+07.2021 –
+03.2023
+Technik / inżynier testów
+TestDrive Lab, Września
+› testy wytrzymałościowe podzespołów na torze testowym
+› obsługa systemów akwizycji danych (Vector, NI)
+› kierowca testowy pojazdów prototypowych
+Wykształcenie
+2017 – 2021
+Politechnika Poznańska
+Mechatronika, inż.
+praca: Stanowisko HIL do testowania sterownika silnika BLDC
+Projekty inżynierskie
+Poligon cyfrowy — scenariusze SIL w symulatorze CARLA odtwarzające zdarzenia z testów polowych.
+Mobilne stanowisko pomiarowe — przyczepa z zasilaniem, łącznością LTE i serwerem logów do testów w
+terenie.
+Kompetencje
+Testy
+Narzędzia
+Programowanie
+Sieci
+Języki
+HIL, SIL, MIL, testy terenowe, ISTQB Foundation
+dSPACE, CANoe, CANalyzer, Vector CANape, rosbag, PlotJuggler, Jira, Xray
+Phyton (pytest), Bash, podstawy C++, ROS2 (CLI, rosbag2)
+CAN, CAN-FD, J1939, Ethernet automotive
+angielski B2, rosyjski A2
+Certyfikaty i informacje dodatkowe
+› ISTQB Certified Tester Foundation Level (2022)
+› Szkolenie SEP E do 1 kV (2021)
+› prawo jazdy kat. B, C+E
+› gotowość do delegacji 100%
+› pierwsza pomoc – kurs KPP
+Zainteresowania
+rajdy off-road, krótkofalarstwo, bieganie
+Wyrazam zgode na przetwarzanie moich danych osobowych dla potrzeb niezbednych do realizacji procesu rekrutacji zgodnie z
+rozporzadzeniem (UE) 2016/679 (RODO)

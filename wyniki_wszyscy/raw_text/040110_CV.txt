@@ -1,0 +1,38 @@
+Aleksandra Pawlak
+Młodszy programista systemów wbudowanych
+aleksandra.pawlak@example.net, tel. 0048 511 000 110, Lublin, github.com/apawlak-esp
+PROFIL
+Półtora roku w pierwszej pracy w embedded wcześniej projekty hobbystyczne i
+studenckie na Arduino i ESP32. Uczę się STM32 i RTOS.
+DOŚWIADCZENIE
+Młodszy programista (marzec 2025 – obecnie)
+MetroLogic Sp. z o.o., Lublin
+• Programowanie modulow pomiarowych na ESP32 (C++, ESP-IDF), komunikacja MQTT.
+• Sterowniki czujników I2C i SPI.
+• Testy na płytce prototypowej, proste nażędzia diagnostyczne w Pythonie.
+WYKSZTAŁCENIE
+Politechnika Lubelska (2025-03 – do dziś)
+Informatyka, studia II stopnia (zaocznie), w toku
+Politechnika Lubelska (10.2021 – 02.2025)
+Elektrotechnika, studia I stopnia (inż.)
+UMIEJĘTNOŚCI
+Języki
+C, C plus plus, Pytom 3 (podstawy)
+Platformy
+ESP32, Arduino, STM23 (początkujący), FreeRTOS (podstawy)
+Protokoły
+I2C, SPI, UART, MQTT, CAN (teoria)
+Narzędzia
+Gti, KiCad (proste płytki), multimetr, oscyloskop
+PROJEKTY
+Stacja pogodowa
+Wlasna plytka z ESP32 i czujnikami BME280, dane przez MQTT do Grafany.
+ESP32, C++, MQTT
+Robot sumo
+Robot z STM32 i czujnikami odległości, 2. miejsce w zawodah regionalnych.
+STM 32, C, PID
+JĘZYKI
+• Angielski: B1
+ZAINTERESOWANIA
+Elektronika hobbystyczna, rower.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji (RODO).

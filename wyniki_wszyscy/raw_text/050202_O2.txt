@@ -1,0 +1,28 @@
+FORMULARZ OPINII REFERENCYJNEJ
+Kandydat
+Osoba wystawiająca
+Stanowisko / funkcja
+Organizacja
+Relacja z kandydatem
+Okres współpracy
+Data wystawienia
+Karolina Nowak
+Łukasz Ptak
+Senior Computer Vision Engineer
+AutoVision Systems S.A.
+starszy inżynier w tym samym zespole
+1/23 – 6/25
+8 sierpnia 2026 r.
+Opis współpracy i obserwacje
+Na prośbę zespołu rekrutacyjnego przekazuję swoją opinię o współpracy z kandydatką: Karolina Nowak.
+Pracowaliśmy w jednym zespole, a ja występowałem w roli: starszy inżynier w tym samym zespole. Chcę
+być rzetelny, dlatego poza mocnymi stronami wskażę też problemy, które realnie utrudniały pracę.
+Karolina dobrze trenuje modele, ale ma tendencję do optymalizowania metryki zamiast rozwiązywania
+problemu klienta – kilka razy dostarczyła model z lepszym mAP, który w praktyce gorzej wykrywał rzadkie
+klasy, bo nie przejrzała błędów jakościowo. Drugim problemem była komunikacja z klientem zagranicznym.
+Mimo że w CV deklaruje angielski na poziomie C1, na cotygodniowych spotkaniach prawie się nie
+odzywała, a przed dwiema prezentacjami poprosiła mnie o zastępstwo, tłumacząc, że nie czuje się pewnie,
+mówiąc po angielsku. Raporty pisała poprawnie, ale wyraźnie z pomocą narzędzi do tłumaczenia.
+Nie chcę przekreślać jej kandydatury, jednak uczciwie muszę napisać, że w obecnej sytuacji nie
+powierzyłbym jej samodzielnie kluczowego modułu bez wsparcia bardziej doświadczonej osoby.
+Podpis osoby wystawiającej: Łukasz Ptak

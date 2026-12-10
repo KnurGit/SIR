@@ -1,0 +1,28 @@
+Szanowni Państwo,
+chciałabym dołączyć do zespołu łazika marsjańskiego na stanowisko Inżyniera
+Oprogramowania Pokładowego / ROS. Jestem studentką trzeciego roku informatyki
+na Politechnice Śląskiej i od ok. roku pracuję w firmie RoboLogix, gdzie zajmuję się
+analizą danych z robotów magazynowych i pisaniem narzędzi wspierających zespół
+programistów. Wogóle robotyka jest dla mnie najciekawszym obszarem informatyki,
+bo praca z danymi z prawdziwych urządzeń pokazuje szybko, czy rozwiązanie
+rzeczywiście działa.
+Moją najmocniejszą stroną jest Pytom: piszę w nim skrypty do przetwarzania nagrań
+rosbag, budowania dashboardów i automatyzacji testów, a do analiz używam
+pandas, NumPy i scikit-learn. Bardzo dobrze czuję się też w Linuksie, od lat pracuję
+na Ubuntu i bash jest dla mnie naturalnym narzędziem. ROS-2 poznałam w pracy i
+na uczelni: potrafię napisać węzeł, skonfigurować topiki i serwisy oraz uruchomić
+symulację z TurtleBotem. Znam również C++ na poziomie zaawansowanym, w cpp
+napisałam moduł kontrolera ruchu w projekcie zespołowym na uczelni, a ztym
+językiem pracuję poprostu coraz więcej.
+Rozumiem, że łazik to znacznie większe wyzwanie niż moje dotychczasowe
+projekty. Nie mam jeszcze doświadczenia w SLAM i nawigacji autonomicznej, i nie
+brałam udziału w konkursach robotycznych, więc będę się musiała dużo uczyć.
+Zależy mi na tym, żeby w zespole zająć się tym, w czym jestem dobra: logowaniem,
+analizą danych z testów, narzędziami diagnostycznymi i automatyzacją testów, a
+przy okazji rozwijać się w zakresie programowania systemowego. Napewno będę
+potrzebować wsparcia przy cięższych zadaniach w C plus plus, ale bardzo chcę się
+tego nauczyć.
+Mogę poświęcić około 15 godzin tygodniowo, zdalnie lub w trybie hybrydowym, dwa
+dni w tygodniu w laboratorium. Mam prawo jazdy kategorii B. Chętnie opowiem o
+swoich projektach na rozmowie i pokażę dashboard, który zbudowałam.
+Z poważaniem Natalia Pawlak tel. 608 555 121

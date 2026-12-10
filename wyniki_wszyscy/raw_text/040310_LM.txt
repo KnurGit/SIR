@@ -1,0 +1,33 @@
+Oliwia Kaczmarek
+Junior Data Scientist / Computer Vision – absolwentka AI
+Rover Dynamics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 14
+35-105 Rzeszów
+Rzeszów, 6 XI 2026
+Miejscowość: Rzeszów
+Tel.: 600 431 278
+Szanowni Państwo,
+z ogromnym entuzjazmem odpowiadam na ogłoszenie o rekrutacji do zespołu budującego autonomiczny pojazd. Od
+początku studiów marzyłam o tym, by pracować przy projekcie, w którym sztuczna inteligencja ma realny wpływ na
+zachowanie maszyny w świecie fizycznym, a nie tylko na wynik w tabeli. Dlatego zgłaszam swoją kandydaturę na
+stanowisko młodszego inżyniera percepcji i AI.
+Ukończyłam studia inżynierskie na kierunku Informatyka ze specjalnością Sztuczna Inteligencja na Politechnice
+Rzeszowskiej. W pracy inżynierskiej zbudowałam system wykrywania znaków drogowych działający w czasie
+rzeczywistym na Raspberry Pi z akceleratorem Coral. Sama przygotowałam część zbioru danych, jeżdżąc z kamerą po
+ulicach Rzeszowa, dzięki czemu przekonałam się, jak bardzo deszcz, odblaski i brudne znaki utrudniają rozpoznawanie.
+Ten projekt najbardziej rozbudził moje zainteresowanie percepcją dla pojazdów.
+Obecnie pracuję jako Junior Data Scientist w firmie DataPodkarpacie. Zajmuje się przygotowaniem danych analizami
+oraz modelami klasyfikacji obrazów (deep learning, sieci CNN) w Tensorflow. Choć praca jest ciekawa, brakuje mi w niej
+kontaktu z robotyką i sprzętem, dlatego szukam nowego wyzwania. Posiadam certyfikat TensorFlow Developer, a w
+wolnym czasie ucze sie Pytorha i podstaw ROS2 (Robot Operating System), żeby lepiej przygotować się do pracy w
+zespole robotycznym.
+Zdaję sobie sprawę, że jako osoba na początku kariery nie mam jeszcze doświadczenia z LiDAR-ami czy fuzją sensorów.
+Mogę jednak zaoferować solidne podstawy teoretyczne, dobrą znajomość Pythona, sumienność i dużą motywację do
+nauki. Bardzo dobrze odnajduję się w pracy zespołowej – na studiach często pełniłam rolę osoby, która pilnuje
+terminów i dokumentacji projektu.
+Mogę rozpocząć pracę od lutego 2027 roku, w pełnym wymiarze godzin, stacjonarnie w Rzeszowie lub hybrydowo.
+Moje oczekiwania finansowe to 7500 zł brutto. Nie mam przeciwwskazań do pracy w terenie, choć wolałabym, by
+wyjazdy na poligon nie przekraczały kilku dni w miesiącu. Dziekuje za rozwazenie mojej kandydatury. Tel. 600-431-278
+Z wyrazami szacunku,
+Oliwia Kaczmarek

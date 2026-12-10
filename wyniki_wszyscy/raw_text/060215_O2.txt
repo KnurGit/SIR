@@ -1,0 +1,15 @@
+Opinia współpracownika — zespół konstrukcyjno-programistyczny
+Autor: inż. Maciej Nowakowski (Inżynier Integracji)
+OCENA WSPÓŁPRACY W PROJEKCIE ROBOTYCZNYM
+Współpracowałem z Eweliną podczas przygotowań naszego prototypu do testów terenowych i muszę
+przyznać, że jej podejście do procedur bywa momentami bardzo sztywne oraz nadmiernie biurokratyczne.
+Ewelina wymagała, aby każdy każdy test wymagał wypełnienia wielostronicowej karty kontrolnej jeszcze
+przed uruchomieniem najprostszego skryptu diagnostycznego, co w warunkach szybkiego prototypowania
+potrafiło zablokować pracę całego zespołu na pół dnia.
+Kiedy pojawiały się niespodziewane zmiany w harmonogramie lub konieczność szybkiej modyfikacji
+okablowania w warsztacie, Ewelina miała dużą trudność z adaptacją i upierała się przy formalnych
+procedurach, nawet jeśli opóźniało to wyjazd na poligon. Choć jej dokładność jest imponująca i noma
+jakościowa zawsze była u niej na pierwszym miejscu, w dynamicznym zespole przydałoby się jej więcej
+elastyczności oraz otwartości na kompromisy.
+inż. Maciej Nowakowski
+Inżynier Integracji Systemów

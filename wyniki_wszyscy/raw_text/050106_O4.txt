@@ -1,0 +1,16 @@
+FORMULARZ OCENY KANDYDATA: OPINIA O4 – KANDYDAT 050106
+Kandydat: Tomasz Szymański | Kod: 050106 | Rola: QA Tester | Status weryfikacji: [X] ZAKOŃCZONO
+DRUGA OPINIA KRYTYCZNA (Audyt Techniczny i BHP)
+Kandydat: Tomasz Szymański (Identyfikator: 050106) | Stanowisko: QA Tester
+Raport końcowy z ewaluacji kompetencji twardych, ergonomii oraz dopasowania do warunków
+brzegowych zespołu tworzącego gry. W trakcie audytu zweryfikowano znajomość matematyki 3D
+(1/5), fizyki (1/5), tworzenia shaderów (1/5), optymalizacji (2/5), sztucznej inteligencji w grach (1/5)
+oraz potoków CI/CD (2/5). Kandydat posługuje się w dokumentacji niejednolitym nazewnictwem
+technologii, używając zamiennie terminów TestRail, Jira Software, TestRial QA oraz Brak (podstawy
+SQL i konsoli UE5). W obszarze medycyny pracy i BHP odnotowano: wzrok – Krótkowzroczność,
+schorzenia przewlekłe – 4/5, fotosensywność/epilepsja przy testach migających obrazów
+(ograniczenia_wzrokowe_testy) – True, wymagania ergonomiczne: Specjalne oświetlenie stanowiska,
+zakaz testowania migających efektów stroboskopowych. UWAGA AUDYTORA: Profil wykazuje istotne
+ryzyko dla warunków brzegowych zespołu (Team Constraints) oraz spójności danych z CV.
+Podpisano elektronicznie: Komisja Oceniająca
+Sygnatura pliku: 050106_O4.pdf | Szablon graficzny: Corporate Grid Slate | Liczba znaków: 1046

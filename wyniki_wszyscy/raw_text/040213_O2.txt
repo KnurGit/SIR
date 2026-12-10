@@ -1,0 +1,30 @@
+Wrocław, 10 listopada 2026 r.
+Opinia o przebiegu współpracy
+Monika Brzoza
+Marek Bielak / współpracownik techniczny
+Osoba opiniowana: Monika Brzoza. Przekazuję krytyczną opinię po współpracy przy
+zadaniach w Bezpieczny Tor. Nie podważam wszystkich osiągnięć tej osoby, ale
+wskazuję rozbieżność ważną dla przypisania roli Inżynier Safety / ISO 26262. Monika
+deklaruje certyfikat TÜV Functional Safety Engineer. W zestawie dokumentów
+przedstawiła wyłącznie potwierdzenie wewnętrznego szkolenia, bez certyfikatu TÜV.
+Sama potwierdziła, że do egzaminu zewnętrznego jeszcze nie podeszła.
+W CV znajduje się deklaracja: „Certyfikat ISO 26262: TÜV Functional Safety
+Engineer.”. Moja ocena tego samego obszaru jest następująca: Potwierdzone
+kwalifikacje: wyłącznie szkolenie wewnętrzne; brak certyfikatu TÜV FSE. Opis odnoszę
+do stanu na 10 listopada 2026 r., czyli tej samej daty co aplikacja. Nie jest to
+porównanie z odległym etapem kariery ani skutkiem późniejszej zmiany wymagań.
+Rozbieżność ujawniła się podczas uzgadniania odpowiedzialności lub sprawdzania
+zadania, a nie w prywatnej rozmowie bez związku z projektem.
+Przed powierzeniem samodzielnej odpowiedzialności należałoby sprawdzić właśnie
+ten obszar. Pozostałe elementy projektu mogły być wykonane poprawnie, lecz nie
+zmienia to opisanej rozbieżności. Moja ocena nie jest oceną charakteru człowieka ani
+całej kariery; dotyczy deklaracji istotnej przy planowaniu konkretnego zadania w
+zespole.
+W projekcie UGV taki punkt wymaga omówienia z osobą prowadzącą rekrutację
+techniczną. Inni autorzy mogą opisywać dobre rezultaty z pozostałych obszarów,
+ponieważ zakres ich obserwacji był inny. Moja opinia dotyczy wyłącznie opisanego
+zdarzenia i nie potwierdza deklaracji w tym konkretnym zakresie.
+Marek Bielak
+współpracownik techniczny
+040213 | Materiał syntetyczny do ćwiczenia SIR
+1

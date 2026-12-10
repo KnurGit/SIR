@@ -1,0 +1,18 @@
+Bydgoszcz, 30-10-2026
+OPINIA
+Pracuję z Bartoszem w jednym zespole od 2023 roku jako Scrum Master. Poproszono
+mnie o szczerą opinię, więc piszę też o rzeczach trudnych.
+Bartosz bardzo dobrze zna klientów i proces wdrożenia, ale jako Product
+Owner często omija proces. Zdarzało się, że w trakcie sprintu wprowadzał
+nowe „pilne” zadania od klienta bezpośrednio do programistów, z pominięciem
+planowania. W efekcie cele sprintów były regularnie niedowożone, a zespół
+czuł się zmęczony ciągłymi zmianami priorytetów.
+Kolejna sprawa to wiedza techniczna. Bartosz deklaruje znajomość Pythona
+i podstaw ROS, ale nie pisze kodu – raporty, o których mówi, to arkusze
+Excela z makrami przygotowane przez kolegę. Przy rozmowach z zespołem o
+architekturze oprogramowania często potrzebuje tłumaczenia podstawowych
+pojęć.
+Doceniam jego zaangażowanie i kontakt z klientami. Uważam jednak, że potrzebuje
+więcej dyscypliny w pracy z backlogiem i większego zaufania do zespołu.
+Kamil Józefowicz
+Scrum Master, IntraMove Automation

@@ -1,0 +1,81 @@
+NATALIA SIKORA
+Inżynier elektroniki i systemów wbudowanych
+n.sikora@interia.pl / (48) 626871137 / Lublin
+== Podsumowanie zawodowe ==
+Inzynier elektroniki i systemow wbudowanych z 2 lata doswiadczenia w projektach
+robotyki mobilnej (AMR/AGV). Specjalizacja: elektronika. Poziom ekspercki:
+projektowania PCB. Szukam roli w zespole projektowym, w ktorym bede mogla laczyc
+praktyke inzynierska z praca zespolowa. Rola alternatywna: Inzynier ROS 2 Humble i
+oprogramowania.
+== Doświadczenie zawodowe ==
+Młodszy inżynier, RoboLogix Sp. z o.o. Lublin
+07/2026 – teraz
+- Modul zasilania i BMS: przetwornice DC/DC, zabezpieczenia nadpradowe i monitoring
+pakietu 24 V.
+- Sterownik silników BLDC: projekt płytki z mostkiem H, pomiarem prądu i komunikacją
+CAN oraz oprogramowanie na STM32
+Członek zespołu, Studenckie Koło Naukowe Robotyki, Politechnika Łódzka Lublin
+09/2024 – 03.2026
+- Układ wyłącznika awaryjnego: obwód E-stop z redundancją i przekaźnikami
+bezpieczenstwa
+- Płytka rozszerzeń dla Raspberry Pi: projekt w KiCad, trzy rewizje prototypu oraz
+lutowanie i uruchomienie.
+== Projekty inżynierskie ==
+Moduł zasilania i BMS
+- Rola: wykonawca. Przetwornice DC/DC, zabezpieczenia nadprądowe i monitoring pakietu
+24 V.
+Sterownik silników BLDC
+- Rola: wykonawca. Projekt płytki z mostkiem H, pomiarem prądu i komunikacją CAN oraz
+oprogramowanie na STM23.
+Układ wyłącznika awaryjnego
+- Rola: lider projektu. Obwód E-stop z redundancją i przekaźnikami bezpieczenstwa.
+Płytka rozszerzeń dla Raspberry Pi
+- Rola: wykonawca. Projekt w KiCad, trzy rewizje prototypu oraz lutowanie i
+uruchomienie.
+== Wykształcenie ==
+Politechnika Łódzka, kierunek: Elektronika i telekomunikacja
+w trakcie, planowane ukończenie Jun 2027
+- Studia i stopnia (inżynier). Praca dyplomowa z zakresu: elektronika.
+== Umiejętności techniczne ==
+Robot Operating System 2 ★★★☆☆
+Cpp ★★☆☆☆
+Ubuntu i narzędzia developerskie ★★☆☆☆
+CAD / Solidworks ★★★☆☆
+Elektronika i systemy wbudowane (STM32, PCB) ★★★★★
+Planowanie ruchu i sterowanie (Nav2, PIDD) ★★★☆☆
+Narzędzia dodatkowe: STM32, KiKad, C, sterowniki silników BLDC, zasilanie i BMS,
+oscyloskop i analizator stanów logicznych.
+== Doświadczenie aplikacyjne ==
+Projekty ukończone 2
+AMR/AGV brak
+Wdrożenia ROS 2 brak
+Integracje sprzęt–software podstawowe
+SLAM / percepcja brak
+Prototypy PCB brak
+Projekty CAD zrealizowane brak
+Udokumentowane testy podstawowe
+== Szkolenia i uprawnienia ==
+- Szkolenie ROS 2 – w trakcie
+- Kurs CDA – w trakcie
+- Szkolenie z elektroniki – w trakcie
+- Uprawnienia elektryczne SEP E1 do 1 kV – ważne do 2028
+- Szkolenie BHP – w trakcie
+- Certyfikat testowy ISTQB Foundation – ukończone (2025)
+== Języki ==
+- polski (ojczysty)
+- niemiecki B1
+== Dostępność i informacje dodatkowe ==
+Dostępne godziny tygodniowo 24 h
+Możliwy start 09-02-27
+Forma współpracy część etatu
+Praca w laboratorium tak
+Testy terenowe tak
+Wyjazdy nie
+Ograniczenia nie posiadam prawa jazdy, więc dojazdy na poligon wymagają
+transportu
+== Mocne strony ==
+- Dzielenie się wiedzą
+- Adaptacyjność
+- Komunikacja techniczna
+== Portfolio i publikacje ==
+- github.com/nsikora-dev

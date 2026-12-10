@@ -1,0 +1,29 @@
+TerraMotion Sp. z o.o.
+ul. Rolna 33, 61-487 Poznań
+Natalia Dziedzic
+Inżynier oprogramowania
+(logika misji)
+Poznań
+8 listopada 2026
+Opinia o współpracy z Jakubem Ostrowskim
+Pracuję w zespole autonomii TerraMotion od 2021 roku. Moim
+obszarem jest logika misji łazika: kolejność przejazdów, zachowanie
+na uwrociach reakcje na awarie czujników. Z Jakubem Ostrowskim
+współpracuję od jego przyjścia do firmy. Poproszono mnie o opinię o
+jego pracy przy drzewach zachowań, bo tę część systemu znam
+najlepiej.
+Drzewa misji łazika, zapisane w BehaviorTree.CPP, napisałam ja, a od
+2025 roku rozbudowujemy je we dwoje z kolegą z zespołu. Jakub ich
+nie projektował ani nie edytował. Uruchamiał je w symulacji i na
+poligonie razem ze swoimi pluginami Naw2, które w drzewie są
+wywoływane jako zwykłe akcje. To pożądna praca, ale nie jest to
+układanie logiki misji.
+Wyszlo to kilka razy na poligonie. W czerwcu lazik po utracie GNSS
+pod linia drzew, zamiast stanac i czekac na sygnal, wracal na
+poczatek pasa. Jakub byl na miejscu sam i zadzwonil do mnie, bo nie
+wiedzial, ktora galaz obsluguje utrate lokalizacji ani jak dziala wezel
+Fallback, ktory ja wybiera. Przy dodawaniu powrotu do bazy przy
+niskiej baterii przyszedl zapytac, gdzie w pliku XML jest petla
+przejazdow.
+Powrót do bazy przy niskiej baterii dopisałam w końcu sama.
+Natalia Dziedzic

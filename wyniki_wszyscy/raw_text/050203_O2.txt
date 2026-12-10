@@ -1,0 +1,27 @@
+Mechanika Precyzyjna Ostrowski sp.k.
+OPINIA WSPÓŁPRACOWNIKA
+Dotyczy
+Wystawiający
+Relacja
+Okres współpracy
+Data
+Michał Zieliński
+Dawid Rusin, Inżynier obliczeń MES
+inżynier z działu obliczeń
+09.2022 – 06.2026
+17/09/26
+Zostałem poproszony o opinię na temat współpracy z kandydatem: Michał Zieliński. Odpowiadam
+szczerze, bo uważam, że rzetelna informacja zwrotna leży w interesie zarówno zespołu, jak i samej osoby
+ocenianej.
+Michał jest dobrym konstruktorem, ale jego deklaracje dotyczące obliczeń MES są mocno na wyrost.
+Przez cały okres współpracy to ja przygotowywałem siatki i warunki brzegowe do jego modeli – Michał
+przesyłał geometrię i oczekiwał gotowych map naprężeń. W projekcie ramy robota rolniczego, który
+podaje jako własny, analizę modalną wykonałem ja, po godzinach, na jego prośbę. Zdarzało mu się też
+interpretować wyniki zbyt optymistycznie, na przykład ignorować osobliwości naprężeń w narożach,
+które wymagały zmiany geometrii.
+Mam nadzieję, że te uwagi pomogą w rzetelnej ocenie. Warto zweryfikować w praktyce poziom, który
+Pan Michał deklaruje w dokumentach aplikacyjnych, bo w mojej ocenie różni się on od tego, co
+obserwowałem w codziennej pracy.
+Dawid Rusin
+Inżynier obliczeń MES
+Mechanika Precyzyjna Ostrowski sp.k. | dokument wygenerowany na potrzeby procesu rekrutacyjnego

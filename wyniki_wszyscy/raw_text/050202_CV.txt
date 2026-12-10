@@ -1,0 +1,61 @@
+Kontakt
+Warszawa
+0048 512 309 774
+karolina.nowak.cv@example.com
+Umiejętności
+Języki programowania
+› Python (zaawansowany)
+› C++ (podstawy)
+› SQL
+ML / CV
+› PyTorch
+› OpenCV
+› TensorRT
+› YOLO / RT-DETR
+› PyTorh Lightning
+Narzędzia
+› Docker
+› Weights & Biases
+› CVAT
+› Git
+Języki
+angielski – C1 (certyfikat CAE)
+polski – ojczysty
+Uprawnienia i certyfikaty
+› NVIDIA DLI: Fundamentals of Deep
+Learning (2023)
+› Prawo jazdy kat. B
+› Operator BSP – kompetencje A1/A3
+Hobby
+fotografia nocna, bieganie
+Karolina Nowak
+Computer Vision Engineer
+O mnie
+Inżynierka wizji komputerowej z 3,5-letnim doświadczeniem komercyjnym i
+naukowym. Trenuję i wdrażam modele detekcji obiektów na urządzenia brzegowe.
+Interesuje mnie percepcja w trudnych warunkach: noc, deszcz, mgła.
+Doświadczenie
+Computer Vision Engineer
+AutoVision Systems S.A., Poznań (praca zdalna) · 01/2023 – obecnie
+– trenowanie i optymalizowanie modeli detekcji obiektów (YOLOv8, RT-DETR)
+– przygotowywanie potoków anotacji i walidacji zbiorów danych
+– eksportowanie modeli do TensorRT na platformę Jetson Orin
+– raportowanie metryk mAP i opóźnień dla klienta z branży automotive
+Asystentka badawcza
+Laboratorium Percepcji Maszynowej PW (projekt NCBR), Warszawa · 10/2021 – 12/2022
+– przygotowywanie zbioru danych termowizyjnych
+– implementowanie modeli segmentacji w PyTorch
+– współtworzenie dwóch publikacji konferencyjnych
+Edukacja
+Politechnika Warszawska, Wydział Elektroniki i Technik Informacyjnych
+Informatyka, spec. Sztuczna inteligencja (mgr inż.) · 3/20 – 9/21
+Praca dyplomowa: Detekcja pieszych w warunkach słabego oświetlenia z użyciem fuzji
+kamery RGB i termowizji
+Politechnika Warszawska, Wydział Elektroniki i Technik Informacyjnych
+Informatyka (inż.) · 10/16 – 2/20
+Wybrane projekty
+Detekcja pieszych dzień/noc: fuzja RGB + IR, mAP@0.5 = 0,81
+Pipeline na Jetson Orin NX: inferencja 18 ms po kwantyzacji INT8
+Kaggle: top 7% w konkursie segmentacji obrazów
+Zgodnie z art. 6 ust. 1 lit. a RODO wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia
+rekrutacji na aplikowane przeze mnie stanowisko.

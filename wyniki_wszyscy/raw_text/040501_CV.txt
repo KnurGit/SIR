@@ -1,0 +1,49 @@
+Michał Wróbel
+Student automatyki i robotyki | planowanie ruchu robotów mobilnych
+ul. Hetmańska 41/7, 35-045 Rzeszów • tel. +48 601 234 517 • michal.wrobel.ar@example.com • data urodzenia:
+14.05.2003 • github.com/mwrobel-plan
+PROFIL
+Student 4 roku Automatyki i Robotyki zainteresowany algorytmami planowania ruchu (A*, RRT*, Hybrid
+A*) oraz ich wdrażaniem w Robot Operating System 2. Od dwóch lat rozwijam stos autonomii w studenckim
+kole pojazdów autonomicznych, gdzie odpowiadam za moduł planowania lokalnego.
+WYKSZTAŁCENIE
+Automatyka i Robotyka, studia I stopnia (inżynierskie)
+Politechnika Rzeszowska | 10.2022 – obecnie
+specjalność: robotyka mobilna, średnia 4,21
+Technikum Elektroniczne – profil technik mechatronik
+Zespół Szkół Technicznych w Mielcu | 2018–2022
+DOŚWIADCZENIE
+Lider działu Path Planning, Koło Naukowe Pojazdów Autonomicznych „Torus” (od marca 2023)
+– implementacja planera Hybrid A* w CPP (C++17) dla bolidu w klasie driverless
+– integracja planera z ROS2 Humbel – węzły, launch files, parametry dynamiczne
+– koordynacja 4-osobowego zespołu, code review
+Praktykant – dział R&D, LogiMove Robotics Sp. z o.o. (Kraków) (07.2024 – 09.2024)
+– testy algorytmu omijania przeszkód dla wózków AGV
+– skrypty analizy logów w Pyhton (pandas, matplotlib)
+PROJEKTY
+Planer trajektorii Hybrid A* dla bolidu – planowanie ścieżki na torze ze stożkami, wygładzanie
+splajnami, czas obliczeń < 40 ms; repo publiczne na GitHubie
+RRT* w symulatorze Gazbo – porównanie RRT, RRT* i Informed RRT* na mapach zajętości – projekt
+zaliczeniowy
+Robot linefollower „Szczur” – projekt z technikum, 2. miejsce na zawodach regionalnych 2021
+UMIEJĘTNOŚCI
+(cid:127) Python – 5/5
+(cid:127) C++17 / CPP – zaawansowany
+(cid:127) ROS 2 (Humble) – 4/5
+(cid:127) Algorytmy A*, RRT*, Hybrid A* – 5/5
+(cid:127) Gazebo / Gazbo Classic – 3/5
+(cid:127) Git – 4/5
+(cid:127) Linux (Ubuntu) – 4/5
+(cid:127) Docker – podstawy
+(cid:127) MATLAB – 2/5
+JĘZYKI OBCE
+(cid:127) angielski – B2
+(cid:127) niemiecki – A2
+UPRAWNIENIA I CERTYFIKATY
+(cid:127) Prawo jazdy kat. B (od 2021)
+(cid:127) Szkolenie BHP do pracy w warsztacie (2023)
+INFORMACJE DODATKOWE
+(cid:127) Dostępność: ok. 15 h tygodniowo, także weekendy
+(cid:127) Zainteresowania: wspinaczka, szachy
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem
+Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).

@@ -1,0 +1,27 @@
+Kraków, 28 października 2026
+Opinia o pracy dr inż. Natalii Sikory
+Dr inż. Natalia Sikora pracuje w Carpathia Systems od października 2021 roku na sta‐
+nowisku starszego inżyniera percepcji a ja jestem jej bezpośrednim przełożonym. Od‐
+powiada za przetwarzanie danych z lidar-u i kamer w systemie percepcji maszyny
+polowej, który rozwijamy dla producenta sprzętu rolniczego.
+Segmentacja terenu przejezdnego, którą pani Sikora przygotowała na bazie Point
+Transformera, działa dziś na maszynach testowych i została sprawdzona w sześciu ty‐
+pach środowiska, od ścierniska po śnieg. Napisała też od podstaw narzędzie do kali‐
+bracji ekstrinsycznej kamera–LiDRA. Wcześniej kalibracja jednego zestawu zajmowa‐
+ła nam pół dnia, obecnie technik robi ją w niecałą godzinę. Wdrożona przez nią w
+2023 roku synchronizacja czujnikuw przez PTP usunęła przesunięcia między ramka‐
+mi.
+Pani Sikora umie przenosić metody z publikacji do kodu produkcyjnego. Gdy w lite‐
+raturze pojawia się obiecujące podejście , w ciągu kilku tygodni sprawdza je na na‐
+szych danych i, jeśli się broni, doprowadza do postaci węzła ROS 2, który mieści się w
+budżecie obliczeniowym komputera pokładowego.
+Pani Sikora stawia wysokie wymagania takze wspolpracownikom i w dyskusjach
+technicznych twardo broni swojego zdania; spor o gestosc chmury punktow wysyla‐
+nej do segmentacji musialem w koncu rozstrzygnac ja. Nie wypowiadam sie nato‐
+miast o zestawieniach skutecznosci wykrywania, ktore przygotowuje dla zespolu bez‐
+pieczenstwa funkcjonalnego, poniewaz odbiera je i weryfikuje tamten zespol, nie moj
+dzial.
+Carpathia Systems Sp. z o.o.
+ul. Mogilska 120, 31-445 Kraków
+dr inż. Tomasz Hajduk
+Kierownik Działu Percepcji

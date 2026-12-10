@@ -1,0 +1,22 @@
+Od: Agata Mróz <agata.mroz@poldefencerobotics.example>
+Do: rekrutacja@navigator-projekt.example
+Data: 18.08.2026
+Temat: Opinia – Krzysztof Dąbrowski
+Dzień dobry,
+Na prośbę zespołu rekrutacyjnego przekazuję swoją opinię o współpracy z kandydatem:
+Krzysztof Dąbrowski. Pracowaliśmy w jednym zespole, a ja występowałam w roli: kierowniczka
+projektu. Chcę być rzetelna, dlatego poza mocnymi stronami wskażę też problemy, które
+realnie utrudniały pracę.
+Muszę sprostować sposób, w jaki Krzysztof przedstawia swoją rolę. W projekcie UGV PATROL
+zespół liczył 15 osób, ale formalnie kierowałam nim ja, a Krzysztof prowadził bezpośrednio
+czteroosobowy zespół architektury. Decyzje kadrowe, budżet i harmonogram nie leżały w jego
+gestii. Technicznie jest bardzo mocny, jednak miewał skłonność do odkładania decyzji – kilka
+kluczowych wyborów, na przykład platformy obliczeniowej, ciągnęło się miesiącami, bo chciał
+mieć analizę wszystkich możliwych opcji.
+Nie chcę przekreślać jego kandydatury, jednak uczciwie muszę napisać, że w obecnej sytuacji
+nie powierzyłabym mu samodzielnie kluczowego modułu bez wsparcia bardziej doświadczonej
+osoby.
+Pozdrawiam,
+Agata Mróz
+Kierownik projektu UGV PATROL | PolDefence Robotics S.A.
+Okres współpracy: 05/2019 – 11/2024

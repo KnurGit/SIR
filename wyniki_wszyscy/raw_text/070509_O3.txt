@@ -1,0 +1,20 @@
+Rzeszo´w, 05/10/2024
+OPINIA KRYTYCZNA / NEGATYWNA
+Dotyczy kandydata: Magdalena Zielin´ska
+Wspo´(cid:32)lpracowa(cid:32)lem z Magdalena Zielin´ska przy wdroz˙eniu modu(cid:32)lu zasilania w ElectroBot
+i zmuszony jestem wyda´c jednoznacznie negatywna opinie o jej pracy. Mimo deklaracji o
+znajomo´sci norm bezpieczen´stwa ISO 26262 oraz poziom ekspercki w C++17, zaprojektowana
+przez nia p(cid:32)lytka zasilania doprowadzi(cid:32)la do zwarcia i uszkodzenia komputera pok(cid:32)ladowego.
+Magdalena ca(cid:32)lkowicie zignorowa(cid:32)la wymogi dotyczace zabezpieczen´ przeciwpradowych,
+a jej kod w C plus plus napisany na mikrokontroler STM32 nie posiada(cid:32)l obs(cid:32)lugi przerwan´
+od zwarcia. Podczas analizy powdroz˙eniowej okaza(cid:32)lo sie, z˙e w dokumentacji PCB wprowadzono
+b(cid:32)ledna polaryzacje z(cid:32)laczy zasilajacych, co ´swiadczy o skrajnym braku uwagi. Gdy zwro´ci(cid:32)lem
+jej uwage na b(cid:32)ledy, odmo´wi(cid:32)la poprawy skrypt´ow w Pytom i pro´bowa(cid:32)la obarczy´c odpowiedzialno´scia
+zespo´(cid:32)l oprogramowania ROS.
+Jej raz˙ace zaniedbania w projektowaniu hardware doprowadzi(cid:32)ly do strat finansowych
+i opo´´znienia prac testowych o dwa tygodnie. Zdecydowanie odradzam powierzanie jej
+odpowiedzialnych uk(cid:32)lado´w elektronicznych.
+inz˙. L(cid:32) ukasz Mazur
+Senior Embedded Developer
+ElectroBot Sp. z o.o.
+1

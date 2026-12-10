@@ -1,0 +1,17 @@
+SIMDRIVE LABS SP. Z O.O.
+Rzeszów, 21.10.2026
+Referencje
+Pani Oliwia Szewczyk pracuje w SimDrive Labs od września 2022 roku jako Simulation
+Engineer. W tym czasie stała się jednym z kluczowych członków zespołu symulacji i obecnie
+odpowiada za modele czujników dla wszystkich naszych projektów HIL.
+Pani Oliwia wyróżnia się bardzo wysoką jakością pracy, samodzielnością i dogłębnym
+rozumieniem zarówno fizyki pojazdu, jak i działania czujników. Opracowany przez nią model
+LiDAR-u w czasie rzeczywistym jest wykorzystywany w projektach dla trzech klientów. Jest osobą
+skrupulatną, odpowiedzialną i godną zaufania.
+Z pełnym przekonaniem polecam Panią Oliwię do każdego zespołu, w którym potrzebna jest
+osoba o wysokich kompetencjach w zakresie symulacji pojazdów autonomicznych.
+Pani Oliwia prowadzi też wewnętrzne szkolenia z modelowania czujników dla nowych
+pracowników działu.
+dr inż. Adrian Wesołowski
+CTO
+SimDrive Labs Sp. z o.o.

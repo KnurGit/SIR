@@ -1,0 +1,25 @@
+Od:
+Paweł Grabowski (programista, współpracownik z RoboLab Sp. z o.o.)
+Do:
+Zespół rekrutacyjny – robot mobilny
+Data:
+2025-11-03
+Temat: Opinia o kandydacie: Marcin Kowalczyk
+Dzień dobry,
+Pracowałem z Marcinem przez około pół roku w jednym zespole programistów i niestety mam
+wobec jego pracy poważne zastrzeżenia. Przede wszystkim w kodzie C++ widać brak podstaw:
+Marcin nie rozumie, jak działa zarządzanie pamięcią, mylił referencje ze wskaźnikami i kilkukrotnie
+wprowadził wycieki, które wychodziły dopiero po wielu godzinach pracy robota. Przy przeglądach
+kodu często musieliśmy tłumaczyć mu podstawowe zasady języka, a część jego modułów trzeba
+było przepisać.
+Jeśli chodzi o ROS 2, radzi sobie przeciętnie i zwykle kopiuje gotowe przykłady z dokumentacji bez
+głębszego zrozumienia. Trudno było też z nim ustalać priorytety, bo bronił swoich rozwiązań
+nawet wtedy, gdy testy jednoznacznie pokazywały problem. Zdarzały mu się spóźnienia z
+zadaniami, a o opóźnieniach informował dopiero w dniu terminu.
+Doceniam, że jest uprzejmy i nie wywołuje konfliktów, jednak w moim odczuciu nie nadaje się na
+stanowisko wymagające samodzielnej odpowiedzialności za jakość oprogramowania. Gdybym miał
+ocenić jego znajomość C++ w skali od 0 do 5, dałbym mu najwyżej 2. Pomocny bywa przy
+prostszych pracach, na przykład skryptach i konfiguracji środowiska, ale krytyczne moduły
+powinien oddawać do weryfikacji innej osobie.
+Pozdrawiam,
+Paweł Grabowski

@@ -1,0 +1,17 @@
+KATEDRA INFORMATYKI I AUTOMATYKI
+Rzeszów, 25 października 2026 r.
+Opinia o studentce
+Pani Julia Zając wykonała pod moim kierunkiem pracę inżynierską dotyczącą sterowania
+predykcyjnego toru jazdy pojazdu. Praca została oceniona na ocenę bardzo dobrą, a jej wyniki
+zostały zaprezentowane na konferencji studenckiej. Jest to jedna z najlepszych prac z zakresu
+sterowania, jakie prowadziłem w ostatnich latach.
+Pani Julia posiada bardzo dobre przygotowanie teoretyczne z teorii sterowania, ale co rzadkie u
+studentów, potrafi też przenieść teorię na rzeczywisty obiekt. Samodzielnie przeprowadziła
+identyfikację parametrów modelu pojazdu na podstawie pomiarów z toru i zweryfikowała regulator
+w eksperymencie. Jest skrupulatna, sumienna i bardzo dobrze zorganizowana.
+Gorąco rekomenduję Panią Julię do zespołu projektowego na stanowisko związane ze
+sterowaniem.
+Dodatkowo Pani Julia była aktywna na zajęciach i chętnie pomagała innym studentom.
+prof. dr hab. inż. Leszek Morawiec
+promotor pracy inżynierskiej
+Katedra Informatyki i Automatyki

@@ -1,0 +1,41 @@
+Od:
+Do:
+Piotr Mazur <pmazur.fw@poczta.example>
+rekrutacja@autonotech.example
+Data:
+Sun, 25 Oct 2026 21:43
+Temat: Embedded / Elektronik – TERRA-X – Piotr Mazur
+Cześć,
+piszę w sprawie ogłoszenia na stanowisko Inżyniera Elektronika / Systemów Wbudowanych w
+projekcie TERRA-X. Od ponad czterech lat zajmuję się firmware'em i elektroniką urządzeń, które
+działają w terenie, daleko od biurka: trackerów GPS/LTE-M, liczników energii i węzłów
+sensorowych. Autonomiczna platforma terenowa to dla mnie naturalny, ciekawszy krok dalej.
+Obecnie w NordWave IoT odpowiadam za firmware trackera opartego na nRF9160 i Zephyrze – od
+sterowników peryferiów, przez stos komunikacyjny, po bootloader MCUboot i aktualizacje FOTA.
+Zaprojektowałem też czterowarstwową płytkę tego urządzenia w Altium. Dużo czasu spędzam na
+optymalizacji poboru prądu i debugowaniu problemów, które pojawiają się dopiero po tygodniu
+pracy urządzenia w polu, przy -20 stopniach albo w deszczu.
+Wcześniej w SmartGrid Devices pisałem firmware liczników energii na STM32 z FreeRTOS. Tam
+nauczyłem się, jak ważne są testy jednostkowe w embedded i porządne review – licznik, który się
+zawiesi, oznacza wyjazd technika do klienta. Wprowadziłem testy w Ceedling, dzięki którym liczba
+regresji spadła wyraźnie.
+Po godzinach rozwijam projekty w Rust (embassy) – m.in. most CAN-USB na STM32G4, który
+udostępniam jako open source. Uważam, że Rust ma sens w systemach, gdzie bezpieczeństwo
+pamięci ma znaczenie, chociaż wiem, że w projektach zgodnych z ISO 26262 dominuje C z MISRA.
+Chętnie poznam ten świat od środka i nauczę się pisać kod, który przechodzi audyt
+bezpieczeństwa.
+W TERRA-X widzę dla siebie miejsce przy sterownikach niskiego poziomu, magistrali CAN,
+zasilaniu i komunikacji pomiędzy mikrokontrolerami a komputerem głównym z ROS 2. Dobrze
+dogaduję się z programistami wyższego poziomu i potrafię uzgodnić interfejs tak, żeby obie strony
+były zadowolone.
+Mam prawo jazdy kat. B i nie mam problemu z wyjazdami na testy, chociaż preferuję pracę
+hybrydową. Okres wypowiedzenia to miesiąc. Nie mam żadnych przeciwwskazań zdrowotnych do
+pracy z elektroniką i okablowaniem w terenie.
+Jeśli profil Wam pasuje, chętnie pogadam – mogę też pokazać kod i projekty na GitHubie.
+Dodam jeszcze, że lubię dokumentować to, co robię – w obecnej firmie prowadzę wiki zespołu
+firmware.
+Pozdrawiam,
+Piotr Mazur
+Gdańsk
++48 792-004-613
+pmazur.fw@poczta.example

@@ -1,0 +1,47 @@
+Jakub Wiśniewski
+Robotics Software Engineer · Robot Operating System 2 / Cpp17
+📍
+Wrocław, ul. Legnicka 112/7 · ☎ +48 601 234 517 · ✉ jakub.wisniewski.dev@gmail.com
+github.com/jwisniewski-robotics · ur. 14.03.1996
+PODSUMOWANIE
+Inżynier oprogramowania robotów z ponad 5-letnim doświadczeniem w tworzeniu systemów dla
+autonomicznych robotów mobilnych. Ekspert w nowoczesnym CPP (std 17/20) i frameworku ROS Humble.
+Lider zespołu 6 osób odpowiedzialnego za architekturę oprogramowania robota AMR. Projektuję węzły RROS2,
+integruję sterowniki czujników, konfiguruję DDS i diagnostykę.
+DOŚWIADCZENIE ZAWODOWE
+Robotics Software Engineer / Team Leader — NaviBots Sp. z o.o., Wrocław 07.2021 – obecnie
+Architektura oprogramowania robota magazynowego AMR „NB-300” w ROS 2 Humble (ok. 40 węzłów).
+Kierowanie zespołem 6 programistów, code review, planowanie sprintów.
+Integracja sterowników LiDAR (Sick, Ouster), kamer RGB-D i IMU; konfiguracja Cyclone DDS i QoS.
+Diagnostyka (diagnostic_updater), system logowania, rosbag2, konteneryzacja w Dokcer.
+Junior Software Developer (CPP/Qt) — Elmetrix S.A., Wrocław (½ etatu) lipiec 2019 – 06/2021
+Oprogramowanie sterowników maszyn pomiarowych w CPP (Qt, Boost), testy jednostkowe GTest.
+Skrypty automatyzujące w Pyhton, CI w GitLab.
+Praktyka — Instytut Robotyki PWr, laboratorium robotów mobilnych 2018-07 – 2018-09
+Pierwsze kroki w ROS (Kinetic), sterowanie robotem TurtleBot 2.
+WYKSZTAŁCENIE
+mgr inż. Automatyka i Robotyka, Politechnika Wrocławska — specjalność Robotyka. Praca: 2019 – 2021
+„Rozproszona architektura oprogramowania robota mobilnego w środowisku ROS 2”.
+inż. Automatyka i Robotyka, Politechnika Wrocławska 2015-10 – 2019-02
+PROJEKTY
+NB-300 Fleet Manager – zarządzanie flotą 12 robotów, komunikacja przez DDS i REST, C plus plus + Py3.
+ros2_lidar_health (open source) – pakiet do monitorowania stanu czujników LiDAR, 140★ na GitHub.
+Robot „Dziobak” – robot mobilny 4WD (koło naukowe), nawigacja Nav2, sterownik silników na STM32.
+UMIEJĘTNOŚCI
+RROS2 (Humble/Iron) – ekspert Cpp17/20 – ekspert
+Qt 5/6, Boost Py3 – prototypy Arch Linux / Ubuntu
+Docker – zaawansowany Git / GitLab CI
+DDS (Cyclone, Fast-DDS), Zenoh
+CMkae, colcon, Conan Nav2 – podstawy
+GTest, Catch2 Valgrind, gdb
+JĘZYKI I INNE
+polski – ojczysty
+angielski – C1 (FCE 2014)
+niemiecki – A2
+prawo jazdy kat. B
+dostępność: od 01.01.2027 (okres wypowiedzenia
+3 mies.), praca hybrydowa, 40 h/tydz.
+CERTYFIKATY
+ROS 2 Developer – The Construct (2022)
+Szkolenie BHP stanowiskowe (2025)
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z RODO.

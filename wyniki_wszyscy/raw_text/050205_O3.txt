@@ -1,0 +1,28 @@
+FORMULARZ OPINII REFERENCYJNEJ
+Kandydat
+Osoba wystawiająca
+Stanowisko / funkcja
+Organizacja
+Relacja z kandydatem
+Okres współpracy
+Data wystawienia
+Paweł Lewandowski
+Sebastian Wróbel
+Inżynier HIL
+TestTrack Polska sp. z o.o.
+współpracownik z laboratorium HIL
+IX 2021 – III 2024
+22 sierpnia 2026 r.
+Opis współpracy i obserwacje
+Zostałem poproszony o opinię na temat współpracy z kandydatem: Paweł Lewandowski. Odpowiadam
+szczerze, bo uważam, że rzetelna informacja zwrotna leży w interesie zarówno zespołu, jak i samej osoby
+ocenianej.
+Paweł świetnie czuje się na torze, ale w laboratorium HIL był mniej samodzielny, niż wynikałoby z jego CV.
+Konfigurację modeli w Simulinku i mapowanie sygnałów na stanowisku dSPACE zwykle przygotowywałem
+ja, a on uruchamiał gotowe sekwencje testowe. Kiedy trzeba było zmienić model obiektu albo dodać nowy
+sygnał, prosił o pomoc. Bywał też niecierpliwy wobec osób, które nie nadążały za jego tempem, i kilka razy
+publicznie krytykował kolegów na odprawach.
+Podsumowując: Pan Paweł ma potencjał, ale na stanowisku wymagającym samodzielności i
+odpowiedzialności za bezpieczeństwo pojazdu rekomendowałbym ostrożność i dokładne sprawdzenie
+deklarowanych umiejętności podczas rozmowy technicznej.
+Podpis osoby wystawiającej: Sebastian Wróbel

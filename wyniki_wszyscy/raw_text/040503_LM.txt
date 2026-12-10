@@ -1,0 +1,34 @@
+Bartosz Kmieć
+Adres: Łańcut, ul. Kościuszki 12
+Telefon: (0-48) 693 41 22 08
+E-mail: b.kmiec@example.com
+Łańcut, 2 listopada 2026r.
+Do Zespołu Projektowego
+List motywacyjny
+Szanowni Państwo!
+Zwracam się z prośbą o rozważenie mojej kandydatury na stanowisko Inżyniera planowania
+trajektorii w zespole budującym pojazd autonomiczny. Jestem absolwentem mechatroniki
+Politechniki Rzeszowskiej, a od pięciu lat pracuję zawodowo przy wdrażaniu autonomicznych
+wózków AGV w centrach logistycznych. Na co dzień konfiguruję trasy przejazdu, strefy
+bezpieczeństwa i reguły pierwszeństwa na skrzyżowaniach tras, więc problem planowania
+ruchu znam z bardzo praktycznej strony.
+Moje doświadczenie różni się od typowego doświadczenia studenta. Nie pisałem dotąd
+planerów od zera, ale wiele razy musiałem zrozumieć, dlaczego gotowy planer w wózku
+zachowuje się nie tak jak powinien – a to wymaga znajomości algorytmu, czujników i
+mechaniki pojazdu jednocześnie. Udało mi się na przykład skrócić średni czas przejazdu w
+jednym z magazynów o 12 procent, zmieniając graf tras i priorytety skrzyżowań. Dobrze znam
+też teorię sterowania, bo strojenie regulatorów napędów to część mojej codziennej pracy.
+Chcę dołączyć do zespołu, bo w pracy zawodowej brakuje mi możliwości tworzenia
+własnych algorytmów. Chciałbym nauczyć się dobrze ROS2 i nowoczesnych metod
+planowania, takich jak Hybrid A* czy MPC, a w zamian mogę wnieść doświadczenie z
+rzeczywistych wdrożeń, wiedzę o bezpieczeństwie maszyn oraz uprawnienia SEP, które
+przydają się przy pracy z instalacją elektryczną pojazdu.
+Muszę uczciwie zaznaczyć, że pracuję na pełny etat, więc mogę poświęcić projektowi około
+8 godzin w tygodniu, głównie w weekendy. Mieszkam w Łańcucie, mam własny samochód i
+bez problemu mogę dojeżdżać na testy oraz jeździć na zawody, mogę też zabrać sprzęt.
+W pracy przy wózkach AGV nauczyłem się przede wszystkim jednego: że bezpieczeństwo
+ludzi pracujących obok pojazdu jest ważniejsze niż każda sekunda zysku na trasie. Chciałbym
+przenieść to podejście do zespołu i pomagać przy analizie ryzyka podczas testów na torze.
+W razie pytań proszę o kontakt pod numerem 693412208. Dziękuję za poświęcony czas.
+Z wyrazami szacunku
+inż. Bartosz Kmieć

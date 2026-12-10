@@ -1,0 +1,18 @@
+Rzeszów, 5.11.2026
+Opinia o studencie Kacprze Mazurze
+Na prośbę komisji rekrutacyjnej przedstawiam opinię o studencie Kacprze Mazurze, którego
+uczyłem w semestrze letnim 2024/25 w ramach przedmiotu „Programowanie obiektowe w
+C++” (wykład i projekt).
+Niestety nie mogę wystawić studentowi pozytywnej opinii w zakresie programowania. Projekt
+zaliczeniowy został oddany po terminie, a podczas obrony student nie potrafił wyjaśnić
+podstawowych konstrukcji, których użył we własnym kodzie (dziedziczenie, metody wirtualne,
+referencje, zarządzanie pamięcią). Część kodu wykazywała dużą zbieżność z
+ogólnodostępnymi przykładami w Internecie. Przedmiot zaliczył w drugim terminie na ocenę
+dostateczną.
+Zauważyłem, że student jest bardzo zaangażowany w działalność koła naukowego, co jest
+godne pochwały, jednak odbywało się to kosztem systematycznej nauki. Na zajęciach bywał
+nieprzygotowany i często nieobecny w okresach zawodów. Uważam, że do pracy wymagającej
+samodzielnego programowania w językach obiektowych student nie jest obecnie
+przygotowany.
+dr inż. Wojciech Sobczak
+Katedra Informatyki i Automatyki

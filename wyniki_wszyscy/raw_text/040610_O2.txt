@@ -1,0 +1,27 @@
+Od:
+Do:
+Data:
+Temat:
+dr inż. Konrad Pawłowski <inz.konrad.pawlowski@example.com>
+rekrutacja@kestrel-dynamics.example.com
+21.10.2026
+Re: Prośba o opinię – Aleksandra Grabowska
+Szanowni Państwo,
+w odpowiedzi na prośbę o opinię o słuchaczce studiów podyplomowych, Pani
+Aleksandrze Grabowskiej, przekazuję swoje spostrzeżenia. Są one niestety w znacznej
+części krytyczne.
+Pani Aleksandra jest sprawną programistką aplikacji webowych, co widać w jej
+projektach interfejsów. Natomiast w zakresie robotyki jej wiedza jest wciąż bardzo
+podstawowa. Na zajęciach z ROS miała trudności z podstawowymi pojęciami, takimi jak
+transformacje układów współrzędnych czy działanie węzłów nawigacji. Scenariusze
+testowe do projektu dyplomowego w dużej części przygotował jej kolega z grupy – Pani
+Aleksandra skupiła się na panelu do wizualizacji wyników. Nie widziałem, by
+samodzielnie zaprojektowała jakikolwiek test robota.
+Uważam, że ma potencjał, ale potrzebuje jeszcze co najmniej roku praktyki pod okiem
+doświadczonego inżyniera, zanim będzie gotowa do samodzielnej walidacji
+oprogramowania robotów.
+Z poważaniem,
+Konrad Pawłowski
+--
+dr inż. Konrad Pawłowski
+kierownik studiów podyplomowych, Politechnika Lubelska

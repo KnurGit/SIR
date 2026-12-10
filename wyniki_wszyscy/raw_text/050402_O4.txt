@@ -1,0 +1,18 @@
+inż. Wojciech Cygan
+Programista w zespole nawigacji, Northline Automotive
+2026-10-03
+Zespół projektowy platformy autonomicznej
+Sprostowanie do CV Marka Zielińskiego
+Pracuję z Markiem Zielińskim w nawigacji od 2021 roku. Przeczytałem fragment CV, który rozszedł
+się po zespole, i nie mogę go zostawić bez komentarza.
+W CV jest zdanie: kierownik zespołu nawigacji, 6 osób. Marek nie kierował zespołem nawigacji.
+Przez cały czas, od kwietnia 2019, formalnym leadem był ktoś inny, a Marek był jednym z
+programistów, mocnym przy Nav2 i przy kalibracji. Podział pracy układaliśmy sami. Na spotkaniu z
+dyrekcją Marek często mówił pierwszy, i z tego pewnie wziął się ten tytuł. Tytuł i rola to nie jest to
+samo. Nie prowadził ocen, nie rozdzielał urlopów, nie zamykał sprintu.
+Jego kod nawigacji jest używalny i tego nie zabieram. DepotNav jeździ. Zabieram tylko opis roli. Jak
+szukacie leadu sześcioosobowej grupy, to nie jest ten zapis, który bym podpisał. Jak szukacie osoby
+od przejazdu i od skanerów, to jest inna rozmowa, już bez tego zdania z CV.
+Dodam jeszcze, że w 02/2024, przy odbiorze z dostawcą, Marek przedstawiał się jako lead i
+musieliśmy to później prostować w protokole. Takie prostowanie kosztuje zespół więcej niż sam
+przejazd.

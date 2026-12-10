@@ -1,0 +1,15 @@
+Jako mentor zespołu na hackathonie HackRZ 2025 miałem okazję obserwować
+Pawła Dąbrowskiego przez całe 24 godziny wydarzenia. Jego drużyna zajęła drugie
+miejsce w kategorii Hardware, a projektem był autonomiczny wózek omijający
+przeszkody oparty na STM32 i czujnikach odległości. Paweł był motorem
+napędowym zespołu: szybko podejmował decyzje, sprawnie lutował i uruchamiał
+układ oraz pomagał innym członkom drużyny, kiedy utknęli.
+Ocena jego pracy nie jest jednak jednoznaczna. Dokumentacja projektu została
+przygotowana praktycznie w ostatniej godzinie, schemat elektryczny nie odpowiadał
+wersji, która ostatecznie działała, a prezentacja końcowa była chaotyczna. Nie mam
+danych dotyczących jego doświadczenia w projektowaniu zasilania, bo w tamtym
+projekcie korzystano z gotowego modułu. Mam też ograniczony kontakt z Pawłem
+poza samym wydarzeniem, więc nie wiem, jak pracuje w dłuższym horyzoncie.
+Wystawiam opinię neutralną: duży potencjał i energia, a jednocześnie braki w
+organizacji pracy i ustrukturyzowanym podejściu, które będą wymagały rozwinięcia.
+Karol Sowa, mentor hackathonu HackRZ, 12 listopada 2026

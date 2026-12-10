@@ -1,0 +1,44 @@
+Andrzej Sikora
+04-xxx Warszawa, ul. Wał Miedzeszyński 400
+tel. dom. (22) 615-40-12, kom. 604270911
+andrzej.sikora.rams@poczta.example
+Warszawa, 28.10.2026
+AutonoTech Robotics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 12
+30-701 Kraków
+Dotyczy: ogłoszenia – Inżynier Safety / ISO 26262
+Szanowni Państwo,
+uprzejmie przedstawiam swoją kandydaturę na stanowisko Inżyniera Safety w projekcie
+TERRA-X. Od ponad dwudziestu lat zajmuję się bezpieczeństwem systemów, z czego
+większość w kolejnictwie, przy systemach sterowania ruchem o najwyższym poziomie
+nienaruszalności bezpieczeństwa SIL 4, a od 2021 roku – w projektach dla branży
+motoryzacyjnej.
+W RailSignal Systems przez siedemnaście lat odpowiadałem za dokumentację
+bezpieczeństwa systemów sterowania ruchem kolejowym zgodnie z normami EN 50126, EN
+50128 i EN 50129. Prowadziłem analizy hazardów, FMECA i analizy drzewa niezdatności,
+przygotowywałem safety case i współpracowałem z niezależnymi asesorami. Przez ostatnie
+siedem lat kierowałem zespołem inżynierów RAMS.
+Od kilku lat pracuję jako konsultant w projektach motoryzacyjnych, gdzie wykorzystuję
+doświadczenie kolejowe w kontekście normy ISO 26262. Uczestniczyłem w trzech
+projektach o poziomach ASIL C i D, realizując analizy hazardów, FMEA oraz przeglądy
+dokumentacji bezpieczeństwa dostawców.
+Uważam, że autonomiczna platforma terenowa ma wiele wspólnego z systemami
+kolejowymi: działa w środowisku, w którym człowiek nie nadzoruje bezpośrednio każdej
+decyzji, a bezpieczeństwo musi wynikać z architektury systemu, a nie z uwagi kierowcy.
+Doświadczenie w budowaniu argumentacji bezpieczeństwa dla systemów bez operatora
+może być dla Państwa bardzo cenne.
+Jestem osobą systematyczną i dokładną. Przywiązuję dużą wagę do identyfikowalności
+wymagań i kompletności dowodów weryfikacji. Potrafię też przekazywać wiedzę – przez lata
+prowadziłem szkolenia wewnętrzne dla nowych inżynierów RAMS.
+Preferuję pracę w biurze lub zdalnie. Wyjazdy na poligon są dla mnie możliwe w
+ograniczonym zakresie, w miarę potrzeb projektu, w ramach przeglądów i świadków
+kluczowych testów.
+Dziękuję za poświęcony czas i liczę na możliwość spotkania, podczas którego chętnie
+omówię moje doświadczenie i jego zastosowanie w projekcie TERRA-X.
+Pragnę również podkreślić, że praca w środowisku kolejowym nauczyła mnie bardzo
+rygorystycznego podejścia do zarządzania zmianą i konfiguracją dokumentacji
+bezpieczeństwa. Każda modyfikacja systemu wymagała analizy wpływu na bezpieczeństwo i
+aktualizacji argumentacji, co jest równie istotne w projektach zgodnych z ISO 26262.
+Z poważaniem
+mgr inż. Andrzej Sikora

@@ -1,0 +1,43 @@
+Tarnów, 2026-11-10
+List motywacyjny
+Paweł Duda / aplikacja
+kandydat16@example.com | tel. (000)040-216
+Zgłaszam swoją kandydaturę na stanowisko Inżynier Integracji i Testów
+Poligonowych w projekcie autonomicznego pojazdu naziemnego. Interesuje mnie
+praktyczna integracja robota i szybkie przekazywanie usterek osobie, która może je
+poprawić. Chcę pracować w zespole, gdzie raport z próby zawiera dokładne warunki,
+a nie tylko informację, że coś nie działało.
+Mam 5 lat doświadczenia zawodowego, w tym 3 w robotyce. Wykonuję scenariusze
+prób i dokumentuję odchylenia. W poprzednim miejscu pracy odpowiadałem za
+przygotowanie czujników pomiarowych oraz archiwizację danych. W kampanii
+Hamowanie-P porównywałem zatrzymania robota przy różnych obciążeniach.
+Zapisywałem stan nawierzchni, masę i temperaturę napędu. Wykryłem, że jedna seria
+została wykonana z innym ograniczeniem prędkości, dlatego oznaczyłem ją jako
+nieporównywalną i powtórzyłem pomiary.
+Przed rozpoczęciem prób sprawdzę konfigurację pojazdu, role uczestników i
+warunki przerwania scenariusza. Każda sesja otrzyma numer, opis nawierzchni i listę
+użytych wersji. Z programistami ustalę zakres logów, a z mechanikiem i
+elektronikiem sposób zgłaszania problemów sprzętowych. Po sesji uporządkuję
+defekty i wskażę, które próby należy powtórzyć po poprawce, aby wyniki miały
+porównywalne warunki.
+W dokumentacji używam także określenia symulator robotyczny. Powtórzenie
+scenariusza na innym sprzęcie nie zmienia warunków testu, jeżeli nazwa programu
+pozostaje taka sama. Lubie prace w terenie poniewaz tam widac co naprawde dziala.
+Współpracę chcę oprzeć na krótkich przeglądach i czytelnym przekazywaniu
+wyników. Gdy temat wykracza poza moje kompetencje, zależy mi na konsultacji z
+właścicielem danego podsystemu. Przy odbiorze zadania mogę pokazać przykład
+pracy, omówić przyjęte założenia i wskazać to, czego nie udało się jeszcze sprawdzić.
+Nie chcę ograniczać kontaktu z zespołem do końcowego przesłania gotowych plików.
+Preferowana współpraca: umowa o pracę; oczekiwania 12000 PLN brutto
+miesięcznie. Wymiar 1/1; model stacjonarny. Dostępność od 01.12.2026, okres
+wypowiedzenia 2 tygodnie. Wyjazdy Europa: do 10 dni w miesiącu. Relokacja: nie.
+Własny samochód: tak; ważny paszport: tak. Praca zmianowa: tak; dyżury
+weekendowe: tak; nadgodziny: okazjonalnie.
+Posługuję się językiem polskim jako ojczystym, angielskim na poziomie B2 i
+niemieckim na poziomie A1. Chętnie przedstawię szczegóły opisanego projektu na
+rozmowie oraz wykonam zadanie dopasowane do roli. Liczę na możliwość połączenia
+własnego doświadczenia z pracą pozostałych specjalistów nad wspólnym prototypem.
+Z poważaniem,
+Paweł Duda
+040216 | Materiał syntetyczny do ćwiczenia SIR
+1

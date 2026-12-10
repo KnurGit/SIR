@@ -1,0 +1,15 @@
+Jako opiekun Koła Naukowego Robotyki Mars Lab PK znam Karolinę Jankowską od
+października 2024 roku. Jest aktywną członkinią sekcji autonomii, regularnie
+uczestniczy w spotkaniach i prezentacjach, a jej podejście do nauki jest wzorowe.
+Chciałbym doprecyzować zakres jej doświadczeń z SLAM, ponieważ w materiałach
+kandydatki może on być przedstawiony szerzej. Wszystkie prace Karoliny związane
+z SLAM i nawigacją były wykonywane wyłącznie w środowisku symulacyjnym, w
+Gazebo na TurtleBocie3. Robot mobilny koła, na który się powołuje, jest platformą
+używaną przez starszych członków, a Karolina uczestniczyła w jego testach jedynie
+jako obserwator, nie uruchamiała na nim SLAM ani nie konfigurowała nawigacji na
+rzeczywistym sprzęcie. To naturalny etap dla studentki trzeciego roku, ale nie jest to
+wdrożenie SLAM na robocie.
+Jest uczciwa, sumienna i szybko się uczy, choć potrzebuje prowadzenia i wyraźnych
+zadań. Wystawiam opinię neutralną i zachęcam do rozmowy z kandydatką o tym, jak
+widzi swój następny krok w kierunku pracy na prawdziwych robotach.
+Dr inż. Wiesław Kozak, opiekun koła, 7 listopada 2026

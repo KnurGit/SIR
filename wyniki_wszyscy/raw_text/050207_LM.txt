@@ -1,0 +1,38 @@
+Natalia Woźniak
+(+48) 503714290 · nataliawozniak@example.com · Gdańsk
+Projekt NAVIGATOR – zespół R&D pojazdu autonomicznego
+Dział rekrutacji
+19-10-2026
+LIST MOTYWACYJNY – Inżynier planowania ruchu i sterowania
+Szanowni Członkowie Zespołu Rekrutacyjnego,
+Zwracam się z prośbą o rozważenie mojej kandydatury na stanowisko: Inżynier
+planowania ruchu i sterowania w zespole projektowym pracującym nad platformą
+lądowego pojazdu autonomicznego. Moja praca doktorska dotyczy sterowania
+predykcyjnego pojazdu w warunkach ograniczonej przyczepności i właśnie takie
+zagadnienia chciała bym rozwiązywać w praktyce. Pojazd terenowy to idealne
+pole do sprawdzenia, czy regulator, który działa na papierze, poradzi sobie z
+mokrą trawą i nierównym podłożem.
+Obecnie pracuję w AeroControl Labs sp. z o.o. na stanowisku: Control Engineer.
+Odpowiadam tam przede wszystkim za projektowanie regulatorów MPC dla
+dronów i pojazdów naziemnych oraz tworzenie modeli dynamiki w Simulinku i
+generowanie kodu. Wcześniej, w Politechnice Gdańskiej, odpowiadałam za
+prowadzenie laboratoriów z podstaw automatyki. W AeroControl Labs
+zaprojektowałam regulator MPC, który wdrożyliśmy na pojeździe testowym w
+skali 1:10, a następnie na pełnowymiarowym wózku elektrycznym. Planer
+trajektorii oparty na algorytmie Hybrid A* napisałam w C++ i zintegrowałam z
+regulatorem przez ROS 2.
+Swobodnie pracuję w Matlabie i Simulinku, w tym z automatycznym
+generowaniem kodu, a sterowanie predykcyjne w czasie rzeczywistym
+implementuję z użyciem bibliotek acados i CasADi. W C++ piszę zgodnie ze
+standardem C++14. Robot Operating System znam w stopniu pozwalającym na
+integrację własnych węzłów.
+Ze względu na doktorat mogę pracować w wymiarze 4/5 etatu, z możliwością
+przejścia na pełny etat po obronie planowanej na 2027 rok. Chętnie wezmę
+udział w testach na torze.
+Lubię pracę, w której efekt widać w realnym świecie – na torze, a nie tylko w
+symulacji. Jednocześnie wiem, jak ważne są testy w symulacji i dyscyplina w
+zarządzaniu wersjami, zanim cokolwiek trafi na pojazd.
+Będę wdzięczna za możliwość rozmowy, podczas której chętnie opowiem szerzej
+o swoich projektach. Dziękuję za poświęcony czas.
+Łączę pozdrowienia
+Natalia Woźniak

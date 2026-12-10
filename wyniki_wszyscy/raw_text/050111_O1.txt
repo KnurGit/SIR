@@ -1,0 +1,19 @@
+WIADOMOŚĆ E-MAIL (WYDRUK Z SYSTEMU REKRUTACYJNEGO GAMEDEV)
+Od: komisja-rekrutacyjna@gamedev-studio.pl | Do: hr@zespol-0501.pl
+Temat: OPINIA O1 – KANDYDAT 050111 | Załącznik: O1_050111.pdf
+OPINIA POZYTYWNA (Przełożony / Lead Projektu)
+Kandydat: Dawid Pawłowski (ID referencyjne: 050111) | Rola: 3D Character Artist (3D)
+Okres współpracy: 2023/03 - teraz | Kontakt weryfikacyjny: 691 223 344
+Mam ogromną przyjemność wystawić bardzo pozytywną rekomendację dla specjalisty Dawid
+Pawłowski, z którym współpracowałem przy produkcji wymagających tytułów z gatunku FPS w zespole
+liczącym do 20 osób. Kandydat wykazał się świetnym przygotowaniem kierunkowym (Inżynier –
+Grafika i Multimedia) oraz biegłością w obsłudze głównego narzędzia, jakim był Unity (oraz Untiy 3D).
+Jego umiejętności w obszarze technologii C#, HLSL oraz znajomość architektury (2/5) i wersjonowania
+(4/5) wielokrotnie ratowały harmonogram sprintów. W codziennej komunikacji prezentuje styl
+wizualny, wyróżnia się wysoką kulturą osobistą i dostarcza zadania zgodnie z założeniami
+jakościowymi, co przełożyło się na wysokie oceny naszych gier (średnia 7.9/10 na Metacritic). Z
+pełnym przekonaniem polecam zatrudnienie tej osoby na stanowisku 3D Character Artist.
+ZATWIERDZONO FORMALNIE
+Dział Audytu i HR GameDev
+Nr rej.: 0501/11/2026
+Sygnatura pliku: 050111_O1.pdf | Szablon graficzny: Modern Navy Sidebar | Liczba znaków: 1037

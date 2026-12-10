@@ -1,0 +1,16 @@
+Rzeszów 30.10.2026
+Opinia współpracownika
+Pracuję z Michałem od trzech lat w dziale elektroniki. Nie chcę umniejszać jego wiedzy o
+bezpieczeństwie funkcjonalnym, bo jest duża, ale współpraca z nim jest dla zespołu trudna.
+Michał bardzo źle przyjmuje zmiany wymagań i sytuacje niejasne. Gdy specyfikacja nie
+jest kompletna, potrafi zablokować pracę zespołu na tydzień, zamiast przyjąć założenia i iść
+dalej. Na przeglądach kodu jest bardzo krytyczny wobec innych, a uwagi do własnego kodu
+traktuje osobiście.
+Pełna dyspozycyjność, o której pisze, nie pokrywa się z moimi obserwacjami. Michał
+punktualnie kończy pracę i nie bierze dyżurów weekendowych – przy dwóch pilnych
+wdrożeniach w zeszłym roku nie dało się go namówić na zostanie po godzinach, choć cały
+zespół pracował do nocy. Jego umiejętności w MCU są bardzo dobre, ale „ekspert” w każdym
+obszarze to przesada – przy nowych rodzinach mikrokontrolerów (np. NXP) potrzebował
+sporo czasu na wdrożenie.
+Szymon Kot
+Embedded Software Developer, Carpathia Robotics

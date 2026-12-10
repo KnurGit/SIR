@@ -1,0 +1,28 @@
+Szanowni Państwo,
+piszę z dużą motywacją, żeby zgłosić się do zespołu autonomicznego łazika
+marsjańskiego na stanowisko Specjalisty ds. Autonomii i Nawigacji (SLAM / State
+Estimation). Jestem studentką drugiego roku Automatyki i Robotyki na Politechnice
+Krakowskiej i od pierwszych zajęć wiedziałam że chcę zajmować się autonomią
+robotów. Najbardziej fascynuje mnie to, jak robot potrafi zbudować mapę
+nieznanego otoczenia i jednocześnie wiedzieć gdzie sie na niej znajduje, a łazik na
+Marsie to dla mnie ekstremalny przykład takiego problemu.
+Od października 2024 roku działam w Kole Naukowym Robotyki Mars Lab w sekcji
+autonomii. Wdrażałam SLAM na robocie mobilnym koła, skonfigurowałam
+slam_toolbox i Nav2 i sprawdziłam jak robot buduje mapy w hali laboratoryjnej.
+Wcześniej, w ramach projektu zespołowego, porównywałam kilka algorytmów SLAM
+w symulatorze Gazebo na TurtleBocie3 i przygotowałam wizualizacje map i
+trajektorii w RViz. Latem 2026 odbyłam praktyki w firmie SimRobotics, gdzie
+pomagałam przy przygotowywaniu scenariuszy testowych w symulacji. Piszę
+głównie w Pythonie, a w C++ pracuję na razie na poziomie średnim.
+Wiem, że moje doświadczenie jest dopiero na początku drogi i że zespół łazika
+potrzebuje osób, które już robiły autonomię na prawdziwych robotach w terenie.
+Moim atutem jest szybkość nauki i ogromna otwartość: nie boję się pytać, czytam
+artykuły i dokumentację, a nowe rzeczy zazwyczaj opanowuję w kilka tygodni. Na
+prawdę chciałabym nauczyć się od osób z doświadczeniem w nawigacji terenowej i
+estymacji stanu, a w zamian zająć się symulacjami, testami scenariuszy i
+przygotowywaniem wizualizacji wyników.
+Mogę poświęcić około 12 godzin tygodniowo, w trybie hybrydowym, dwa dni w
+tygodniu w laboratorium. Nie mam prawa jazdy, ale jestem gotowa na wyjazdy na
+zawody. Chętnie opowiem o swoich projektach na rozmowie.
+Z poważaniem Karolina Jankowska tel. 790-111-222, e-mail:
+jankowska.karolina@example.com

@@ -1,0 +1,17 @@
+dr inż. Leszek Rachwał
+promotor pracy inżynierskiej
+Zakład Systemów Elektronicznych, Politechnika Rzeszowska
+Rzeszów, 2026.10.29
+Opinia o Kandydacie – Kamil Duda
+Pan Kamil Duda wykonał pod moim kierunkiem pracę inżynierską dotyczącą sterownika robota
+minisumo z komunikacją BLE. Praca została obroniona w styczniu 2025 roku z oceną bardzo dobrą.
+Część praktyczna obejmowała projekt dwuwarstwowej płytki drukowanej, oprogramowanie
+mikrokontrolera STM32 oraz prostą aplikację mobilną.
+Pan Duda pracował samodzielnie i z dużym zaangażowaniem, jednak harmonogram prac był
+kilkukrotnie przesuwany, a ostateczna wersja pracy została złożona w ostatnim możliwym terminie.
+W czasie studiów był aktywnym członkiem koła naukowego i pełnił funkcję w jego zarządzie.
+Średnia ocen pana Dudy ze studiów wyniosła 3,94. Najlepsze oceny uzyskiwał z przedmiotów
+praktycznych (techniki mikroprocesorowe, projektowanie układów), słabsze z przedmiotów
+teoretycznych (teoria sygnałów, metody numeryczne). Nie posiadam informacji o jego późniejszej
+działalności zawodowej.
+dr inż. Leszek Rachwał

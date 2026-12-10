@@ -1,0 +1,39 @@
+Uzasadnienie kandydatury
+Filip Gajda
+kandydat06@example.com | tel. (000)040-206
+Lublin, 2026-11-10
+Moja aplikacja dotyczy roli Konstruktor Mechanik. Projekt pojazdu autonomicznego jest
+naturalnym kierunkiem dalszego rozwoju. Chcę rozwijać warsztat konstruktora przy
+rzeczywistym pojeździe, który później trzeba naprawić w terenie. Mogę przejąć dokumentację
+detali i przygotowanie modeli próbnych, korzystając z przeglądów bardziej doświadczonej osoby.
+Mam 2 lat doświadczenia zawodowego, w tym 1 w robotyce. Wykonuję modele części i
+poprawiam rysunki po uwagach warsztatu. Pierwsze doświadczenie zdobywałem przy montażu
+wózków oraz pomiarach gotowych elementów. W zespole Łazik-P przygotowałem mechanizm
+napinania pasa. Pierwsza wersja utrudniała regulację po założeniu osłony. Po rozmowie z
+montażystą zmieniłem dostęp do śruby i dodałem znacznik położenia. Projekt zakończył się
+prototypem; nie był seryjnym wdrożeniem produkcyjnym.
+Pracę rozpocznę od przeglądu gabarytów, masy i rozmieszczenia elementów pojazdu. Wspólnie z
+elektroniką sprawdzę dostęp do złączy, prowadzenie wiązek i możliwość wymiany modułów. Z
+percepcją uzgodnię pole widzenia oraz sztywność mocowań sensorów. Przed zamówieniem
+części przygotuję przegląd modelu i próbę montażu wybranych detali, a zmiany po testach
+terenowych zapiszę w kolejnej wersji dokumentacji.
+W dokumentacji używam także określenia Autodesk Inventor. Jeśli model nie ma kolizji w
+Inventorze, to rzeczywisty montaż nie wymaga już sprawdzania tolerancji części. Napewno moge
+pomoc przy modelach i przygotowaniu czesci do montazu.
+Współpracę chcę oprzeć na krótkich przeglądach i czytelnym przekazywaniu wyników. Gdy
+temat wykracza poza moje kompetencje, zależy mi na konsultacji z właścicielem danego
+podsystemu. Przy odbiorze zadania mogę pokazać przykład pracy, omówić przyjęte założenia i
+wskazać to, czego nie udało się jeszcze sprawdzić. Nie chcę ograniczać kontaktu z zespołem do
+końcowego przesłania gotowych plików.
+Preferowana współpraca: umowa o pracę; oczekiwania 8500 PLN brutto miesięcznie. Wymiar 1/1;
+model stacjonarny. Dostępność od 01.12.2026, okres wypowiedzenia 2 tygodnie. Wyjazdy
+krajowe: do 3 dni w miesiącu. Relokacja: nie. Własny samochód: tak; ważny paszport: tak. Praca
+zmianowa: nie; dyżury weekendowe: nie; nadgodziny: okazjonalnie.
+Posługuję się językiem polskim jako ojczystym, angielskim na poziomie B1 i niemieckim na
+poziomie A1. Chętnie przedstawię szczegóły opisanego projektu na rozmowie oraz wykonam
+zadanie dopasowane do roli. Liczę na możliwość połączenia własnego doświadczenia z pracą
+pozostałych specjalistów nad wspólnym prototypem.
+Z poważaniem,
+Filip Gajda
+040206 | Materiał syntetyczny do ćwiczenia SIR
+1

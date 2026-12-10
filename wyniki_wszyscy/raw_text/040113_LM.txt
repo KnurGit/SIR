@@ -1,0 +1,40 @@
+Łukasz Michalski
+lukasz.michalski@example.org 516-000-113 Lublin
+12 listopada 2026
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Aplikacja na stanowisko konstruktora mechanika (podwozie, napęd, osprzęt)
+Szanowni Państwo,
+Ten sam zakres, ktury opisują Państwo w ogłoszeniu na stanowisko konstruktora
+mechanika, czyli ramę, zawieszenie, napęd i osprzęt, prowadzę od 2019 roku
+jako główny konstruktor w Terra Maszyny w Lublinie, przy podwoziu robota
+polowego.
+Maszyny rolnicze konstruuję łącznie od jedenastu lat. Przy robocie
+autonomicznym podwozie interesuje mnie najbardziej z jednego powodu: na
+polu nie ma operatora, który usłyszy stukanie w zawieszeniu i zatrzyma maszynę,
+zanim coś pęknie, więc konstrukcja musi to wytrzymać bez niego.
+Najwięcej pracy włożyłem w ramę robota o masie 1,8 tony, spawaną ze stali
+S355. Liczyłem ją w Anysis od pierwszej koncepcji (ugięcia, naprężenia,
+zmęczenie spoin, do tego analiza modalna zawieszenia wahaczowego), a
+potem na prototypie sam nakleiłem tensometry i porównałem obliczenia z
+pomiarami przy przeciążeniach do 4 g.
+Pęknięcie wolę zobaczyć na własne oczy niż na zdjęciu w raporcie, dlatego na
+próby jeżdżę sam. Napęd elektryczny na cztery koła prowadziłem od strony
+konstrukcji i doboru od zabudowy silników przy kołach, przez przekładnie, po
+obliczenia momentu potrzebnego na podjazd z pełnym zbiornikiem po mokrym
+polu.
+Projektuje tak, zeby spawacz mial dostep do spoiny, a monter do sruby. W
+Agrotech Konstrukcje prowadzilem uklad napedowy i tasmy wyorujace
+kombajnu do marchwi KM-2, ktory wszedl do produkcji seryjnej i schodzi w liczbie
+okolo 40 sztuk rocznie.
+W Terra Maszyny nadzoruję prototypownię, prowadzę dokumentację
+wykonawczą w SOLIDWORKS z PDM, a konstrukcje spawane robię zgodnie z PN-
+EN 1090. Mam prawo jazdy kategorii B i T, więc na poligonie mogę przestawić
+maszynę bez czekania na kierowcę.
+Najlepiej pracuje mi się stacjonarnie, blisko warsztatu, a na wyjazdy terenowe
+jestem gotów w wymiarze do około 30% czasu. Pracuję w SolidWroks z PDM i w
+Ansys; jeśli podwozie Państwa robota powstaje w innym systemie, wolałbym to
+wiedzieć przed pierwszym dniem , żeby zawczasu przygotować się do pracy na
+Państwa modelach.
+Z poważaniem,
+Łukasz Michalski

@@ -1,0 +1,35 @@
+Od:
+Do:
+Temat:
+Data:
+inż. Maria Orłowska <m.orlowska@firma-robotyka.pl>
+rekrutacja-amr@projekt.edu.pl
+Opinia o kandydacie: Krzysztof Wójcik
+21-10-26
+Dzień dobry,
+Zostałam poproszona o opinię o osobie: Krzysztof Wójick, z którym pracowałam od
+2026-04 do teraz w firmie Podkarpackie Centrum Automatyki jako współpracownik z
+zespolu. Postaram się opisać swoje doświadczenia rzeczowo, choć muszę uprzedzić że
+nie wszystkie były pozytywne.
+Z tego, co wiem, w swoim CV Krzysztof określa się jako ekspert w zakresie: slam,
+tymczasem w praktyce nie rozumiał różnicy miedzy odometrią a lokalizacją na mapie i
+każdy dryf tłumaczył wadą sensora. Trudno mi pogodzic tę deklarację z tym co
+widziałam na co dzień, a dotyczy to także zadań, które powinny być dla osoby na takim
+poziomie podstawą.
+Krzysztof zbyt długo trzymał się jednego podejścia do mapowania i niechętnie sprawdzał
+alternatywy, mimo wyników wskazujących na problem. Podobne sytuacje powtarzały się
+w kolejnych miesiącach, mimo zwracania uwagi.
+Zauważyłam też, że Krzysztof często oczekuje szczegółowych instrukcji i zwleka z
+samodzielnymi decyzjami. Ponadto ma skłonność do lakonicznych raportów i trzeba było
+dopytywać o szczegóły. W rozmowach on zwykle zgadzał się z uwagami, ale zmiany w
+sposobie pracy nie były widoczne w kolejnych tygodniach
+Nie twierdzę, że Krzysztof jest złym inżynierem, potrafi bowiem w dobrych momentach
+pokazać że spokojnie i systematycznie podchodzi do awarii i szybko znajduje przyczynę .
+Uważam jednak, że przed powierzeniem jemu zadań wymagających samodzielności
+należałoby dokładnie zweryfikować umiejętności praktyczne. Opinia wyraża moje
+subiektywne odczucia, lecz opiera się na faktach z kilkunastu miesięcy wspólnej pracy.
+Kontakt: +48 799 123 878.
+Pozdrawiam,
+inż. Maria Orłowska
+współpracownik z zespołu
+tel. +48 799 123 878

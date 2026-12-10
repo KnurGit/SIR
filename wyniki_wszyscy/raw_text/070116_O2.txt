@@ -1,0 +1,28 @@
+OPINIA / REFERENCJE ZAWODOWE
+Uwagi krytyczne do deklaracji w CV
+Osoba oceniana: Piotr Wójcik
+Autor opinii: Bogdan Mikołajczyk, współpracownik techniczny (fikcyjnie)
+Współpracowałem z Piotr Wójcik przy projekcie „Obudowa czujnika głębokości”. W dokumentach
+aplikacyjnych pojawia się twierdzenie: „zaprojektowałem kompletną ramę bez wsparcia”. Muszę
+wyraźnie zgłosić zastrzeżenie: Nie stworzył ramy bez wsparcia. Z zapisów projektu, które pamiętam,
+wynika, że obliczenia i dobór połączeń wykonywał opiekun zespołu, a Piotr modelował elementy. Nie
+jest to wyłącznie nieistotna różnica stylistyczna. Kandydat przypisuje sobie przez ten opis
+odpowiedzialność, która powinna zostać rozdzielona między kilka osób. W rekrutacji na stanowisko
+związane z konstrukcję i mechatronikę robotów warto znać faktyczny podział obowiązków.
+Mam również inne zastrzeżenia do sposobu prowadzenia pracy: przecenia własną samodzielność w
+analizie konstrukcji nośnych. Konkretnym przykładem sytuacji, w której to odczuliśmy, było to, że nie
+oszacował obciążeń mocowania i pierwsza wersja uchwytu pękła podczas testu. W rezultacie trzeba
+było doprecyzować część dokumentacji albo powtórzyć fragment procesu testowego. Moje uwagi nie
+wynikają z niechęci osobistej. Dotyczą tego, jak przedstawiany jest rzeczywisty wkład w decyzje
+techniczne i jakie skutki może to mieć dla kolejnego zespołu. Nie podważam wszystkich umiejętności
+wymienionych w CV, ale uważam, że nie należy traktować ich jako niezależnie potwierdzonych.
+Rekomenduję przeprowadzenie rozmowy o faktycznym autorstwie artefaktów, wersjach dokumentacji i
+odpowiedzialności za odbiór. Dobrym zadaniem byłoby poproszenie o przedstawienie konkretnego
+przypadku z „Rama demonstratora” oraz opisanie, co wykonano osobiście, a co wymagało pomocy
+współpracowników. Gdyby kandydat potrafił rzetelnie rozdzielić te elementy, moja ocena mogłaby być
+mniej krytyczna. Na obecnym etapie nie wystawiłbym bezwarunkowej rekomendacji na stanowisko
+wymagające samodzielnego podejmowania decyzji o wysokim znaczeniu dla produktu.
+Bogdan Mikołajczyk, współpracownik techniczny (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

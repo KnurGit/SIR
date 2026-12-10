@@ -1,0 +1,24 @@
+Od:
+dr inż. Waldemar Piątek (współpracownik, Instytut Automatyki Stosowanej)
+Do:
+Zespół rekrutacyjny – robot mobilny
+Data:
+3 listopada 2026 r.
+Temat: Opinia o kandydacie: Piotr Zawadzki
+Dzień dobry,
+Pracuję w jednym instytucie z dr. Zawadzkim od trzech lat i, niestety, nie mogę potwierdzić części
+informacji, które o sobie podaje. Po pierwsze, jego regulatory MPC istnieją, według mojej wiedzy,
+wyłącznie w symulacji. Nigdy nie widziałem wdrożenia na fizycznym obiekcie, a gdy
+proponowałem wspólne testy na naszym robocie, wymigiwał się brakiem czasu. Wszystkie wyniki,
+które prezentuje na seminariach, pochodzą z Simulinka.
+Po drugie, jego dostępność jest bardzo ograniczona. W ostatnim roku bywał w instytucie średnio
+kilka godzin tygodniowo, a od zespołu usłyszałem, że deklaruje mniej więcej dziesięć godzin
+zaangażowania w projekty zewnętrzne. Terminy raportów przesuwał kilkukrotnie, a komunikacja
+bywała utrudniona, bo odpisuje na wiadomości po wielu dniach.
+Jego wiedza teoretyczna jest szeroka i nie mam wątpliwości co do rzetelności analiz
+matematycznych. W projekcie robota mobilnym, w którym potrzebne są częste testy na sprzęcie i
+szybka reakcja na problemy, jego styl pracy mógłby jednak okazać się przeszkodą. Nie
+polecałbym powierzać mu odpowiedzialności za wdrożenie regulatorów bez wsparcia osoby
+bardziej praktycznej.
+Pozdrawiam,
+dr inż. Waldemar Piątek

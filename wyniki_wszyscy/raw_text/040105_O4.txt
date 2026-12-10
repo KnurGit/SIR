@@ -1,0 +1,21 @@
+Orion Vision Sp. z o.o.
+ul. Wiertnicza 45, 02-952 Warszawa
+Opinia o pracy Dawida Kaczmarka
+Warszawa, 4 listopada 2026
+Dawid Kaczmarek pracuje w Orion Vision od czerwca 2021 roku jako inżynier uczenia ma‐
+szynowego w zespole , którym kieruję. Zajmuje się modelami segmentacji dla rolnictwa: roz‐
+poznawaniem rzędów upraw i chwastów na obrazach z kamer montowanych na ciągnikach.
+Dawid nie ufa wynikom na zbiorze testowym, dopóki nie zobaczy modelu na polu. Wiosną
+2023 roku nasz model dobrze wypadał w testach, a w pierwszych tygodniach sezonu mylił
+młode buraki z chwastami przy niskim słońcu. Dawid pojechał na pola, zebrał kilka tysięcy
+zdjęć z porannych przejazdów i przebudował podział zbioru tak żeby testować na polach spo‐
+za uczenia. Po dwóch iteracjach model osiągał mIoU 0,89 na zbiorze 30 tysięcy obrazów.
+Przeniósł nasze modele na Jetson Orin. Konwersja do TensoRT z kwantyzacją INT8 skróciła
+inferencję z 38 do 11 ms przy stracie 1,2 punktu procentowego mIoU, więc maszyna klienta
+mogła jechać szybciej. Zbudował też potok danych, z którego korzysta cały zespół: CVAT,
+DVC, MLflow. Gdy klient zapytał w tym roku, który model pracował na jego maszynach w
+sezonie 2024 i na jakich danyh był uczony, odpowiedź mieliśmy w godzinę.
+Wynikami sam sie nie chwali. O tym, ze po przebudowie zbioru model doszedl do mIoU 0,89,
+dowiedzialem sie z wpisu w MLfow, zanim Dawid przyszedl mi o tym powiedziec.
+Artur Dziuba
+Kierownik zespołu uczenia maszynowego

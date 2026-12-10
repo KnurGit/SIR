@@ -1,0 +1,41 @@
+Łukasz Adamczyk
+44-100 Gliwice, ul. Zwycięstwa 31/8
+tel. 600 940 152
+l.adamczyk.power@poczta.example
+AutonoTech Robotics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 12
+30-701 Kraków
+Gliwice, dn. 27 X 2026r.
+Dotyczy: Inżynier Elektronik / Systemów Wbudowanych – TERRA-X
+Szanowni Państwo,
+w odpowiedzi na ogłoszenie pragnę zgłosić swoją kandydaturę na stanowisko Inżyniera Elektronika
+w projekcie TERRA-X. Od trzynastu lat projektuję energoelektronikę dla pojazdów elektrycznych i
+maszyn roboczych – falowniki trakcyjne, systemy zarządzania baterią i przetwornice – a od kilku lat
+kieruję zespołem hardware. Platforma terenowa z napędem elektrycznym jest obszarem, w którym
+moje doświadczenie może przynieść bezpośrednią wartość.
+W E-Motion Drives prowadzę zespół czterech elektroników. Najważniejszym projektem ostatnich lat
+był falownik trakcyjny o mocy 150 kW oparty na tranzystorach SiC, przeznaczony do ładowarki
+pracującej w kopalni. Odpowiadałem także za architekturę systemu BMS 400 V, w tym za część
+sprzętową analizy bezpieczeństwa zgodnie z ISO 26262 – metryki sprzętowe, FMEDA i koncepcję
+diagnostyki.
+Wcześniej w Elmotech Napędy projektowałem przetwornice DC/DC i sterowniki silników BLDC i
+PMSM. Uruchamiałem urządzenia u klientów, również w kopalniach i na placach budowy, więc
+dobrze wiem, jak zachowuje się elektronika w kurzu, wilgoci i przy silnych wibracjach. Wiem też, jak
+ważne są procedury bezpieczeństwa pracy przy wysokim napięciu i posiadam uprawnienia SEP w
+grupie E i D.
+Projekt TERRA-X łączy wszystko, co lubię: napęd elektryczny, zasilanie bateryjne, praca w trudnych
+warunkach i wymagania bezpieczeństwa funkcjonalnego. Widzę swoją rolę w projektowaniu
+architektury zasilania i napędu platformy, w zapewnieniu właściwej izolacji i diagnostyki oraz we
+współpracy z zespołem safety przy analizach sprzętowych.
+Jako lider stawiam na przeglądy projektów, wymianę wiedzy i dokumentowanie decyzji. Uważam, że
+w energoelektronice nie ma miejsca na skróty – jeden błąd w izolacji może kosztować zdrowie lub
+życie.
+Jestem gotowy do pracy w laboratorium, na hali testowej i w terenie, a także do delegacji na
+poligon i do dostawców. Mój okres wypowiedzenia wynosi trzy miesiące.
+Będę wdzięczny za zaproszenie na rozmowę, podczas której chętnie przedstawię szczegóły swoich
+projektów i doświadczeń.
+W załączeniu przesyłam CV oraz zestawienie najważniejszych projektów z parametrami
+technicznymi.
+Z wyrazami szacunku
+Łukasz Adamczyk

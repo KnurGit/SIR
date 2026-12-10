@@ -1,0 +1,16 @@
+FORMULARZ OCENY KANDYDATA: OPINIA O4 – KANDYDAT 050105
+Kandydat: Piotr Dąbrowski | Kod: 050105 | Rola: QA Tester | Status weryfikacji: [X] ZAKOŃCZONO
+OPINIA NEUTRALNA (Zewnętrzny Audytor Projektowy)
+Kandydat: Piotr Dąbrowski (Identyfikator: 050105) | Stanowisko: QA Tester
+Raport końcowy z ewaluacji kompetencji twardych, ergonomii oraz dopasowania do warunków
+brzegowych zespołu tworzącego gry. W trakcie audytu zweryfikowano znajomość matematyki 3D
+(3/5), fizyki (3/5), tworzenia shaderów (1/5), optymalizacji (2/5), sztucznej inteligencji w grach (1/5)
+oraz potoków CI/CD (3/5). Kandydat posługuje się w dokumentacji niejednolitym nazewnictwem
+technologii, używając zamiennie terminów Jira + TestRail, Jirra, narzędzia Atlassian QA oraz Python
+3, Pytom. W obszarze medycyny pracy i BHP odnotowano: wzrok – Dalekowzroczność, schorzenia
+przewlekłe – 1/5, fotosensywność/epilepsja przy testach migających obrazów
+(ograniczenia_wzrokowe_testy) – False, wymagania ergonomiczne: Monitor z filtrem światła
+niebieskiego. Wniosek końcowy: Profil mieści się w normach branżowych i może zostać
+rekomendowany do dalszego etapu rekrutacji pod warunkiem akceptacji widełek finansowych.
+Podpisano elektronicznie: Komisja Oceniająca
+Sygnatura pliku: 050105_O4.pdf | Szablon graficzny: Art Deco Burgundy | Liczba znaków: 1025

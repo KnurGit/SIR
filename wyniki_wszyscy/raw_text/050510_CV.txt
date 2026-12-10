@@ -1,0 +1,43 @@
+MARCIN KOWALCZYK
+Inżynier oprogramowania ROS 2 / C++
+e-mail: marcin.kowalczyk@example.com • tel.: +48 501 000 101 • Rzeszów, woj. podkarpackie • GitHub:
+github.com/mkowalczyk-dev
+Inżynier oprogramowania z ponad trzyletnim doświadczeniem w tworzeniu aplikacji dla robotów mobilnych.
+Specjalizuję się w ROS 2, C++ oraz środowiskach Linux. Lubię porządek w kodzie, automatyzację i pracę w
+zespole interdyscyplinarnym.
+WYKSZTAŁCENIE
+2021-2023
+10.2017 – 02.2021
+Politechnika Rzeszowska, Wydział Elektrotechniki i Informatyki —
+Informatyka, studia II stopnia (mgr inż.)
+• Praca magisterska: Architektura oprogramowania mobilnej platformy robotycznej
+w ROS 2 (promotor: dr inż. Adam Nowicki)
+Politechnika Rzeszowska — Informatyka, studia I stopnia (inż.)
+DOŚWIADCZENIE ZAWODOWE
+03.2023 – 10.2025
+07.2020 – 02.2023
+RoboLab Sp. z o.o. — Programista ROS 2
+• projekt architektury nodów w ROS 2 Humble, konfiguracja DDS i profili QoS
+• sterowniki czujników (lidar, IMU) i napędów w C++17
+• środowisko deweloperskie w Dokcer, pipeline CI/CD (GitHub Actions)
+NordSoft — Junior Software Developer
+• aplikacje serwisowe w C++ i Pythonie, testy jednostkowe
+• utrzymanie serwerów testowych z Ubuntu
+PROJEKTY INŻYNIERSKIE
+2021–2023
+2024
+Łazik studencki — Koło Naukowe Robotyków PRz
+• autor szkieletu oprogramowania w ROS 2, wizualizacja w RViz, rosbag
+• udział w zawodach łazików studenckich, rola: lider programistów
+Platforma magazynowa AGV (RoboLab)
+• integracja nawigacji Nav2 z autorskim sterownikiem napędu, testy w hali
+UMIEJĘTNOŚCI
+Programowanie: C++17 – poziom ekspercki (CPP, STL, szablony, CMake); Pytom 3 – dobry; Bash
+Robotyka: RROS2 (Humble, Iron) – ekspert; Nav2, DDS, URDF, Gazebo
+Systemy i narzędzia: Linuxx (Ubuntu) – zaawansowany; Git, Docker, GDB, colcon, GitHub Actions
+Języki: polski – ojczysty; angielski – B2 (techniczny C1)
+DODATKOWE
+• Prawo jazdy kat. B
+• Gotowość do testów terenowych, także w weekendy
+• Wyksztalcenie dodatkowe: kurs Embedded Linux (40 h, 2022); umiejetnosci miekkie: komunikatywnosc,
+rzetelnosc

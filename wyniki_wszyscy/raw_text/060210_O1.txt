@@ -1,0 +1,16 @@
+Pan Michał Sikora był moim magistrantem w roku akademickim 2024/2025 i
+jednocześnie pracował w moim laboratorium jako asystent badawczy od
+października 2023 roku. Jego praca magisterska, dotycząca wielosensorowego
+SLAM z użyciem lidara 3D i IMU w terenie nieustrukturyzowanym, była wyjątkowo
+dojrzała i została oceniona na bardzo dobry z wyróżnieniem. Pan Michał
+samodzielnie zaimplementował estymator stanu, zaprojektował schemat fuzji
+czujników i przeprowadził serię eksperymentów terenowych, których wyniki posłużyły
+do napisania artykułu konferencyjnego, w którym jest współautorem. Jest
+zdecydowanie jednym z najzdolniejszych studentów w zakresie autonomii robotów,
+jakich uczyłem.
+Cechuje go głęboka intuicja inżynierska i umiejętność znajdowania przyczyn
+problemów, których nikt inny nie potrafił wyjaśnić. Jego tempo pracy bywa nierówne:
+okresy intensywnej pracy przeplatają się z okresami, w których trudno się z nim
+skontaktować, ale efekt końcowy zawsze był na wysokim poziomie. Polecam go bez
+zastrzeżeń jako specjalistę ds. autonomii i nawigacji.
+Prof. dr hab. inż. Leszek Bielecki, Politechnika Gdańska, 12.09.2025

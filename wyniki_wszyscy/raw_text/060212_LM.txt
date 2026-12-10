@@ -1,0 +1,30 @@
+Szanowni Państwo,
+zgłaszam się na stanowisko Inżyniera AI / Computer Vision w zespole
+autonomicznego łazika marsjańskiego. Jestem magistrem informatyki Uniwersytetu
+Warszawskiego, od ponad roku pracuję jako junior ML engineer w VisionLab, gdzie
+buduję modele wizyjne dla robotów mobilnych, a wcześniej przez cztery lata
+działałem w sekcji wizji Koła Naukowego Robotyki Pegasus. Wizja komputerowa jest
+dla mnie obszarem, w którym teoria uczenia maszynowego spotyka się z brutalną
+rzeczywistością: kurzem, cieniami, zmiennym światłem i ograniczonym sprzętem.
+Łazik na Marsie to najtrudniejsze środowisko, o jakim mogłem pomyśleć.
+W swojej pracy zawodowej codziennie trenuję i fine-tunuję modele detekcji i
+segmentacji w PyTorch, przygotowuję pipeline'y labelowania danych oraz robię
+deploy modeli do produkcji. Mam w portfolio cztery projekty: detektor kamieni i
+przeszkód oparty na YOLOv8, segmentację terenu na architekturze U-Net, śledzenie
+obiektów dla wózka AGV i klasyfikator typów gleby. Do przetwarzania obrazów
+używam OpenSV, a do eksperymentów także TensorFlow. W konkursie Robotic
+Vision Challenge 2025 nasz zespół zajął drugie miejsce, a ja odpowiadałem za
+model detekcji. Najbardziej dumny jestem z modelu YOLOv8, który działał w czasie
+rzeczywistym na robocie, osiągając około 30 klatek na sekundę przy dobrej
+dokładności.
+Zdaję sobie sprawę, że moje mocne strony to uczenie maszynowe i wizja
+komputerowa, a znacznie słabiej radzę sobie z programowaniem w C++ i integracją
+z ROS 2, gdzie mam dopiero poziom podstawowy do średniego. W zespole łazika
+chciałbym współpracować z osobami od oprogramowania pokładowego, uczyć się
+od nich wdrażania modeli na sprzęcie brzegowym i w zamian przygotować dane,
+trenować modele detekcji skał, klasyfikacji terenu i oceniać ich jakość. Staram się
+pracować kooperacyjnie i dobrze dokumentuję swoje eksperymenty.
+Mogę poświęcić około 20 godzin tygodniowo, w trybie hybrydowym, trzy dni w
+tygodniu w laboratorium. Mam prawo jazdy kategorii B. Chętnie pokażę swoje
+repozytoria na rozmowie.
+Z poważaniem Jakub Wieczorek tel. +48 504 777 888

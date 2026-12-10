@@ -1,0 +1,19 @@
+Opinia – Ewa Jankowska
+22/10/26
+Pracuję w programie prowadzonym przez Ewę od 2021 roku jako lider zespołu oprogramowania
+lotu. Doceniam jej zdolności organizacyjne, ale chcę przedstawić także drugą stronę.
+Ewa nie ma głębokiej wiedzy technicznej w obszarze oprogramowania. Kilkukrotnie zobowiązała
+się wobec klienta do terminów i funkcji bez konsultacji z zespołem, co skończyło się
+nadgodzinami i rezygnacją z części testów. Wiem, że jako programistka pracowała tylko około
+roku, potem zajmowała się dokumentacją.
+Wcześniejsze wdrożenie produktu, o którym mówi, było możliwe dzięki ograniczeniu zakresu –
+kilka funkcji przesunięto do kolejnej wersji, co nie zawsze jest komunikowane.
+W sytuacjach spornych Ewa często przyjmuje stanowisko zarządu, a nie zespołu. Konflikty raczej
+tłumi niż rozwiązuje.
+To dobra menedżerka 'na zewnątrz', ale w projekcie technicznym potrzebowałaby silnego
+architekta obok.
+Zaznaczam, że nie mam z Ewą osobistego konfliktu – piszę to, bo uważam, że rekruter powinien
+znać także perspektywę zespołu.
+Rafał Gawroński
+Lead Software Engineer
+AeroSky Systems

@@ -1,0 +1,20 @@
+Outlook
+RE: pytanie o P. Lewandowskiego
+Od: Katarzyna Nowak-Bielska <k.nowak@nordwave-autonomy.dk>
+Wysłano: 29/10/2026 10:15
+Do: rekrutacja.amr@rnd-amr.pl
+Dzień dobry,
+odpowiadam na prośbę o opinię. Z Piotrem pracuję od dwóch lat, ja odpowiadam za integrację sprzętu i testy na
+robotach.
+Piotr jest świetnym programistą C++, tego nie można mu odebrać. Ale jego doświadczenie w robotyce jest dużo
+krótsze, niż sugeruje CV – do Nordwave przyszedł z fintechu, a „7 lat w robotyce” to w praktyce niecałe trzy
+lata pracy przy robotach plus hobbystyczne PR-y do ROS-a. Widać to w decyzjach: projektuje elegancko, ale
+często nie bierze pod uwagę ograniczeń sprzętu, czujników czy warunków na hali. Kilka jego zmian musieliśmy
+wycofywać po testach na prawdziwym robocie.
+Piotr nigdy nie był na hali u klienta i przez dwa lata odwiedził nasze laboratorium dwa razy. Sprzęt zna z logów
+i nagrań. Na uwagi od zespołu hardware reaguje z dystansem i bywa protekcjonalny („to problem integracji,
+nie architektury”). Jeżeli projekt wymaga architekta obecnego przy sprzęcie, to moim zdaniem nie jest to dobry
+wybór.
+Pozdrawiam Kasia
+Katarzyna Nowak-Bielska
+Hardware Integration Lead, Nordwave Autonomy

@@ -1,0 +1,31 @@
+Rzeszo´w, data 2026.11.02
+Magdalena Zielin´ska
+Tel: +48-505-999-888
+Email: m.zielinska.ee@gmail.com
+DoZespoluRekrutacyjnegoP rojektBudowyAutonomicznegoRobotaP olitechnikaRzeszowska
+LIST MOTYWACYJNY
+Aplikacja na stanowisko Inz˙yniera Elektroniki i Ukl(cid:32)ad´ow Sterowania (Rola
+R4)
+Szanowni Pan´stwo,
+Z wielkim zainteresowaniem zg(cid:32)laszam moja aplikacje na stanowisko Inz˙yniera Elektroniki
+i Uk(cid:32)lado´w Sterowania (Rola R4) w Pan´stwa zespole projektowym. Posiadam wykszta(cid:32)lcenie
+wyz˙sze inz˙ynierskie uzyskane na Wydziale Elektrotechniki i Informatyki Politechniki
+Rzeszowskiej oraz blisko cztery lata komercyjnego do´swiadczenia w projektowaniu p(cid:32)lyt
+obwodo´w drukowanych oraz oprogramowania uk(cid:32)ladowego.
+W mojej dotychczasowej pracy w firmie ElectroBot odpowiada(cid:32)lam za pe(cid:32)lny cykl
+rozwoju modu(cid:32)lo´w elektronicznych: od koncepcji schematu, poprzez projekt wielowarstwowych
+p(cid:32)lyt PCB w ´srodowisku Altium Designer, az˙ po niskopoziomowe oprogramowanie mikrokontroler´ow
+w jezykach C++, CPP oraz C plus plus. Wdraz˙a(cid:32)lam ro´wniez˙ procedury w oparciu
+o normy funkcjonalne ISO 26262. Dobrze znam architekture ROS (Robot Operating
+System) i potrafie pisa´c skrypty diagnostyczne w jezyku Pytom uruchamiane na systemach
+Linuxx oraz w ´srodowiskach czasu rzeczywistego RTOS.
+Moim wyr´oz˙nikiem w pracy jest ogromna skrupulatno´s´c, odporno´s´c na prace w trudnych
+warunkach laboratoryjnych i ha(cid:32)lasie oraz absolutny brak przeciwwskazan´ zdrowotnych (w
+tym brak nadwraz˙liwo´s´c sensoryczna na ´swiat(cid:32)lo i d´zwiek). Uwaz˙am, z˙e moje do´swiadczenias
+pozwola na stworzenie niezawodnego i bezpiecznego uk(cid:32)ladu zasilania oraz sterowania dla
+robota mobilnego.
+Z checia spotkam sie z Pan´stwem na rozmowie rekrutacyjnej, aby szerzej przedstawi´c
+moje dotychczasowe osiegniecia w projektowaniu elektroniki.
+Z powaz˙aniem,
+Magdalena Zielin´ska
+1

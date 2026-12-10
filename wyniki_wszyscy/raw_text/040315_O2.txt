@@ -1,0 +1,21 @@
+Damian Szeliga
+Inżynier HIL (współpracownik)
+DefTech Vehicles
+2 lis 2026, 07:58
+Opinia o Kandydacie – Lukasz Mazur
+Dzień dobry,
+odpowiadam za stanowisko HIL w naszym dziale i pracuję z Łukaszem od trzech lat. Na
+poligonie Łukasz jest niezastąpiony – to prawda. Mam jednak zastrzeżenia, jeśli chodzi o
+opis jego kompetencji.
+Łukasz nie prowadził samodzielnie testów HIL. Nasze stanowisko HIL obsługuję ja i
+jeszcze jedna osoba, a Łukasz jedynie uruchamiał gotowe sekwencje testowe, które
+przygotowaliśmy. Nie konfigurował modeli w dSPACE ani nie tworzył środowiska
+testowego. Jego automatyzacja dotyczyła testów SIL na modelach Simulink, co jest
+wartościowe, ale to zupełnie inny poziom niż „ekspert HIL”.
+Druga sprawa to dokumentacja. Raporty z testów poligonowych są często niekompletne –
+brakuje konfiguracji oprogramowania, warunków testu, czasem nawet numerów logów.
+Kilka razy musieliśmy powtarzać jazdy, bo nie dało się odtworzyć, co dokładnie było
+testowane. Łukasz ma też tendencję do pośpiechu i skracania procedur, gdy test idzie
+dobrze.
+Pozdrawiam, Damian
+Damian Szeliga

@@ -1,0 +1,21 @@
+Od: Marek Ostrowski <marek.ostrowski@roboterra.example>
+Do: rekrutacja@navigator-projekt.example
+Data: 2026-10-02
+Temat: Opinia – Tomasz Wiśniewski
+Dzień dobry,
+Opinię wystawiam na prośbę zainteresowanego i robię to z dużą przyjemnością. Tomasz
+Wiśniewski współpracował ze mną na stanowisku: Senior ROS Engineer, a ja jako bezpośredni
+przełożony miałem okazję śledzić jego rozwój od pierwszych tygodni aż do samodzielnego
+prowadzenia zadań.
+Tomasz przejął odpowiedzialność za stos nawigacji w momencie, gdy nasze roboty regularnie
+gubiły pozycję w strefach z regałami wysokiego składowania. W ciągu pół roku przeprojektował
+architekturę węzłów, wprowadził robot_localization z fuzją odometrii i IMU oraz przygotował
+zestaw testów regresyjnych w symulacji. Efekt był mierzalny: liczba interwencji operatorów
+spadła o 57%. Cenię go również za mentoring – dwóch młodszych programistów, którymi się
+opiekował, po roku pracowało już samodzielnie nad modułami ROS 2.
+Rekomenduję go bez zastrzeżeń. Gdybym ponownie kompletował zespół, Pan Tomasz byłby
+jedną z pierwszych osób, do których bym zadzwonił.
+Pozdrawiam,
+Marek Ostrowski
+CTO | RoboTerra sp. z o.o.
+Okres współpracy: 4/21 – teraz

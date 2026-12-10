@@ -1,0 +1,27 @@
+Poznań, 10 listopada 2026 r.
+Informacja o zakresie prac
+Szymon Wolski
+Joanna Dąbek / koordynatorka odbiorów
+Potwierdzenie zakresu współpracy z osobą: Szymon Wolski. Współpracowałam z
+Szymonem przy planowaniu wydań. Prowadził spotkania zespołu i monitorował
+zależności. Nie byłam obecna przy wszystkich rozmowach z klientem i nie oceniam jego
+języka na podstawie samych wiadomości tekstowych. Moja perspektywa obejmuje tylko
+zadania, w których uczestniczyły obie strony; nie jest to całościowa rekomendacja
+zawodowa.
+Kandydat opisuje projekt następująco: „W programie Szlak-Plus podzieliłem
+integrację na kontrakty danych i scenariusze odbioru. Przygotowałem plan zależności
+między elektroniką, nawigacją i testami. Gdy opóźnił się sensor, zespół korzystał z
+odtwarzanych nagrań, a ograniczenia demonstracji zostały zapisane w protokole.”.
+Materiały omawialiśmy w zespole, a końcowe ustalenia zapisywano w dokumentacji
+etapu. Nie wszystkie elementy były wykonywane samodzielnie przez jedną osobę i z
+tego powodu rozdzielam udział w projekcie od odpowiedzialności za cały rezultat.
+W dokumentach roboczych pojawiały się określenia Docker oraz konteneryzacja
+aplikacji. Przy porównywaniu zapisów należy ustalić, czy odnoszą się do tej samej
+umiejętności i tej samej wersji narzędzia. Sama nazwa nie określa poziomu
+samodzielności. Nie weryfikuję w tej opinii certyfikatów, wszystkich wcześniejszych
+stanowisk ani pełnej listy umiejętności z CV. W obszarach, których nie obserwowano,
+nie przypisuję ani oceny pozytywnej, ani negatywnej.
+Joanna Dąbek
+koordynatorka odbiorów
+040218 | Materiał syntetyczny do ćwiczenia SIR
+1

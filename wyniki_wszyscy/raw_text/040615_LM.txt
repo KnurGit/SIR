@@ -1,0 +1,38 @@
+Sebastian Wieczorek
+Toruń
+s.wieczorek@example.pl
+Toruń, 5 listopada 2026
+Kestrel Dynamics Sp. z o.o.
+Dział Rekrutacji
+ul. Logistyczna 7, 40-100 Katowice
+Dotyczy: aplikacji na stanowisko Inżynier ds. oprogramowania i walidacji robotów
+mobilnych
+Szanowni Państwo,
+piszę w sprawie ogłoszenia o pracy na stanowisku inżyniera ds. oprogramowania i walidacji
+robotów mobilnych w zespole AURA. Choć nie mam wyższego wykształcenia, mam za sobą
+ponad 30 lat pracy z elektroniką, w tym ponad dekadę przy wózkach AGV, i jestem
+przekonany, że moje praktyczne doświadczenie może być dla zespołu bardzo wartościowe.
+Moja przygoda z elektroniką zaczęła się w technikum elektronicznym, a później przez wiele
+lat pracowałem jako serwisant sterowników przemysłowych. Od 2012 roku jestem starszym
+technikiem R&D w firmie Kujawy Automation, gdzie uruchamiam i testuję płyty sterujące
+wózków AGV. Zbudowałem stanowisko testowe, na którym każda płyta przechodzi
+automatyczny zestaw testów przed montażem w pojeździe. Dzięki temu liczba reklamacji z
+powodu wad sterowników spadła kilkukrotnie.
+Na co dzień pracuję z programistami i wiem, jak wygląda przejście od kodu do działającego
+pojazdu. Sam programuję mikrokontrolery w CPP, choć przyznaję, że bardziej czuję się
+technikiem niż programistą. Chciałbym poznać Robot Operating System i nauczyć się pracy
+przy oprogramowaniu wyższego poziomu, a jednocześnie wnieść do zespołu wiedzę o tym,
+jak sprzęt zachowuje się w prawdziwym magazynie: w kurzu, przy wahaniach napięcia i po
+latach eksploatacji.
+Jestem człowiekiem spokojnym i bardzo pracowitym. Nie boję się trudnych zadań i pracy w
+nietypowych godzinach. Dobrze dogaduję się z ludźmi, przez lata szkoliłem młodszych
+techników. Nie przepadam za wystąpieniami publicznymi, ale chętnie pokażę wszystko w
+praktyce przy stanowisku.
+Wierzę, że w zespole projektowym przyda się osoba, która potrafi szybko sprawdzić, czy
+problem leży w oprogramowaniu, czy w sprzęcie. Wiele razy widziałem, jak programiści
+godzinami szukali błędu w kodzie, a przyczyną był luźny przewód albo uszkodzony czujnik.
+Interesuje mnie praca stacjonarna w pełnym wymiarze, mogę pracować zmianowo i w
+soboty. Dojeżdżam samochodem lub motocyklem. Moje oczekiwania finansowe to 10 000 zł
+brutto. Będę wdzięczny za zaproszenie na rozmowę.
+Z poważaniem
+Sebastian Wieczorek

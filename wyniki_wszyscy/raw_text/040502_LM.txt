@@ -1,0 +1,33 @@
+Aleksandra Nowicka
+512-889-301
+ola.nowicka@example.pl
+Kraków, 04.11.2026
+Szanowny Zespole Rekrutacyjny
+Dzień dobry,
+piszę w odpowiedzi na nabór do zespołu projektowego pojazdu autonomicznego, chciałabym
+aplikować na stanowisko Inżyniera planowania trajektorii. Jestem studentką trzeciego roku
+informatyki na AGH i od zawsze najbardziej fascynowały mnie algorytmy – szczególnie te
+grafowe. Napisałam wizualizator algorytmów Dijkstry i A*, który używają teraz młodsi studenci
+do nauki, i właśnie przy tym projekcie pomyślałam, że chciałabym zobaczyć te algorytmy w
+prawdziwym pojeździe, a nie tylko na ekranie.
+Od listopada 2025 jestem członkinią koła robotyki „Kinematyka”, gdzie zaimplementowałam
+algorytm RRT dla symulowanego robota. Pracuję w ROS 2, napisałam w nim swoje pierwsze
+węzły, choć jestem świadoma, że wciąż mam dużo do nauczenia, zwłaszcza w kwestii
+budowania większych pakietów i pracy z rzeczywistymi czujnikami. Moją mocną stroną jest
+dokładność – zanim oddam kod, piszę do niego testy, a dokumentacja jest dla mnie częścią
+zadania, a nie dodatkiem na koniec.
+Chcę być szczera co do moich ograniczeń: cierpię na dość silną chorobę lokomocyjną, dlatego
+wyjazdy na zawody busem przez kilka godzin są dla mnie bardzo trudne i wolałabym ich
+unikać. Nie mam też prawa jazdy. Najlepiej odnajduję się w pracy hybrydowej – mogę być na
+miejscu na spotkaniach i testach w tygodniu, a algorytmy rozwijać zdalnie. Weekendy mam
+zajęte przez pracę dorywczą, ale za to jestem dostępna także w czasie sesji oraz w wakacje.
+Na projekt mogę przeznaczyć około dziesięciu godzin tygodniowo. Myślę, że w zespole
+najlepiej sprawdzę się jako osoba, która pilnuje jakości – testów, przeglądów kodu i porządku
+w repozytorium. Swobodnie posługuję się językiem angielskim (CAE), więc nie mam problemu
+z czytaniem publikacji i dokumentacji.
+Interesuje mnie szczególnie planowanie w środowisku dynamicznym, gdzie przeszkody się
+poruszają – chciałabym to zgłębić w ramach pracy inżynierskiej.
+Bardzo dziękuję za rozpatrzenie mojej kandydatury i mam nadzieję na rozmowę. Mój numer:
++48 512 889 301.
+Pozdrawiam serdecznie,
+Aleksandra Nowicka

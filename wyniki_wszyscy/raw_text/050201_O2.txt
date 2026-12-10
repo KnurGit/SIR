@@ -1,0 +1,20 @@
+RoboTerra sp. z o.o.
+Kraków, 24/08/26
+Opinia o współpracy
+dotyczy: Tomasz Wiśniewski
+okres współpracy: 01/2022 – 12/2024
+Nie jest mi łatwo pisać krytycznie o osobie, z którą spędziłem wiele godzin przy jednym
+projekcie, ale wolę przedstawić pełny obraz niż laurkę. Opinia dotyczy: Tomasz Wiśniewski;
+moja rola we współpracy: współpracownik z zespołu sprzętowego.
+Najwięcej problemów pojawiało się na styku oprogramowania i sprzętu. Tomasz deklaruje
+bardzo dobrą znajomość DDS, jednak przy migracji na nową sieć Ethernet w robotach to my
+musieliśmy diagnozować utratę wiadomości – profile QoS były skopiowane z przykładów i nikt
+w zespole nawigacji, łącznie z nim, nie potrafił wyjaśnić, dlaczego tryby reliable i best effort
+mieszają się w jednym topicu. Zdarzało się też, że zmiany w interfejsach wiadomości trafiały
+na główną gałąź bez uzgodnienia z nami, co dwa razy zatrzymało testy na hali na cały dzień. W
+rozmowach bywał defensywny, gdy wskazywaliśmy błędy.
+Podsumowując: Pan Tomasz ma potencjał, ale na stanowisku wymagającym samodzielności i
+odpowiedzialności za bezpieczeństwo pojazdu rekomendowałbym ostrożność i dokładne
+sprawdzenie deklarowanych umiejętności podczas rozmowy technicznej.
+Kamil Bielecki
+Inżynier systemów wbudowanych

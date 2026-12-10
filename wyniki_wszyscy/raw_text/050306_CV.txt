@@ -1,0 +1,86 @@
+Tomasz Grabowski
+Inżynier elektroniki i systemów wbudowanych
+t.grabowski@student.edu.pl
+743-474-901
+Stalowa Wola
+Podsumowanie zawodowe
+Inżynier elektroniki i systemów wbudowanych z 13 lat doświadczenia w projektach robotyki
+mobilnej (AMR/AGV). Specjalizacja: elektronika. Poziom ekspercki: projektowania PCB. Szukam roli
+w zespole projektowym, w którym będę mógł łączyć praktykę inżynierską z pracą zespołową. Rola
+alternatywna: Inżynier bezpieczeństwa funkcjonalnego.
+Doświadczenie zawodowe
+06/2021 – teraz Główny inżynier, Aerotronik Sp. z o.o. Stalowa Wola
+– Układ wyłącznika awaryjnego: obwód E-stop z redundancją i przekaźnikami
+bezpieczeństwa.
+– Płytka rozszerzeń dla Raspberry Pi: projekt w KiCad, trzy rewizje prototypu
+oraz lutowanie i uruchomienie.
+Nov 2014 –
+czerwiec 2021
+Inżynier, Mobilna Fabryka Sp. z o.o. Stalowa Wola
+– Mikrokontroler jako most do ROS 2: firmware z micro-RSO i publikacja danych
+z enkoderów oraz IMU.
+– Sterownik silników BLDC: projekt płytki z mostkiem H, pomiarem prądu i
+komunikacją CAN oraz oprogramowanie na STM 32.
+Projekty inżynierskie
+Układ wyłącznika awaryjnego
+– Rola: wykonawca. Obwód E-stop z redundancją i przekaźnikami
+bezpieczeństwa.
+Płytka rozszerzeń dla Raspberry Pi
+– Rola: wykonawca. Projekt w KiCad, trzy rewizje prototypu oraz lutowanie i
+uruchomienie.
+Mikrokontroler jako most do ROS 2
+– Rola: lider projektu. Firmware z micro-ROS i publikacja danych z enkoderów
+oraz IMU.
+Sterownik silników BLDC
+– Rola: wykonawca. Projekt płytki z mostkiem H, pomiarem prądu i
+komunikacją CAN oraz oprogramowanie na STM32.
+Wykształcenie
+ukończone
+2.2014
+Politechnika Krakowska, kierunek: Elektronika i telekomunikacja
+– Studia doktoranckie. Praca dyplomowa z zakresu: elektronika
+Umiejętności techniczne
+ROS 2, C++, Linux i narzędzia developerskie, Elektronika i systemy wbudowane (STM32, PCB)
+Narzędzia dodatkowe: STM32, KiKad, C, sterowniki silników BLDC, zasilanie i BMS, oscyloskop i
+analizator stanów logicznych.
+Doświadczenie aplikacyjne
+Projekty ukończone 14
+AMR/AGV eksperckie
+Wdrożenia ROS 2 eksperckie
+Integracje sprzęt–software zaawansowane
+SLAM / percepcja zaawansowane
+Prototypy PCB zaawansowane
+Projekty CAD zrealizowane zaawansowane
+Udokumentowane testy średnie
+Szkolenia i uprawnienia
+– Szkolenie RROS2 – ukończone (2023)
+– Kurs CDA (SolidWorks) – ukończone (2024)
+– Szkolenie z elektroniki i systemów wbudowanych – ukończone (2022)
+– Uprawnienia elektryczne SEP E1 do 1 kV – ważne do 2028
+– Szkolenie BHP – ukończone (2021)
+Języki
+– polski (ojczysty)
+– niemiecki A2
+Dostępność i informacje dodatkowe
+Dostępne godziny
+tygodniowo
+Możliwy start
+Forma współpracy
+Praca w laboratorium
+Testy terenowe
+Wyjazdy
+Ograniczenia
+16 h
+03.02.2027
+kontrakt B2B
+tak
+tak
+tak
+potrzebuje jednego dnia pracy zdalnej w tygodniu
+Mocne strony
+– Dzielenie sie wiedzą
+– Współpraca interdyscyplinarna
+– Rozwiązywanie problemów
+Portfolio i publikacje
+– github.com/tgrabowski-robotics
+– Praca dyplomowa: „Nawigacja robota mobilnego w środowisku z przeszkodami”

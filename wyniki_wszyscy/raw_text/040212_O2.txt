@@ -1,0 +1,28 @@
+Opinia o przebiegu współpracy
+Leon Sikora
+Autor: Marek Sroka
+Łódź, 10 listopada 2026 r.
+Osoba opiniowana: Leon Sikora. Przekazuję krytyczną opinię po współpracy przy zadaniach w
+Piksel Drogi. Nie podważam wszystkich osiągnięć tej osoby, ale wskazuję rozbieżność ważną
+dla przypisania roli Inżynier Percepcji i Wizji Maszynowej. Leon deklaruje Python 4/5 i
+samodzielne przygotowanie treningu. W zadaniu praktycznym nie rozpoznawał różnicy między
+kopią a widokiem tablicy i modyfikował zbiór walidacyjny przez wspólną referencję. Jego
+poziom pracy bez pomocy oceniam na 2/5.
+W CV znajduje się deklaracja: „Python: poziom zaawansowany 4/5, samodzielne przygotowanie
+treningu.”. Moja ocena tego samego obszaru jest następująca: Samodzielność w zadaniu z
+Pythonem: 2/5. Opis odnoszę do stanu na 10 listopada 2026 r., czyli tej samej daty co
+aplikacja. Nie jest to porównanie z odległym etapem kariery ani skutkiem późniejszej zmiany
+wymagań. Rozbieżność ujawniła się podczas uzgadniania odpowiedzialności lub sprawdzania
+zadania, a nie w prywatnej rozmowie bez związku z projektem.
+W przyszłej współpracy potrzebne byłoby wcześniejsze uzgodnienie rzeczywistego zakresu
+umiejętności lub uprawnień. Nie wystarczy ogólna deklaracja gotowości. Osoba planująca
+integrację musi wiedzieć, jakie czynności wymagają wsparcia albo dodatkowego
+potwierdzenia, aby nie odkrywać tej różnicy dopiero w dniu próby.
+W projekcie UGV taki punkt wymaga omówienia z osobą prowadzącą rekrutację techniczną.
+Inni autorzy mogą opisywać dobre rezultaty z pozostałych obszarów, ponieważ zakres ich
+obserwacji był inny. Moja opinia dotyczy wyłącznie opisanego zdarzenia i nie potwierdza
+deklaracji w tym konkretnym zakresie.
+Marek Sroka
+współpracownik techniczny
+040212 | Materiał syntetyczny do ćwiczenia SIR
+1

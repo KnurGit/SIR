@@ -1,0 +1,49 @@
+Zesp(cid:243)“ rekrutacyjny
+Projekt budowy robota
+Mariusz B¡k
+Krak(cid:243)w
+mariusz.bak.dev@mail.pl
+tel. 501 234 876
+Krak(cid:243)w, 3 listopada 2026 r.
+Szanowni Pa«stwo,
+z zainteresowaniem zapozna“em siƒ z og“oszeniem dotycz¡cym stanowiska Programisty
+system(cid:243)w robota. Uwa»am, »e moje do–wiadczenie w tworzeniu oprogramowania dla ro-
+bot(cid:243)w mobilnych, system(cid:243)w wbudowanych i urz¡dze« automatyki mo»e by¢ przydatne
+podczas realizacji Pa«stwa projektu. Od ponad dziesiƒciu lat pracujƒ przy rozwi¡zaniach,
+w kt(cid:243)rych oprogramowanie musi wsp(cid:243)“pracowa¢ z elektronik¡, czujnikami oraz elemen-
+tami wykonawczymi. Znam specy(cid:28)kƒ pracy nad systemem, w kt(cid:243)rym nawet niewielki b“¡d
+w komunikacji lub sterowaniu mo»e wp“ywa¢ na dzia“anie ca“ego urz¡dzenia.
+Najwiƒksze do–wiadczenie zdoby“em w jƒzyku C++ oraz –rodowisku ROS 2 (Robot Opera-
+ting System). W projektach wykorzystywa“em r(cid:243)wnie» Python, system Linux, biblioteki
+OpenCV i Eigen, a tak»e narzƒdzia CMake, Git i Docker. Pracowa“em z komunikacj¡
+UART, SPI, I2C i CAN. Zajmowa“em siƒ integracj¡ czujnik(cid:243)w LiDAR, enkoder(cid:243)w i ste-
+rownik(cid:243)w napƒd(cid:243)w, przygotowaniem modu“(cid:243)w diagnostycznych oraz optymalizacj¡ kodu
+uruchamianego na komputerach wbudowanych. W dokumentacji spotyka siƒ r(cid:243)wnie» za-
+pis CPP lub C plus plus; nie zmienia to faktu, »e chodzi o ten sam jƒzyk, w kt(cid:243)rym
+realizowa“em wiƒkszo–¢ zada« programistycznych.
+W pracy ceniƒ przede wszystkim skuteczno–¢. Uwa»am, »e rozwi¡zanie powinno by¢ mo»li-
+wie proste, stabilne i dostosowane do rzeczywistych potrzeb urz¡dzenia. Nie widzƒ sensu w
+nadmiernym komplikowaniu kodu ani tworzeniu rozbudowanych procedur, je»eli problem
+mo»na rozwi¡za¢ kr(cid:243)cej i bez utraty jako–ci. Zdarza siƒ, »e poprawiam istniej¡cy modu“
+bez d“ugich konsultacji, poniewa» po zapoznaniu siƒ z kodem potra(cid:28)ƒ samodzielnie okre-
+–li¢, co nale»y zmieni¢. Oczywi–cie przed wdro»eniem sprawdzam, czy zmiana dzia“a w
+docelowym –rodowisku.
+Szczeg(cid:243)lnie interesuje mnie mo»liwo–¢ pracy przy robocie, w kt(cid:243)rym bƒdƒ odpowiada“ za
+warstwƒ programistyczn¡, komunikacjƒ pomiƒdzy modu“ami oraz integracjƒ algorytm(cid:243)w
+sterowania. Chƒtnie podejmƒ siƒ zar(cid:243)wno rozwijania nowych funkcjonalno–ci, jak i utrzy-
+mywania ju» istniej¡cego oprogramowania. Nie mam problemu z prac¡ nad kodem, kt(cid:243)rego
+autorem jest kto– inny, o ile zakres zadania i oczekiwany rezultat s¡ jasno okre–lone.
+Najlepiej pracuje mi siƒ w trybie zdalnym. Pozwala mi to skupi¢ siƒ na programowaniu i
+ograniczy¢ czas po–wiƒcany na dojazdy oraz spotkania, kt(cid:243)re nie prowadz¡ do konkretnych
+ustale«. Preferujƒ komunikacjƒ tekstow¡, zg“oszenia w systemie zada« oraz komentarze
+do zmian w repozytorium. W razie potrzeby mogƒ oczywi–cie do“¡czy¢ do rozmowy, cho¢
+zwykle nie potrzebujƒ wielu spotka«, aby wykona¢ powierzone zadanie. W poprzednich
+zespo“ach taki spos(cid:243)b pracy pozwala“ mi terminowo dostarcza¢ kolejne modu“y.
+Jestem przekonany, »e moje do–wiadczenie w C++, ROS 2 i systemach wbudowanych
+bƒdzie warto–ciowe dla zespo“u buduj¡cego robota. Mogƒ wnie–¢ do projektu praktyczn¡
+wiedzƒ, samodzielno–¢ oraz umiejƒtno–¢ rozwi¡zywania problem(cid:243)w technicznych bez nie-
+potrzebnego wyd“u»ania procesu.
+Dziƒkujƒ za po–wiƒcony czas i rozpatrzenie mojej kandydatury.
+Z powa»aniem,
+Mariusz B¡k
+2

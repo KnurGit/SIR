@@ -1,0 +1,27 @@
+Opinia o studentce Aleksandrze Pawlak
+Autor opinii
+Stanowisko
+Firma
+Miejsce i data
+dr inż. Ewa Hołub
+Adiunkt, Katedra Informatyki
+Politechnika Lubelska, Wydział Elektrotechniki i Informatyki, ul.
+Nadbystrzycka 36B, 20-618 Lublin
+Lublin, 23 października 2026
+Pani Aleksandra Pawlak jest od semestru letniego 2025 roku studentką niestacjonarnych
+studiów drugiego stopnia na kierunku informatyka na Wydziale Elektrotechniki i Informatyki
+Politechniki Lubelskiej. W roku akademickim 2025/2026 prowadziłam z jej grupą
+laboratorium i projekt z pżedmiotu „Internet rzeczy”.
+W ramach projektu studenci w parach budowali system zbierania danych z czujników i
+prezentacji ich w aplikacji internetowej. Pani Pawlak przygotowała układ z ESP32 wysyłający
+pomiary przez MQTT do brokera oraz panel w Grafanie; jej kolega z pary odpowiadał za
+serwer i bazę danych. Projekt został zaprezentowany na ostatnim zjeździe semestru i oddany
+w terminie.
+Na laboratoriach byla obecna na wszystkich zjazdach poza jednym. Zadania wykonywala
+zwykle szybciej niz pozostali studenci. Sprawozdania przesylala najczesciej ostatniego dnia
+terminu, a czesc z nich wymagala uzupelnienia brakujacych pomiarow lub opisu. Zadawala
+pytania wykraczajace poza program, glownie o zabezpieczenie komunikacji MQTT i
+aktualizacje oprogramowania urzadzen przez siec.
+Opinia została wystawiona na prośbę studentki i dotyczy wyłącznie jej udziału w
+prowadzonych pżeze mnie zajęciach.
+dr inż. Ewa Hołub

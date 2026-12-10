@@ -1,0 +1,95 @@
+Marcin Zalewski
+Inżynier ROS 2 i oprogramowania
+m.zalewski@interia.pl
++48 621 932 147
+Podsumowanie zawodowe
+Inżynier RROS2 i oprogramowania z 1 rok doświadczenia w projektach robotyki mobilnej (AMR/AGV). Specjalizacja: ROS 2.
+Poziom ekspercki: C plus plus. Szukam roli w zespole projektowym, w ktorym będę mógł łączyć praktykę inżynierską z pracą
+zespołową. Rola alternatywna: Inżynier percepcji i SLAN
+Doświadczenie zawodowe
+Młodszy inżynier, Warehouse Dynamics S.A. Poznań
+2026-02 – teraz
+(cid:127) Most RROS2 – PLC: integracja robota ze sterownikiem PLC przez OPC UA wraz z diagnostyką połączenia.
+(cid:127) Refaktoryzacja architektury robota magazynowego: podział monolitycznego węzła na komponenty lifecycle, konfiguracja
+QoS i przeniesienie parametrów do plików YAML
+Członek zespołu, Studenckie Koło Naukowe Robotyki, Akademia Górniczo-Hutnicza Poznań
+4.2025 – 02/2026
+(cid:127) Węzły sterujące platformą AMR: napisanie w Ci++ zestawu węzłów ROS22 do komunikacji z kontrolerem silnikow,
+publikacji odometrii oraz własnych wiadomości .msg.
+(cid:127) Pipeline CI dla pakietów ROS 2: budowanie w Docker, testy gtest i pytest oraz automatyczne raporty pokrycia kodu.
+Projekty inżynierskie
+Most ROS 2 – PLC
+(cid:127) Rola: wykonawca. Integracja robota ze sterownikiem PLC przez OPC UA wraz z diagnostyką połączenia.
+Refaktoryzacja architektury robota magazynowego
+(cid:127) Rola: wykonawca. Podział monolitycznego węzła na komponenty lifecycle, konfiguracja QoS i przeniesienie parametrów
+do plików YAML.
+Węzły sterujące platformą AMR
+(cid:127) Rola: lider projektu. Napisanie w CPP zestawu węzłów ROS 2 do komunikacji z kontrolerem silników, publikacji odometrii
+oraz własnych wiadomości .msg.
+Pipeline CI dla pakietów ROS 2
+(cid:127) Rola: wykonawca. Budowanie w kontenery Docker, testy gtest i pytest oraz automatyczne raporty pokrycia kodu
+Wykształcenie
+Akademia Górniczo-Hutnicza, kierunek: Informatyka stosowana
+ukończone 2025-06
+(cid:127) Studia i stopnia (licencjat). Praca dyplomowa z zakresu: ROS2.
+Umiejętności techniczne
+ROS 2
+C++
+Pyhton
+Lunix i narzędzia developerskie
+CAD / Solidworks
+Planowanie ruchu i sterowanie (Nav2, PID)
+Narzędzia dodatkowe: ROS 2 Humble, C++, Pyhton, Linxu, Dokcer, Git.
+Doświadczenie aplikacyjne
+podstawowy
+ekspercki
+początkujący
+podstawowy
+średniozaawansowany
+średniozaawansowany
+Projekty ukończone
+AMR/AGV
+Wdrożenia ROS 2
+Integracje sprzęt–software
+SLAM / percepcja
+Prototypy PCB
+Projekty CAD zrealizowane
+Udokumentowane testy
+2
+brak
+brak
+brak
+brak
+podstawowe
+brak
+brak
+Szkolenia i uprawnienia
+(cid:127) Szkolenie RROS2 – w trakcie
+(cid:127) Kurs CAD 3D – w trakcie
+(cid:127) Szkolenie z elektroniki i systemów wbudowanych – ukończone (2021)
+(cid:127) Szkolenie BHP – w trakcie
+Języki
+(cid:127) polski (ojczysty)
+(cid:127) niemiecki A2
+(cid:127) hiszpański A2
+Dostępność i informacje dodatkowe
+Dostępne godziny tygodniowo
+Możliwy start
+Forma współpracy
+Praca w laboratorium
+Testy terenowe
+Wyjazdy
+Ograniczenia
+20 h
+2027-01-18
+część etatu
+tak
+tak, po uzgodnieniu terminów
+tak
+nie mogę uczestniczyć w testach terenowych w weekendy
+Mocne strony
+(cid:127) Komunikacja techniczna
+(cid:127) Dzielenie się wiedzą
+(cid:127) Planowanie pracy
+Portfolio i publikacje
+(cid:127) github.com/mzalewski19

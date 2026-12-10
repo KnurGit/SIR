@@ -1,0 +1,64 @@
+Kontakt
+Warszawa
+(+48) 600918344
+k.dabrowski@example.com
+Umiejętności
+Architektura
+› ROS 2, DDS
+› SysML, Enterprice Architect
+› architektury mieszanej krytyczności
+Programowanie
+› C++ (C++20)
+› Python
+› Rust (podstawy)
+Zarządzanie
+› Scrum, SAFe
+› prowadzenie zespołów do 15 osób
+Bezpieczeństwo
+› ISO 26262 – szkolenie
+› ISO 13849
+Języki
+angielski – C2
+rosyjski – B1
+Uprawnienia i certyfikaty
+› Professional Scrum Master I (2019)
+› ISO 26262 Functional Safety –
+szkolenie 3-dniowe (2021)
+› Prawo jazdy kat. B
+› Poświadczenie bezpieczeństwa –
+klauzula „poufne”
+Hobby
+biegi ultra, historia techniki
+Krzysztof Dąbrowski
+Kierownik zespołu architektury systemów autonomicznych
+O mnie
+Architekt systemów autonomicznych z 15-letnim doświadczeniem w robotyce
+mobilnej. Od 2018 roku kieruję zespołem 15 inżynierów pracującym nad
+bezzałogowymi pojazdami naziemnymi.
+Doświadczenie
+Kierownik zespołu architektury systemów autonomicznych
+PolDefence Robotics S.A., Warszawa · I 2018 – do dziś
+– definiowanie architektury systemu autonomicznego pojazdu UGV
+– kierowanie zespołem inżynierów oprogramowania i sprzętu
+– prowadzenie przeglądów projektowych i decyzji architektonicznych
+– koordynowanie współpracy z dostawcami czujników
+Lead Software Engineer
+Navi4Agri sp. z o.o., Poznań · III 2014 – XII 2017
+– projektowanie oprogramowania nawigacji robota rolniczego
+– prowadzenie zespołu czterech programistów
+Asystent badawczy
+Instytut Pojazdów Autonomicznych, Warszawa · VII 2011 – II 2014
+– rozwijanie oprogramowania robotów mobilnych w ROS
+– przygotowywanie wniosków grantowych
+Edukacja
+Politechnika Warszawska, Wydział Mechatroniki
+Automatyka i Robotyka (mgr inż.) · 10/06 – 6/11
+Praca dyplomowa: System sterowania robota mobilnego w architekturze
+rozproszonej
+Wybrane projekty
+UGV PATROL: platforma 6x6, architektura ROS 2 + sterownik bezpieczeństwa,
+zespół 15 osób
+AgriNav: autonomiczny opryskiwacz z nawigacją RTK-GNSS
+Akademia Robotyki: wewnętrzny program szkoleniowy dla 40 inżynierów
+Zgodnie z art. 6 ust. 1 lit. a RODO wyrażam zgodę na przetwarzanie moich danych osobowych w celu
+prowadzenia rekrutacji na aplikowane przeze mnie stanowisko.

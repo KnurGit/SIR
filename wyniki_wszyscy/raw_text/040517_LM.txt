@@ -1,0 +1,31 @@
+Tomasz Czarnecki
+Telefon: 728 61 90 44
+E-mail: t.czarnecki@example.com
+Data urodzenia: 1995-08-09
+Rzeszów, 3 XI 2026
+List motywacyjny – Inżynier DevOps i infrastruktury danych
+Dzień dobry,
+od ponad ośmiu lat zajmuję się zawodowo infrastrukturą IT i automatyzacją, obecnie jako
+Team Lead zespołu DevOps w firmie z branży fintech. Odpowiadam za infrastrukturę, na której
+działa kilkadziesiąt mikroserwisów obsługujących płatności 24 godziny na dobę. Chciałbym
+dołączyć do Państwa zespołu jako Inżynier DevOps i infrastruktury danych, bo od dawna
+interesuję się robotyką i pojazdami autonomicznymi, a w pracy zawodowej nie mam z nimi
+styczności.
+Uważam, że moje doświadczenie można bezpośrednio przenieść do zespołu robotycznego.
+Projektowałem pipeline'y CI/CD dla ponad czterdziestu usług, przeprowadziłem migrację całej
+infrastruktury do Kubernetesa i zbudowałem platformę self-service, dzięki której zespoły
+deweloperskie same tworzą środowiska. Znam też dobrze tematykę niezawodności –
+monitoringu, alertingu, analizy incydentów i dyżurów. W zespole pojazdu autonomicznego
+mógłbym zająć się uporządkowaniem infrastruktury, przechowywaniem danych z przejazdów,
+kopiami zapasowymi i bezpieczeństwem.
+Od kilku lat kieruję zespołem i mentoruję młodszych inżynierów. Lubię dzielić się wiedzą i
+myślę, że studenci mogliby wiele skorzystać z doświadczenia osoby z przemysłu, szczególnie w
+zakresie dobrych praktyk.
+Muszę jasno zaznaczyć, że nie mam doświadczenia z ROS-em ani z oprogramowaniem robotów
+– to obszar, którego chciałbym się nauczyć. Pracuję na pełen etat i mam dyżury, więc mogę
+poświęcić projektowi ok. 8 godzin tygodniowo, zdalnie, wieczorami w dni robocze. Weekendy
+spędzam z rodziną i nie będę mógł jeździć na zawody. Mieszkam blisko uczelni, więc w razie
+potrzeby mogę wpaść na krótkie spotkanie.
+Dziękuję za uwagę i zapraszam do kontaktu pod numerem +48 728 619 044.
+Pozdrawiam
+Tomasz Czarnecki

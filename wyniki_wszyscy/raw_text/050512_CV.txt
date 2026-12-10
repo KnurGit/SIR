@@ -1,0 +1,39 @@
+Tomasz Błaszczyk
+Konstruktor mechanik / mechatronik
+tomasz.blaszczyk@example.com
+tel. 503 000 103
+Rzeszów
+Mechatronik z trzyletnim doswiadczeniem w projektowaniu podwozi , mocowań i elementów drukowanych
+w 3D dla robotów mobilnych. Pracuję w warsztacie i przy komputerze, lubię widzieć, jak rysunek zamienia
+się w działającą część.
+WYKSZTAŁCENIE
+10/2020 – 02/2024 Politechnika Rzeszowska, Wydział Budowy Maszyn i Lotnictwa —
+Mechatronika, inżynier
+– Praca dyplomowa: Projekt podwozia czterokołowego robota mobilnego do pracy w
+terenie
+2016–2020 Technikum Mechaniczne nr 1 w Rzeszowie — technik mechanik
+DOŚWIADCZENIE
+03.2024 – teraz MechaForm Sp. z o.o. — Konstruktor mechanik
+– projekty podwozi i ram aluminiowych dla robotów mobilnych (SolidWroks)
+– dokumentacja wykonawcza 2D, tolerancje i pasowania
+– nadzór nad wykonaniem prototypów w warsztacie
+lato 2022 / 2023 Praktyki w zakładzie obróbki skrawaniem
+– obsługa frezarki CNC (frezarka sterowana numerycznie), toczenie, pomiary
+suwmiarką i mikrometrem
+PROJEKTY
+2021–2023 Koło Naukowe Robotyków PRz — łazik
+– projekt układu zawieszenia typu rocker-bogie
+– wydruki części w technologii FDM, szybkie prototypowanie
+2024 Robot AGV — rama i mocowanie baterii
+– analiza MES prostych elementów, optymalizacja masy o 12%
+UMIEJĘTNOŚCI
+CAD
+Wytwarzanie
+Inne
+SolidWorks – zaawansowany (certyfikat CSWP), Fusionn 360, Inventor
+druk 3D / FDM / SLA (additive manufacturing), CNC, spawanie MIG, praca na tokarce
+dokumentacja techniczna, normy rysunkowe, podstawy elektroniki, Excel
+CERTYFIKATY I KURSY
+– CSWP – Certified SolidWorks Professional (2023)
+– Kurs bezpiecznej pracy na obrabiarkach (BHP)
+– Prawo jazdy kat. B i C1

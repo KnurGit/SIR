@@ -1,0 +1,21 @@
+opinia mati
+Od:
+Do:
+Data:
+Temat:
+Filip Rak (kolega z roku)
+rekrutacja-zespol@example.com
+pt, 31 paź 2026 22:19
+opinia mati
+Siema / dzien dobry,
+Mateusz poprosil mnie o pare slow, bo robilismy razem projekt na zaliczenie. Jest spoko kolega, zawsze
+chetny do pomocy i ma duzo pomyslow. W Unity jest naprawde dobry, widzialem jego gry i robia wrazenie
+jak na studenta drugiego roku.
+Z rzeczy mniej fajnych – czesto zaczyna nowe projekty zanim skonczy stare, i w naszym projekcie na
+zaliczenie ja musialem dokonczyc dokumentacje. W Pythonie pisze raczej srednio, wiekszosc rzeczy robi w
+C#. O robotyce wie tyle, ile sam poczytal, ROS-a jeszcze nie odpalal.
+Generalnie fajny gosc do zespolu, tylko trzeba go pilnowac z terminami. Nie wiem jak sobie poradzi z czyms
+tak duzym jak pojazd autonomiczny, ale zapalu mu nie brakuje.
+Jak cos to moge jeszcze dopisac, ale chyba tyle wystarczy. Ogolnie polecam, ale z tymi zastrzezeniami co
+wyzej, zeby potem nie bylo ze nie mowilem.
+Filip

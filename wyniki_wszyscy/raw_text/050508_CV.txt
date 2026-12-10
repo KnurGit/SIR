@@ -1,0 +1,70 @@
+KACPER
+MAZUR
+🤖
+Robotyk / Inżynier ROS / Mechatronik
+👋
+Hej! Jestem pasjonatem robotyki z 3 letnim doświadczeniem komercyjnym
+w robotyce mobilnej. Lider koła naukowego, zwycięzca zawodów robotów.
+Programuje w RROS2, C (Arduino) i MicroPythonie, projektuje w Fuzion 360 i
+drukuje na 3D. Szukam miejsca gdzie moge się rozwijać i budować prawdziwe
+roboty!!!
+Doswiadczenie
+06.2025r – 09.2025r
+Stażysta – dział R&D, Podkarpackie Centrum Automatyki, Rzeszów
+testowanie robota AGV, pisanie skryptów w Pythonie
+pomoc przy montażu i okablowaniu
+paźdz. 2023 – teraz
+Lider / członek – Koło Naukowe Robotów Mobilnych „RoboRzeszów”
+robot mobilny do zawodów Robotour (ROS 2, Nav2, lidar RPLidar A2)
+robot sumo 500g – elektronika na Arduno i ESP32
+organizacja warsztatów dla licealistów
+2022 – 2023
+Freelancer – druk 3D na zamówienie, naprawa drukarek
+Edukacja
+2023/24 – 2027
+Politechnika Rzeszowska – Mechatronika (inż.), obecnie 3 rok, średnia 4,1
+2019-2023
+Technikum Elektroniczne nr 2 w Rzeszowie – technik mechatronik
+🏆
+Osiagniecia
+1 miejsce – Robotic Arena 2024, kategoria Line Follower Enhanced
+Finalista Robotour 2025 (Czechy)
+Stypendium Rektora 2024/25
+Projekty
+MiniAMR – mały robot z napędem różnicowym, Raspberry Pi 4 + ROS2
+Humble, SLAM toolbox, zdalne sterowanie
+Sumo „Kaczor” – PCB w KiCadzie, 2 silniki, czujniki IR
+Ramię robota 4DOF – druk 3D, serwa, sterowanie z Pythona
+Kontakt
+📞
+✉️ +48 789 012 345
+📍 kacper.mazur.robo@gmail.com
+Rzeszów (mogę się
+przeprowadzić!) 🎂
+💻 2004-05-17
+github.com/kacpermazur-bot
+Skille
+RROS2 ★★★★☆
+Arduino C/CPP ★★★★☆
+MicroPython ★★★★☆
+Linuxx ★★★★☆
+Arduino/ESP32 ★★★★★
+Fusion 360 ★★★★☆
+Druk 3D ★★★★★
+Lutowanie ★★★★☆
+Unity / C# ★★★☆☆
+GitHub Desktop ★★★☆☆
+Jezyki
+🇵🇱
+🇬🇧 polski – ojczysty
+angielski – B2
+Inne
+🚗
+⏰ prawo jazdy kat. B (w trakcie)
+25h/tydz. w semestrze,
+wakacje 🌙 full-time
+🏕️ wieczory + weekendy OK
+wyjazdy na testy – jak
+najbardziej!
+Wyrażam zgode na przetwarzanie moich danych
+osobowych dla potrzeb rekrutacji.

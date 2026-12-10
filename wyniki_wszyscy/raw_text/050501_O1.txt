@@ -1,0 +1,24 @@
+NaviBots
+Sp. z o.o.
+ul. Robotniczej Myśli 4, 54-610 Wrocław
+Wrocław, 03.11.2026
+OPINIA O PRACOWNIKU
+Pan Jakub Wiśniewski jest zatrudniony w NaviBots Sp. z o.o. od lipca 2021 r. na stanowisku
+Robotics Software Engineer w zespole oprogramowania robota NB-300. Jako bezpośredni
+przełożony mogę z pełnym przekonaniem wystawić mu bardzo pozytywną opinię.
+Jakub od początku wyróżniał się samodzielnością i dużym zaangażowaniem. Zaproponował i
+wdrożył nowy podział oprogramowania robota na węzły ROS 2, który okazał się dużo łatwiejszy
+w utrzymaniu niż poprzednie monolityczne rozwiązanie. Jego największym osiągnięciem jest
+system diagnostyki czujników – dzięki niemu serwis wykrywa awarie LiDAR-ów niemal
+natychmiast. Bardzo dobrze zna Linuxa i środowisko Robot Operating System, chętnie dzieli się
+wiedzą z młodszymi kolegami.
+W zespole czteroosobowym Jakub pełnił rolę programisty, a od 2024 r. odpowiadał również za
+koordynację podzadania związanego z diagnostyką (dwie osoby). Jest osobą komunikatywną,
+punktualną i odpowiedzialną, dotrzymuje terminów. Dobrze radzi sobie pod presją – w trakcie
+wdrożenia u klienta w Poznaniu kilka nocy z rzędu pomagał usuwać błędy w nawigacji.
+Jeśli miałbym wskazać obszar do rozwoju, byłaby to cierpliwość przy dokumentowaniu – Jakub
+woli pisać kod niż opisy. Polecam go jednak bez wahania do każdego zespołu tworzącego
+oprogramowanie robotów mobilnych.
+mgr inż. Piotr Gajewski
+Kierownik Działu Oprogramowania
+tel. 71 340 22 15

@@ -1,0 +1,17 @@
+Notatka o Jakubie Dąbrowskim
+Urszula Krzem · 12 sierpnia 2026
+Kierowniczka programu hamulca, BremSys
+Prowadzę program, w którym Jakub Dąbrowski jest safety managerem. Opisuję
+to, co widzę na bramkach, nie jego archiwum certyfikatów.
+Przed audytem lista otwartych punktów jest u niego nazwana i da się z
+niej zrobić decyzję. Dwa razy zatrzymał bramkę, bo dostawca przysłał
+szablon bez właściciela. Program stanął na tydzień i potem przeszedł
+audyt. Z mojej strony to był kosztowny, ale zrozumiały ruch. Zespół
+narzeka na tempo. Ja wolę narzekanie niż niespodziankę u asesora.
+Nie wiem, jak wygląda jego certyfikat Scrum i nie potwierdzam, że rytm,
+który u nas nazywają zwinnym, naprawdę jest Scrumem. Widzę klasyczne
+kamienie milowe i twarde podpisy. Czy to jest wada, zależy od tego, czego
+szukacie.
+Nie składam rekomendacji ani odmowy. Do safety case hamulca, w procesie
+który już stoi, jest przewidywalny. Do środowiska, które żyje samym
+sprintem, może być tarciem. Tego nie rozstrzygnę za Was.

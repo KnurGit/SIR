@@ -1,0 +1,49 @@
+ElectroControl Systems
+REFERENCJE
+Andrzej Lewandowski
+Kierownik dzia“u elektroniki
+ElectroControl Systems
+Krak(cid:243)w, 03.11.2026 r.
+Rekomendacja zawodowa
+Niniejszym pragnƒ zarekomendowa¢ pana Zbigniewa Brzƒczyszykiewicza jako kandydata do
+pracy w zespole in»ynierskim, szczeg(cid:243)lnie w obszarze elektroniki i uk“ad(cid:243)w sterowania. Mia“em
+przyjemno–¢ nadzorowa¢ jego pracƒ w dziale elektroniki i w tym czasie mog“em przekona¢ siƒ,
+»e jest to osoba wyj¡tkowo sumienna, odpowiedzialna i dobrze przygotowana do wykonywania
+powierzonych obowi¡zk(cid:243)w.
+Zbigniew wyr(cid:243)»nia siƒ przede wszystkim niezwyk“¡ staranno–ci¡. Przygotowywane przez niego
+schematy elektroniczne s¡ czytelne, uporz¡dkowane i odpowiednio opisane. Nie pomija szczeg(cid:243)-
+“(cid:243)w, kt(cid:243)re inni pracownicy czasami uznaj¡ za ma“o istotne. Zwraca uwagƒ na oznaczenia elemen-
+t(cid:243)w, zgodno–¢ numeracji po“¡cze«, wersjonowanie dokumentacji oraz opisy zmian wprowadza-
+nych w kolejnych iteracjach projektu. Dziƒki takiemu podej–ciu znacznie “atwiej jest kontynuowa¢
+pracƒ nad urz¡dzeniem bez konieczno–ci odtwarzania wcze–niejszych decyzji projektowych.
+W zakresie kompetencji technicznych szczeg(cid:243)lnie dobrze radzi sobie z mikrokontrolerami
+STM32, projektowaniem p“ytek PCB oraz diagnostyk¡ uk“ad(cid:243)w elektronicznych. Potra(cid:28) sa-
+modzielnie przygotowa¢ schemat, przeanalizowa¢ poprawno–¢ po“¡cze«, uruchomi¢ prototyp i
+przeprowadzi¢ podstawowe testy funkcjonalne. Zna r(cid:243)wnie» zagadnienia zwi¡zane z komunikacj¡
+UART, SPI, I2C oraz CAN. W pracy wykorzystuje oscyloskop, multimetr i analizator logiczny,
+a wyniki pomiar(cid:243)w potra(cid:28) przedstawi¢ w spos(cid:243)b zrozumia“y dla pozosta“ych cz“onk(cid:243)w zespo“u.
+Szczeg(cid:243)lnie pozytywnie oceniam jego udzia“ w przygotowaniu modu“u sterowania silnikiem
+BLDC. Zbigniew wykaza“ siƒ cierpliwo–ci¡ podczas kolejnych test(cid:243)w, skrupulatnie zapisywa“
+wyniki pomiar(cid:243)w i nie podejmowa“ pochopnych decyzji dotycz¡cych zmian w uk“adzie. Gdy
+pojawia“y siƒ nieprawid“owo–ci, najpierw stara“ siƒ ustali¢ ich przyczynƒ, a dopiero p(cid:243)„niej pro-
+ponowa“ mody(cid:28)kacje. Takie podej–cie ogranicza ryzyko przypadkowego uszkodzenia prototypu.
+Na uwagƒ zas“uguje r(cid:243)wnie» jego postawa w zespole. Zbigniew jest osob¡ spokojn¡, kulturaln¡
+i rzeczow¡. Nie ma problemu z konsultowaniem swoich pomys“(cid:243)w ani z przyjmowaniem uwag.
+Potra(cid:28) przyzna¢, »e przyjƒte rozwi¡zanie wymaga poprawy, co w pracy in»ynierskiej jest bardzo
+wa»n¡ cech¡. Nie stara siƒ przypisywa¢ sobie zas“ug innych os(cid:243)b i rzetelnie informuje o postƒpach
+powierzonych mu zada«.
+Jego zaanga»owanie nie ogranicza siƒ do wykonywania polece«. Czƒsto sam zauwa»a poten-
+cjalne problemy w dokumentacji lub konstrukcji i proponuje dzia“ania zapobiegawcze. Jest tak»e
+osob¡ punktualn¡, dobrze zorganizowan¡ i konsekwentn¡ w realizowaniu ustalonych termin(cid:243)w.
+Uwa»am, »e Zbigniew bƒdzie warto–ciowym cz“onkiem zespo“u pracuj¡cego nad konstrukcj¡
+robota. Szczeg(cid:243)lnie polecam go do zada« zwi¡zanych z projektowaniem elektroniki, integracj¡
+czujnik(cid:243)w, uk“adami zasilania i sterowaniem napƒdami. Jestem przekonany, »e jego dok“adno–¢
+oraz odpowiedzialne podej–cie do powierzonych obowi¡zk(cid:243)w bƒd¡ istotnym wsparciem dla ca“ego
+1
+ElectroControl Systems
+przedsiƒwziƒcia.
+Z powa»aniem,
+Andrzej Lewandowski
+Kierownik dzia“u elektroniki
+2
+REFERENCJE

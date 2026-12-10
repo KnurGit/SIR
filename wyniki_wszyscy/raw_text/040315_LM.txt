@@ -1,0 +1,40 @@
+Lukasz Mazur
+Mielec
+605771209
+Mielec 03.11.2026
+Rover Dynamics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 14
+35-105 Rzeszów
+Dot. stanowiska: Inzynier integracji i testow poligonowych
+Dzien dobry,
+chcialbym zglosic swoja kandydature na stanowisko inzyniera integracji i
+testow poligonowych w zespole budujacym autonomiczny pojazd terenowy.
+Testowanie pojazdow w terenie to cos, co robie na co dzien od kilku lat i
+co naprawde lubie, a praca przy pojezdzie autonomicznym bylaby dla mnie
+ogromnym krokiem naprzod.
+Od 2022 roku pracuje w firmie DefTech Vehicles w Mielcu, gdzie testuje
+sterowniki pojazdow terenowych. Przygotowuje i automatyzuje testy SIL,
+prowadze testy funkcjonalne na stanowisku HIL (hardware in the loop) z
+prawdziwymi sterownikami, a przede wszystkim jezdze na poligon – w upale,
+w blocie i przy minus pietnastu stopniach. Spedzilem ponad 300 godzin na
+testach terenowych sterownika napedu pojazdu 4x4. Wiem, jak zaplanowac
+kampanie testowa, jak przygotowac rejestratory danych i jak nie zgubic
+zadnej informacji, kiedy cos sie zepsuje w polu.
+Wczesniej pracowalem jako tester systemow wbudowanych dla maszyn
+rolniczych, gdzie pisalem skrypty testowe w CANoe i budowalem stanowisko
+testowe z symulacja czujnikow. To doswiadczenie przydaje mi sie do dzis.
+Mam prawo jazdy kategorii B, C i C+E, wiec moge przewozic pojazd na
+lawecie na poligon. Jestem tez operatorem drona w kategorii A2 – dron
+przydaje sie do nagrywania przejazdow i do szybkiego obejrzenia trasy
+testowej. Nie mam choroby lokomocyjnej ani zadnych ograniczen do pracy w
+terenie, dobrze znosze halas i dlugie dni pracy.
+Uwazam ze moja mocna strona jest praktyka i spokoj w sytuacjach
+awaryjnych. Jestem gotowy na czeste delegacje, dyzury i nadgodziny w
+okresach intensywnych testow. Moge pracowac stacjonarnie w Rzeszowie,
+dojezdzam z Mielca wlasnym samochodem. Oczekuje wynagrodzenia na poziomie
+13 tys. zl brutto, moge zaczac od 01.02.2027 (wypowiedzenie 3 mies. –
+mozliwe skrocenie). Chetnie spotkam sie na rozmowie i opowiem wiecej o
+testach, ktore prowadzilem.
+Pozdrawiam
+Lukasz Mazur

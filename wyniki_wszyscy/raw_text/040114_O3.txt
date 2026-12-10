@@ -1,0 +1,24 @@
+Agrotech Konstrukcje Sp. z o.o.
+ul. Kalinowa 31, 20-211 Lublin
+Opinia z praktyki zawodowej
+Lublin, 31 października 2026
+Pani Weronika Zając odbyła w Agrotech Konstrukcje Sp. z o.o. praktykę zawodową od lipca do
+września 2024 roku w biurze konstrukcyjnym , którym kieruję. Zakres praktyki obejmował
+modelowanie podzespołów w SoildWorks oraz aktualizację dokumentacji rysunkowej maszyn
+do zbioru warzyw.
+Praktykantka sprawnie posluguje sie programem SolidWroks i szybko budowala modele
+czesci. Dokumentacja rysunkowa wymagala jednak znacznych poprawek. Na rysunkach
+wykonawczych brakowalo tolerancji wymiarow pasowanych, oznaczenia spoin byly niezgodne
+z norma, a w kilku miejscach wymiary podano od krawedzi, ktorej spawacz nie ma jak
+zmierzyc. Kazda partie rysunkow trzeba bylo po przegladzie poprawiac, a czesc uwag wracala
+w kolejnej partii.
+W drugim miesiącu poprosiła o możliwość policzenia w MES wspornika osłony przenośnika.
+Model przygotowała starannie, ale z utwierdzeniem całej płyty montażowej i bez obciążeń od
+drgań i uderzeń podczas pracy maszyny w polu, przez co naprężenia wyszły kilkakrotnie
+zaniżone. Uwagi przyjęła, jednak sama nie potrafiła ocenić, jakie obciąrzenia przyjąć dla
+maszyny rolniczej.
+Chętnie zgłaszała pomysły zmian konstrukcyjnych, niekiedy kosztem bieżących zadań.
+Ostatnią partię rysunków, oddaną we wrześniu 2024 roku poprawialiśmy w tym samym
+zakresie co pierwszą.
+Zbigniew Laskowski
+Kierownik biura konstrukcyjnego

@@ -1,0 +1,17 @@
+Od: Dariusz Olejnik
+Do: rekrutacja@roverdynamics.pl
+Data: 27.10.2026
+Temat: Re: prośba o opinię – Tomasz Grabowski
+Pan Tomasz Grabowski pracuje w naszym dziale hardware od września 2020 roku. To jeden z najbardziej
+doświadczonych projektantów PCB, z jakimi miałem okazję współpracować. Projekty pana Tomasza
+wyróżniają się bardzo przemyślanym rozmieszczeniem elementów, dbałością o integralność sygnałów i
+bezpieczeństwo izolacji w obwodach wysokiego napięcia.
+Pan Tomasz był głównym projektantem sterownika BMS, który przeszedł proces homologacji przy
+pierwszym podejściu do badań EMC – w naszej branży to rzadkość. Świetnie zna magistrale CAN-FD i
+Automotive Ethernet, samodzielnie uruchamia firmware i nie boi się pracy w laboratorium. Jest osobą
+spokojną, rzeczową i lubianą przez zespół. Chętnie dzieli się wiedzą z młodszymi inżynierami.
+W ostatnim roku prowadził także wewnętrzne warsztaty z projektowania płytek pod kątem kompatybilności
+elektromagnetycznej. Gorąco polecam pana Tomasza na stanowisko starszego inżyniera elektronika.
+--
+Dariusz Olejnik
+Head of Hardware, VoltEra Mobility sp. z o.o.

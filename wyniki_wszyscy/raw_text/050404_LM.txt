@@ -1,0 +1,26 @@
+Piotr Wiśniewski
+Poznań, 12 września 2026
+Szanowni Państwo,
+ubiegam się o rolę konstruktora mechanika / CAD. Od czerwca 2011 robię obudowy i mocowania w Aurei.
+Nie jestem programistą. Jestem od tego, żeby sensor miał suche wnętrze, sztywną podstawę i kadru, który
+ktoś od percepcji da się obronić.
+Przy czujnikach stykam się z zespołem ROS. W protokole piszą Robot Operating System. Ja zostawiam im
+miejsce na wiązkę i na wymianę szyby. Jak proszą o drobną poprawkę opisu geometrii pod C++17, oddaję
+model, a kod podpisują ludzie od CPP. Produkcyjnego C plus plus nie ruszam i nie będę tego udawał. Moje
+narzędzie to SolidWorkz. Raport z MES wspornika schodzi u nas jeszcze przez Matlaba. Płytki, które
+siedzą w obudowie, oglądam w Alitum tylko po to, żeby nie przykręcić śruby w kondensator.
+Certyfikat ISO 26262 uzyskany 2021-05-12 mam wpisany w CV, bo przy obudowie funkcji związanej z
+hamowaniem kazali nam przejść to szkolenie. Samo spotkanie było z maja 2021 i taką datę chcę zostawić
+przy tym wpisie, obok zapisu liczbowego. Chcę, żeby obudowa nie była dokładana po fakcie, kiedy
+elektronika już nie mieści się w przekroju. W Aurei kilka razy wygraliśmy z terminem właśnie dlatego, że
+rowek pod uszczelkę był w pierwszym modelu, nie w trzeciej poprawce. Maszt IP67, który chcę pokazać,
+pozwala zdjąć szybę bez zdejmowania głowicy. To nudne i to jest zaleta.
+Na poligon jadę, gdy trzeba zobaczyć, jak mocowanie pracuje na wyboju. Nie jestem kierowcą testowym.
+SEP do 1 kV mam. Angielski B1, niemiecki A2. Czytam rysunek opisany po angielsku, na negocjacji umowy
+proszę o wsparcie. Relokacji nie biorę. Poznań zostaje miastem bazowym. Wypowiedzenie 60 dni,
+oczekiwania 20–24 tys. zł brutto, UoP, pełny etat, stacjonarnie.
+Napewno nie szukam roli, w której CAD jest dodatkiem do slajdu. Chcę wogole zostać przy wytrzymalosc
+czesci i przy osłonie pojazdow. Drugi zapis numeru, bez prefiksu: 512 640 778.
+Z poważaniem
+Piotr Wiśniewski
+piotr.wisniewski@aurea-obudowy.pl · +48 512 640 778

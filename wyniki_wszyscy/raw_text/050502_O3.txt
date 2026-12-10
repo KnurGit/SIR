@@ -1,0 +1,19 @@
+Kraków, 30.10.2026r.
+Opinia o słuchaczce kursu „ROS 2 w praktyce – nawigacja i percepcja” (edycja jesień
+2025, online)
+Pani Oksana Kovalenko uczestniczyła w 60-godzinnym kursie ROS 2 organizowanym przez
+Centrum Kształcenia Ustawicznego Robotyki, który prowadziłem jako instruktor. Kurs
+obejmował m.in. architekturę Robot Operating System 2, tf2, slam_toolbox, Nav2 oraz podstawy
+symulacji w Gazebo.
+Uczestniczka uczestniczyła w 9 z 10 spotkań i ukończyła kurs z wynikiem 78% z projektu
+końcowego. Projekt dotyczył uruchomienia nawigacji Nav2 dla robota TurtleBot3 w symulacji;
+był wykonany poprawnie, choć bez elementów wykraczających poza materiały kursu. Na
+zajęciach wyróżniała się znajomością zagadnień SLAM i przetwarzania obrazu, zadawała trafne
+pytania o fuzję czujników. Słabiej radziła sobie z budowaniem pakietów cpp (ament_cmake) w
+colcon i konfiguracją launch file’ów.
+Komunikacja w języku polskim była wystarczająca do zrozumienia materiału, ale w bardziej
+technicznych dyskusjach kursantka przechodziła na angielski. Nie mam informacji o jej
+doświadczeniu zawodowym poza kursem i dlatego moja opinia ma charakter wyłącznie
+informacyjny.
+mgr inż. Łukasz Pawlak
+instruktor, CKU Robotyki

@@ -1,0 +1,17 @@
+Wiktor Lis
+Tech Lead, OpolSoft (opiekun stażu)
+21.10.2026
+Rekomendacja
+Z przyjemnością rekomenduję Pana Kamila Króla, który w 2025 roku odbył w OpolSoft
+sześciomiesięczny staż na stanowisku Junior Python Developera. Byłem jego bezpośrednim opiekunem.
+Kamil bardzo szybko się uczy. Na początku stażu znał Pythona głównie z zajęć, a po kilku tygodniach
+samodzielnie przygotował zestaw skryptów automatyzujących raportowanie, który zaoszczędził naszemu
+zespołowi kilka godzin pracy tygodniowo. Pisał testy jednostkowe, dbał o czytelność kodu i chętnie
+przyjmował uwagi z przeglądów. Wyróżniała go umiejętność korzystania z narzędzi opartych na
+modelach językowych – potrafił z ich pomocą szybko prototypować rozwiązania, ale zawsze weryfikował
+wynik.
+Jest osobą pogodną, komunikatywną i ciekawą świata. Zdarzało mu się nie doszacować czasu potrzebnego
+na zadanie, ale zawsze uprzedzał o opóźnieniach. Uważam, że ma duży potencjał, a odpowiednie wsparcie
+mentora pozwoli mu szybko rozwinąć się w nowej dziedzinie.
+Z poważaniem
+Wiktor Lis

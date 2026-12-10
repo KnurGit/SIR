@@ -1,0 +1,49 @@
+# Piotr Mazur
+> Embedded Firmware Engineer :: Zephyr / nRF / STM32 / Rust
+* tel: 792 004 613
+* mail: pmazur.fw@poczta.example
+* gh: github.com/pmazur-fw
+* city: Gdańsk
+## whoami
+Programista systemów wbudowanych i elektronik (4,5 roku komercyjnie). Piszę firmware w C i Rust dla
+nRF52/nRF91, STM32 i ESP32, projektuję 4-warstwowe PCB w Altium. Lubię niskopoziomowe debugowanie,
+low-power i komunikację bezprzewodową. Nie mam żadnych ograniczeń zdrowotnych.
+## stack
+lang
+rtos
+mcu
+hw
+proto
+C (C11), Rust (embedded, embassy), Python, trochę C++
+Zephyr, FreeRTOS, bare metal
+nRF52/nRF91, STM32 (L4, G4), ESP-32
+Altium Designer, KiCAD, oscyloskop, analizator logiczny, PPK2
+BLE, LTE-M/NB-IoT, LoRa, CAN, SPI, I2C, UART
+## experience
+### Embedded Engineer @ NordWave IoT, Gdańsk [2023-03 .. dziś]
+- firmware dla trackerów GPS/LTE-M na nRF9160 (Zephyr RTOS)
+- projekt PCB 4-warstwowej trackera (Altium)
+- bootloader MCUboot + aktualizacje FOTA
+- testy zużycia energii (Power Profiler Kit)
+### Junior Embedded Developer @ SmartGrid Devices, Gdynia [2021-06 .. 2023-02]
+- firmware liczników energii na STM32L4 (FreeRTOS)
+- sterowniki SPI/I2C
+- testy jednostkowe w Unity/Ceedling
+## projects
+rust-can-bridge: most CAN <-> USB w Rust (embassy) na STM32G4, open source
+Sterownik oświetlenia rowerowego: projekt hobbystyczny: PCB, firmware, obudowa druk 3D
+## education
+- 2016–2021 :: Politechnika Gdańska, WETI, Automatyka, cybernetyka i robotyka, mgr inż.
+thesis: Węzeł sensorowy LoRa o ultraniskim poborze mocy
+## skill levels
+C [#####]
+Rust [#### ]
+Zephyr [#### ]
+PCB [### ]
+BLE/LTE-M [#### ]
+## misc
+- EN – C1
+- DE – A2
+- prawo jazdy kat. B
+- remote / hybrid
+- notice period: 1 month

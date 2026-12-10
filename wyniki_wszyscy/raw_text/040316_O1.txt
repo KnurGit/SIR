@@ -1,0 +1,17 @@
+Andrzej Kubik
+Test Team Leader
+AutoElectronics Kielce sp. z o.o.
+30.10.2026
+Opinia o Kandydacie – Damian Kołodziej
+Pan Damian Kołodziej pracuje w moim zespole testowym od października 2024 roku na
+stanowisku młodszego inżyniera testów. Jest pracownikiem sumiennym, zaangażowanym i bardzo
+chętnym do nauki.
+Pan Damian szybko opanował nasze narzędzia testowe – Vector CANoe i stanowisko HIL – i
+obecnie samodzielnie wykonuje testy funkcjonalne zgodnie ze specyfikacjami. Napisał kilka
+skryptów w Pythonie, które przyspieszyły przygotowanie raportów z testów regresyjnych. Jego
+raporty są staranne i kompletne. Jest punktualny i bardzo dobrze zorganizowany, a w zespole
+cieszy się sympatią – pomaga nowym osobom we wdrożeniu.
+Doceniam też jego otwartość na uwagi. Gdy otrzymuje informację zwrotną, szybko wprowadza
+poprawki i nie powtarza błędów. Uważam, że pan Damian ma przed sobą bardzo dobrą przyszłość
+w obszarze testów i walidacji i polecam go na stanowisko juniorskie.
+Andrzej Kubik

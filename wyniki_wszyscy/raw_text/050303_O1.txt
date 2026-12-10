@@ -1,0 +1,33 @@
+W Studenckim Kole Naukowym Robotyki na Akademii Górniczo-Hutniczej
+OPINIA
+18/09/2026
+Niniejszym wystawiam opinie o osobie: Marcin Zalewski. Wspolpracowalam z nim od kwietnia
+2025 r. do 2026-02 w Studenckim Kole Naukowym Robotyki na Akademii Gorniczo-Hutniczej,
+pelniac funkcje: kierownik zespolu rozwoju robotyki, dzieki czemu mialam mozliwosc
+bezposredniej obserwacji jego pracy w roli: Inzynier ROS-2 i oprogramowania.
+Pod wzgledem technicznym Marcin wyróżnia się znajomością takich obszarów jak Robot
+Operating System 2, C++, Pytom co przełożyło się na realne wyniki w projekcie „Most ROS 2 –
+PLC”, w którym wykonano: integracja robota ze sterownikiem PLC przez OPC UA wraz z
+diagnostyką połączenia. Szczególnie cenię to że Marcin bardzo czytelnie opisuje rozwiązania
+techniczne, a jego notatki z przeglądów można traktować jak dokumentaciję. Równie ważne jest
+to że z własnej inicjatywy prowadzi krótkie szkolenia dla zespołu
+Gdy podczas pokazu dla klienta robot zaczal gubic wiadomosci z lidara, Marcin w niecale dwie
+godziny ustalil, ze przyczyna jest niedopasowanie QoS, i przygotowal poprawke bez zbednej
+nerwowosci. Takie sytuacje pokazuja ze mozna na nim polegac, gdy stawka jest wysoka, a czas
+ograniczony.
+Zakres zadań realizowanych w projekcie „Refaktoryzacja architektury robota magazynowego”
+obejmował: podział monolitycznego węzła na komponenty lifecycle, konfiguracja QoS i
+przeniesienie parametrów do plików YAML. Wszystko zostało oddane w terminie i bez istotnych
+uwag. W trakcie wspolpracy zauwazylam rownież że Marcin planuje pracę z wyprzedzeniem i
+dotrzymuje terminów, co dobrze wpływa na atmosferę w zespole.
+Gdybym miala wskazac obszar do rozwoju, byloby nim to, ze Marcin z trudem znosi zmiany
+planu i potrzebuje czasu na przestawienie sie, choc w ostatnim czasie widac wyrazna poprawe .
+Nie wplynelo to jednak na ogolna, bardzo wysoka ocene jego pracy, a doswiadczenie szacuje
+na okolo -1 lat
+Z pełnym przekonaniem polecam go na stanowisko: Inżynier RROS2 i oprogramowania w
+zespole projektowym zajmującym się autonomicznymi robotami mobilnymi. Jestem przekonana
+że on szybko stanie się wartościowym członkiem każdego zespołu. W razie pytań pozostaję do
+dyspozycji, tel. +48 639 580 113.
+Anna Sadowska
+kierownik zespołu rozwoju robotyki
+tel. +48 639 580 113

@@ -1,0 +1,21 @@
+FORMULARZ OCENY KANDYDATA: OPINIA O2 – KANDYDAT 050112
+Kandydat: Aleksandra Michalska | Kod: 050112 | Rola: 3D Character Artist | Status weryfikacji: [X] ZAKOŃCZONO
+OPINIA KRYTYCZNA / NEGATYWNA (Współpracownik z zespołu produkcyjnego)
+Dotyczy kandydata: Aleksandra Michalska (Rola w projekcie: 3D Character Artist)
+Weryfikacja za okres: 2024/03 - 2024/11
+Niniejsza opinia ma na celu rzetelne ostrzeżenie przyszłego pracodawcy przed
+rozbieżnościami pomiędzy tym, co Aleksandra Michalska wpisuje w swoim oficjalnym CV,
+a realiami codziennej pracy w zespole GameDev. To, co Aleksandra wpisuje w CV na
+temat optymalizacji wydajności (5/5) i retopologii, to całkowite zaprzeczenie
+rzeczywistości. Dostarczane przez nią modele potworów miały po 1,5 miliona trójkątów
+bez prawidłowej mapy UV i kładły wydajność gry do 10 FPS. Nie potrafi wykonywać
+ręcznej retopologii, a pliki wrzucała przez Dysk Google zamiast używać repozytorium
+Perforcee. Ponadto współpraca na linii zespołowej bywała mocno utrudniona – styl
+komunikacji (Wizualny) często przeradzał się w niepotrzebne tarcia, a reakcja na
+uwagi podczas przeglądów jakościowych pokazała poważne braki w samokrytyce. Należy
+również wziąć pod uwagę ograniczenia stanowiskowe i zdrowotne kandydata (problem z
+kręgosłupem na poziomie 3/5, ryzyko cieśni nadgarstka 4/5, fobie: Krew, flaga
+ograniczeń wzrokowych przy testach: False), które bezpośrednio wpływały na tempo
+dowożenia zadań w fazie polishingu i crunchu.
+Podpisano elektronicznie: Komisja Oceniająca
+Sygnatura pliku: 050112_O2.pdf | Szablon graficzny: Cyber Terminal Mono | Liczba znaków: 1293

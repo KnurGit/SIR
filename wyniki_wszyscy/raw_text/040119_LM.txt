@@ -1,0 +1,35 @@
+Michał Czarnecki
+michal.czarnecki@example.org
+(+48) 522000119
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Wrocław, 14 listopada 2026
+Aplikacja na stanowisko inżyniera symulacji, danych i DevOps
+Szanowni Państwo,
+Łączą Państwo symulację , dane i DevOps w jednym stanowisku. U mnie te trzy rzeczy od
+czterech lat spotykają się w jednym miejscu, w potoku ci/cd, który utrzymuję w Polfield
+Robotics we Wrocławiu; wcześniej przez pięć lat budowałem potoki i klastry Kubernetes dla
+aplikacji webowych w AWS w CloudKern.
+W Polfield potok w GitLabie obsluguje 14 pakietow ROS 2: buduje je, tworzy obrazy docker i
+uruchamia testy w symulacji Gazebo, a pelny przebieg trwa 21 minut. Przy kazdym merge
+request dzialaja na nim testy regresji nawigacji w symulacji pola i maszyny, ktora
+przygotowalem w Gazebo i w Isaac Sim. Programista nawigacji dostaje wynik pol godziny po
+swojej zmianie, czyli zanim ktokolwiek zawiezie ja na poligon.
+Kiedy przyszedłem do firmy, budowa i testy trwały ponad półtorej godziny i co kilka dni psuły
+się bez wyraźnej przyczyny, więc pracę zacząłem od przebudowy całego potoku. Do Państwa
+zespołu chcę przyjść także dlatego, że taki potok dużo łatwiej postawić przy pierwszych
+pakietach robota, zanim ich przybędzie.
+Chciałbym, żeby u Państwa każda zmiana przechodziła przez symulację, zanim ktoś pojedzie z
+nią w pole, a dane z prób wracały do repozytorium w uporządkowanej postaci. Gdy robotów
+będzie więcej, przyda się to, co robię teraz dla floty 30 maszyn: podpisane obrazy OTA,
+wycofanie zmian, wdrożenia kanarkowe i monitoring w Prometheusie i Grafanie, a pod
+spodem infrastruktura opisana w Terraformie i Ansbile. Mam certyfikaty CKA i AWS Solutions
+Architect Associate. Po godzinach utrzymuję rosbuild-ci, otwarty zestaw akcji GitHub do
+budowania pakietów ROS 2 w kontenerach (około 300 gwiazdek, kilku stałych kontrybutoruw z
+firm robotycznych), i tam odrzucam zmiany, które pomagają jednej firmie, a psują pracę
+pozostałym.
+Pracuję samodzielnie ale lubię mieć jasno ustalone, za co odpowiadam. Zanim cokolwiek
+zmienię, zmierzę u Państwa jedną rzecz: ile mija od wypchnięcia zmiany do wyniku testu w
+symulacji. W Polfield wiem, z czego składa się każda z tych 21 minut.
+Z poważaniem,
+Michał Czarnecki

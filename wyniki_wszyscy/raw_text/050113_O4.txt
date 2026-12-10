@@ -1,0 +1,16 @@
+FORMULARZ OCENY KANDYDATA: OPINIA O4 – KANDYDAT 050113
+Kandydat: Janusz Kamiński | Kod: 050113 | Rola: Game Designer | Status weryfikacji: [X] ZAKOŃCZONO
+OPINIA NEUTRALNA (Zewnętrzny Audytor Projektowy)
+Kandydat: Janusz Kamiński (Identyfikator: 050113) | Stanowisko: Game Designer
+Raport końcowy z ewaluacji kompetencji twardych, ergonomii oraz dopasowania do warunków
+brzegowych zespołu tworzącego gry. W trakcie audytu zweryfikowano znajomość matematyki 3D
+(3/5), fizyki (3/5), tworzenia shaderów (1/5), optymalizacji (2/5), sztucznej inteligencji w grach (3/5)
+oraz potoków CI/CD (2/5). Kandydat posługuje się w dokumentacji niejednolitym nazewnictwem
+technologii, używając zamiennie terminów UE5, silnik Epica, Unrela Engine 5 oraz Blueprinty, Pyton
+(symulacje balansu w Pandas). W obszarze medycyny pracy i BHP odnotowano: wzrok – Brak,
+schorzenia przewlekłe – 1/5, fotosensywność/epilepsja przy testach migających obrazów
+(ograniczenia_wzrokowe_testy) – False, wymagania ergonomiczne: Brak szczególnych wymagań.
+Wniosek końcowy: Profil mieści się w normach branżowych i może zostać rekomendowany do
+dalszego etapu rekrutacji pod warunkiem akceptacji widełek finansowych.
+Podpisano elektronicznie: Komisja Oceniająca
+Sygnatura pliku: 050113_O4.pdf | Szablon graficzny: Indie Amber Creative | Liczba znaków: 1023

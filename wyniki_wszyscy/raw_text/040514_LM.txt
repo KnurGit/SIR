@@ -1,0 +1,31 @@
+Maja Kaczmarek
+tel. 609 45 12 80
+maja.kaczmarek.cv@example.com
+data ur.: 7 września 2004
+Wrocław, 03.11.2026
+Zespół Pojazdu Autonomicznego
+Dzień dobry,
+zgłaszam się na stanowisko Inżyniera lokalizacji i mapowania. Studiuję informatykę na
+Politechnice Wrocławskiej i od marca 2025 r. działam w sekcji percepcji i lokalizacji koła
+„Odyseja”. Moją specjalnością jest wizja komputerowa – zaczynałam od detekcji obiektów, ale
+szybko wciągnął mnie temat odometrii wizualnej, czyli wyznaczania ruchu pojazdu na
+podstawie kolejnych obrazów z kamery.
+W kole zaimplementowałam odometrię wizualną z kamery stereo: wykrywanie i
+dopasowywanie cech ORB, odrzucanie błędnych dopasowań metodą RANSAC i estymację
+ruchu przez PnP. Na zbiorze KITTI osiągnęłam dryf rzędu 2% na trasie 200 m. Algorytm
+zintegrowałam z ROS 2 jako osobny węzeł, z którego korzysta zespół. Brałam też udział w
+mapowaniu hali testowej, co pozwoliło mi poznać podstawy SLAM-u z czujników laserowych.
+Chciałabym w zespole rozwinąć się w kierunku fuzji czujników – połączenia odometrii
+wizualnej z IMU i odometrią kół – bo widzę, że sama kamera ma swoje ograniczenia, np. przy
+słabym oświetleniu czy na jednolitej nawierzchni. Uczę się teorii filtru Kalmana i grafowej
+optymalizacji pozy, ale brakuje mi praktyki na prawdziwym pojeździe.
+Jestem osobą dokładną i systematyczną – lubię mieć dobrze opisane eksperymenty i
+porównywalne wyniki. Programuję w Pythonie i C++, znam OpenCV i PyTorch. Mogę poświęcić
+projektowi ok. 12 godzin tygodniowo w trybie hybrydowym, jestem dostępna w weekendy i w
+czasie sesji, chętnie pojadę na zawody. Nie mam prawa jazdy.
+Muszę też wspomnieć, że mam lęk wysokości – nie mogę pracować na drabinie ani na
+podnośniku, np. przy montażu czujników na wysokim maszcie. Przy pracy przy stole i przy
+komputerze nie stanowi to żadnego problemu.
+Dziękuję za uwagę, mój telefon: +48 609-451-280.
+Pozdrawiam serdecznie
+Maja Kaczmarek

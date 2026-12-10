@@ -1,0 +1,19 @@
+WIADOMOŚĆ E-MAIL (WYDRUK Z SYSTEMU REKRUTACYJNEGO GAMEDEV)
+Od: komisja-rekrutacyjna@gamedev-studio.pl | Do: hr@zespol-0501.pl
+Temat: OPINIA O1 – KANDYDAT 050104 | Załącznik: O1_050104.pdf
+OPINIA POZYTYWNA (Przełożony / Lead Projektu)
+Kandydat: Anna Zielińska (ID referencyjne: 050104) | Rola: QA Tester (QA)
+Okres współpracy: 01.2022 - teraz | Kontakt weryfikacyjny: +48 511 222 333
+Mam ogromną przyjemność wystawić bardzo pozytywną rekomendację dla specjalisty Anna Zielińska,
+z którym współpracowałem przy produkcji wymagających tytułów z gatunku RPG w zespole liczącym
+do 85 osób. Kandydat wykazał się świetnym przygotowaniem kierunkowym (Magister – Informatyka
+Jakościowa) oraz biegłością w obsłudze głównego narzędzia, jakim był TestRail (oraz TestRial). Jego
+umiejętności w obszarze technologii Python, C# oraz znajomość architektury (2/5) i wersjonowania
+(4/5) wielokrotnie ratowały harmonogram sprintów. W codziennej komunikacji prezentuje styl
+analityczny, wyróżnia się wysoką kulturą osobistą i dostarcza zadania zgodnie z założeniami
+jakościowymi, co przełożyło się na wysokie oceny naszych gier (średnia 8.4/10 na Metacritic). Z
+pełnym przekonaniem polecam zatrudnienie tej osoby na stanowisku QA Tester.
+ZATWIERDZONO FORMALNIE
+Dział Audytu i HR GameDev
+Nr rej.: 0501/04/2026
+Sygnatura pliku: 050104_O1.pdf | Szablon graficzny: Indie Amber Creative | Liczba znaków: 1029

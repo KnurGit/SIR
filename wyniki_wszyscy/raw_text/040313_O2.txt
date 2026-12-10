@@ -1,0 +1,19 @@
+Velox Mobility sp. z o.o.
+O P I N I A
+1 lis 2026 20:12
+Dzień dobry,
+w latach 2022–2023 pan Wojciechowski był zaangażowany jako konsultant ds. bezpieczeństwa w naszym
+start-upie, który rozwijał prototyp autonomicznego wózka do logistyki miejskiej. Z mojej perspektywy
+współpraca nie była udana.
+Pan Wojciechowski podszedł do prototypu dokładnie tak, jak do seryjnego projektu automotive. Wymagał
+pełnej dokumentacji zgodnej z ISO 26262, matryc traceability i formalnych przeglądów przed każdym
+testem, nawet na zamkniętym placu. W efekcie przez pierwsze pół roku prawie nie testowaliśmy pojazdu, a
+zespół inżynierów był sfrustrowany. Kiedy prosiłem o uproszczenie procesu, odpowiadał, że
+„bezpieczeństwo nie podlega negocjacjom” i odmawiał kompromisu.
+Komunikacja z nim bywała trudna – maile pisał w bardzo formalnym tonie, a decyzje zespołu podważał
+przy zarządzie. Ostatecznie zakończyliśmy współpracę przed terminem.
+Nie kwestionuję jego wiedzy, ale do dynamicznego zespołu R&D, który buduje prototyp, nie polecałbym go
+bez zastrzeżeń.
+Paweł Dobosz
+Paweł Dobosz
+Project Manager (projekt ADAS 2022–2023)

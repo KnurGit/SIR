@@ -1,0 +1,16 @@
+Kilka słów o Michale
+29/10/2026
+Z Michałem robiliśmy razem projekt z porównania algorytmów RRT na przedmiocie
+Roboty mobilne. Podział pracy był jasny: on implementował algorytmy, ja
+przygotowywałam mapy testowe i opis wyników. Michał zrobił swoją część dobrze i
+szybko, choć sprawozdanie zostawił w całości mnie, co nie było wcześniej ustalone.
+Na zajęciach jest aktywny i chętnie tłumaczy innym zagadnienia z planowania ruchu.
+Czasem jednak przerywa innym i forsuje swoje rozwiązanie zanim wszyscy się
+wypowiedzą. Nie mam z nim konfliktu, ale do pracy w grupie trzeba z nim wcześniej
+dokładnie ustalić, kto za co odpowiada. Ogólnie oceniam współpracę jako poprawną.
+Jeśli chodzi o umiejętności, to w kwestiach algorytmicznych Michał jest zdecydowanie
+mocniejszy ode mnie, a jego implementacje działały za pierwszym razem. Gorzej było z
+opisem – wolał pokazać wynik niż wytłumaczyć, skąd się wziął. Myślę, że w zespole
+trzeba z nim po prostu ustalić zasady i wtedy współpraca jest w porządku.
+Agnieszka Rudnicka
+koleżanka z roku, współautorka projektu RRT*

@@ -1,0 +1,18 @@
+UrbanDeliv
+UrbanDeliv GmbH · Revaler Str. 99 · 10245 Berlin · Germany
+Berlin, 2 November 2026
+Letter of Recommendation – Mr. Rahul Mehta
+I have been Rahul’s direct manager since he joined UrbanDeliv in October 2021 as a Test &
+Integration Engineer in the Robot Platform team. It is a pleasure to recommend him.
+Rahul is the person who built our testing culture. He designed and built our Hardware-in-the-
+Loop bench almost single-handedly, and his automated regression pipeline catches most
+integration issues before any robot leaves the workshop. His log analysis skills are outstanding
+– he can take a 2 GB rosbag from a failed delivery and in an hour tell you whether it was a
+localisation issue, a CAN timeout or a mechanical problem with a caster wheel. He writes clear,
+well-structured test reports that are respected by both engineers and management.
+He is calm, reliable and very pleasant to work with. He supports junior colleagues and is
+always ready to explain how the test infrastructure works. I would hire him again without
+hesitation and I fully support his plans to relocate. Any robotics team will benefit from his
+structured approach to integration.
+Dr. Lena Hoffmann
+Head of Robot Platform, UrbanDeliv GmbH

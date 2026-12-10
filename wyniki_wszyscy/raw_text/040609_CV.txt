@@ -1,0 +1,45 @@
+Jakub Piotrowski
+Senior Embedded Engineer · C++17 · Rust
+Katowice
+jakub.piotrowski@example.com
+Data urodzenia: 03.08.1993
+Inżynier systemów wbudowanych z 9-letnim doświadczeniem. Od 4 lat rozwijam produkcyjny firmware w
+Rust dla robotów mobilnych. Praca wyłącznie zdalna.
+Doświadczenie zawodowe
+Senior Embedded Engineer 10.2019 – obecnie
+Silesia Motion Systems, Katowice
+Produkcyjny firmware w Rust (embassy, RTIC) i C++17 dla kontrolerów robotów mobilnych, bootloadery, testy w
+Renode, CI dla firmware, integracja z ROS 2 przez micro-ROS.
+Embedded Developer
+AutoParts Electronics, Tychy
+Oprogramowanie sterowników oświetlenia samochodowego, CAN, testy jednostkowe.
+07.2017 – 09.2019
+Wykształcenie
+Inżynier – Elektronika i Telekomunikacja
+Politechnika Śląska, Gliwice
+Technikum Elektroniczne
+Katowice
+Technik elektronik.
+2013 – 2017
+2008 – 2013
+Stack
+– Rust (embedded, no_std) – ekspert
+– C++17 – ekspert
+– Python – testy i narzędzia
+– Git – zaawansowany, code review, GitLab CI
+– KiCad – schematy i proste PCB
+– Renode / QEMU – symulacja firmware
+– ROS 2 / micro-ROS – średniozaawansowany
+– Lutowanie SMD, oscyloskop, analizator stanów logicznych
+Kursy
+– Rust Embedded Workshop (2021)
+– Functional Safety – ISO 26262 Fundamentals (2022)
+– SEP E1
+Open source / publikacje
+– Firmware kontrolera ładowania robota w Rust – projekt open source (zakończony)
+– Port sterownika LiDAR na Embassy (w trakcie)
+– Artykuł o Rust w systemach wbudowanych, magazyn branżowy, 2024
+Warunki
+Wyłącznie praca zdalna, pełny etat, elastyczne godziny. Bez przeprowadzki. Oczekiwania: 22 000 zł brutto
+(UoP).
+Wyrażam zgodę na przetwarzanie danych osobowych zawartych w CV na potrzeby rekrutacji.

@@ -1,0 +1,38 @@
+Piotr Malinowski
+Programista system(cid:243)w wbudowanych
+Opinia o kandydacie (cid:21) neutralna
+Mia“em okazjƒ wsp(cid:243)“pracowa¢ z Mariuszem B¡kiem przy projekcie obejmuj¡cym opro-
+gramowanie robota mobilnego. Nasza wsp(cid:243)“praca dotyczy“a g“(cid:243)wnie integracji modu“(cid:243)w
+programistycznych oraz obs“ugi komunikacji z czujnikami. Mariusz odpowiada“ za czƒ–¢
+kodu zwi¡zan¡ z komunikacj¡ i przetwarzaniem danych. Z tego, co mog“em zaobserwowa¢
+w repozytorium, dobrze radzi“ sobie z jƒzykiem C++ oraz –rodowiskiem ROS 2 (Robot
+Operating System).
+Przygotowane przez niego rozwi¡zania dzia“a“y poprawnie w testach integracyjnych, kt(cid:243)re
+wykonywali–my wsp(cid:243)lnie. Nie wymaga“y du»ej liczby poprawek, cho¢ zdarza“o siƒ, »e opis
+zmian by“ do–¢ kr(cid:243)tki i trzeba by“o dopyta¢ o szczeg(cid:243)“y. Mariusz potra(cid:28)“ szybko znale„¢
+przyczynƒ problemu z komunikacj¡, szczeg(cid:243)lnie gdy dotyczy“ on kon(cid:28)guracji urz¡dzenia
+lub przekazywania danych pomiƒdzy modu“ami. W mojej ocenie ma praktyczne do–wiad-
+czenie i zna narzƒdzia wykorzystywane w tego typu projektach.
+Nie mieli–my jednak zbyt wielu okazji do bezpo–redniej rozmowy. Mariusz preferowa“
+komunikacjƒ przez system kontroli wersji, wiadomo–ci tekstowe i komentarze do zada«. Na
+spotkaniach pojawia“ siƒ nieregularnie, dlatego czƒ–¢ ustale« przekazywali–my mu p(cid:243)„niej
+w formie pisemnej. Nie potra(cid:28)ƒ oceni¢, czy wynika“o to z organizacji jego pracy, czy
+z innych obowi¡zk(cid:243)w. Wiem natomiast, »e w sytuacjach, w kt(cid:243)rych potrzebowali–my
+konkretnej zmiany w kodzie, zazwyczaj otrzymywali–my dzia“aj¡cy rezultat.
+W dokumentacji u»ywa“ r(cid:243)»nych okre–le«, na przyk“ad C++, CPP oraz C plus plus. Nie
+mia“o to wiƒkszego znaczenia dla samej realizacji zada«, ale przy porz¡dkowaniu opis(cid:243)w
+warto by“oby ujednolici¢ nazewnictwo. Podobnie w kilku miejscach komentarze w kodzie
+by“y skr(cid:243)towe i wymaga“y doprecyzowania przez autora.
+Nie wsp(cid:243)“pracowa“em z Mariuszem na tyle blisko, aby ocenia¢ jego umiejƒtno–ci kiero-
+wania zespo“em, planowania pracy innych os(cid:243)b czy komunikacji z klientem. Mogƒ wypo-
+wiedzie¢ siƒ jedynie o wsp(cid:243)lnym obszarze technicznym. W tym zakresie jego praca by“a
+poprawna, a wiedza dotycz¡ca programowania system(cid:243)w robotycznych okaza“a siƒ przy-
+datna.
+Podsumowuj¡c, Mariusz jest programist¡ posiadaj¡cym do–wiadczenie w C++ i ROS 2.
+Jego styl pracy jest samodzielny i oparty g“(cid:243)wnie na komunikacji asynchronicznej. Nie
+mam wystarczaj¡cych informacji, aby jednoznacznie oceni¢, jak sprawdzi siƒ w zespole
+wymagaj¡cym czƒstych spotka«, dlatego pozostawiam tƒ kwestiƒ do indywidualnej oceny
+rekrutuj¡cego.
+........................................
+Piotr Malinowski
+1

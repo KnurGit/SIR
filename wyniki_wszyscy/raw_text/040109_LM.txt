@@ -1,0 +1,37 @@
+Rafał Kubiak
+rafal.kubiak@example.com · 0048 510 000 109 · Łódź
+13 listopada 2026
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Aplikacja na stanowisko inżyniera embedded / firmware
+Szanowni Państwo,
+Dwa dni zajęło mi w 2024 roku ustalenie, dlaczego sterownik zaworów hydraulicznyh w ciągniku
+autonomicznym losowo zgłasza awarię czujnika ciśnienia. Przyczynę pokazał dopiero oscyloskop
+podpięty do linii SPI: zakłócenia szły od przewodu zasilającego elektrozawór, poprowadzonego zbyt
+blisko magistrali.
+Aplikuję na stanowisko inżyniera embedded / firmware w zespole budującym autonomicznego robo‐
+ta rolniczego, bo chcę dalej pisać oprogramowanie dla maszyn, w których kod, elektronika i hydrau‐
+lika wpływają na siebie nawzajem. Oprogramowanie sterowników w języku C piszę od sześciu lat, a
+od stycznia 2023 roku w Orion Fabryka Maszyn w Łodzi, przy ciągniku autonomicznym.
+W Orion odpowiadam za oprogramowanie sterownika zaworów hydraulicznych ciągnika. Sterownik
+działa na STM32H7 pod FreeRTOS, a pętla sterowania wykonuje się z częstotliwością 1 kHz. Opra‐
+cowałem stos CAN/J1939 z diagnostyką oraz bootloader do aktualizacji oprogramowania przez
+CAN. Znam też podstawy ISOBUS, co przy maszynie współpracującej z osprzętem rolniczym ma
+znaczenie.
+Bootloader był dla mnie najciekawszą częścią tej pracy. Sterownik w ciągniku przyjmuje nowe opro‐
+gramowanie przez CAN, sprawdza podpis ECDSA i, jeśli nowa wersja nie wystartuje poprawnie,
+wraca do poprzedniej, bo maszyna nie może zostać w polu z niedziałającym sterownikiem. Ten kod,
+jak cały sterownik, przechodzi analizę PC-lint pod kątem MISRA C:2012, a testy jednostkowe w
+Unity i CMock uruchamia Jenkis przy każdej zmianie. Wcześniej, w Sanbridge Engineering, pisałem
+oprogramowanie czujników przemysłowych na nRF52 pod Zephyrem, z komunikacją BLE i Modbus
+RTU, a dla produkcji przygotowywałem testery w Pythonie.
+Robot rolniczy stawia sterownikom podobne wymagania jak ciągnik, przy którym pracuję: muszą
+działać w kurzu, wilgoci i przy drganiach, a błąd w oprogramowaniu może uruchomić siłownik w
+niewłaściwym momencie. W Państwa zespole chciałbym odpowiadać za oprogramowanie sterowni‐
+ków i komunikację między nimi. Na początek uzgodniłbym z zespołem zasady pisania kodu, sposób
+testowania i procedurę aktualizacji oprogramowania w terenie, podobnie jak w Orion ustaliliśmy re‐
+guły MISRA i testy jednostkowe w CI.
+Logi z testów polowych analizuję zwykle zdalnie i odsyłam wyniki w ciągu dwóch dni, a na pole
+przyjeżdżam kiedy wdrażamy większą zmianę w sterowniku. CV jest w załączniku.
+Z poważaniem,
+Rafał Kubiak

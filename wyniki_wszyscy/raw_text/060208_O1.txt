@@ -1,0 +1,16 @@
+Pani Natalia Pawlak jest studentką trzeciego roku informatyki i uczestniczy w moim
+seminarium inżynierskim w bieżącym roku akademickim. Temat jej pracy, detekcja
+anomalii w nagraniach rosbag z robotów mobilnych z użyciem metod statystycznych
+i uczenia maszynowego, jest wymagający i wymaga zarówno dobrej znajomości
+danych, jak i rozumienia działania systemu robotycznego. Pani Natalia wyróżnia się
+znakomitą znajomością Pythona i bibliotek do analizy danych (NumPy, pandas,
+scikit-learn), a przygotowane przez nią wizualizacje i raporty z eksperymentów
+należą do najlepszych, jakie widziałem u studentów trzeciego roku.
+Pracuje systematycznie, regularnie zgłasza się na konsultacje z konkretnymi
+wynikami i potrafi uzasadnić wybór metod. Sprawnie porusza się w środowisku
+Linux, a jej wiedza o ROS 2 rozwija się szybko dzięki pracy z rzeczywistymi danymi
+z robotów. Jest osobą uczciwą w ocenie własnych wyników i nie boi się przyznać, że
+coś nie zadziałało. Polecam Panią Natalię do zespołu projektowego jako osobę,
+która pomoże w analizie danych z testów i rozwoju narzędzi diagnostycznych dla
+łazika.
+Dr hab. inż. Krzysztof Malinowski, prof. PŚ, 2026-11-03

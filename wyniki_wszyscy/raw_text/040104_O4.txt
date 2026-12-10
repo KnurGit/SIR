@@ -1,0 +1,22 @@
+Zielone Pola Technologie Sp. z o.o.
+ul. Lubelska 52, 35-233 Rzeszów
+Opinia o pracy Karoliny Bielak
+Rzeszów, 6 listopada 2026
+Pracuje w Zielonych Polach Technologie jako starszy programista i od marca 2025 roku przegladam
+kod Karoliny Bielak w zespole nawigacji, gdzie odpowiadam za czesc w C++. Ta opinia dotyczy
+tylko jej pracy w tym jezyku.
+Karolina napisała u nas cztery węzły RROS2 w C plus plus, między innymi filtr danych z enkoderów
+i węzeł nadzorujący stan baterii. Każdy z nich przed włączeniem do głównej gałęzi poprawialiśmy w
+zespole, a dwa pżepisałem prawie w całości. W filtrze enkoderów funkcja zwracała referencję do
+zmiennej lokalnej, przez co prędkości na robocie były losowe, a w symulacji akurat działało.
+Zapytałem ją przy przeglądzie, dlaczego funkcja nie zwraca kopii. Odpowiedziała, że przecież
+zwraca wskaźnik, zapisany po prostu z ampersandem. Wskaźnik i referencję traktuje jak dwa
+zapisy tego samego.
+Drugi powtarzający się problem to zasoby. Pamięć przydzielała przez new i nie zwalniała a muteks
+blokowała i odblokowywała ręcznie, więc wyjątek w środku funkcji zawieszał węzeł. Kiedy
+zaproponowałem std::lock_guard i inteligentne wskaźniki, zapytała, co to ma wspólnego z RAII.
+Tłumaczyłem to dwa razy, przy kolejnym węźle błąd wrócił.
+Jej zmiany w C++ mają teraz w repozytorium obowiązkowo mnie jako recenzenta. Dla kodu w
+Pythonie takiej reguły nie ustawiałem.
+Marcin Błaszczyk
+Starszy programista C++

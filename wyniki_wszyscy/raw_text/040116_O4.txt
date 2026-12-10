@@ -1,0 +1,25 @@
+Katowice, 27 października 2026
+Opinia o pracy Joanny Kalinowskiej w Nova Automotive
+Systems
+Joanna Kalinowska pracowała w moim dziale od lipca 2019 do sierpnia 2025 roku przy
+analizach bezpieczeństwa sterowników układów kierowniczych. Opinię piszę na jej
+prośbę i opisuję jej pracę tak jak ją widziałam.
+Przy projekcie wspomagania kierownicy Joanna przygotowywała drzewa błędów dla
+sterownika z poziomem ASIL D. Drzewa były staranne i formalnie kompletne, ale bu‐
+dowała je na wzorcach z wcześniejszych projektów kolumny kierowniczej i niewiele w
+nich zmieniała.
+Nie przeprowadziła analizy przyczyn wspólnych. Dwa kanały czujnika momentu miały
+wspólne zasilanie i wspólne źródło zegara, a w drzewie występowały jako niezależne
+gałęzie. Zwracałam jej na to uwagę , ale zajęła się tym dopiero po uwagach audytora
+klienta.
+Audytor zglosil do analiz kilkanascie uwag. Poprawki przygotowalo w trzy tygodnie
+dwoch starszych inzynierow razem ze mna, a Joanna uzupelniala dokumentacje i aktu‐
+alizowala powiazania w Polarionie. Audyt zamknelismy bez niezgodnosci glownych,
+ale nie traktuje tego jako jej osobistego osiagniecia.
+Joanna dotrzymuje terminów i dobrze zna treść ISO26262. Po tamtym audycie, aż do jej
+odejścia z działu w sierpniu 2025 roku, karzde przygotowane przez nią drzewo błędów
+przeglądałam osobiście, zanim trafiło do klienta.
+Nova Automotive Systems Sp. z o.o.
+ul. Bażantów 8, 40-668 Katowice
+Katarzyna Walczak
+Kierownik działu bezpieczeństwa funkcjonalnego

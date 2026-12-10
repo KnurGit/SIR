@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+Oskar Wisniewski <o.wisniewski@sensotech.example>
+rekrutacja@autonotech.example
+2026.10.23
+opinia o Agnieszce
+Witam,
+pisze opinie na prosbe dzialu HR. Wspolpracuje z Agnieszka przy firmware do naszych
+sterownikow. Jej wiedza o sprzecie jest duza, ale firmware, ktore pisze, jest trudne w
+utrzymaniu: brak testow, duze funkcje, globalne zmienne i kopiowanie kodu miedzy projektami.
+Przy integracji z naszym oprogramowaniem kilka razy zmienila interfejs CAN-FD bez
+informowania zespolu, co skonczylo sie dniami debugowania. Na uwagi odpowiada, ze 'firmware
+jest jej', a my mamy sie dostosowac. Komunikacja z zespolem software jest wiec najslabszym
+punktem.
+FreeRTOS zna w podstawowym zakresie, Zephyra nie uzywala w zadnym projekcie, ktory znam.
+Bootloader, ktory ma w CV, byl w duzej czesci oparty na gotowym przykladzie producenta.
+Nie chce przekreslac jej kandydatury – w czesci sprzetowej jest naprawde dobra – ale do
+zespolu, gdzie wymagana jest scisla wspolpraca HW/SW, polecilbym ja z zastrzezeniami.
+Na koniec: jesli chodzi o terminowosc i zaangazowanie, nie mam zastrzezen – Agnieszka bardzo
+duzo pracuje i zalezy jej na jakosci produktow.
+--
+Oskar Wisniewski
+Embedded Software Developer
+SensoTech Electronics

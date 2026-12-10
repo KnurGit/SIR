@@ -1,0 +1,29 @@
+W Studenckim Kole Naukowym Robotyki na Politechnice Łódzkiej
+OPINIA
+26 października 2026
+Na prośbę rekrutera przedstawiam opinię o osobie: Natalia Sikora. Pracowaliśmy
+razem w Studenckim Kole Naukowym Robotyki na Politechnice Łódzkiej od
+września 2024 do marca 2026 r.; moja rola: kolega z projektu. Nie mam powodów,
+by cokolwiek ukrywać, więc napiszę wprost, jak oceniam tę współpracę
+Dwie rewizje płytki wymagały poprawek ręcznych, ponieważ Natalia nie sprawdziła
+rozstawu złącz z kartą katalogową . To nie był jednorazowy przypadek, lecz
+powtarzający się wzorzec, który wpływał na pracę całego zespołu.
+Jeśli chodzi o cechy osobiste, Natalia zdarza się jej pomijać szczegóły, przez co
+potrzebne były poprawki, a także krytykę przyjmuje defensywnie i uwagi
+wprowadza dopiero po czasie. W codziennej pracy przekładało się to na
+konieczność dodatkowej kontroli i częstego tłumaczenia tych samych rzeczy. W
+projekcie „Sterownik silników BLDC” oczekiwany zakres (projekt płytki z mostkiem
+H, pomiarem prądu i komunikacją CAN oraz oprogramowanie na STM 32) został
+wykonany z opóźnieniem względem harmonogramu.
+Trzeba oddać, że Natalia bardzo czytelnie opisuje rozwiązania techniczne, a jej
+notatki z przeglądów można traktować jak dokumentację, i to jest wyraźny plus.
+Niestety, nie równoważy on problemów z organizacją pracy i jakością, które
+opisałem powyżej.
+Podsumowując: nie poleciłbym tej osoby na stanowisko wymagające
+samodzielności, na przykład Inżynier elektroniki i systemów wbudowanych, bez
+okresu próbnego i bliskiego nadzoru. Mogę natomist sobie wyobrazić jej pracę w
+zespole, w którym ktoś doświadczony na bieżąco weryfikuje wyniki. W razie pytań –
++48 684 376 875.
+dr hab. inż. Marek Cieślak
+kolega z projektu
+tel. +48 684 376 875

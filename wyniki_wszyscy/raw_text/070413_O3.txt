@@ -1,0 +1,17 @@
+Opinia – Kacper L.
+2026/10/21
+Jestem liderem zespolu oprogramowania robotycznego w VisionDrive i to ja formalnie kieruje
+zespolem, w ktorym pracuje Kacper. Zostalem poproszony o opinie i chce wyjasnic kilka kwestii.
+Kacper nie jest liderem zespolu percepcji – takie stanowisko w naszej firmie nie istnieje. Jest seniorem i
+nieformalnym mentorem dla dwoch osob, co doceniam, ale w CV opisuje to jako kierowanie zespolem
+pieciu osob.
+Integracje percepcji z ROS2 wykonywal moj zespol. Kacper dostarcza modele i skrypty inferencji w
+Pythonie; z ROS 2 pracuje w ograniczonym zakresie i zdarzalo sie, ze jego wezly blokowaly executor, bo
+nie rozumial modelu watkow. Kod w C++ pisze rzadko.
+Ma tez tendencje do rozpoczynania nowych eksperymentow zamiast domykania zadan produkcyjnych.
+Dwa razy przesunelismy wydanie, bo model nie byl gotowy, mimo wczesniejszych zapewnien.
+Jako specjalista od modeli – bardzo dobry. Jako inzynier ROS do zespolu produkcyjnego – wymagalby
+jeszcze duzo pracy.
+Bartlomiej Czerwinski
+Robotics Software Lead
+VisionDrive AI

@@ -1,0 +1,42 @@
+Kamil Grabowski
+Katowice
+tel. (+48) 602117493
+Kamil.grabowski.fusa@example.com
+Katowice, 19-10-2026
+Zespół Rekrutacyjny
+Projekt NAVIGATOR – zespół R&D
+pojazdu autonomicznego
+Dotyczy: aplikacji na stanowisko Inżynier Safety / ISO 26262
+Szanowni Państwo,
+Z dużym zainteresowaniem przeczytałem ogłoszenie o naborze do zespołu R&D
+budującego autonomiczny pojazd testowy i chciałbym zaaplikować na
+stanowisko: Inżynier Safety / ISO 26262. Bezpieczeństwo funkcjonalne
+zainteresowało mnie już na studiach, kiedy w pracy magisterskiej
+przygotowywałem analizę HARA dla systemu automatycznego parkowania. Od
+tamtej pory pracuję przy analizach dla klientów motoryzacyjnych i chciałbym w
+końcu uczestniczyć w projekcie od początku do końca, zamiast przygotowywać
+pojedyncze dokumenty dla zewnętrznych firm.
+Obecnie pracuję w SafeDrive Consulting sp. z o.o. na stanowisku: Safety
+Engineer. Odpowiadam tam przede wszystkim za przygotowywanie analiz HARA i
+FMEA dla klientów automotive oraz tworzenie wymagań bezpieczeństwa
+funkcjonalnego. Wcześniej, w FlowLogic Automation sp. z o.o., odpowiadałem za
+programowanie sterowników PLC. W SafeDrive Consulting przygotowałem
+analizę HARA i FMEA dla układu hamulcowego dostawcy Tier 2, obejmującą
+ponad 200 trybów awarii. Jestem certyfikowanym inżynierem bezpieczeństwa
+funkcjonalnego według ISO26262, co pozwala mi samodzielnie przygotowywać i
+weryfikować dokumentację.
+Znam normę ISO 26262 oraz normy maszynowe ISO 13849 i ISO 12100.
+Przeprowadzam analizy HARA, FMEA i analizę drzewa niezdatności. Pracuję w
+narzędziach APIS IQ-FMEA oraz medini analyze. Zależy mi na tym, aby
+rozwiązania, nad którymi pracuję, były dobrze udokumentowane i zrozumiałe dla
+całego zespołu, a nie tylko dla autora.
+Mogę rozpocząć pracę po miesięcznym okresie wypowiedzenia. Jestem gotów
+pracować stacjonarnie i brać udział w testach.
+Dobrze odnajduję się w zespołach, w których obowiązuje przegląd kodu i
+dokumentowanie decyzji projektowych. Uważam, że w systemach krytycznych
+dla bezpieczeństwa to nie biurokracja, tylko warunek, żeby pojazd w ogóle mógł
+wyjechać na tor.
+Liczę na to, że moje doświadczenie okaże się przydatne w projekcie, i z
+przyjemnością przedstawię je szerzej podczas rozmowy.
+Z wyrazami szacunku
+Kamil Grabowski

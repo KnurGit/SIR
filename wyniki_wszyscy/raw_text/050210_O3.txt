@@ -1,0 +1,26 @@
+AutoVision Systems S.A.
+OPINIA WSPÓŁPRACOWNIKA
+Dotyczy
+Wystawiający
+Relacja
+Okres współpracy
+Data
+Marcin Jankowski
+Paulina Serafin, Kierowniczka zespołu walidacji
+kierowniczka zespołu walidacji
+06/2019 – 06/2022
+09/09/26
+Na prośbę zespołu rekrutacyjnego przekazuję swoją opinię o współpracy z kandydatem: Marcin
+Jankowski. Pracowaliśmy w jednym zespole, a ja występowałam w roli: kierowniczka zespołu walidacji.
+Chcę być rzetelna, dlatego poza mocnymi stronami wskażę też problemy, które realnie utrudniały pracę.
+Z Marcinem współpracowałam przy walidacji modułu detekcji 3D. Moduł był technicznie zaawansowany,
+ale zespół Marcina regularnie dostarczał nowe wersje bez kompletu dokumentacji i bez wyników testów
+regresyjnych, co wydłużało walidację nawet o kilka tygodni. Prośby o uzupełnienie dokumentacji Marcin
+traktował jako biurokrację. Kilkukrotnie eskalowałam ten problem do kierownictwa projektu. Doceniam
+jego wiedzę, jednak w projekcie z wymaganiami bezpieczeństwa takie podejście byłoby dużym ryzykiem.
+Mam nadzieję, że te uwagi pomogą w rzetelnej ocenie. Warto zweryfikować w praktyce poziom, który
+Pan Marcin deklaruje w dokumentach aplikacyjnych, bo w mojej ocenie różni się on od tego, co
+obserwowałam w codziennej pracy.
+Paulina Serafin
+Kierowniczka zespołu walidacji
+AutoVision Systems S.A. | dokument wygenerowany na potrzeby procesu rekrutacyjnego

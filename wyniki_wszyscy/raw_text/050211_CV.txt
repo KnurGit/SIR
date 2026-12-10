@@ -1,0 +1,51 @@
+EWA KWIATKOWSKA
+Test Engineer HIL/SIL
+tel: +48 535 806 241
+mail: ewa.kwiatkowska.qa@example.com
+miasto: Łódź
+[ PROFIL ]
+------------------------------------------------------------
+Inżynierka testów z doświadczeniem w testach HIL i SIL sterowników samochodowych.
+Automatyzuję testy w Pythonie i ECU-TEST. Jestem gotowa do pracy w weekendy i na
+wyjazdy na tor testowy, także dwutygodniowe.
+[ PRACA ]
+------------------------------------------------------------
+09/2022 – obecnie Test Engineer HIL/SIL @ CarSoft Engineering sp. z o.o., Łódź
+- tworzenie i utrzymywanie testów automatycznych HIL w ECU-TEST
+- przygotowywanie środowiska SIL z modelami w Simulinku
+- analizowanie wyników testów i zgłaszanie błędów w Jira
+- przygotowywanie raportów pokrycia wymagań
+07/2021 – 12/2021 Stażystka – laboratorium EMC @ MotoTest Łódź sp. z o.o., Łódź
+- wspieranie testów kompatybilności elektromagnetycznej
+- przygotowywanie wiązek pomiarowych
+[ NAUKA ]
+------------------------------------------------------------
+marzec 2021 – lipiec 2022 Politechnika Łódzka, Wydział Elektrotechniki, Elektroniki,
+Informatyki i Automatyki
+Automatyka i Robotyka (mgr inż.)
+Praca dyplomowa: Środowisko SIL do testów regresyjnych sterownika ACC
+październik 2017 – luty 2021 Politechnika Łódzka, Wydział Elektrotechniki, Elektroniki,
+Informatyki i Automatyki
+Mechatronika (inż.)
+Praca dyplomowa: Stanowisko HIL do testowania sterownika ABS
+[ PROJEKTY ]
+------------------------------------------------------------
+* SIL dla sterownika ACC: 300 przypadków testowych, pokrycie wymagań 96%
+* Framework testów regresyjnych: pytest + raporty HTML, uruchamiany co noc
+* HIL dla ABS (praca inżynierska): Arduino Due + Simulink Real-Time
+[ SKILLS ]
+------------------------------------------------------------
+testy: HIL, SIL, MIL / ECU-TEST, CANoe / dSPACE ControlDesk
+programowanie: Python (pytest) / CAPL / MATLAB / Simulink
+narzędzia: Jira, Confluence / Git / Jenkis
+[ JĘZYKI ]
+------------------------------------------------------------
+- angielski – B2
+[ INNE ]
+------------------------------------------------------------
+- ISTQB Certified Tester Foundation Level (2023)
+- ISTQB Automotive Software Tester (2024)
+- Prawo jazdy kat. B
+- hobby: taniec towarzyski, fotografia
+Zgodnie z art. 6 ust. 1 lit. a RODO wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia
+rekrutacji na aplikowane przeze mnie stanowisko.

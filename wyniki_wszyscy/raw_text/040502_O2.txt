@@ -1,0 +1,21 @@
+Re: prosba o opinie - A. Nowicka
+Od:
+Do:
+Data:
+Temat:
+Pawel Sroka (koordynator sekcji software, Kolo „Kinematyka”)
+rekrutacja-zespol@example.com
+31 paź 2026, 09:12
+Re: prosba o opinie - A. Nowicka
+Czesc,
+odpowiadam na prosbe o opinie o Oli. Jest w kole od roku i trzeba przyznac ze jest bardzo dokladna, testy
+pisze lepiej niz ktokolwiek u nas. Mam jednak zastrzezenia co do jej poziomu technicznego w kontekscie roli
+planowania trajektorii w realnym pojezdzie.
+Ola dopiero uczy sie ROS-a. Przez pierwsze miesiace nie potrafila samodzielnie zbudowac paczki w colcon
+ani skonfigurowac launch file, za kazdym razem prosila kogos o pomoc. Jej planer RRT dziala tylko w
+naszym uproszczonym symulatorze 2D w czystym Pythonie, nigdy nie byl zintegrowany z ROS2 ani
+testowany na robocie. C++ zna bardzo slabo.
+Dodatkowo kiedy cos idzie nie tak przed terminem, Ola mocno sie stresuje i potrzebuje duzo wsparcia. Na
+zadnym wyjezdzie z nami nie byla. Mysle ze jako tester albo osoba od jakosci bylaby super, ale na
+samodzielnego inzyniera planowania jest jeszcze za wczesnie.
+Pozdrawiam, Pawel

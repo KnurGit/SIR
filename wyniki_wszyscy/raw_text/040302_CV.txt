@@ -1,0 +1,58 @@
+Natalia Kubiak
+Junior Robotics Engineer | ROS 2 | Python
+📞 512 908 331
+natalia.kubiak@student.prz.edu.pl
+Rzeszów
+linkedin.com/in/nkubiak
+github.com/natkub
+O mnie
+Absolwentka Automatyki i Robotyki na Politechnice Rzeszowskiej, obecnie studentka II stopnia. Od 3 lat w kole naukowym
+budującym łaziki marsjańskie – finalistka European Rover Challenge. Na codzień programuję w Pyhton i ROS 2, interesuję
+się nawigacją autonomiczną i SLAM. Szukam pierwszej pracy na pełen etat w zespole R&D.
+Doświadczenie
+Junior Robotics Developer (1/2 etatu)
+AgroBotics Solutions, Jasionka
+rozwój węzłów ROS2 do sterowania robotem rolniczym (Python, rclpy)
+obsługa odbiornika GNSS RTK i integracja z robot_localization
+testy terenowe na polach doświadczalnych
+Stażystka R&D
+Aerospace Valley Lab, Rzeszów
+przygotowanie symulacji w Gazebo Classic
+skrypty do analizy logów z rosbag
+Edukacja
+Automatyka i Robotyka, studia II st.
+Politechnika Rzeszowska im. I. Łukasiewicza
+specjalność: Systemy autonomiczne
+Automatyka i Robotyka, inż.
+Politechnika Rzeszowska
+średnia 4.71, praca inż.: "System nawigacji łazika z wykorzystaniem Nav2"
+Umiejętności
+ROS: ROS 2 – zaawansowany (Humble), Nav2, robot_localization, slam_toolbox
+Języki: Python (bardzo dobrze), C++ (dobrze), MATLAB
+Narzędzia: Git, Docker, Gazebo, RViz2, Linux (Ubuntu 22.04)
+Sprzęt: Jetson Orin Nano, Raspberry Pi, STM32 (podstawy), LiDAR Ouster
+VII.2025 – obecnie
+07/2024 - 09/2024
+2025 – 2027 (w trakcie)
+2021 – 2025
+Projekty
+Łazik "Kosmonauta" – ERC 2024 – odpowiedzialna za
+autonomiczną nawigację, zespół zdobył miejsce w finale
+międzynarodowym
+ROS2 GNSS waypoint follower – pakiet open-source do
+jazdy po punktach GPS, ok. 60 gwiazdek na GitHub
+Hackathon Robotyczny 2023 – II miejsce – robot sortujący
+z wizją komputerową
+Certyfikaty i uprawnienia
+Szkolenie ROS-Industrial (online, 2024)
+Prawo jazdy kat. B (od 2021)
+Świadectwo operatora BSP A1/A3
+Języki obce
+Angielski: B2 (FCE 2020)
+Niemiecki: A1
+Dodatkowe informacje
+Gotowa do pracy w terenie i wyjazdów
+Dostępna od 01.03.2027, pełny etat po obronie lub
+elastycznie
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu
+Europejskiego i Rady (UE) 2016/679 (RODO).

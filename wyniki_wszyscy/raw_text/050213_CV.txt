@@ -1,0 +1,45 @@
+Joanna Piotrowska
+System Architect / Technical Lead
+Kraków | tel. +48664270958 | joanna.piotrowska.arch@example.com
+PROFIL ZAWODOWY
+Architektka systemów elektronicznych pojazdów z 13 letnim doświadczeniem. Prowadzę zespół projektujący architekturę
+sterowników ADAS. Łączę świat AUTOSAR z robotyką opartą na ROS 2.
+DOŚWIADCZENIE ZAWODOWE
+kwiecień 2017 –
+obecnie
+wrzesień 2013 –
+marzec 2017
+System Architect / Technical Lead
+ECU Systems Kraków sp. z o.o., Kraków
+• projektowanie architektury systemowej sterowników ADAS w AUTOSAR
+• prowadzenie zespołu ośmiu inżynierów
+• koordynowanie analiz bezpieczeństwa z zespołem safety
+• reprezentowanie firmy w rozmowach technicznych z klientami OEM
+Embedded Software Engineer
+AutoElectronic Polska sp. z o.o., Kraków
+• programowanie oprogramowania ECU w C zgodnie z MISRA
+• integrowanie stosu AUTOSAR Classic
+WYKSZTAŁCENIE
+X 2008 – VII 2013
+Elektronika (mgr inż.)
+Akademia Górniczo-Hutnicza w Krakowie, Wydział Informatyki, Elektroniki i Telekomunikacji
+• Praca dyplomowa: Rozproszony system sterowania pojazdem z magistralą FlexRay
+PROJEKTY
+Platforma ADAS L2+ – architektura dla czterech kamer i radaru, ASIL B
+Migracja do AUTOSAR Adaptive – koncepcja i prototyp
+Robot mobilny – projekt R&D z uczelnią – integracja sterownika z robotem na ROS 2
+UMIEJĘTNOŚCI
+Architektura: AUTOSAR Classic i Adaptive, SysML / Capela, ROS 2 – bardzo dobra znajomość
+Bezpieczeństwo: ISO 26262 (TÜV FS Engineer), SOTIF – podstawy
+Programowanie: C, C++, Python
+JĘZYKI OBCE
+angielski – C1
+niemiecki – C1
+CERTYFIKATY I UPRAWNIENIA
+• TÜV Rheinland Functional Safety Engineer (2018)
+• iSAQB CPSA-F (2020)
+• Prawo jazdy kat. B
+ZAINTERESOWANIA
+narciarstwo, ceramika
+Wyrażam zgodę na przetwarzanie danych osobowych zawartych w niniejszym dokumencie do realizacji procesu rekrutacji zgodnie z Rozporządzeniem (UE) 2016/679 z
+27.04.2016 r.

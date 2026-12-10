@@ -1,0 +1,28 @@
+Opinia o przebiegu współpracy
+Dotyczy: Alicja Wrona
+Nadawca: Marek Malik
+Rzeszów, 10 listopada 2026 r.
+Osoba opiniowana: Alicja Wrona. Przekazuję krytyczną opinię po współpracy przy zadaniach
+w RoboSzlak Lab. Nie podważam wszystkich osiągnięć tej osoby, ale wskazuję rozbieżność
+ważną dla przypisania roli Inżynier ROS. Przy przeglądzie kodu Alicja nie wyjaśniła czasu
+życia obiektu przechwyconego przez referencję. Poprawka działała wyłącznie przy jednym
+executorze, a test wielowątkowy przygotowała inna osoba. Ten konkretny epizod nie
+odpowiada deklaracji eksperckiej znajomości całego C++.
+W CV znajduje się deklaracja: „C++17 oceniam na poziomie eksperckim 5/5.”. Moja ocena
+tego samego obszaru jest następująca: W zadaniu z czasem życia obiektów poziom C++
+oceniam na 2/5. Opis odnoszę do stanu na 10 listopada 2026 r., czyli tej samej daty co
+aplikacja. Nie jest to porównanie z odległym etapem kariery ani skutkiem późniejszej zmiany
+wymagań. Rozbieżność ujawniła się podczas uzgadniania odpowiedzialności lub sprawdzania
+zadania, a nie w prywatnej rozmowie bez związku z projektem.
+Przed powierzeniem samodzielnej odpowiedzialności należałoby sprawdzić właśnie ten
+obszar. Pozostałe elementy projektu mogły być wykonane poprawnie, lecz nie zmienia to
+opisanej rozbieżności. Moja ocena nie jest oceną charakteru człowieka ani całej kariery;
+dotyczy deklaracji istotnej przy planowaniu konkretnego zadania w zespole.
+W projekcie UGV taki punkt wymaga omówienia z osobą prowadzącą rekrutację techniczną.
+Inni autorzy mogą opisywać dobre rezultaty z pozostałych obszarów, ponieważ zakres ich
+obserwacji był inny. Moja opinia dotyczy wyłącznie opisanego zdarzenia i nie potwierdza
+deklaracji w tym konkretnym zakresie.
+Marek Malik
+współpracownik techniczny
+040201 | Materiał syntetyczny do ćwiczenia SIR
+1

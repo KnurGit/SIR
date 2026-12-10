@@ -1,0 +1,15 @@
+Notatka rekrutera – rozmowa wstępna (video)
+Kandydat: Rahul Mehta | prowadząca: Monika Kaczmarczyk | 10.11.2026, 16:00–16:40 | język rozmowy: angielski
+Kandydat bardzo dobrze przygotowany, komunikuje się płynnie i precyzyjnie po angielsku.
+Przekonująco opisał budowę stanowiska HIL oraz automatyzację testów regresyjnych – podawał
+konkretne przykłady błędów wykrytych dzięki testom. Dobrze rozumie rolę inżyniera integracji w
+zespole interdyscyplinarnym.
+Próba rozmowy po polsku (deklarowany poziom B1): kandydat przedstawił się kilkoma prostymi
+zdaniami, ale nie był w stanie odpowiedzieć na pytanie o obecną pracę – szacuję poziom A1/A2.
+Kandydat sam przyznał, że „B1 to cel na przyszły rok”.
+Lokalizacja i formalności: obecnie Berlin, przeprowadzka do Polski planowana na 2027 r. (Wrocław
+lub Poznań), do tego czasu praca zdalna z wyjazdami. Prawo jazdy – indyjskie; kandydat nie wiedział,
+czy jest honorowane w Polsce, zadeklarował, że sprawdzi. Dostępność od lutego 2027.
+Rekomendacja: przekazać do etapu technicznego. Zweryfikować rzeczywisty udział w testach
+terenowych (zadanie: plan kampanii testowej) oraz kwestię prawa jazdy, jeśli rola wymaga
+samodzielnych dojazdów na tereny testowe.

@@ -1,0 +1,21 @@
+NordWave IoT sp. z o.o.
+al. Grunwaldzka 472, 80-309 Gdańsk
+Gdańsk, 21.10.2026
+REKOMENDACJA
+Z przyjemnością polecam Piotra Mazura, który od marca 2023 roku jest jednym z kluczowych
+inżynierów embedded w NordWave IoT. Piotr odpowiada za firmware naszego najważniejszego
+produktu – trackera LTE-M opartego na nRF9160.
+Piotr znakomicie radzi sobie z Zephyrem i stosem komunikacyjnym, wdrożył bezpieczne
+aktualizacje FOTA z MCUboot i wydłużył czas pracy urządzenia na baterii o ponad 40%. Jest
+dociekliwy i nie odpuszcza, dopóki nie znajdzie przyczyny problemu.
+Bardzo dobrze komunikuje się z zespołem chmury i aplikacji mobilnej – potrafi wytłumaczyć
+ograniczenia urządzenia i zaproponować kompromis.
+Jest też aktywny w społeczności open source, co przekłada się na jakość jego kodu i
+dokumentacji.
+Polecam go z pełnym przekonaniem na stanowisko inżyniera systemów wbudowanych.
+Dodam, że Piotr chętnie dzieli się wiedzą – prowadził w firmie serię wewnętrznych prezentacji o
+Zephyrze i o programowaniu mikrokontrolerów w Rust, które spotkały się z dużym
+zainteresowaniem także osób spoza zespołu embedded. Jego odejście byłoby dla nas odczuwalną
+stratą.
+Marcin Okoń
+CTO

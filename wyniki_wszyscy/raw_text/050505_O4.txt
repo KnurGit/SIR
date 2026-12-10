@@ -1,0 +1,16 @@
+[wiadomosc z formularza "opinia o kandydacie" / 2026-11-06 23:15]
+Imie i nazwisko: Szymon Bielecki
+Relacja: kolega z zespolu studenckiego (projekt "AGH Rover", 2021-2022)
+Tresc:
+Tomek byl w naszym zespole odpowiedzialny za sterowanie napedami lazika na zawody
+European Rover Challenge. Musze niestety napisac ze wspolpraca nie byla najlepsza. Termin
+oddania regulatora predkosci dla kol przesuwal sie 3 razy, a na tydzien przed zawodami
+okazalo sie ze ma tylko model w Simulinku i nic co mozna wgrac na sterownik. W koncu
+regulator PID napisal na szybko kolega od elektroniki, w C na STM32, i to na nim
+pojechalismy.
+Tomek czesto mowil ze rozwiazanie jest "nieoptymalne" i krytykowal innych, ale sam rzadko
+przychodzil na testy do warsztatu w weekendy. Nie umial sie tez dogadac z mechanikami -
+jak cos nie pasowalo do jego modelu to uwazal ze to wina konstrukcji. Na spotkaniach malo
+mowil, a potem pisal dlugie maile z uwagami.
+Wiem ze teraz robi doktorat i pewnie duzo sie nauczyl, ale z mojego doswiadczenia praca z
+nim w projekcie "na czas" byla trudna. Wiedze teoretyczna ma ogromna, to trzeba przyznac.

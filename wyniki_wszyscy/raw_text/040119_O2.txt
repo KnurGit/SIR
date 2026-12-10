@@ -1,0 +1,30 @@
+Od:
+Firma:
+Data:
+Temat:
+Karolina Stępień, Inżynier percepcji
+Polfield Robotics Sp. z o.o.
+4 listopada 2026
+Opinia o współpracy z Michałem Czarneckim
+Jestem inzynierem percepcji w Polfield Robotics. Z Michalem pracuje od jego przyjscia do firmy, bo
+moje modele wykrywania przeszkod testujemy w tym samym potoku co nawigacje.
+Michał jest bardzo dobry we wszystkim, co dotyczy infrastruktury. Samej symulacji jednak nie budował.
+Scena w Isaac Sim, której używamy w testach , to przykładowe otoczenie dostarczone przez
+producenta, z podmienionym modelem naszej maszyny.
+Model pola w Gazebo Sim czyli rzędy roślin, nierówny teren i przeszkody, przygotowali w 2023 roku Ola
+i Tomek z zespołu symulacji. Michał spiął obie symulacje z CI: uruchamia je w kontenerach, zbiera
+wyniki i publikuje raporty z regresji przy każdym merge request. To potrzebna praca, ale inna niż
+tworzenie środowiska symulacyjnego.
+Odczułam to w tym roku, kiedy potrzebowałam w symulacji kamery z realistycznym szumem i
+zmiennym oświetleniem, żeby przetestować model przy zachodzie słońca. Michał odesłał mnie do
+zespołu symulacji, a że ten był zajęty, pżez miesiąc nikt nie zmienił parametrów czujnika w scenie Isaac
+Sim. W końcu zrobiłam to sama z dokumentacją. Pytania o poślizg kół na mokrej glebie w Gazeebo
+Michał też przekazuje dalej.
+Z potoku i wdrożeń, które przygotował Michał, korzystam codziennie i działają. O kamerę powinnam
+była zadbać sama wcześniej: zamiast czekać miesiąc na zespół symulacji, mogłam od razu usiąść z
+dokumentacją Isaac Sim.
+Karolina Stępień
+Inżynier percepcji
+Polfield Robotics Sp. z o.o.
+ul. Klecińska 125, 54-413 Wrocław
+Wrocław

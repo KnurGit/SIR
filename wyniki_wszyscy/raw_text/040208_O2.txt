@@ -1,0 +1,38 @@
+UGV
+Autor
+Marek Zięba
+współpracownik
+techniczny
+Katowice, 10
+listopada 2026 r.
+Opinia o przebiegu współpracy
+Hubert Sowa
+Osoba opiniowana: Hubert Sowa. Przekazuję krytyczną opinię po współpracy
+przy zadaniach w Sterownik Delta. Nie podważam wszystkich osiągnięć tej
+osoby, ale wskazuję rozbieżność ważną dla przypisania roli Inżynier
+Elektronik / Systemów Wbudowanych. W CV Hubert deklaruje pełną
+samodzielność w FreeRTOS. W czasie przeglądu pomylił sekcję krytyczną z
+mutexem i wprowadził oczekiwanie blokujące do obsługi przerwania.
+Poprawną organizację zadań przygotował dopiero po szczegółowych
+wskazówkach.
+W CV znajduje się deklaracja: „FreeRTOS: pełna samodzielność, poziom 5/5.”.
+Moja ocena tego samego obszaru jest następująca: W ocenianym zadaniu z
+FreeRTOS samodzielność wynosiła 2/5. Opis odnoszę do stanu na 10
+listopada 2026 r., czyli tej samej daty co aplikacja. Nie jest to porównanie z
+odległym etapem kariery ani skutkiem późniejszej zmiany wymagań.
+Rozbieżność ujawniła się podczas uzgadniania odpowiedzialności lub
+sprawdzania zadania, a nie w prywatnej rozmowie bez związku z projektem.
+Rozbieżność miała znaczenie przy rozdzielaniu odpowiedzialności, dlatego
+nie traktuję jej jako drobnej różnicy sformułowań. Oczekuję jednoznacznego
+wyjaśnienia, jaki zakres można powierzyć bez dodatkowego wsparcia. Do
+czasu wyjaśnienia nie potwierdzam wskazanej deklaracji z CV, nawet jeśli
+inne zadania zakończyły się poprawnie.
+W projekcie UGV taki punkt wymaga omówienia z osobą prowadzącą
+rekrutację techniczną. Inni autorzy mogą opisywać dobre rezultaty z
+pozostałych obszarów, ponieważ zakres ich obserwacji był inny. Moja opinia
+dotyczy wyłącznie opisanego zdarzenia i nie potwierdza deklaracji w tym
+konkretnym zakresie.
+Marek Zięba
+współpracownik techniczny
+040208 | Materiał syntetyczny do ćwiczenia SIR
+1

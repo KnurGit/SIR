@@ -1,0 +1,23 @@
+Tomasz Zieliński
+t.zielinski@example.com
+Lublin, 12 listopada 2026 r.
+Zespół projektowy – rekrutacja
+Dotyczy: aplikacja na stanowisko Inżynier Integracji i Testów Poligonowych
+Szanowni Państwo, odpowiadam na ogłoszenie dotyczące stanowiska Inżyniera Integracji
+i Testów Poligonowych. Od pięciu lat uczestniczę w uruchamianiu pojazdów
+bezzałogowych i organizuję testy w terenie, więc czuję, że ta rola jest najlepiej
+dopasowana do moich umiejętności i oczekiwań.
+W firmie DroneField zaplanowałem i przeprowadziłem ponad sześćdziesiąt wyjazdów
+testowych w różnych warunkach pogodowych. Odpowiadam za przygotowanie
+scenariuszy, sprawdzenie sprzętu przed wyjazdem, zapis danych z sensorów oraz
+sporządzanie raportów dla zespołu programistów i konstruktorów. Zintegrowałem między
+innymi odbiornik GPS RTK, jednostkę IMU i lidar, a w pracy używam ROS i skryptów w
+Pythonie do analizy logów. Dzięki temu programiści dostają od nas dane, na których mogą
+od razu pracować, a nie surowe pliki bez opisu. Zawsze po testach organizuję krótkie
+spotkanie z zespołem, na którym omawiamy wnioski i ustalamy, co należy poprawić przed
+następnym wyjazdem.
+Nie boje sie pracy w trudnych warunkach, w deszczu, mrozie czy upale, bo wiem, ze
+wlasnie wtedy wychodza prawdziwe problemy systemu. Mam prawo jazdy kategorii B i C,
+wiec moge samodzielnie prowadzic pojazd z laweta. Jestem dostępny od 1.12.2026, a
+okres wypowiedzenia wynosi 14 dni. Będę wdzięczny za zaproszenie na rozmowę.
+Z wyrazami szacunku, Tomasz Zieliński, tel. 600771305

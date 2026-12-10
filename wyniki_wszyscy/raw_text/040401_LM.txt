@@ -1,0 +1,22 @@
+Michał Bujas
+michal.bujas@example.com
+Gdańsk, 12 listopada 2026 r.
+Zespół projektowy – rekrutacja
+Dotyczy: aplikacja na stanowisko Inżynier ROS
+Szanowni Państwo, z dużym zainteresowaniem odpowiadam na ogłoszenie dotyczące stanowiska
+Inżyniera ROS w zespole projektowym budującym autonomicznego robota inspekcyjnego. Od
+ponad czterech lat zajmuję się oprogramowaniem robotów mobilnych i uważam, że moje
+doświadczenie dobrze odpowiada profilowi, którego Państwo poszukują.
+W obecnej firmie, Nordic Robotics, odpowiadam za stos nawigacyjny oparty o Robot Operating
+System oraz CPP. Zaprojektowałem węzły lokalizacji wykorzystujące fuzję danych z IMU,
+enkoderów i lidara, a także przeprowadziłem migrację projektu z ROS 1 do ROS 2, co skróciło czas
+reakcji układu sterowania o około 30%. Na co dzień pracuję w środowisku Linux, w kontenerach
+Docker i z systemem kontroli wersji Git, więc wdrożenie do Państwa zespołu nie powinno zająć
+dużo czasu. Wierzę, że systematyczne testy i przejrzysta architektura oprogramowania to podstawa
+niezawodnego robota.
+Szczegolnie cenie sobie prace w malych, interdyscyplinarnych zespolach, w ktorych programista
+rozmawia z mechanikiem i elektronikiem przy jednym stole. Chetnie wezme udzial w testach
+poligonowych i wyjazdach terenowych, poniewaz wlasnie tam najszybciej widac, czy napisany kod
+naprawde dziala. Jestem dostępny od 1 grudnia 2026 roku przy 30-dniowym okresie
+wypowiedzenia. Będę wdzięczny za możliwość spotkania i omówienia moich projektów.
+Z poważaniem, Michał Bujas, tel. 601-234-567

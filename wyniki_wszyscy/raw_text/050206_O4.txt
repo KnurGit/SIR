@@ -1,0 +1,20 @@
+Od: Monika Zak <monika.zak@microtechlab.example>
+Do: rekrutacja@navigator-projekt.example
+Data: 09-08-2026
+Temat: Opinia – Jakub Mazur
+Dzień dobry,
+Opinia zostala sporzadzona na potrzeby procesu rekrutacyjnego i ma charakter informacyjny.
+Przedstawiam w niej fakty dotyczace udzialu kandydata: Jakub Mazur w realizowanych przez
+nas pracach, bez formulowania rekomendacji.
+Jakub odbyl u nas trzymiesieczny staz wakacyjny w dziale prototypow. Zajmowal sie
+testowaniem plytek, lutowaniem elementow SMD oraz pomiarami. Wszystkie zaplanowane
+zadania wykonal, jedno z tygodniowym opoznieniem. Przestrzegal zasad BHP oraz ochrony
+przed wyladowaniami elektrostatycznymi. Staz zakonczyl sie wydaniem standardowego
+zaswiadczenia o odbyciu praktyki. W okresie wspolpracy nie odnotowano naruszen zasad
+bezpieczenstwa informacji ani procedur obowiazujacych w organizacji.
+Ogolnie wspolprace oceniam jako poprawna. Szczegolowe pytania techniczne warto skierowac
+do osob, ktore pracowaly bezposrednio przy kodzie lub sprzecie.
+Pozdrawiam,
+Monika Zak
+Kierownik projektow | MicroTech Lab sp. z o.o.
+Okres współpracy: lipiec 2023 – wrzesien 2023

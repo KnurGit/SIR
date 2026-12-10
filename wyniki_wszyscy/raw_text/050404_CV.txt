@@ -1,0 +1,57 @@
+Piotr Wiśniewski
+Konstruktor Mechanik / CAD
+Miasto
+E-mail
+Telefon
+Rola
+Poznań
+piotr.wisniewski@aurea-obudowy.pl
++48 512 640 778
+Konstruktor Mechanik / CAD
+PRACA
+Starszy konstruktor, Aurea Obudowy
+06.2011 – obecnie · Poznań
+– Obudowy masztu LiDAR, IP67, odlew i frezowanie, seria po pięćdziesiąt sztuk.
+– MES wspornika zderzaka. Raport w Matlaba, model w SolidWorkz.
+– Rozmieszczenie kamer pod pole widzenia, nie pod estetykę maski.
+– Certyfikat ISO 26262 uzyskany 2021-05-12.
+– Drobne płytki interfejsu sprawdzam w Alitum, nie projektuję ich sam.
+WYKSZTAŁCENIE
+Magister, mechanika i budowa maszyn
+Politechnika Poznańska. Uczelnia techniczna.
+2006–2011
+NARZĘDZIA
+CAD SolidWorks
+MES
+IP67 i uszczelnienia
+Angielski
+Niemiecki
+SEP do 1 kV
+Prawo jazdy kat. B
+PROJEKTY INŻYNIERSKIE
+Maszt IP67
+2022–2025
+– Obudowa głowicy, wymiana szyby bez zdejmowania całego masztu.
+– Próba szczelności i poprawka rowka pod uszczelkę.
+Studium pola widzenia
+2024
+– Ustawienie trzech czujników tak, żeby słupek maski nie wycinał pasa z przodu.
+5/5
+4/5
+5/5
+B1
+A2
+tak
+tak
+PROFIL
+Jestem konstruktorem obudów i mocowań. Przy osadzaniu czujników pracuję obok zespołu ROS, w
+umowie zapisanego jako Robot Operating System. Drobnych poprawek w C++17 nie prowadzę. Oddaję je
+1
+osobom od CPP. Sam nie piszę produkcyjnego C plus plus. Zostaję przy blasze, uszczelnieniu i przy tym, co
+widać w kadrze sensora.
+DANE DO UMOWY
+– Status: zatrudniony. Wypowiedzenie: 60 dni. Oczekiwania: 20–24 tys. zł brutto.
+– Relokacja: nie. Delegacje: do 25%. Paszport ważny. Poligon: tak, krócej niż tydzień.
+– Umowa: UoP, pełny etat, praca stacjonarna. Dojazd do 30 minut.
+– Uprawnienia SEP do 1 kV. Scrum: nie.
+2

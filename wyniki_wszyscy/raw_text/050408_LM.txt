@@ -1,0 +1,25 @@
+Aplikacja — inżynier safety / ISO 26262
+Jakub Dąbrowski · Bielsko-Biała · Bielsko-Biała, 9 września 2026
+Szanowni Państwo,
+ubiegam się o rolę inżyniera safety / ISO 26262. W BremSys od 2008-09-01 prowadzę safety case
+hamowania i odbiór u dostawcy. Szukam programu, w którym stan bezpieczny jest zaprojektowany, a nie
+dopisany po tym, jak pojazd już jeździ na pokaz.
+Z zespołem ROS stykam się tam, gdzie funkcja ma powiedzieć „nie wiem” i przejść w stan, który da się
+obronić. W umowie ich stos nazywa się Robot Operating System. Nie piszę w C++17. Na przeglądzie
+interfejsu widzę CPP i w piśmie do asesora każę rozwijać to do C plus plus, żeby nie było dwóch nazw.
+Mój warsztat to safety case, FMEA i audyt. Ślad trzymam w Polarjon, a starsze wymagania jeszcze w
+DOORSS. Certyfikat ISO 26262 mam. Certyfikat Scrum odnowiony i ważny, i od 2020 prowadzę safety
+case w rytmie, który u nas nazywają zwinnym, obok klasycznego podpisu na kamieniu milowym.
+Nie sprzedaję zwinności jako braku śladu. Sprint bez dowodu jest u mnie zatrzymany. Dostawca, który
+przysyła „wypełniony” szablon bez właściciela celu, wraca z listą. Dwa audyty hamowania zaliczyliśmy, bo
+otwarte punkty były zamknięte przed bramką. Tego chcę pilnować u Państwa, przy platformie, która ma
+percepcję, planer i stan bezpieczny w jednej architekturze.
+Jestem zatrudniony. Wypowiedzenie trwa 120 dni i nie będę udawał, że zejdę szybciej. Oczekuję 35–40
+tys. zł brutto, UoP, pełny etat, stacjonarnie, Bielsko-Biała jako baza, bez relokacji. Delegacje do 30%,
+paszport ważny. Angielski C1, niemiecki C1, prawo jazdy kategorii B. Na poligon jadę na odbiór procesu,
+nie w roli kierowcy testowego.
+Nie chcę wogole roli „safety w prezentacji”. Napewno chcę rolę, w której wolno zatrzymać bramkę. To
+bezpieczenstwo funkcji ma u mnie zostać przy dowodzie, nie przy haśle, i taki warunek proszę traktować
+poważnie już na pierwszej rozmowie. Drugi zapis telefonu: 603 900 214.
+Z poważaniem
+Jakub Dąbrowski

@@ -1,0 +1,18 @@
+prof. dr hab. inż. Jerzy Kamiński
+promotor rozprawy doktorskiej, Politechnika Warszawska
+30.11.2021
+OPINIA
+dotyczy: Piotr Zawadzki
+Dr inż. Piotr Zawadzki był doktorantem w mojej katedrze w latach 2017–2021. Jego rozprawa
+dotyczyła predykcyjnego sterowania trajektorią robota mobilnego z ograniczeniami i stanowi
+oryginalny wkład w tę dziedzinę. Autor opracował model dynamiki robota z uwzględnieniem
+poślizgu, zaprojektował regulator MPC oraz przeprowadził rozbudowane symulacje porównawcze z
+regulatorami PID i LQR.
+Warto podkreślić, że nie poprzestał na symulacjach: wdrożył swój algorytm na laboratoryjnym
+robocie czterokołowym, zmierzył opóźnienia obliczeń i zaproponował kompensację. Wyniki
+opublikował w czasopismach z listy JCR. Jest osobą bardzo analityczną i skrupulatną, potrafi
+precyzyjnie sformułować założenia oraz zweryfikować je pomiarami.
+Dr Zawadzki chętnie współpracuje z innymi zespołami i potrafi wyjaśniać zagadnienia teorii
+sterowania w sposób przystępny. Z całym przekonaniem polecam go do pracy w zespole budującym
+robota mobilnego, szczególnie na stanowisku odpowiadającym za sterowanie i estymację stanu.
+— prof. dr hab. inż. Jerzy Kamiński

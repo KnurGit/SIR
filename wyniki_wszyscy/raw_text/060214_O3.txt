@@ -1,0 +1,14 @@
+Opinia współpracownika — projekt kontraktowy AgroSense Robotics
+Autor: mgr inż. Marta Sokołowska (Senior Machine Learning Engineer)
+REFERENCJA ZESPOŁOWA Z PROJEKTU BADAWCZO-ROZWOJOWEGO
+Współpracowałam z Danielem przez kilka miesięcy przy projekcie klasyfikacji podłoża dla robota polowego i muszę
+stwierdzić, że Daniel ma silną tendencję do wyolbrzymiania swojego wkładu oraz poziomu zaawansowania. Mimo
+że w dokumentach opisuje się jako eksperta od głębokich sieci neuronowych i MLOps, w rzeczywistości miał
+poważne braki w podstawach wizji komputerowej, kalibracji kamer stereoskopowych oraz diagnostyce przeuczenia
+modeli.
+Podczas eksperymentów raportował zawyżone metryki skuteczności wynikające z błędnego podziału zbioru
+treningowego i walidacyjnego (data leakage), a po zwróceniu uwagi na błąd miał problem z jego samodzielnym
+skorygowaniem. Wymagał stałego nadzoru merytorycznego, a powierzone zadania wykonywał mało dokładnie,
+często pomijając obsługę przypadków brzegowych w danych z sensorów.
+mgr inż. Marta Sokołowska
+Starszy Inżynier Uczenia Maszynowego

@@ -1,0 +1,38 @@
+MB
+Michał Bujas
+Inżynier ROS
+michal.bujas@example.com | +48 601 234 567 | Gdańsk
+PROFIL
+Inżynier robotyki z 4-letnim doświadczeniem w tworzeniu
+oprogramowania dla robotów mobilnych w ROS 2. Specjalizuję się w
+nawigacji, lokalizacji i integracji sensorów.
+DOŚWIADCZENIE
+03.2021 – obecnie
+Młodszy inżynier robotyki, Nordic Robotics Sp. z o.o.
+Rozwój stosu nawigacyjnego Nav2 dla robota inspekcyjnego
+Fuzja IMU, enkoderów i lidara (robot_localization)
+Migracja projektu z ROS 1 do ROS 2
+07.2020 – 09.2020
+Praktykant, Instytut Maszyn Przepływowych PAN
+Programowanie sterownika manipulatora w C++
+PROJEKTY
+Autonomiczny robot inspekcyjny
+Nawigacja w pomieszczeniach, mapowanie SLAM, testy na hali 2000 m².
+Koło naukowe robotyki
+Kapitan zespołu na zawodach European Rover Challenge.
+UMIEJĘTNOŚCI
+ROS 2 (Humble, Iron) – poziom ekspercki
+C++17 – poziom ekspercki
+Pytom – dobry
+Linuxx, Docker, Git
+Gazebo, RViz, rosbag
+WYKSZTAŁCENIE
+2016–2021
+Politechnika Gdańska, Automatyka i
+Robotyka, tytuł magistra inżyniera
+2012–2016
+I LO w Gdyni, profil matematyczno-
+fizyczny
+JĘZYKI I INNE
+Angielski: C1
+Certyfikat: ROS 2 Developer (2022)

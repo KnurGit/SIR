@@ -1,0 +1,16 @@
+Katowice, 31.10.2026 r.
+Opinia o współpracowniku
+Poproszono mnie o opinię na temat Kacpra Nowickiego, z którym współpracuję w Spectra AMR od
+2023 roku. Odpowiadam za warstwę sterowania i integrację, więc często przejmuję kod nawigacji do wersji
+produkcyjnej.
+Algorytmicznie Kacper jest bardzo dobry, ale jego deklarowana znajomość C++ na poziomie
+eksperckim nie pokrywa się z moimi obserwacjami. Moduły, które pisze w C++, to zwykle przepisane
+jeden do jednego skrypty z Pythona: kopiowanie dużych struktur przez wartość, brak przemyślanego
+zarządzania pamięcią, problemy z wielowątkowością w executorach ROS 2. Kilka jego węzłów musiałem
+refaktoryzować, bo nie mieściły się w budżecie czasowym pętli sterowania.
+Kacper niechętnie jeździ do klientów i bywa trudno dostępny, kiedy robot ma problem na hali –
+woli analizować logi zdalnie. Przy wdrożeniach to bywa uciążliwe. Na spotkaniach rzadko się odzywa,
+a ustalenia musimy potem doprecyzowywać mailowo. Uważam, że lepiej odnajdzie się w roli badawczej
+niż w zespole, gdzie liczy się szybka integracja i praca blisko sprzętu.
+Grzegorz Wolny
+Senior C++ Developer, Spectra AMR

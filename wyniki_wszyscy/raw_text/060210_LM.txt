@@ -1,0 +1,29 @@
+Szanowni Państwo,
+zgłaszam się na stanowisko Specjalisty ds. Autonomii i Nawigacji (SLAM / State
+Estimation) w zespole łazika marsjańskiego. Jestem magistrem inżynierem
+automatyki i robotyki Politechniki Gdańskiej, a od około trzech lat zajmuję się
+autonomią robotów mobilnych, najpierw w laboratorium uczelnianym, a obecnie w
+firmie NaviRobotics. To, co lubię najbardziej, to problemy, w których czujniki dają
+niepewne dane, a robot mimo to musi wiedzieć, gdzie jest i dokąd jedzie. Łazik na
+Marsie jest dla mnie ucieleśnieniem takiego problemu.
+Moja praca magisterska dotyczyła wielosensorowego SLAM, czyli jednoczesnej
+lokalizacji i mapowania, w nieustrukturyzowanym terenie z wykorzystaniem lidara 3D
+i IMU. Na jej podstawie powstał artykuł konferencyjny. W zespole ERC 2024
+odpowiadałem za moduł SLAM i lokalizację, korzystałem z Cartographerr oraz
+slam_toolbox, a nawigację budowałem w Nav2 z własnym planerem lokalnym
+dostosowanym do nierównego terenu. Nasz łazik zajął 6. miejsce. W pracy
+zawodowej rozwijam stos lokalizacji dla robotów wewnętrznych w ROS 2 Humble,
+napisałem estymator stanu oparty na filtrze Kalmana (EKF) i ustawiam fuzję
+czujników. Piszę głównie w Pythonie i C++, a eksperymenty prowadzę w
+symulatorze i w terenie.
+Chcę być szczery co do swoich stron. Mam bardzo dobre zarządzanie czasem,
+potrafię planować etapy pracy i dowozić je w terminie, ale zdarza mi się za bardzo
+zagłębić w problem i odkładać mniej ciekawe zadania na koniec. Wolę pracować
+samodzielnie, bo wtedy działam najszybciej, jednak rozumiem, że w zespole łazika
+muszę lepiej synchronizować się z innymi i częściej pokazywać postępy. Pracuję
+nad tym, ustawiając sobie cotygodniowe przeglądy.
+Mogę poświęcić około 25 godzin tygodniowo, w trybie hybrydowym lub
+stacjonarnym, trzy dni w tygodniu w laboratorium. Mam prawo jazdy kategorii B i
+chętnie wezmę udział w testach terenowych oraz zawodach. Chętnie pokażę swój
+kod i wyniki eksperymentów na rozmowie.
+Z poważaniem Michał Sikora tel. +48 733 444 555

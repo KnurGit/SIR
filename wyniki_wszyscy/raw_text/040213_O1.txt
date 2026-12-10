@@ -1,0 +1,26 @@
+Wrocław, 10 listopada 2026 r.
+Rekomendacja zawodowa
+Monika Brzoza / opinia
+Autor: Marta Zięba
+Osoba, której dotyczy rekomendacja: Monika Brzoza. Współpraca obejmowała
+prace zespołu Bezpieczny Tor. Znam zakres obowiązków kandydatki z przeglądów i
+odbiorów, a poniższa opinia dotyczy zakończonego etapu projektu. Monika wykryła,
+że dwa testy wskazują ten sam numer wymagania, ale sprawdzają różne zachowania.
+Poprowadziła przegląd z autorami i uporządkowała identyfikatory. Dzięki temu
+mieliśmy czytelną listę brakujących dowodów, zamiast pozornie pełnej tabeli.
+W opisie projektu kandydat podaje: „W projekcie Bezpieczny Przejazd
+uporządkowałam scenariusze utraty komunikacji i niezamierzonego ruchu.
+Powiązałam je z wymaganiami dla nadzoru napędu i planem weryfikacji. Lista
+otwartych kwestii była aktualizowana po każdej zmianie architektury, a nie dopiero
+przed końcowym odbiorem.”. Zwracam uwagę na powiązanie wykonanej pracy z
+możliwością sprawdzenia jej przez kolejną osobę. W zespole budującym pojazd liczy
+się również to, czy rezultat można przekazać do integracji i opisać jego ograniczenia.
+Polecam tę osobę do rozmowy technicznej, szczególnie o zadaniach opisanych
+powyżej. W mojej ocenie największą wartością była gotowość do sprawdzania hipotez
+na danych zamiast szybkiego przypisywania winy innemu podsystemowi. Nie oznacza
+to potwierdzenia każdej pozycji w CV; moja rekomendacja wynika z konkretnego
+zakresu współpracy.
+Marta Zięba
+kierowniczka prac
+040213 | Materiał syntetyczny do ćwiczenia SIR
+1

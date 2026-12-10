@@ -1,0 +1,21 @@
+Formularz opinii o kandydacie
+Kandydat
+Autor opinii
+Stanowisko / relacja
+Data wystawienia
+Ewelina Jabłońska
+mgr inż. Leszek Wrona
+kierownik działu bezpieczeństwa, SafeLine Sp. z o.o.
+27 października 2026
+Treść opinii:
+Pani Ewelina Jabłońska pracuje w naszej firmie od czerwca 2023 roku i jest jedną z najbardziej
+odpowiedzialnych osób, jakie miałem okazję zatrudniać. Odpowiada za oceny ryzyka dla robotów
+mobilnych i wózków AGV. Jej raporty są dokładne, logicznie zbudowane i zawsze zawierają jasne
+rekomendacje dotyczące środków ochronnych. Klienci często zwracają uwagę na jakość jej dokumentacji.
+Szczególnie cenię jej rzetelność w analizie przyczyn i skutków awarii: nie zadowala się pierwszym
+wytłumaczeniem, tylko dopytuje, aż zrozumie mechanizm. Jest odporna na presję czasu i w sytuacjach
+niecodziennych zachowuje spokój. Przy ostatnim incydencie z nieprawidłowym zadziałaniem przycisku
+bezpieczeństwa to ona w ciągu godziny przygotowała analizę przyczyny i plan działań naprawczych.
+Prowadzi szkolenia dla operatorów i otrzymuje bardzo dobre oceny uczestników. W zespole jest
+koleżeńska i otwarta. Z pełnym przekonaniem polecam ją na stanowisko inżyniera bezpieczeństwa w
+zespole projektowym, w którym budowany jest robot mobilny.

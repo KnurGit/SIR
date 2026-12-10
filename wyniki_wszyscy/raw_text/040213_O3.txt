@@ -1,0 +1,34 @@
+UGV
+Autor
+Jan Kłos
+koordynator
+odbiorów
+Wrocław, 10
+listopada 2026 r.
+Informacja o zakresie prac
+Monika Brzoza
+Potwierdzenie zakresu współpracy z osobą: Monika Brzoza.
+Współpracowałem z Moniką przy przeglądach wymagań. Jej rola obejmowała
+organizację analiz i kontrolę dokumentacji, natomiast wyniki pomiarów
+dostarczał zespół testowy. Nie była autorką firmware. Moja perspektywa
+obejmuje tylko zadania, w których uczestniczyły obie strony; nie jest to
+całościowa rekomendacja zawodowa.
+Kandydat opisuje projekt następująco: „W projekcie Bezpieczny Przejazd
+uporządkowałam scenariusze utraty komunikacji i niezamierzonego ruchu.
+Powiązałam je z wymaganiami dla nadzoru napędu i planem weryfikacji. Lista
+otwartych kwestii była aktualizowana po każdej zmianie architektury, a nie
+dopiero przed końcowym odbiorem.”. Materiały omawialiśmy w zespole, a
+końcowe ustalenia zapisywano w dokumentacji etapu. Nie wszystkie
+elementy były wykonywane samodzielnie przez jedną osobę i z tego powodu
+rozdzielam udział w projekcie od odpowiedzialności za cały rezultat.
+W dokumentach roboczych pojawiały się określenia HARA oraz analiza
+zagrożeń i ocena ryzyka. Przy porównywaniu zapisów należy ustalić, czy
+odnoszą się do tej samej umiejętności i tej samej wersji narzędzia. Sama
+nazwa nie określa poziomu samodzielności. Nie weryfikuję w tej opinii
+certyfikatów, wszystkich wcześniejszych stanowisk ani pełnej listy
+umiejętności z CV. W obszarach, których nie obserwowano, nie przypisuję ani
+oceny pozytywnej, ani negatywnej.
+Jan Kłos
+koordynator odbiorów
+040213 | Materiał syntetyczny do ćwiczenia SIR
+1

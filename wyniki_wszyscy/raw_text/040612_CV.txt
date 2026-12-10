@@ -1,0 +1,50 @@
+Monika Michalska
+dr inż. Monika Michalska — Control & Data Engineer
+Szczecin
+monika.michalska@example.pl
+Data urodzenia: 05.10.1988
+Doktor w dziedzinie automatyki, specjalistka od sterowania i analizy danych robotów mobilnych. Samodzielnie
+opracowałam modele predykcyjne zużycia baterii dla floty AGV (Python, scikit-learn). Szukam pracy w wymiarze
+4 dni w tygodniu (3/4 etatu).
+DOŚWIADCZENIE
+● 2021 – obecnie
+● 2016 – 2021
+Control Engineer
+Pomerania Robotics, Szczecin
+Regulatory napędów i sterowanie trajektorią AGV, modele predykcyjne zużycia baterii,
+walidacja algorytmów w MATLAB/Simulink i ROS 2, analizy w R.
+Adiunkt
+Zachodniopomorski Uniwersytet Technologiczny w Szczecinie
+Dydaktyka: teoria sterowania, identyfikacja systemów. Badania: sterowanie predykcyjne.
+WYKSZTAŁCENIE
+● 2012 – 2016
+● 2007 – 2012
+● 2020
+Doktor nauk technicznych – automatyka i robotyka
+ZUT w Szczecinie
+Magister inżynier – Automatyka i Robotyka
+ZUT w Szczecinie
+Studia podyplomowe: Data Science w przemyśle
+Uniwersytet Szczeciński
+KOMPETENCJE
+Teoria sterowania / MPC
+Python
+R
+Cpp
+Walidacja algorytmów
+MATLAB/Simulink
+Uczenie maszynowe
+ROS 2
+Git
+KURSY
+→ Simulink for Automotive Applications (2022)
+→ Model Predictive Control – kurs zaawansowany (2023)
+DOROBEK
+18 publikacji naukowych, indeks h = 6; recenzentka w czasopismach z zakresu robotyki.
+PROJEKTY
+→ Modele predykcyjne zużycia baterii floty AGV (zakończony)
+→ MPC dla robota z napędem różnicowym (w trakcie)
+UWAGI
+Praca hybrydowa, pon.–czw. Nie planuję przeprowadzki. Ograniczenie: uraz kręgosłupa – bez dźwigania > 10 kg.
+Oczekiwania: 18 000 zł brutto (za 3/4 etatu).
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji.

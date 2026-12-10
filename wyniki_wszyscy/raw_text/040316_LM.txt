@@ -1,0 +1,32 @@
+Damian Kołodziej
+Młodszy inżynier testów / integracji systemów
+Rover Dynamics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 14
+35-105 Rzeszów
+Kielce, 5.11.2026 r.
+Kielce
+tel. 0048-516-302-447
+Szanowni Państwo,
+z dużym zainteresowaniem przeczytałem ogłoszenie o naborze do zespołu budującego autonomiczny pojazd
+terenowy i chciałbym aplikować na stanowisko inżyniera integracji i testów. Od dziecka fascynują mnie pojazdy,
+a praca przy projekcie, który łączy mechanikę, elektronikę i sztuczną inteligencję, jest dla mnie wymarzonym
+kierunkiem rozwoju.
+Od października 2024 roku pracuje jako młodszy inżynier testów w firmie AutoElectronics Kielce. Wykonuje testy
+funkcjonalne modułów elektroniki nadwozia, korzystam ze stanowiska Hardware-in-the-Loop oraz piszę skrypty
+automatyzujące w Pythonie i CAPL. Wcześniej, jeszcze w trakcie studiów, pracowałem jako technik w
+Świętokrzyskim Centrum Badań Pojazdów, gdzie przygotowywałem samochody do badań, montowałem czujniki
+i rejestratory danych oraz obsługiwałem hamownię. Ta praca nauczyła mnie dokładności i tego, że dobrze
+przygotowany test to połowa sukcesu.
+W czasie studiów działałem w kole naukowym pojazdów elektrycznych, gdzie budowaliśmy pojazd na zawody
+Shell Eco-marathon. Odpowiadałem za instalację elektryczną i system telemetrii. Wtedy pierwszy raz
+zobaczyłem, jak wygląda integracja wszystkich podzespołów i ile problemów pojawia się dopiero w trakcie jazdy.
+Jestem gotowy do pracy w każdych warunkach – na poligonie, w hali, przy złej pogodzie. Nie przeszkadzają mi
+wyjazdy ani nadgodziny podczas intensywnych testów. Mam prawo jazdy kategorii B od 2015 roku. Chciałbym w
+przyszłości zdobyć certyfikat ISTQB i uprawnienia operatora drona, które przydają się w testach terenowych.
+Jestem osobą sumienną i spokojną, dobrze odnajduję się w zespole. Wiem, że mam jeszcze dużo do nauczenia
+się, ale jestem bardzo zmotywowany i chętnie przyjmuję uwagi. Mogę przeprowadzić się do Rzeszowa. Moje
+oczekiwania finansowe to około 8500 zł brutto, a pracę mogę rozpocząć po miesięcznym okresie
+wypowiedzenia, czyli od początku stycznia 2027. Kontakt: 516 302 447.
+Z poważaniem,
+Damian Kołodziej

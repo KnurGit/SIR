@@ -1,0 +1,55 @@
+Kontakt
+Wrocław
+507-663-872
+piotr.szymanski.mp@example.com
+Umiejętności
+Sterowanie i planowanie
+› teoria sterowania – 5/5
+› MPC, Pure Pursuit, Stanley
+› A*, Hybrid A*, RRT*
+Programowanie
+› C++17
+› Python
+› ROS 2
+Symulacja
+› CARLA
+› Matlab / Simulink
+› Gazeboo
+Języki
+angielski – C1
+Uprawnienia i certyfikaty
+› Coursera: Self-Driving Cars
+Specialization (2023)
+› Prawo jazdy kat. B
+Hobby
+kartingi, gitara
+Piotr Szymański
+Junior Motion Planning Engineer
+O mnie
+Inżynier automatyk na początku kariery, z doświadczeniem z zespołu Formula
+Student Driverless. Zajmuję się planowaniem ruchu i sterowaniem pojazdów
+autonomicznych.
+Doświadczenie
+Junior Motion Planning Engineer
+AutoNomia Systems sp. z o.o., Wrocław · 09.2024 – obecnie
+– implementowanie algorytmów planowania ścieżki w C++
+– strojenie regulatorów śledzenia trajektorii
+– przygotowywanie scenariuszy w symulatorze CARLA
+Członek działu autonomii
+WRT Driverless – zespół Formula Student, Wrocław · 10.2020 – 06.2024
+– rozwijanie planera trajektorii dla bolidu bez kierowcy
+– testowanie systemu na torze podczas zawodów
+Edukacja
+Politechnika Wrocławska
+Automatyka i Robotyka (mgr inż.) · 3/23 – 7/24
+Praca dyplomowa: Planowanie trajektorii bolidu autonomicznego z
+wykorzystaniem MPC i Hybrid A*
+Politechnika Wrocławska
+Automatyka i Robotyka (inż.) · 10/19 – 2/23
+Wybrane projekty
+Bolid driverless: planer Hybrid A* + MPC, zawody Formula Student w
+Czechach i na Węgrzech
+Scenariusze CARLA: 50 scenariuszy wyprzedzania i zmiany pasa
+Kurs online: Self-Driving Cars Specialization
+Zgodnie z art. 6 ust. 1 lit. a RODO wyrażam zgodę na przetwarzanie moich danych osobowych w celu
+prowadzenia rekrutacji na aplikowane przeze mnie stanowisko.

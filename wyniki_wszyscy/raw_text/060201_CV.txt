@@ -1,0 +1,59 @@
+KATARZYNA WRÓBEL
+UMIEJĘTNOŚCI
+Solidwoks – zaawansowany (5/5)
+Fusion 360 – średnio
+Ansys Mechanical (FEA) – dobrze
+Rysunek techniczny, GD&T
+Druk 3D, spawanie TIG
+Python – podstawy, ROS – podstawy
+CERTYFIKATY I
+SZKOLENIA
+Spawanie TIG (141), certyfikat, WeldPro Kraków, wydany
+03.2025, ważny do 2027-03-01
+Szkolenie BHP, ukończone 1 października 2025, ważne do
+10.2027
+Kurs pierwszej pomocy, PCK, maj 2024
+Języki angielski – B2 polski – ojczysty
+Dyspozycyjność ok. 20 godz. tygodniowo, tryb hybrydowy, 3 dni w
+tygodniu w laboratorium
+KONTAKT
+tel. +48 600 111 222
+kasia.wrobel@example.com
+Kraków, prawo jazdy kat. B
+Konstruktor mechanik
+K A T A R Z Y N A
+W R Ó B E L
+KONSTRUKTOR MECHANIK ·
+MECHATRONIKA
+Studentka II stopnia mechatroniki, inżynier. 2,5 roku
+doświadczenia w konstrukcji mechanicznej. Lider
+mechaniki łazika marsjańskiego w konkursie ERC. Lubię
+projektować rzeczy, które da się zbudować i które
+wytrzymają teren.
+WYKSZTAŁCENIE
+Uniwersytet AGH, Kraków – studia magisterskie, Mechatronika, 2026-10
+– obecnie (planowane ukończenie 02.2028)
+Uniwersytet AGH, Kraków – studia inżynierskie, Mechatronika, 10.2022
+– 02.2026. Praca inżynierska: „Projekt podwozia małego łazika w
+układzie rocker-bogie”, ocena bardzo dobra
+XIV Liceum Ogólnokształcące w Krakowie, matura rozszerzona z
+matematyki i fizyki, 2022
+DOŚWIADCZENIE
+ZAWODOWE
+Junior konstruktor mechanik (umowa zlecenie, ok. 20 h/tydz.) –
+TechForm Sp. z o.o., Kraków, 05.2024 – obecnie. Modele 3D i
+dokumentacja 2D w SolidWorks, uchwyty i osłony do maszyn pakujących,
+symulacje wytrzymałościowe MES, kontakt z warsztatem.
+Praktykantka – Automat-Serwis Sp. z o.o., 07.2023 – wrzesień 2023.
+Rysunki wykonawcze, spawanie TIG prototypów, pomiary.
+Lider sekcji mechanicznej – Koło Naukowe Robotyki Mobilnej „Kosmos
+AGH”, 15.10.2023 – obecnie. Zespół 8 osób.
+Projekty inżynierskie
+Łazik „Orion” (ERC 2025 – 12. miejsce, ERC 2026 – 7. miejsce):
+podwozie rocker-bogie, rama aluminiowa 6061, zawieszenie, obudowy
+elektroniki. Samodzielnie zaprojektowałam i wykonałam manipulator 5-
+DOF wraz z chwytakiem.
+Chwytak dwupalcowy z napędem serwo, druk 3D + elementy aluminiowe,
+masa 380 g.
+Analiza wytrzymałościowa ramy łazika metodą elementów skończonych
+(MES / FEM) w Ansys, optymalizacja grubości profili.

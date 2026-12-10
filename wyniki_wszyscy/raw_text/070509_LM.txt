@@ -1,0 +1,36 @@
+Rzesz(cid:243)w, 3 listopada 2026 r.
+Szanowni Pa«stwo,
+w odpowiedzi na og“oszenie o naborze do zespo“u projektuj¡cego robota, pragnƒ zg“osi¢ swoj¡
+kandydaturƒ na stanowisko Programisty system(cid:243)w robota. Jestem absolwentem studi(cid:243)w magi-
+sterskich na kierunku Informatyka na Politechnice Rzeszowskiej, gdzie zdoby“em solidne fun-
+damenty teoretyczne oraz praktyczne w zakresie in»ynierii oprogramowania. Od najm“odszych
+lat pasjonujƒ siƒ robotyk¡ oraz systemami wbudowanymi, co w po“¡czeniu z moim czteroletnim
+do–wiadczeniem zawodowym sprawia, »e jestem idealnym kandydatem do Pa«stwa ambitnego
+zespo“u.
+W trakcie mojej dotychczasowej kariery zawodowej mia“em okazjƒ uczestniczy¢ w wielu za-
+awansowanych projektach, w kt(cid:243)rych g“(cid:243)wnym obszarem moich dzia“a« by“o tworzenie niezawod-
+nego oprogramowania dla system(cid:243)w autonomicznych. Posiadam bogate do–wiadczenie w pracy
+z frameworkiem ROS, czyli Robot Operating System, kt(cid:243)ry z sukcesami wykorzystywa“em do
+implementacji algorytm(cid:243)w sterowania, mapowania oraz nawigacji przestrzennej. Ponadto, mogƒ
+z ca“¡ pewno–ci¡ pochwali¢ siƒ eksperck¡ znajomo–ci¡ jƒzyka C++17. Pisanie wydajnego kodu
+w CPP to dla mnie chleb powszedni, a sprzƒtowa optymalizacja algorytm(cid:243)w w C plus plus to
+zadanie, w kt(cid:243)rym czujƒ siƒ naprawdƒ doskonale. Opr(cid:243)cz tego doskonale w“adam nowoczesnym
+jƒzykiem Python, co pozwala mi na bardzo szybkie prototypowanie innowacyjnych rozwi¡za«
+oraz bezproblemow¡ integracjƒ r(cid:243)»norodnych modu“(cid:243)w sztucznej inteligencji.
+Jednym z moich najwiƒkszych atut(cid:243)w jest wysoce rozwiniƒta umiejƒtno–¢ pracy w zespo-
+le (tzw. praca zespo“owa). Doskonale odnajdujƒ siƒ w dynamicznym –rodowisku opartym na
+zwinnych metodykach zarz¡dzania projektami, takich jak Scrum czy Kanban. Zawsze chƒtnie
+i otwarcie dzielƒ siƒ swoj¡ wiedz¡ z mniej do–wiadczonymi kolegami oraz kole»ankami, a tak»e
+bardzo aktywnie uczestniczƒ w spotkaniach integracyjnych ca“ego zespo“u. P“ynna komunika-
+cja, empatia i wsp(cid:243)lne d¡»enie do obranego celu to absolutne priorytety, kt(cid:243)rymi kierujƒ siƒ w
+codziennej pracy in»yniera. Wierzƒ, »e sprawna wsp(cid:243)“praca jest kluczem do sukcesu.
+Posiadam certy(cid:28)kat potwierdzaj¡cy znajomo–¢ jƒzyka angielskiego na poziomie C1. Z “atwo-
+–ci¡ przyswajam anglojƒzyczn¡ wiedzƒ techniczn¡ i p“ynnie tworzƒ formaln¡ dokumentacjƒ. Nie-
+ustannie d¡»ƒ do podnoszenia swoich kwali(cid:28)kacji. Moje do–wiadczenie obejmuje r(cid:243)wnie» pracƒ z
+relacyjnymi bazami danych takimi jak Postgres, a tak»e szeroko pojƒt¡ konteneryzacjƒ (Docker).
+Podsumowuj¡c, jestem przekonany, »e moje techniczne kompetencje twarde, w tym niezaprze-
+czalna bieg“o–¢ w ROS i in»ynierii test(cid:243)w CI/CD, po“¡czone z perfekcyjnymi umiejƒtno–ciami
+miƒkkimi, pozwol¡ mi wnie–¢ ogromn¡ warto–¢ do Pa«stwa projektu.
+Z wyrazami szacunku,
+Jan Kowalski
+1

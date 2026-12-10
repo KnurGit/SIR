@@ -1,0 +1,39 @@
+RD
+KO N TA K T
+r.duszkiewicz@example.com
+515 777 080
+Kraków
+UM IE J Ę TNOŚ CI
+ROS 2 – bardzo dobry
+Python 3 – bardzo dobry
+C++ – średniozaawansowany
+Dockker, GitLab CI
+MoveIt 2, Gazebo
+D O DAT KOWO
+Angielski: B2
+Prawo jazdy kat. B
+Rafał Duszkiewicz
+Inżynier ROS
+Programista robotów z doświadczeniem w ROS 2 i Pythonie. Zajmuję
+się planowaniem ruchu manipulatorów oraz symulacją w Gazebo.
+DOŚWIADCZENIE
+10.2020 – 12.2023
+Programista robotów, RoboLab Kraków
+Planowanie trajektorii w MoveIt 2
+Symulacje w Gazebo i Ignition
+Testy jednostkowe węzłów (gtest, pytest)
+01.2024 – obecnie
+Starszy programista, AutoPick Systems
+Aplikacja pick-and-place z kamerą głębi
+Utrzymanie systemu CI na GitLabie
+WYKSZTAŁCENIE
+2015–2020
+AGH w Krakowie, Automatyka i Robotyka, mgr inż.
+2020
+Kurs: Robot Operating System dla zaawansowanych, Udemy
+PROJEKTY
+Robot do sortowania paczek
+Całość oprogramowania sterującego ramieniem w ROS 2, obsługa 3
+kamer.
+Praca inżynierska
+Symulacja łazika w Gazebo.

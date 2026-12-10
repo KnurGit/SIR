@@ -1,0 +1,28 @@
+List motywacyjny – Piotr Zieliński
+Szanowni Państwo,
+piszę do Państwa w sprawie ogłoszenia o pracę na stanowisku Inżynier Embedded Systems. W zawodzie
+pracuję od 22 lat i przez cały ten czas starałem sie wykonywać swoją pracę sumiennie i z należytą
+starannością.
+Pracuję w Zakłady Elektroniki Przemysłowej, gdzie zajmuję się między innymi programowaniem
+mikrokontrolerów, systemami RTOS i debugowaniem na sprzęcie. Warto wspomnieć, że 20+ wdrożonych
+systemów wbudowanych, a także autor 4 artykułów w Elektronice Praktycznej. Kiedyś w tej branży
+pracowało się inaczej, ale ja się dostosowuję do zmian, choć nie ukrywam, że niektóre nowinki są moim
+zdaniem przereklamowane.
+Jeżeli chodzi o wykształcenie, ukończyłem Politechnika Śląska na kierunku Automatyka i Robotyka,
+uzyskując tytuł mgr inż.. Uważam, że solidne wykształcenie techniczne to podstawa, ale równie ważne jest
+doświadczenie zdobyte przy pracy.
+W dokumentacji stosuję zamiennie oznaczenia: Embedded / Embbeded, STM 32 / STM 32.
+W obszarze technologii czuję się pewnie w STM32, a także w narzędziach Embedded / Embbeded, STM32 /
+STM 32. Znam Pythona, C++ i Linuksa.
+Będę wdzięczny za możliwość rozmowy.
+Z poważaniem,
+Piotr Zieliński
+Jestem gotów zaangażować się w długofalowy rozwój firmy, nie tylko w pojedyncze projekty.
+W codziennej pracy stawiam na konkret i mierzalne rezultaty, a nie na deklaracje bez pokrycia.
+Potrafię pracować samodzielnie i w zespole wielodyscyplinarnym, dostosowując styl do potrzeb.
+Uważam, że odpowiedzialność za końcowy produkt spoczywa na całym zespole, nie na pojedynczej osobie.
+Cenię jasną komunikację i czytelne rozdzielenie odpowiedzialności między członkami projektu.
+Chętnie dzielę się wiedzą z młodszymi kolegami i uczę się od osób z dłuższym doświadczeniem.
+Pracę w zespole traktuję jako okazję do wymiany wiedzy i wspólnego rozwiązywania problemów.
+Rozumiem, że w pracy inżynierskiej kluczowe są kompromisy — między czasem, jakością i zakresem.
+Kontakt dodatkowy: 511 411 211 / +48 511-411-211. Daty: 03.2021, marzec 2021, 2021-03.

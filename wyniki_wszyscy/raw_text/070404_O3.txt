@@ -1,0 +1,22 @@
+Opinia z praktyki / zatrudnienia – TestDrive Lab
+2026-10-19
+Pan Bartosz Zieliński był zatrudniony w TestDrive Lab od lipca 2021 do marca 2023
+r., początkowo jako technik, a od połowy 2022 r. jako inżynier testów. Zajmował się
+obsługą systemów akwizycji danych, przygotowaniem pojazdów do testów oraz
+prowadzeniem pojazdów testowych na torze.
+Swoje obowiązki wykonywał poprawnie. Był punktualny i nie miał problemów z
+pracą zmianową. Odnotowano jedną kolizję pojazdu prototypowego z pachołkami na
+płycie poślizgowej, bez szkód osobowych, która nie miała konsekwencji
+dyscyplinarnych.
+W zakresie analizy danych korzystał głównie z gotowych narzędzi Vector i szablonów
+raportów przygotowanych przez dział. Nie pracował u nas przy systemach
+autonomicznych ani przy testach HIL.
+Rozwiązanie umowy nastąpiło za porozumieniem stron, z inicjatywy pracownika.
+Opinia wydana na prośbę zainteresowanego i dotyczy wyłącznie okresu zatrudnienia
+w TestDrive Lab.
+Zaznaczam, że TestDrive Lab nie prowadził oceny kompetencji miękkich
+pracowników w sposób sformalizowany, dlatego nie odnosimy się do nich w
+niniejszej opinii.
+Leszek Grzelak
+Kierownik toru testowego
+TestDrive Lab

@@ -1,0 +1,2538 @@
+﻿kandydat;metoda;po;pole;przed;wynik
+040101;fuzzy;Python;technologie;Pyhton 3;95.6
+040101;normalizacja;+48048502000;dane_podstawowe.kontakt.telefon;048 502 000;100.0
+040101;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040101;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+040101;wielkosc_liter;Jira;tekst.CV;JIRA;100.0
+040101;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+040101;synonim;ROS 2;tekst.O1;ROS2;100.0
+040102;fuzzy;Python;technologie;Pythona;92.3
+040102;fuzzy;Excel;technologie;Exel;88.9
+040102;normalizacja;+48513000102;dane_podstawowe.kontakt.telefon;513-000-102;100.0
+040102;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040103;synonim;C++;technologie;CPP;100.0
+040103;synonim;ROS 2;technologie;ros2;100.0
+040103;wielkosc_liter;lidar;technologie;LiDAR;100.0
+040103;normalizacja;+48504000103;dane_podstawowe.kontakt.telefon;504-000-103;100.0
+040103;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040103;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+040103;synonim;C++;tekst.CV;CPP;100.0
+040103;synonim;ROS 2;tekst.CV;ros2;100.0
+040103;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040103;synonim;C++;tekst.CV;CPP;100.0
+040103;synonim;C++;tekst.CV;CPP17;100.0
+040103;wielkosc_liter;Nav2;tekst.CV;nav2;100.0
+040103;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+040103;synonim;C++;tekst.LM;CPP;100.0
+040103;wielkosc_liter;Nav2;tekst.LM;nav2;100.0
+040103;synonim;C++;tekst.LM;C plus plus 17;100.0
+040103;slownik_reczny;ROS 2;tekst.O2;RROS2;100.0
+040103;wielkosc_liter;ROS;tekst.O2;ros1;100.0
+040103;wielkosc_liter;Nav2;tekst.O3;nav2;100.0
+040103;wielkosc_liter;Nav2;tekst.O3;nav2;100.0
+040103;synonim;C++;tekst.O4;CPP;100.0
+040104;wielkosc_liter;Docker;technologie;docker;100.0
+040104;normalizacja;+48515000104;dane_podstawowe.kontakt.telefon;515-000-104;100.0
+040104;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040104;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;marca 2025;100.0
+040104;wielkosc_liter;RViz;tekst.CV;rviz2;100.0
+040104;wielkosc_liter;Docker;tekst.CV;docker;100.0
+040104;wielkosc_liter;Linux;tekst.CV;linux;100.0
+040104;synonim;ROS 2;tekst.LM;ROS2;100.0
+040104;synonim;C++;tekst.O2;C plus plus;100.0
+040104;slownik_reczny;ROS 2;tekst.O4;RROS2;100.0
+040104;synonim;C++;tekst.O4;C plus plus;100.0
+040105;synonim;ROS 2;technologie;ROS2;100.0
+040105;normalizacja;+48506000105;dane_podstawowe.kontakt.telefon;506-000-105;100.0
+040105;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040105;synonim;ROS 2;tekst.CV;ROS2;100.0
+040105;synonim;ROS 2;tekst.LM;ROS2;100.0
+040105;synonim;C++;tekst.LM;C plus plus;100.0
+040105;synonim;ROS 2;tekst.O1;ROS2;100.0
+040105;slownik_reczny;ROS 2;tekst.O1;RROS2;100.0
+040105;synonim;C++;tekst.O3;CPP;100.0
+040106;wielkosc_liter;lidar;technologie;LiDAR;100.0
+040106;normalizacja;+48048507000;dane_podstawowe.kontakt.telefon;048 507 000;100.0
+040106;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040106;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040106;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040106;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040107;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040107;wielkosc_liter;MATLAB;tekst.CV;Matlab;100.0
+040107;synonim;C++;tekst.LM;CPP17;100.0
+040107;synonim;C++;tekst.O1;C plus plus;100.0
+040108;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040108;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;marca 2023;100.0
+040108;wielkosc_liter;MATLAB;tekst.LM;Matlab;100.0
+040108;fuzzy;STM32;tekst.O1;mikrokontrolerze STM23;89.5
+040109;synonim;Zephyr;technologie;Zephyr RTOS;100.0
+040109;normalizacja;+48048510000;dane_podstawowe.kontakt.telefon;048 510 000;100.0
+040109;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040109;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;stycznia 2023;100.0
+040109;synonim;Zephyr;tekst.CV;Zephyr RTOS;100.0
+040109;wielkosc_liter;Python;tekst.CV;python 3;100.0
+040110;normalizacja;+48048511000;dane_podstawowe.kontakt.telefon;048 511 000;100.0
+040110;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040110;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;marca 2025;100.0
+040110;synonim;C++;tekst.CV;C plus plus;100.0
+040110;slownik_reczny;Python;tekst.CV;Pytom 3;100.0
+040111;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040111;fuzzy;STM32;tekst.LM;mikrokontroler i;88.2
+040112;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040112;wielkosc_liter;KiCad;tekst.CV;KiCAd;100.0
+040113;wielkosc_liter;SolidWorks;technologie;SOLIDWORKS;100.0
+040113;fuzzy;TensorRT;technologie;tensometria;87.4
+040113;wielkosc_liter;SolidWorks;technologie;SOLIDWORKS;100.0
+040113;normalizacja;+48516000113;dane_podstawowe.kontakt.telefon;516-000-113;100.0
+040113;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040113;wielkosc_liter;SolidWorks;tekst.CV;Solidworks;100.0
+040113;wielkosc_liter;SolidWorks;tekst.LM;SOLIDWORKS;100.0
+040113;slownik_reczny;SolidWorks;tekst.LM;SolidWroks;100.0
+040113;fuzzy;MES;tekst.O1;metodą elementów skończonych;96.4
+040113;slownik_reczny;SolidWorks;tekst.O3;SolidWroks;100.0
+040114;wielkosc_liter;SolidWorks;technologie;SOLIDWORKS;100.0
+040114;normalizacja;+48517000114;dane_podstawowe.kontakt.telefon;517-000-114;100.0
+040114;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040114;wielkosc_liter;SolidWorks;tekst.CV;SOLIDWORKS;100.0
+040114;wielkosc_liter;SolidWorks;tekst.CV;SOLIDWORKS;100.0
+040114;wielkosc_liter;SolidWorks;tekst.CV;SOLIDWORKS;100.0
+040114;slownik_reczny;SolidWorks;tekst.LM;SolidWroks;100.0
+040114;wielkosc_liter;SolidWorks;tekst.LM;SOLIDWORKS;100.0
+040114;slownik_reczny;SolidWorks;tekst.O2;SolidWroks;100.0
+040114;slownik_reczny;SolidWorks;tekst.O3;SolidWroks;100.0
+040114;slownik_reczny;SolidWorks;tekst.O4;SolidWroks;100.0
+040115;fuzzy;FMEA;technologie;FMEDA;88.9
+040115;fuzzy;ISO 13849;technologie;ISO 18497;88.9
+040115;normalizacja;+48518000115;dane_podstawowe.kontakt.telefon;518000115;100.0
+040115;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;foundation;100.0
+040115;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040115;fuzzy;ISO 13849;tekst.CV;ISO 18497;88.9
+040115;synonim;ISO 26262;tekst.CV;ISO26262;100.0
+040115;fuzzy;ISO 13849;tekst.LM;ISO 18497;88.9
+040115;fuzzy;ISO 13849;tekst.O3;ISO 18497;88.9
+040115;synonim;ISO 26262;tekst.O3;ISO26262;100.0
+040116;fuzzy;Polarion;technologie;Polairon;97.5
+040116;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;września 2025;100.0
+040116;wielkosc_liter;ISO 26262;tekst.CV;iso 26262;100.0
+040116;synonim;ISO 26262;tekst.O4;ISO26262;100.0
+040117;fuzzy;Python;technologie;Pythonie;85.7
+040117;wielkosc_liter;lidar;technologie;LiDAR;100.0
+040117;fuzzy;GitLab CI;technologie;GitLba CI;88.9
+040117;wielkosc_liter;Jira;technologie;JIRA;100.0
+040117;normalizacja;+48605774319;dane_podstawowe.kontakt.telefon;605-774-319;100.0
+040117;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040117;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040117;fuzzy;GitLab CI;tekst.CV;GitLba CI;88.9
+040117;wielkosc_liter;Jira;tekst.CV;JIRA;100.0
+040117;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040117;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+040117;fuzzy;GitLab CI;tekst.LM;GitLba CI;88.9
+040117;fuzzy;GitLab CI;tekst.O2;GitLba CI;88.9
+040118;normalizacja;+48521000118;dane_podstawowe.kontakt.telefon;521000118;100.0
+040118;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040118;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;marca 2024;100.0
+040118;wielkosc_liter;Linux;tekst.CV;linux;100.0
+040118;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+040118;slownik_reczny;ROS 2;tekst.O1;RROS2;100.0
+040118;synonim;ROS 2;tekst.O1;Robot Operating System 2;100.0
+040119;wielkosc_liter;Docker;technologie;docker;100.0
+040119;normalizacja;+48522000119;dane_podstawowe.kontakt.telefon;522000119;100.0
+040119;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040119;wielkosc_liter;Docker;tekst.CV;docker;100.0
+040119;wielkosc_liter;CI;tekst.LM;ci;100.0
+040119;wielkosc_liter;Docker;tekst.LM;docker;100.0
+040119;slownik_reczny;ROS 2;tekst.O1;RROS2;100.0
+040119;synonim;ROS 2;tekst.O3;Robot Operating System 2;100.0
+040119;wielkosc_liter;CI;tekst.O3;ci;100.0
+040120;slownik_reczny;ROS 2;technologie;RROS2;100.0
+040120;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040120;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+040120;wielkosc_liter;Docker;tekst.LM;docker;100.0
+040120;slownik_reczny;ROS 2;tekst.O4;RROS2;100.0
+040201;normalizacja;+48000040201;dane_podstawowe.kontakt.telefon;000 040 201;100.0
+040201;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040201;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040201;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+040201;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+040201;synonim;ROS 2;tekst.O3;Robot Operating System 2;100.0
+040202;normalizacja;+48000040202;dane_podstawowe.kontakt.telefon;000 040 202;100.0
+040202;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040202;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040202;normalizacja;2026-12-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;01.12.2026;100.0
+040203;synonim;C++;technologie;CPP;100.0
+040203;normalizacja;+48000040203;dane_podstawowe.kontakt.telefon;000 040 203;100.0
+040203;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040203;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040203;synonim;C++;tekst.CV;CPP 4;100.0
+040203;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+040204;normalizacja;+48000040204;dane_podstawowe.kontakt.telefon;000 040 204;100.0
+040204;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040204;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040204;slownik_reczny;SolidWorks;tekst.CV;SolidWroks;100.0
+040205;fuzzy;CATIA;technologie;CATIAA;96.7
+040205;normalizacja;+48000040205;dane_podstawowe.kontakt.telefon;000 040 205;100.0
+040205;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040205;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040206;normalizacja;+48000040206;dane_podstawowe.kontakt.telefon;000 040 206;100.0
+040206;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040206;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040206;normalizacja;2026-12-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;01.12.2026;100.0
+040207;fuzzy;KiCad;technologie;KiCadd;90.9
+040207;fuzzy;FMEA;technologie;FMEDA.;88.9
+040207;fuzzy;OpenCV;technologie;open;80.0
+040207;normalizacja;+48000040207;dane_podstawowe.kontakt.telefon;000 040 207;100.0
+040207;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;foundation;100.0
+040207;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040207;normalizacja;2026-12-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;01.12.2026;100.0
+040208;synonim;C++;technologie;C plus plus;100.0
+040208;fuzzy;FMEA;technologie;FMEDA;88.9
+040208;normalizacja;+48000040208;dane_podstawowe.kontakt.telefon;000 040 208;100.0
+040208;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;foundation;100.0
+040208;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040208;synonim;C++;tekst.CV;C plus plus 4;100.0
+040208;synonim;mikrokontroler;tekst.CV;mikrokontrolerów;100.0
+040208;synonim;mikrokontroler;tekst.LM;mikrokontrolerów;100.0
+040209;normalizacja;+48000040209;dane_podstawowe.kontakt.telefon;000 040 209;100.0
+040209;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040209;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040210;normalizacja;+48000040210;dane_podstawowe.kontakt.telefon;000 040 210;100.0
+040210;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040210;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040211;fuzzy;OpenCV;technologie;OpenVC;96.7
+040211;fuzzy;OpenCV;technologie;OpenVC;96.7
+040211;normalizacja;+48000040211;dane_podstawowe.kontakt.telefon;000 040 211;100.0
+040211;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040211;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040211;normalizacja;2026-12-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;01.12.2026;100.0
+040212;normalizacja;+48000040212;dane_podstawowe.kontakt.telefon;000 040 212;100.0
+040212;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040212;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040213;fuzzy;FMEA;technologie;FMEDA;88.9
+040213;normalizacja;+48000040213;dane_podstawowe.kontakt.telefon;000 040 213;100.0
+040213;normalizacja;True;wyksztalcenie_i_uprawnienia.uprawnienia.uprawnienia_sep;False;100.0
+040213;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040213;normalizacja;2026-12-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;01.12.2026;100.0
+040214;normalizacja;+48000040214;dane_podstawowe.kontakt.telefon;000 040 214;100.0
+040214;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;foundation;100.0
+040214;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040215;normalizacja;+48000040215;dane_podstawowe.kontakt.telefon;000 040 215;100.0
+040215;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040215;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040215;normalizacja;2026-12-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;01.12.2026;100.0
+040215;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040216;fuzzy;Gazebo;technologie;Gazzebo;96.7
+040216;normalizacja;+48000040216;dane_podstawowe.kontakt.telefon;000 040 216;100.0
+040216;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040216;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040216;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040217;normalizacja;+48000040217;dane_podstawowe.kontakt.telefon;000 040 217;100.0
+040217;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;foundation;100.0
+040217;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040217;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+040217;synonim;ROS 2;tekst.O3;Robot Operating System;100.0
+040218;normalizacja;+48000040218;dane_podstawowe.kontakt.telefon;000 040 218;100.0
+040218;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;foundation;100.0
+040218;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040301;synonim;ROS 2;technologie;ROS2;100.0
+040301;synonim;ROS 2;technologie;ros2;100.0
+040301;synonim;ROS 2;technologie;ROS2;100.0
+040301;normalizacja;+48601234567;dane_podstawowe.kontakt.telefon;+48 601 234 567;100.0
+040301;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040301;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+040301;normalizacja;2027-02-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;01.02.2027;100.0
+040301;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+040301;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040301;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+040301;synonim;ROS 2;tekst.CV;Robot Operating System 2;100.0
+040301;synonim;C++;tekst.CV;CPP;100.0
+040301;synonim;C++;tekst.CV;C plus plus;100.0
+040301;synonim;ROS 2;tekst.CV;ros2;100.0
+040301;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+040301;synonim;C++;tekst.LM;CPP;100.0
+040302;wielkosc_liter;SLAM;technologie;slam;100.0
+040302;wielkosc_liter;lidar;technologie;LiDAR;100.0
+040302;normalizacja;+48512908331;dane_podstawowe.kontakt.telefon;512 908 331;100.0
+040302;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040302;synonim;ROS 2;tekst.CV;ROS2;100.0
+040302;synonim;ROS 2;tekst.CV;ROS2;100.0
+040302;wielkosc_liter;SLAM;tekst.LM;slam;100.0
+040302;synonim;C++;tekst.LM;C plus plus;100.0
+040303;synonim;ROS 2;technologie;ROS2;100.0
+040303;fuzzy;Linux;technologie;Linuks;89.3
+040303;fuzzy;Docker;technologie;Dokcer;95.6
+040303;normalizacja;Dane Osobowe;dane_podstawowe.identyfikacja.imie_nazwisko;DANE OSOBOWE;100.0
+040303;normalizacja;+48048698117;dane_podstawowe.kontakt.telefon;048 698 117;100.0
+040303;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040303;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+040303;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+040303;synonim;ROS 2;tekst.CV;ROS2;100.0
+040304;synonim;CATIA;technologie;CATIA V5;100.0
+040304;wielkosc_liter;Ansys;technologie;ANSYS;100.0
+040304;wielkosc_liter;SolidWorks;technologie;Solidworks;100.0
+040304;normalizacja;+48604551902;dane_podstawowe.kontakt.telefon;604 551 902;100.0
+040304;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040304;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+040304;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;Bielsko-Biała;100.0
+040304;wielkosc_liter;CAD;tekst.CV;cad;100.0
+040304;synonim;CATIA;tekst.CV;CATIA V5;100.0
+040304;synonim;MES;tekst.CV;Metoda Elementów Skończonych;100.0
+040304;synonim;CATIA;tekst.CV;CATIA V5;100.0
+040304;wielkosc_liter;Ansys;tekst.CV;ANSYS;100.0
+040304;synonim;MES;tekst.LM;FEM;100.0
+040304;fuzzy;MES;tekst.LM;metody elementów skończonych;96.4
+040305;normalizacja;+48735220118;dane_podstawowe.kontakt.telefon;+48 735-220-118;100.0
+040305;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040305;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040305;normalizacja;2026-12-07;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;7.12.2026;100.0
+040305;wielkosc_liter;CAD;tekst.CV;cad;100.0
+040305;wielkosc_liter;CAD;tekst.CV;cad;100.0
+040306;fuzzy;ROS;technologie;RTOS;85.7
+040306;fuzzy;CAN;technologie;Magistrale: CAN;89.7
+040306;normalizacja;Tomasz Grabowski;dane_podstawowe.identyfikacja.imie_nazwisko;TOMASZ GRABOWSKI;100.0
+040306;normalizacja;+48784120556;dane_podstawowe.kontakt.telefon;784 120 556;100.0
+040306;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;foundation;100.0
+040306;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+040306;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;2026.11.03;100.0
+040306;synonim;mikrokontroler;tekst.CV;mikrokontrolerów;100.0
+040307;wielkosc_liter;KiCad;technologie;KiCAD;100.0
+040307;normalizacja;Kamil Duda;dane_podstawowe.identyfikacja.imie_nazwisko;KAMIL DUDA;100.0
+040307;normalizacja;+48509776120;dane_podstawowe.kontakt.telefon;+48 509-776-120;100.0
+040307;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040307;normalizacja;True;wyksztalcenie_i_uprawnienia.uprawnienia.uprawnienia_sep;SEP;100.0
+040307;normalizacja;2027-01-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;1 stycznia 2027;100.0
+040308;wielkosc_liter;PyTorch;technologie;Pytorch;100.0
+040308;fuzzy;OpenCV;technologie;Open;80.0
+040308;wielkosc_liter;lidar;technologie;LiDAR;100.0
+040308;synonim;ROS 2;technologie;ROS2;100.0
+040308;synonim;ROS 2;technologie;ROS2;100.0
+040308;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040308;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+040308;normalizacja;2026-12-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;1 grudnia 2026;100.0
+040308;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040308;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040308;fuzzy;lidar;tekst.LM;skanerów laserowych;88.2
+040309;fuzzy;YOLO;technologie;YOLOv8;88.9
+040309;synonim;ROS 2;technologie;ROS2;100.0
+040309;normalizacja;+48791004553;dane_podstawowe.kontakt.telefon;791 004 553;100.0
+040309;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040309;normalizacja;2027-01-15;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;15.01.2027;100.0
+040309;synonim;ROS 2;tekst.CV;ROS2;100.0
+040309;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+040310;fuzzy;YOLO;technologie;YOLOv5;88.9
+040310;fuzzy;OpenCV;technologie;Open;80.0
+040310;fuzzy;YOLO;technologie;YOLOv5;88.9
+040310;normalizacja;+48600431278;dane_podstawowe.kontakt.telefon;600 431 278;100.0
+040310;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040310;wielkosc_liter;TensorFlow;tekst.LM;Tensorflow;100.0
+040310;synonim;ROS 2;tekst.LM;ROS2;100.0
+040310;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+040311;wielkosc_liter;MATLAB;technologie;Matlab;100.0
+040311;normalizacja;+48602113870;dane_podstawowe.kontakt.telefon;602 113 870;100.0
+040311;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040311;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+040311;normalizacja;2027-02-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;1 lutego 2027;100.0
+040311;wielkosc_liter;MATLAB;tekst.CV;Matlab;100.0
+040311;synonim;C++;tekst.LM;C plus plus;100.0
+040312;wielkosc_liter;MATLAB;technologie;Matlab;100.0
+040312;normalizacja;+48693401772;dane_podstawowe.kontakt.telefon;+48 693 401 772;100.0
+040312;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040313;fuzzy;FMEA;technologie;FMEDA;88.9
+040313;wielkosc_liter;DOORS;technologie;DOORs;100.0
+040313;fuzzy;Polarion;technologie;Polarian;87.5
+040313;fuzzy;MES;technologie;mies.;85.7
+040313;normalizacja;+48501090412;dane_podstawowe.kontakt.telefon;+48 501 090 412;100.0
+040313;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;expert;100.0
+040313;normalizacja;42;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;42;100.0
+040313;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;01.2027;100.0
+040313;synonim;ISO 26262;tekst.CV;ISO26262;100.0
+040314;normalizacja;+48721338905;dane_podstawowe.kontakt.telefon;721 338 905;100.0
+040314;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+040314;normalizacja;2027-01-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;1 stycznia 2027 r;100.0
+040314;synonim;ISO 26262;tekst.CV;ISO26262;100.0
+040315;wielkosc_liter;Jira;technologie;JIRA;100.0
+040315;wielkosc_liter;MATLAB;technologie;Matlab;100.0
+040315;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040315;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+040315;normalizacja;2027-02-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;01.02.2027;100.0
+040315;wielkosc_liter;MATLAB;tekst.CV;Matlab;100.0
+040315;wielkosc_liter;Jira;tekst.CV;JIRA;100.0
+040315;wielkosc_liter;Jira;tekst.O4;JIRA;100.0
+040316;wielkosc_liter;LabVIEW;technologie;LabView;100.0
+040316;wielkosc_liter;LabVIEW;technologie;LabView;100.0
+040316;normalizacja;+48048516302;dane_podstawowe.kontakt.telefon;048-516-302;100.0
+040316;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040316;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;miesięcznym;100.0
+040317;synonim;ROS 2;technologie;ROS2;100.0
+040317;normalizacja;+48600900311;dane_podstawowe.kontakt.telefon;+48 600 900 311;100.0
+040317;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;foundation;100.0
+040317;normalizacja;2027-03-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;1 marca 2027;100.0
+040317;synonim;ROS 2;tekst.CV;ROS2;100.0
+040317;synonim;ROS 2;tekst.O2;ROS2;100.0
+040318;wielkosc_liter;DOORS;technologie;Doors;100.0
+040318;normalizacja;+48798600252;dane_podstawowe.kontakt.telefon;798 600 252;100.0
+040318;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040318;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;miesięcznym;100.0
+040318;normalizacja;2027-01-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;1 stycznia 2027 r;100.0
+040318;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+040401;slownik_reczny;Python;technologie;Pytom;100.0
+040401;slownik_reczny;Linux;technologie;Linuxx;100.0
+040401;normalizacja;+48601234567;dane_podstawowe.kontakt.telefon;+48 601 234 567;100.0
+040401;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040401;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+040401;normalizacja;2026-12-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;1 grudnia 2026;100.0
+040401;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+040401;synonim;C++;tekst.LM;CPP;100.0
+040402;fuzzy;Docker;technologie;Dockker;97.1
+040402;normalizacja;+48515777080;dane_podstawowe.kontakt.telefon;515 777 080;100.0
+040402;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040402;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+040402;synonim;C++;tekst.LM;C plus plus;100.0
+040403;slownik_reczny;SolidWorks;technologie;Solidwroks;100.0
+040403;normalizacja;+48502118934;dane_podstawowe.kontakt.telefon;+48 502 118 934;100.0
+040403;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040403;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;luty 2027;100.0
+040403;synonim;MES;tekst.LM;FEM;100.0
+040404;wielkosc_liter;CATIA;technologie;Catia;100.0
+040404;fuzzy;Ansys;technologie;Ansis;80.0
+040404;wielkosc_liter;CATIA;technologie;Catia;100.0
+040404;normalizacja;+48696330412;dane_podstawowe.kontakt.telefon;696 330 412;100.0
+040404;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040404;uzupelnienie_po_korekcie_nazw;3;twarde_kompetencje_techniczne.mechanika_i_elektronika.mes_wytrzymalosc;;100.0
+040404;normalizacja;2027-02-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;1.02.2027;100.0
+040404;synonim;MES;tekst.LM;FEM;100.0
+040404;synonim;CATIA;tekst.LM;Catia V5;100.0
+040405;wielkosc_liter;DOORS;technologie;Doors;100.0
+040405;wielkosc_liter;MATLAB;technologie;Matlab;100.0
+040405;fuzzy;Python;technologie;Pytohn;96.1
+040405;wielkosc_liter;MATLAB;technologie;Matlab;100.0
+040405;normalizacja;+48733090215;dane_podstawowe.kontakt.telefon;+48 733 090 215;100.0
+040405;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;trzymiesięcznym;100.0
+040405;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;marzec 2027;100.0
+040405;synonim;ISO 26262;tekst.LM;norma ISO26262;100.0
+040406;fuzzy;Excel;technologie;Excell;96.7
+040406;normalizacja;Magdalena Lewandowska;dane_podstawowe.identyfikacja.imie_nazwisko;> Magdalena Lewandowska;100.0
+040406;normalizacja;+48888410292;dane_podstawowe.kontakt.telefon;888 410 292;100.0
+040406;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040406;normalizacja;2027-01-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;1 stycznia 2027;100.0
+040406;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040406;synonim;FMEA;tekst.LM;Failure Mode and Effects Analysis;100.0
+040407;fuzzy;Python;technologie;Pythn;96.7
+040407;fuzzy;Git;technologie;Gitt;85.7
+040407;normalizacja;+48600771305;dane_podstawowe.kontakt.telefon;+48 600 771 305;100.0
+040407;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040407;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+040407;normalizacja;60;doswiadczenie_aplikacyjne_i_dorobek.testy_i_integracja.liczba_testow_poligonowych;60;100.0
+040408;fuzzy;Python;technologie;Pyton;96.1
+040408;fuzzy;Jira;technologie;Jirra;88.9
+040408;normalizacja;+48500202118;dane_podstawowe.kontakt.telefon;500 202 118;100.0
+040408;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040408;normalizacja;2027-01-15;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;15.01.2027;100.0
+040408;normalizacja;12;doswiadczenie_aplikacyjne_i_dorobek.testy_i_integracja.liczba_testow_poligonowych;12;100.0
+040408;wielkosc_liter;LabVIEW;tekst.LM;LabView;100.0
+040408;synonim;CAN;tekst.LM;Controller Area Network;100.0
+040409;fuzzy;TensorFlow;technologie;Tenserflow;91.6
+040409;fuzzy;OpenCV;technologie;OpenVC;96.7
+040409;wielkosc_liter;lidar;technologie;LiDAR;100.0
+040409;normalizacja;+48721664003;dane_podstawowe.kontakt.telefon;+48 721 664 003;100.0
+040409;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040409;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+040409;normalizacja;2026-12-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;1.12.2026;100.0
+040409;normalizacja;1;doswiadczenie_aplikacyjne_i_dorobek.dorobek.liczba_publikacji;1;100.0
+040409;synonim;Python;tekst.LM;Py;100.0
+040409;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+040410;fuzzy;Linux;technologie;Linuks;89.3
+040410;fuzzy;PyTorch;technologie;Pytorh;97.1
+040410;normalizacja;+48602119874;dane_podstawowe.kontakt.telefon;602 119 874;100.0
+040410;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040410;normalizacja;2027-03-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;1 marca 2027;100.0
+040410;normalizacja;3;doswiadczenie_aplikacyjne_i_dorobek.dorobek.liczba_publikacji;3;100.0
+040410;fuzzy;lidar;tekst.LM;skanerem laserowym;90.9
+040410;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+040411;fuzzy;Altium;technologie;Altuim;83.3
+040411;fuzzy;FreeRTOS;technologie;FreeRTOSS;97.8
+040411;normalizacja;+48668215740;dane_podstawowe.kontakt.telefon;+48 668 215 740;100.0
+040411;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040411;normalizacja;2027-02-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;1 lutego 2027;100.0
+040411;synonim;mikrokontroler;tekst.LM;mikrokontrolerów;100.0
+040411;fuzzy;STM32;tekst.LM;mikrokontrolerach ST;89.5
+040412;synonim;mikrokontroler;technologie;mikrokontrolerów;100.0
+040412;fuzzy;KiCad;technologie;KiCadd;96.7
+040412;fuzzy;Zephyr;technologie;Zepyhr RTOS;90.9
+040412;normalizacja;Marta Mazur;dane_podstawowe.identyfikacja.imie_nazwisko;> Marta Mazur;100.0
+040412;normalizacja;+48790501332;dane_podstawowe.kontakt.telefon;790 501 332;100.0
+040412;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040412;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;miesięcznym;100.0
+040412;normalizacja;2027-01-15;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;15 stycznia 2027;100.0
+040412;synonim;C++;tekst.LM;CPP;100.0
+040412;synonim;Zephyr;tekst.LM;Zephyr RTOS;100.0
+040412;synonim;mikrokontroler;tekst.O2;mikrokontrolerów;100.0
+040501;synonim;C++;technologie;CPP;100.0
+040501;fuzzy;Gazebo;technologie;Gazbo;90.9
+040501;fuzzy;Gazebo;technologie;Gazbo;90.9
+040501;normalizacja;+48601234517;dane_podstawowe.kontakt.telefon;+48 601 234 517;100.0
+040501;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040501;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;ok. 15 h tygodniowo, także weekendy;100.0
+040501;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040501;synonim;ROS 2;tekst.CV;Robot Operating System 2;100.0
+040501;synonim;C++;tekst.CV;CPP;100.0
+040501;synonim;ROS 2;tekst.CV;ROS2;100.0
+040501;synonim;C++;tekst.LM;C plus plus;100.0
+040501;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+040501;synonim;ROS 2;tekst.LM;ros2;100.0
+040501;synonim;C++;tekst.O2;C plus plus;100.0
+040501;synonim;C++;tekst.O2;CPP;100.0
+040502;synonim;ROS 2;technologie;ROS2;100.0
+040502;fuzzy;Linux;technologie;Linuks;89.3
+040502;synonim;ROS 2;technologie;ROS2;100.0
+040502;normalizacja;+48512889301;dane_podstawowe.kontakt.telefon;512-889-301;100.0
+040502;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040502;normalizacja;True;wyksztalcenie_i_uprawnienia.uprawnienia.prawo_jazdy_kat_b;False;100.0
+040502;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;listopada 2025;100.0
+040502;synonim;ROS 2;tekst.O2;ROS2;100.0
+040503;synonim;CAN;technologie;Magistrala CAN;100.0
+040503;wielkosc_liter;MATLAB;technologie;Matlab;100.0
+040503;normalizacja;Informacje Osobiste;dane_podstawowe.identyfikacja.imie_nazwisko;INFORMACJE OSOBISTE;100.0
+040503;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040503;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040503;synonim;ROS 2;tekst.LM;ROS2;100.0
+040504;normalizacja;Julia Zając;dane_podstawowe.identyfikacja.imie_nazwisko;JULIA ZAJĄC;100.0
+040504;normalizacja;+48789456123;dane_podstawowe.kontakt.telefon;+48 789 456 123;100.0
+040504;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040504;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;12 h/tydz., weekendy OK;100.0
+040504;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040504;wielkosc_liter;MATLAB;tekst.CV;Matlab;100.0
+040504;wielkosc_liter;MATLAB;tekst.O4;Matlab;100.0
+040505;synonim;C;technologie;Język C;100.0
+040505;synonim;mikrokontroler;technologie;mikrokontrolery;100.0
+040505;fuzzy;Python;technologie;Pythn;96.7
+040505;synonim;CAN;technologie;Magistrala CAN;100.0
+040505;normalizacja;Dane Osobowe;dane_podstawowe.identyfikacja.imie_nazwisko;DANE OSOBOWE;100.0
+040505;normalizacja;+48698112554;dane_podstawowe.kontakt.telefon;698 112 554;100.0
+040505;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040505;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040506;normalizacja;+48533207914;dane_podstawowe.kontakt.telefon;+48 (533) 207 914;100.0
+040506;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040506;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040506;synonim;ROS 2;tekst.LM;ROS2;100.0
+040507;synonim;mikrokontroler;technologie;mikrokontrolery;100.0
+040507;synonim;CAN;technologie;Magistrala CAN;100.0
+040507;normalizacja;+48724330918;dane_podstawowe.kontakt.telefon;724 330 918;100.0
+040507;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040507;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;września 2023;100.0
+040507;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040507;wielkosc_liter;KiCad;tekst.CV;KiCAD;100.0
+040507;synonim;CAN;tekst.CV;Controller Area Network;100.0
+040507;synonim;CAN;tekst.LM;Controller Area Network;100.0
+040507;synonim;mikrokontroler;tekst.O1;mikrokontrolerów;100.0
+040508;fuzzy;Python;technologie;Pyton;96.1
+040508;synonim;CAN;technologie;Magistrala CAN;100.0
+040508;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040508;normalizacja;True;wyksztalcenie_i_uprawnienia.uprawnienia.prawo_jazdy_kat_b;False;100.0
+040508;normalizacja;2026-11-02;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;2.11.2026;100.0
+040508;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040508;fuzzy;STM32;tekst.LM;mikrokontrolery to;94.4
+040508;synonim;mikrokontroler;tekst.LM;mikrokontrolery;100.0
+040508;synonim;mikrokontroler;tekst.O3;mikrokontrolerów;100.0
+040509;normalizacja;+48660218447;dane_podstawowe.kontakt.telefon;+48 660-218-447;100.0
+040509;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;ok. 6 h tygodniowo;100.0
+040510;synonim;ROS 2;technologie;ROS2;100.0
+040510;synonim;ROS 2;technologie;ROS2;100.0
+040510;normalizacja;+48791004563;dane_podstawowe.kontakt.telefon;791 004 563;100.0
+040510;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040510;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;stycznia 2024;100.0
+040510;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040510;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040511;normalizacja;+48503551802;dane_podstawowe.kontakt.telefon;+48 503 551 802;100.0
+040511;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040511;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;wolę pracę zdalną, ok. 12h/tydz.;100.0
+040511;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040512;normalizacja;Informacje Osobiste;dane_podstawowe.identyfikacja.imie_nazwisko;INFORMACJE OSOBISTE;100.0
+040512;normalizacja;+48048577300;dane_podstawowe.kontakt.telefon;048 577 300;100.0
+040512;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040512;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040512;synonim;ROS 2;tekst.CV;ROS2;100.0
+040512;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040512;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040513;synonim;C++;technologie;CPP17;100.0
+040513;fuzzy;Linux;technologie;Linuks;89.3
+040513;synonim;C++;technologie;CPP17;100.0
+040513;normalizacja;+48666902115;dane_podstawowe.kontakt.telefon;+48 666 902 115;100.0
+040513;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040513;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;w sesji ograniczona dostępność;100.0
+040513;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040513;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040513;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040513;synonim;ROS 2;tekst.CV;ROS2;100.0
+040513;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+040513;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+040513;wielkosc_liter;lidar;tekst.O3;LiDAR;100.0
+040514;wielkosc_liter;lidar;technologie;LiDAR;100.0
+040514;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040514;normalizacja;True;wyksztalcenie_i_uprawnienia.uprawnienia.prawo_jazdy_kat_b;False;100.0
+040514;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;marca 2025;100.0
+040514;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040514;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040514;wielkosc_liter;lidar;tekst.CV;LIDAR;100.0
+040514;wielkosc_liter;lidar;tekst.O2;LiDAR;100.0
+040514;wielkosc_liter;SLAM;tekst.O2;slam;100.0
+040515;fuzzy;Python;technologie;Pyhton;95.6
+040515;synonim;ROS 2;technologie;ROS2;100.0
+040515;synonim;ROS 2;technologie;Robot Operating System;100.0
+040515;synonim;ROS 2;technologie;ROS2;100.0
+040515;normalizacja;Dane Osobowe;dane_podstawowe.identyfikacja.imie_nazwisko;DANE OSOBOWE;100.0
+040515;normalizacja;+48517230664;dane_podstawowe.kontakt.telefon;517 230 664;100.0
+040515;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040515;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;weekendy;100.0
+040515;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040516;synonim;ROS 2;technologie;ROS2;100.0
+040516;fuzzy;CAD;technologie;CKAD;85.7
+040516;synonim;ROS 2;technologie;ROS2;100.0
+040516;normalizacja;+48690218333;dane_podstawowe.kontakt.telefon;+48 690 218 333;100.0
+040516;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040516;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040517;normalizacja;Informacje Osobiste;dane_podstawowe.identyfikacja.imie_nazwisko;INFORMACJE OSOBISTE;100.0
+040517;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040517;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;ok. 8 h tygodniowo, zdalnie, wieczorami w tygodniu;100.0
+040518;fuzzy;Linux;technologie;Linnux;90.9
+040518;normalizacja;+48048511307;dane_podstawowe.kontakt.telefon;048-511-307;100.0
+040518;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040518;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;marca 2026;100.0
+040518;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040601;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040601;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040601;synonim;C++;tekst.LM;CPP;100.0
+040601;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+040602;synonim;ROS 2;technologie;ROS2;100.0
+040602;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040602;synonim;ROS 2;tekst.CV;ROS2;100.0
+040602;synonim;ROS 2;tekst.CV;ROS2;100.0
+040602;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+040602;synonim;Python;tekst.LM;Py;100.0
+040603;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040603;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+040603;synonim;C++;tekst.LM;Cpp;100.0
+040604;normalizacja;Informacje Osobiste;dane_podstawowe.identyfikacja.imie_nazwisko;INFORMACJE OSOBISTE;100.0
+040604;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040604;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;od 7:00;100.0
+040604;synonim;mikrokontroler;tekst.CV;mikrokontrolerów;100.0
+040604;synonim;C++;tekst.LM;CPP;100.0
+040604;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+040604;synonim;C++;tekst.O1;C plus plus;100.0
+040604;synonim;mikrokontroler;tekst.O4;mikrokontrolerów;100.0
+040605;synonim;ROS 2;technologie;ROS2;100.0
+040605;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040605;synonim;ROS 2;tekst.CV;ROS2;100.0
+040605;synonim;ROS 2;tekst.CV;ROS2;100.0
+040605;synonim;C++;tekst.LM;CPP;100.0
+040605;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+040605;synonim;ROS 2;tekst.O2;ROS2;100.0
+040605;synonim;C++;tekst.O2;C plus plus;100.0
+040606;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040606;synonim;ROS 2;tekst.LM;ROS2;100.0
+040606;synonim;C++;tekst.LM;CPP;100.0
+040607;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040607;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+040608;synonim;ROS 2;technologie;ROS2;100.0
+040608;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040608;synonim;ROS 2;tekst.CV;ROS2;100.0
+040608;synonim;ROS 2;tekst.CV;ROS2;100.0
+040608;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+040608;synonim;C++;tekst.LM;C plus plus;100.0
+040608;synonim;ROS 2;tekst.O2;ROS2;100.0
+040609;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040609;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040609;synonim;C++;tekst.LM;CPP;100.0
+040609;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+040609;synonim;C++;tekst.O2;C plus plus;100.0
+040610;normalizacja;Informacje Osobiste;dane_podstawowe.identyfikacja.imie_nazwisko;INFORMACJE OSOBISTE;100.0
+040610;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040610;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+040611;synonim;ROS 2;technologie;ROS2;100.0
+040611;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040611;synonim;C++;tekst.CV;CPP;100.0
+040611;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+040611;synonim;C++;tekst.O2;C plus plus;100.0
+040612;synonim;C++;technologie;Cpp;100.0
+040612;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040613;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040613;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+040614;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040614;synonim;ROS 2;tekst.CV;ROS2;100.0
+040614;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+040615;synonim;mikrokontroler;technologie;mikrokontrolerów;100.0
+040615;normalizacja;Sebastian Wieczorek;dane_podstawowe.identyfikacja.imie_nazwisko;SEBASTIAN WIECZOREK;100.0
+040615;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040615;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+040615;fuzzy;STM32;tekst.CV;mikrokontrolery w;91.4
+040615;synonim;mikrokontroler;tekst.CV;mikrokontrolerów;100.0
+040615;fuzzy;STM32;tekst.LM;mikrokontrolery w;91.4
+040615;synonim;C++;tekst.LM;CPP;100.0
+040615;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+040615;synonim;mikrokontroler;tekst.O2;mikrokontrolerów;100.0
+040615;synonim;mikrokontroler;tekst.O2;mikrokontrolerów;100.0
+040615;synonim;C++;tekst.O2;C plus plus;100.0
+040616;normalizacja;Informacje Osobiste;dane_podstawowe.identyfikacja.imie_nazwisko;INFORMACJE OSOBISTE;100.0
+040616;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040616;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+040616;synonim;ROS 2;tekst.O2;ROS2;100.0
+040617;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040617;synonim;ROS 2;tekst.CV;ROS2;100.0
+040617;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+040617;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+040617;synonim;C++;tekst.LM;CPP;100.0
+040617;synonim;C++;tekst.O2;C plus plus;100.0
+040618;fuzzy;ROS;technologie;RTOS;85.7
+040618;synonim;Zephyr;technologie;Zephyr RTOS;100.0
+040618;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+040618;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;lutego 2025;100.0
+040618;synonim;Zephyr;tekst.CV;Zephyr RTOS;100.0
+040618;synonim;C++;tekst.LM;C plus plus;100.0
+040618;synonim;Zephyr;tekst.LM;Zephyr RTOS;100.0
+040618;synonim;mikrokontroler;tekst.O4;mikrokontrolerów;100.0
+050101;normalizacja;+48601234567;dane_podstawowe.kontakt.telefon;+48 601-234-567;100.0
+050101;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050101;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+050101;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;24 miesiące;100.0
+050101;synonim;C++;tekst.CV;C plus plus;100.0
+050101;synonim;C++;tekst.LM;C plus plus;100.0
+050101;synonim;C++;tekst.O2;C plus plus;100.0
+050101;synonim;C++;tekst.O3;C plus plus;100.0
+050101;synonim;C++;tekst.O4;C plus plus;100.0
+050102;synonim;C++;technologie;CPP;100.0
+050102;normalizacja;+48502998112;dane_podstawowe.kontakt.telefon;502 998 112;100.0
+050102;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050102;normalizacja;0;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;0;100.0
+050102;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;12 miesięcy;100.0
+050102;synonim;C++;tekst.CV;CPP;100.0
+050102;synonim;C++;tekst.LM;CPP;100.0
+050102;synonim;C++;tekst.O3;CPP;100.0
+050102;synonim;C++;tekst.O4;CPP;100.0
+050103;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050103;normalizacja;0;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;0;100.0
+050103;slownik_reczny;Python;tekst.CV;Pytom;100.0
+050103;slownik_reczny;Python;tekst.LM;Pytom;100.0
+050103;wielkosc_liter;Git;tekst.O2;git;100.0
+050103;slownik_reczny;Python;tekst.O3;Pytom;100.0
+050103;slownik_reczny;Python;tekst.O4;Pytom;100.0
+050104;normalizacja;+48511222333;dane_podstawowe.kontakt.telefon;+48 511 222 333;100.0
+050104;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050104;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+050105;fuzzy;Jira;technologie;Jirra;88.9
+050105;slownik_reczny;Python;technologie;Pytom;100.0
+050105;normalizacja;+48609887654;dane_podstawowe.kontakt.telefon;609-887-654;100.0
+050105;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050105;normalizacja;0;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;0;100.0
+050105;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;18 miesięcy;100.0
+050105;slownik_reczny;Python;tekst.CV;Pytom;100.0
+050105;slownik_reczny;Python;tekst.LM;Pytom;100.0
+050105;slownik_reczny;Python;tekst.O3;Pytom;100.0
+050105;slownik_reczny;Python;tekst.O4;Pytom;100.0
+050106;normalizacja;+48722334455;dane_podstawowe.kontakt.telefon;+48 722 334 455;100.0
+050106;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050106;normalizacja;60;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;60;100.0
+050106;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;12 miesięcy;100.0
+050107;normalizacja;+48665432109;dane_podstawowe.kontakt.telefon;+48 665 432 109;100.0
+050107;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050108;normalizacja;+48505606707;dane_podstawowe.kontakt.telefon;505 606 707;100.0
+050108;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050108;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+050108;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;18 miesięcy;100.0
+050109;synonim;C++;technologie;C plus plus;100.0
+050109;normalizacja;+48888999000;dane_podstawowe.kontakt.telefon;+48 888 999 000;100.0
+050109;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050109;synonim;C++;tekst.CV;C plus plus;100.0
+050109;synonim;C++;tekst.LM;C plus plus;100.0
+050109;synonim;C++;tekst.O3;C plus plus;100.0
+050109;synonim;C++;tekst.O4;C plus plus;100.0
+050110;fuzzy;Python;technologie;Pyton;96.1
+050110;normalizacja;Natalia Grabowska;dane_podstawowe.identyfikacja.imie_nazwisko;NATALIA GRABOWSKA;100.0
+050110;normalizacja;+48533445566;dane_podstawowe.kontakt.telefon;+48 533 445 566;100.0
+050110;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050110;normalizacja;60;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;60;100.0
+050110;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;24 miesiące;100.0
+050111;normalizacja;+48691223344;dane_podstawowe.kontakt.telefon;691 223 344;100.0
+050112;normalizacja;Aleksandra Michalska;dane_podstawowe.identyfikacja.imie_nazwisko;ALEKSANDRA MICHALSKA;100.0
+050112;normalizacja;+48790123987;dane_podstawowe.kontakt.telefon;+48 790 123 987;100.0
+050112;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050113;fuzzy;Python;technologie;Pyton;96.1
+050113;fuzzy;MES;technologie;mies;85.7
+050113;fuzzy;MES;technologie;mies;85.7
+050113;fuzzy;MES;technologie;mies.;85.7
+050113;normalizacja;+48602334556;dane_podstawowe.kontakt.telefon;+48 602 334 556;100.0
+050113;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050113;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+050114;slownik_reczny;Python;technologie;Pytom;100.0
+050114;normalizacja;+48519876543;dane_podstawowe.kontakt.telefon;519-876-543;100.0
+050114;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050114;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+050114;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;2022-11;100.0
+050114;slownik_reczny;Python;tekst.CV;Pytom;100.0
+050114;slownik_reczny;Python;tekst.LM;Pytom;100.0
+050114;slownik_reczny;Python;tekst.O3;Pytom;100.0
+050114;slownik_reczny;Python;tekst.O4;Pytom;100.0
+050115;normalizacja;+48799001122;dane_podstawowe.kontakt.telefon;+48 799 001 122;100.0
+050115;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050115;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;6 miesięcy;100.0
+050116;fuzzy;Jira;technologie;Jirra;88.9
+050116;normalizacja;+48600112233;dane_podstawowe.kontakt.telefon;+48 600 112 233;100.0
+050116;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050116;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+050117;fuzzy;Jira;technologie;Jirra;88.9
+050117;normalizacja;+48508776655;dane_podstawowe.kontakt.telefon;508 776 655;100.0
+050117;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050117;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;18 miesięcy;100.0
+050118;fuzzy;Jira;technologie;Jirra;88.9
+050118;normalizacja;+48604555999;dane_podstawowe.kontakt.telefon;+48 604 555 999;100.0
+050118;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050118;normalizacja;0;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;0;100.0
+050201;wielkosc_liter;SLAM;technologie;slam;100.0
+050201;slownik_reczny;Linux;technologie;Linuxx;100.0
+050201;normalizacja;+48601482937;dane_podstawowe.kontakt.telefon;+48 601 482 937;100.0
+050201;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050201;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;1 grudnia;100.0
+050201;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+050201;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+050201;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050201;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050201;synonim;ROS 2;tekst.CV;ros2;100.0
+050201;wielkosc_liter;SLAM;tekst.LM;slam;100.0
+050201;synonim;C++;tekst.LM;CPP;100.0
+050201;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050201;wielkosc_liter;SLAM;tekst.O4;slam;100.0
+050202;fuzzy;PyTorch;technologie;PyTorh;92.3
+050202;normalizacja;+48048512309;dane_podstawowe.kontakt.telefon;048 512 309;100.0
+050202;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050202;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+050203;synonim;CATIA;technologie;CATIA V5;100.0
+050203;slownik_reczny;SolidWorks;technologie;Solidwroks;100.0
+050203;normalizacja;+48733620418;dane_podstawowe.kontakt.telefon;733620418;100.0
+050203;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050203;normalizacja;True;wyksztalcenie_i_uprawnienia.uprawnienia.uprawnienia_sep;False;100.0
+050203;synonim;CATIA;tekst.CV;CATIA V5;100.0
+050203;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050203;synonim;CATIA;tekst.CV;CATIA V5;100.0
+050203;slownik_reczny;SolidWorks;tekst.CV;Solidwroks;100.0
+050203;wielkosc_liter;SolidWorks;tekst.CV;SOLIDWORKS;100.0
+050203;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+050203;synonim;CATIA;tekst.LM;CATIA V5;100.0
+050203;synonim;MES;tekst.LM;FEM;100.0
+050204;fuzzy;Polarion;technologie;Polarioon;97.8
+050204;fuzzy;ISO 26262;tekst.LM;normą ISO26262;92.9
+050205;wielkosc_liter;MATLAB;technologie;Matlab;100.0
+050205;fuzzy;Simulink;technologie;Simulnik;87.5
+050205;normalizacja;Paweł Lewandowski;dane_podstawowe.identyfikacja.imie_nazwisko;PAWEŁ LEWANDOWSKI;100.0
+050205;normalizacja;+48694551380;dane_podstawowe.kontakt.telefon;694 551 380;100.0
+050205;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050205;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+050205;wielkosc_liter;MATLAB;tekst.CV;Matlab;100.0
+050205;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+050205;synonim;CAN;tekst.LM;magistrala CAN;100.0
+050206;fuzzy;Altium;technologie;Altum;90.9
+050206;normalizacja;+48790233616;dane_podstawowe.kontakt.telefon;790-233-616;100.0
+050206;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050206;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+050206;synonim;C;tekst.LM;język C;100.0
+050206;synonim;C++;tekst.LM;C plus plus;100.0
+050207;fuzzy;Python;technologie;Pyhon;95.6
+050207;normalizacja;+48503714290;dane_podstawowe.kontakt.telefon;503-714-290;100.0
+050207;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050207;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050208;normalizacja;+48600918344;dane_podstawowe.kontakt.telefon;600918344;100.0
+050208;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;trzymiesięcznym;100.0
+050208;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+050208;synonim;ROS 2;tekst.LM;ROS2;100.0
+050209;wielkosc_liter;SLAM;technologie;Slam;100.0
+050209;normalizacja;+48048881402;dane_podstawowe.kontakt.telefon;048 881 402;100.0
+050209;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050209;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+050209;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+050209;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+050209;synonim;ROS 2;tekst.LM;ROS2;100.0
+050209;wielkosc_liter;SLAM;tekst.O2;slam;100.0
+050210;fuzzy;Docker;technologie;Dokcer;95.6
+050210;normalizacja;+48609375128;dane_podstawowe.kontakt.telefon;609-375-128;100.0
+050210;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050210;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;Do dwóch tygodni od momentu podjęcia współpracy;100.0
+050210;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050210;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050210;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050210;wielkosc_liter;lidar;tekst.O1;LiDAR;100.0
+050211;normalizacja;Ewa Kwiatkowska;dane_podstawowe.identyfikacja.imie_nazwisko;EWA KWIATKOWSKA;100.0
+050211;normalizacja;+48535806241;dane_podstawowe.kontakt.telefon;+48 535 806 241;100.0
+050211;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050211;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+050212;synonim;CATIA;technologie;CATIA V5;100.0
+050212;normalizacja;+48728590113;dane_podstawowe.kontakt.telefon;728-590-113;100.0
+050212;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050212;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;2025-07;100.0
+050212;synonim;CATIA;tekst.CV;CATIA V5;100.0
+050212;synonim;CATIA;tekst.LM;Catia V5;100.0
+050212;fuzzy;MES;tekst.LM;metody elementow skonczonych;89.3
+050212;synonim;CATIA;tekst.O4;CATIA V5;100.0
+050213;normalizacja;45;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;45;100.0
+050213;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;po trzymiesięcznym okresie wypowiedzenia;100.0
+050213;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+050213;synonim;ROS 2;tekst.LM;ROS2;100.0
+050214;wielkosc_liter;MATLAB;technologie;Matlab;100.0
+050214;fuzzy;Gazebo;technologie;Gazeboo;92.3
+050214;wielkosc_liter;MATLAB;technologie;Matlab;100.0
+050214;normalizacja;+48507663872;dane_podstawowe.kontakt.telefon;507-663-872;100.0
+050214;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050214;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+050214;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+050214;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+050214;synonim;ROS 2;tekst.LM;ROS2;100.0
+050215;fuzzy;CAN;technologie;Magistrale CAN;92.9
+050215;normalizacja;+48048691248;dane_podstawowe.kontakt.telefon;048 691 248;100.0
+050215;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050215;synonim;Zephyr;tekst.LM;Zephyr RTOS;100.0
+050216;fuzzy;AutoCAD;technologie;Automatyka;84.3
+050216;normalizacja;+48602117493;dane_podstawowe.kontakt.telefon;602 117 493;100.0
+050216;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+050216;synonim;ISO 26262;tekst.LM;ISO26262;100.0
+050217;fuzzy;Git;technologie;Gitt;85.7
+050217;normalizacja;Zuzanna Pawlak;dane_podstawowe.identyfikacja.imie_nazwisko;ZUZANNA PAWLAK;100.0
+050217;normalizacja;+48726384509;dane_podstawowe.kontakt.telefon;726-384-509;100.0
+050217;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050217;normalizacja;True;wyksztalcenie_i_uprawnienia.uprawnienia.prawo_jazdy_kat_b;False;100.0
+050218;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050218;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+050218;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+050301;normalizacja;Jakub Wiśniewski;dane_podstawowe.identyfikacja.imie_nazwisko;JAKUB WIŚNIEWSKI;100.0
+050301;normalizacja;+48714158514;dane_podstawowe.kontakt.telefon;714-158-514;100.0
+050301;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050301;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050301;synonim;C++;tekst.CV;Cpp;100.0
+050301;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050301;synonim;C++;tekst.CV;Cpp;100.0
+050301;synonim;C++;tekst.CV;Cpp;100.0
+050301;wielkosc_liter;Docker;tekst.CV;docker;100.0
+050301;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050301;synonim;C++;tekst.LM;CPP;100.0
+050301;slownik_reczny;ROS 2;tekst.O1;RROS2;100.0
+050301;wielkosc_liter;Python;tekst.O1;python3;100.0
+050301;synonim;ROS 2;tekst.O1;Robot Operating System 2;100.0
+050301;slownik_reczny;ROS 2;tekst.O1;RROS2;100.0
+050302;fuzzy;rosbag;technologie;ROSbridge;87.8
+050302;normalizacja;+48607531150;dane_podstawowe.kontakt.telefon;+48 607 531 150;100.0
+050302;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050302;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;03-12-26;100.0
+050302;synonim;C++;tekst.CV;Cpp;100.0
+050302;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050302;synonim;C++;tekst.CV;C plus plus;100.0
+050302;synonim;ROS 2;tekst.CV;Robot Operating System 2;100.0
+050302;wielkosc_liter;Docker;tekst.LM;docker;100.0
+050302;synonim;C++;tekst.LM;Cpp;100.0
+050302;slownik_reczny;Python;tekst.LM;Pytom 3;100.0
+050302;wielkosc_liter;Linux;tekst.LM;linux;100.0
+050302;synonim;ROS 2;tekst.O1;Robot Operating System 2;100.0
+050302;synonim;ROS 2;tekst.O1;Robot Operating System 2;100.0
+050302;synonim;C++;tekst.O1;Cpp;100.0
+050302;synonim;ROS 2;tekst.O1;Robot Operating System 2;100.0
+050302;slownik_reczny;ROS 2;tekst.O3;RROS2;100.0
+050303;wielkosc_liter;SolidWorks;technologie;Solidworks;100.0
+050303;normalizacja;+48621932147;dane_podstawowe.kontakt.telefon;+48 621 932 147;100.0
+050303;normalizacja;informatyka;wyksztalcenie_i_uprawnienia.wyksztalcenie.kierunek_studiow;Informatyka;100.0
+050303;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050303;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050303;synonim;C++;tekst.CV;C plus plus;100.0
+050303;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050303;synonim;C++;tekst.CV;CPP;100.0
+050303;synonim;ROS 2;tekst.CV;ROS2;100.0
+050303;wielkosc_liter;SolidWorks;tekst.CV;Solidworks;100.0
+050303;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050303;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+050303;synonim;C++;tekst.LM;Cpp;100.0
+050303;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+050303;synonim;ROS 2;tekst.O1;Robot Operating System 2;100.0
+050303;slownik_reczny;Python;tekst.O1;Pytom;100.0
+050303;slownik_reczny;ROS 2;tekst.O1;RROS2;100.0
+050303;synonim;ROS 2;tekst.O4;ROS2;100.0
+050304;normalizacja;+48682365328;dane_podstawowe.kontakt.telefon;+48 682 365 328;100.0
+050304;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050304;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;26-12-26;100.0
+050304;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050304;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050304;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+050304;wielkosc_liter;lidar;tekst.O1;LiDAR;100.0
+050304;wielkosc_liter;lidar;tekst.O3;LiDAR;100.0
+050304;wielkosc_liter;lidar;tekst.O4;LiDAR;100.0
+050305;wielkosc_liter;SolidWorks;technologie;Solidworks;100.0
+050305;fuzzy;Python;technologie;Pyhton;95.6
+050305;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050305;synonim;ROS 2;tekst.CV;Robot Operating System 2;100.0
+050305;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050305;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050305;slownik_reczny;SolidWorks;tekst.CV;SolidWroks;100.0
+050305;wielkosc_liter;SolidWorks;tekst.LM;Solidworks;100.0
+050305;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+050305;wielkosc_liter;lidar;tekst.O1;LiDAR;100.0
+050306;normalizacja;+48743474901;dane_podstawowe.kontakt.telefon;743-474-901;100.0
+050306;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050306;wielkosc_liter;mikrokontroler;tekst.CV;Mikrokontroler;100.0
+050306;wielkosc_liter;mikrokontroler;tekst.CV;Mikrokontroler;100.0
+050306;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050306;synonim;mikrokontroler;tekst.LM;mikrokontrolerów;100.0
+050306;wielkosc_liter;mikrokontroler;tekst.LM;Mikrokontroler;100.0
+050306;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+050306;wielkosc_liter;mikrokontroler;tekst.O3;Mikrokontroler;100.0
+050306;wielkosc_liter;mikrokontroler;tekst.O4;Mikrokontroler;100.0
+050306;synonim;ROS 2;tekst.O4;Robot Operating System 2;100.0
+050307;synonim;ROS 2;technologie;Robot Operating System 2;100.0
+050307;synonim;C++;technologie;Cpp;100.0
+050307;wielkosc_liter;SolidWorks;technologie;Solidworks;100.0
+050307;fuzzy;KiCad;technologie;KiKad;89.3
+050307;normalizacja;Natalia Sikora;dane_podstawowe.identyfikacja.imie_nazwisko;NATALIA SIKORA;100.0
+050307;normalizacja;+48626871137;dane_podstawowe.kontakt.telefon;626871137;100.0
+050307;normalizacja;elektronika;wyksztalcenie_i_uprawnienia.wyksztalcenie.kierunek_studiow;Elektronika;100.0
+050307;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050307;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;09-02-27;100.0
+050307;synonim;ROS 2;tekst.CV;Robot Operating System 2;100.0
+050307;synonim;C++;tekst.CV;Cpp;100.0
+050307;wielkosc_liter;SolidWorks;tekst.CV;Solidworks;100.0
+050307;synonim;mikrokontroler;tekst.LM;mikrokontrolerów;100.0
+050308;wielkosc_liter;lidar;technologie;LiDAR;100.0
+050308;normalizacja;+48772198943;dane_podstawowe.kontakt.telefon;772-198-943;100.0
+050308;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050308;normalizacja;2026-12-02;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;02/12/2026;100.0
+050308;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+050308;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050308;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+050308;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050308;wielkosc_liter;Python;tekst.CV;python3;100.0
+050308;wielkosc_liter;SLAM;tekst.LM;slam;100.0
+050308;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+050308;wielkosc_liter;lidar;tekst.LM;Lidar;100.0
+050308;synonim;ROS 2;tekst.LM;ROS2;100.0
+050308;wielkosc_liter;SLAM;tekst.LM;slam;100.0
+050308;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+050308;wielkosc_liter;lidar;tekst.O1;LiDAR;100.0
+050308;wielkosc_liter;SLAM;tekst.O1;slam;100.0
+050308;wielkosc_liter;SLAM;tekst.O1;slam;100.0
+050308;wielkosc_liter;lidar;tekst.O1;LiDAR;100.0
+050308;wielkosc_liter;lidar;tekst.O3;LiDAR;100.0
+050308;wielkosc_liter;lidar;tekst.O4;LiDAR;100.0
+050308;wielkosc_liter;SLAM;tekst.O4;slam;100.0
+050309;wielkosc_liter;Python;technologie;python3;100.0
+050309;wielkosc_liter;lidar;technologie;LIDAR;100.0
+050309;normalizacja;+48535523397;dane_podstawowe.kontakt.telefon;535523397;100.0
+050309;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050309;normalizacja;16;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;16;100.0
+050309;wielkosc_liter;lidar;tekst.CV;Lidar;100.0
+050309;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+050309;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050309;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050309;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+050309;wielkosc_liter;Python;tekst.CV;python3;100.0
+050309;wielkosc_liter;lidar;tekst.CV;LIDAR;100.0
+050309;wielkosc_liter;lidar;tekst.CV;LIDAR;100.0
+050309;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+050309;wielkosc_liter;Python;tekst.CV;python3;100.0
+050309;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+050309;synonim;ROS 2;tekst.LM;ROS2;100.0
+050309;wielkosc_liter;lidar;tekst.O1;LiDAR;100.0
+050309;wielkosc_liter;lidar;tekst.O1;Lidar;100.0
+050310;fuzzy;Python;technologie;Pyhton;95.6
+050310;slownik_reczny;Linux;technologie;Linuxx;100.0
+050310;wielkosc_liter;SLAM;technologie;slam;100.0
+050310;wielkosc_liter;lidar;technologie;LiDAR;100.0
+050310;wielkosc_liter;lidar;technologie;LIDAR;100.0
+050310;fuzzy;OpenCV;technologie;OpenVC;96.7
+050310;normalizacja;+48585769489;dane_podstawowe.kontakt.telefon;585 769 489;100.0
+050310;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050310;normalizacja;16;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;16;100.0
+050310;normalizacja;2026-12-16;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;16 grudnia 2026;100.0
+050310;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+050310;synonim;ROS 2;tekst.CV;Robot Operating System 2;100.0
+050310;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050310;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050310;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+050310;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+050310;slownik_reczny;Python;tekst.LM;Pytom;100.0
+050310;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+050310;wielkosc_liter;SolidWorks;tekst.LM;Solidworks;100.0
+050310;wielkosc_liter;lidar;tekst.O1;LiDAR;100.0
+050310;wielkosc_liter;SLAM;tekst.O2;slam;100.0
+050310;wielkosc_liter;SLAM;tekst.O3;slam;100.0
+050311;normalizacja;+48641244283;dane_podstawowe.kontakt.telefon;641 244 283;100.0
+050311;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050311;normalizacja;2026-12-25;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;25.12.2026;100.0
+050311;wielkosc_liter;Linux;tekst.CV;linux;100.0
+050311;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050311;synonim;C++;tekst.CV;C plus plus;100.0
+050312;normalizacja;+48594588149;dane_podstawowe.kontakt.telefon;594588149;100.0
+050312;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050312;normalizacja;2027-01-14;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;14/01/2027;100.0
+050312;wielkosc_liter;Python;tekst.CV;python3;100.0
+050312;synonim;C++;tekst.CV;Cpp;100.0
+050312;synonim;ROS 2;tekst.LM;ROS2;100.0
+050313;wielkosc_liter;Python;technologie;python3;100.0
+050313;fuzzy;MES;technologie;FEMA;85.7
+050313;normalizacja;Ewelina Michalska;dane_podstawowe.identyfikacja.imie_nazwisko;EWELINA MICHALSKA;100.0
+050313;normalizacja;+48572357299;dane_podstawowe.kontakt.telefon;572-357-299;100.0
+050313;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050313;normalizacja;2026-11-30;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;30/11/2026;100.0
+050313;wielkosc_liter;Python;tekst.CV;python3;100.0
+050313;fuzzy;ISO 13849;tekst.LM;ISSO 13849;94.7
+050314;slownik_reczny;SolidWorks;technologie;SolidWroks;100.0
+050314;normalizacja;+48610128150;dane_podstawowe.kontakt.telefon;610128150;100.0
+050314;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050314;normalizacja;2027-02-09;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;9 lutego 2027;100.0
+050314;fuzzy;ISO 13849;tekst.CV;ISSO 13849;94.7
+050314;slownik_reczny;SolidWorks;tekst.CV;SolidWroks;100.0
+050314;fuzzy;ISO 13849;tekst.CV;IOS 13849;88.9
+050314;fuzzy;ISO 13849;tekst.LM;ISSO 13849;94.7
+050314;synonim;ROS 2;tekst.LM;ROS2;100.0
+050314;fuzzy;ISO 13849;tekst.O2;IOS 13849;88.9
+050315;normalizacja;+48792512725;dane_podstawowe.kontakt.telefon;792 512 725;100.0
+050315;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050315;normalizacja;2026-12-22;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;22/12/2026;100.0
+050315;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050315;wielkosc_liter;Linux;tekst.CV;linux;100.0
+050315;wielkosc_liter;Python;tekst.CV;python3;100.0
+050315;synonim;ROS 2;tekst.CV;ROS2;100.0
+050315;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+050315;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+050315;wielkosc_liter;Linux;tekst.O2;linux;100.0
+050316;wielkosc_liter;Python;technologie;python3;100.0
+050316;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050316;normalizacja;2026-12-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;1.12.2026;100.0
+050316;wielkosc_liter;Python;tekst.LM;python3;100.0
+050316;slownik_reczny;ROS 2;tekst.O1;RROS2;100.0
+050317;wielkosc_liter;Linux;technologie;linux;100.0
+050317;wielkosc_liter;Docker;technologie;docker;100.0
+050317;normalizacja;+48767718589;dane_podstawowe.kontakt.telefon;767718589;100.0
+050317;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050317;wielkosc_liter;Linux;tekst.CV;linux;100.0
+050317;wielkosc_liter;Docker;tekst.CV;docker;100.0
+050317;slownik_reczny;Python;tekst.LM;Pytom 3;100.0
+050318;wielkosc_liter;lidar;technologie;LiDAR;100.0
+050318;normalizacja;+48750948611;dane_podstawowe.kontakt.telefon;+48 750 948 611;100.0
+050318;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050318;normalizacja;2026-12-06;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;06.12.2026;100.0
+050318;wielkosc_liter;Python;tekst.CV;python3;100.0
+050318;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050318;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+050401;normalizacja;+48501334221;dane_podstawowe.kontakt.telefon;+48 501 334 221;100.0
+050401;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050401;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+050401;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;marca 2019;100.0
+050401;synonim;C++;tekst.CV;CPP;100.0
+050401;synonim;C++;tekst.CV;C plus plus;100.0
+050401;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050401;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050401;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050401;slownik_reczny;Python;tekst.CV;Pytom;100.0
+050401;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+050401;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050401;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+050401;synonim;C++;tekst.LM;CPP;100.0
+050401;synonim;C++;tekst.LM;C plus plus;100.0
+050401;slownik_reczny;Python;tekst.LM;Pytom;100.0
+050401;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+050401;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+050401;synonim;C++;tekst.O2;C plus plus;100.0
+050401;slownik_reczny;Python;tekst.O2;Pytom;100.0
+050401;synonim;C++;tekst.O2;CPP;100.0
+050401;synonim;C++;tekst.O2;C plus plus;100.0
+050401;synonim;C++;tekst.O4;CPP;100.0
+050402;normalizacja;+48602118903;dane_podstawowe.kontakt.telefon;+48 602 118 903;100.0
+050402;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050402;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+050402;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;od kwietnia 2019;100.0
+050402;synonim;C++;tekst.CV;CPP;100.0
+050402;synonim;C++;tekst.CV;C plus plus;100.0
+050402;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050402;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050402;synonim;C++;tekst.LM;CPP;100.0
+050402;synonim;C++;tekst.LM;C plus plus;100.0
+050402;synonim;C++;tekst.O1;CPP;100.0
+050403;slownik_reczny;ROS 2;technologie;RROS2;100.0
+050403;normalizacja;+48733220145;dane_podstawowe.kontakt.telefon;+48 733 220 145;100.0
+050403;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050403;normalizacja;True;wyksztalcenie_i_uprawnienia.uprawnienia.prawo_jazdy_kat_b;False;100.0
+050403;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;zaraz;100.0
+050403;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050403;synonim;C++;tekst.CV;CPP;100.0
+050403;synonim;C++;tekst.CV;C plus plus;100.0
+050403;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050403;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+050403;slownik_reczny;Python;tekst.CV;Pytom;100.0
+050403;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050403;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+050403;synonim;C++;tekst.LM;CPP;100.0
+050403;synonim;C++;tekst.LM;C plus plus;100.0
+050403;slownik_reczny;Python;tekst.LM;Pytom;100.0
+050403;synonim;ROS 2;tekst.O2;Robot Operating System;100.0
+050404;wielkosc_liter;MATLAB;technologie;Matlab;100.0
+050404;fuzzy;Altium;technologie;Alitum;95.6
+050404;normalizacja;+48512640778;dane_podstawowe.kontakt.telefon;+48 512 640 778;100.0
+050404;normalizacja;60;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;60;100.0
+050404;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;czerwca 2011;100.0
+050404;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050404;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050404;synonim;C++;tekst.CV;CPP;100.0
+050404;synonim;C++;tekst.CV;C plus plus;100.0
+050404;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050404;synonim;C++;tekst.LM;CPP;100.0
+050404;synonim;C++;tekst.LM;C plus plus;100.0
+050405;fuzzy;Polarion;technologie;Poligon;80.0
+050405;normalizacja;+48695441220;dane_podstawowe.kontakt.telefon;+48 695 441 220;100.0
+050405;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050405;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+050405;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050405;synonim;C++;tekst.CV;CPP;100.0
+050405;synonim;C++;tekst.CV;C plus plus;100.0
+050405;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050405;synonim;C++;tekst.LM;CPP;100.0
+050405;synonim;C++;tekst.LM;C plus plus;100.0
+050406;slownik_reczny;Linux;technologie;Linuxx;100.0
+050406;slownik_reczny;Python;technologie;Pytom;100.0
+050406;synonim;C++;technologie;C plus plus;100.0
+050406;normalizacja;+48781305662;dane_podstawowe.kontakt.telefon;+48 781 305 662;100.0
+050406;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050406;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+050406;slownik_reczny;Python;tekst.CV;Pytom;100.0
+050406;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050406;synonim;C++;tekst.CV;CPP;100.0
+050406;synonim;C++;tekst.CV;C plus plus;100.0
+050406;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050406;synonim;C++;tekst.LM;CPP;100.0
+050406;synonim;C++;tekst.LM;C plus plus;100.0
+050406;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+050406;slownik_reczny;Python;tekst.LM;Pytom;100.0
+050407;fuzzy;Polarion;technologie;Poligon;80.0
+050407;synonim;ROS 2;technologie;Robot Operating System;100.0
+050407;fuzzy;Polarion;technologie;Polarjon;95.0
+050407;fuzzy;AutoCAD;technologie;AUTOSAR;88.6
+050407;normalizacja;+48601772340;dane_podstawowe.kontakt.telefon;+48 601 772 340;100.0
+050407;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;foundation;100.0
+050407;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+050407;normalizacja;2;doswiadczenie_aplikacyjne_i_dorobek.dorobek.liczba_publikacji;2;100.0
+050407;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050407;synonim;C++;tekst.CV;CPP;100.0
+050407;synonim;C++;tekst.CV;C plus plus;100.0
+050407;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+050407;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050407;synonim;C++;tekst.LM;CPP;100.0
+050407;synonim;C++;tekst.LM;C plus plus;100.0
+050407;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+050408;fuzzy;DOORS;technologie;DOORSS;96.7
+050408;normalizacja;+48603900214;dane_podstawowe.kontakt.telefon;+48 603 900 214;100.0
+050408;normalizacja;120;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;120;100.0
+050408;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050408;synonim;C++;tekst.CV;CPP;100.0
+050408;synonim;C++;tekst.CV;C plus plus;100.0
+050408;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050408;synonim;C++;tekst.LM;CPP;100.0
+050408;synonim;C++;tekst.LM;C plus plus;100.0
+050409;fuzzy;Polarion;technologie;Poligon;80.0
+050409;synonim;C++;technologie;CPP;100.0
+050409;synonim;C++;technologie;C plus plus;100.0
+050409;slownik_reczny;ROS 2;technologie;RROS2;100.0
+050409;fuzzy;Gazebo;technologie;Gazeboo;97.1
+050409;fuzzy;Simulink;technologie;Simulinka;97.8
+050409;normalizacja;+48692118540;dane_podstawowe.kontakt.telefon;+48 692 118 540;100.0
+050409;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050409;normalizacja;45;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;45;100.0
+050409;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;lipca 2016;100.0
+050409;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050409;synonim;C++;tekst.CV;CPP;100.0
+050409;synonim;C++;tekst.CV;C plus plus;100.0
+050409;wielkosc_liter;Gazebo;tekst.CV;gazebo;100.0
+050409;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050409;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050409;synonim;C++;tekst.LM;CPP;100.0
+050409;synonim;C++;tekst.LM;C plus plus;100.0
+050409;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+050410;fuzzy;Polarion;technologie;Poligon;80.0
+050410;synonim;ROS 2;technologie;ROS2;100.0
+050410;normalizacja;+48609330178;dane_podstawowe.kontakt.telefon;+48 609 330 178;100.0
+050410;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050410;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+050410;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+050410;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+050410;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050410;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050410;synonim;C++;tekst.CV;CPP;100.0
+050410;synonim;C++;tekst.CV;C plus plus;100.0
+050410;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050410;synonim;C++;tekst.LM;CPP;100.0
+050410;synonim;C++;tekst.LM;C plus plus;100.0
+050410;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+050410;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+050411;fuzzy;Polarion;technologie;Poligon;90.8
+050411;normalizacja;+48721456903;dane_podstawowe.kontakt.telefon;+48 721 456 903;100.0
+050411;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050411;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050411;synonim;C++;tekst.CV;CPP;100.0
+050411;synonim;C++;tekst.CV;C plus plus;100.0
+050411;slownik_reczny;Python;tekst.CV;Pytom;100.0
+050411;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+050411;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050411;synonim;C++;tekst.LM;CPP;100.0
+050411;synonim;C++;tekst.LM;C plus plus;100.0
+050412;normalizacja;+48501908663;dane_podstawowe.kontakt.telefon;+48 501 908 663;100.0
+050412;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050412;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+050412;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+050412;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+050412;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050412;synonim;C++;tekst.CV;CPP;100.0
+050412;synonim;C++;tekst.CV;C plus plus;100.0
+050412;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050412;synonim;C++;tekst.LM;CPP;100.0
+050412;synonim;C++;tekst.LM;C plus plus;100.0
+050412;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+050413;synonim;C++;technologie;C plus plus;100.0
+050413;synonim;C++;technologie;CPP;100.0
+050413;slownik_reczny;Linux;technologie;Linuxx;100.0
+050413;normalizacja;+48502640119;dane_podstawowe.kontakt.telefon;+48 502 640 119;100.0
+050413;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050413;normalizacja;180;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;180;100.0
+050413;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050413;synonim;C++;tekst.CV;CPP;100.0
+050413;synonim;C++;tekst.CV;C plus plus;100.0
+050413;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+050413;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050413;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050413;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+050413;synonim;C++;tekst.LM;CPP;100.0
+050413;synonim;C++;tekst.LM;C plus plus;100.0
+050413;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+050414;fuzzy;Gazebo;technologie;Gazeboo;97.1
+050414;normalizacja;+48663214780;dane_podstawowe.kontakt.telefon;+48 663 214 780;100.0
+050414;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050414;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+050414;normalizacja;4;doswiadczenie_aplikacyjne_i_dorobek.dorobek.liczba_publikacji;4;100.0
+050414;slownik_reczny;Python;tekst.CV;Pytom;100.0
+050414;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050414;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050414;synonim;C++;tekst.CV;CPP;100.0
+050414;synonim;C++;tekst.CV;C plus plus;100.0
+050414;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050414;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+050414;synonim;C++;tekst.LM;CPP;100.0
+050414;synonim;C++;tekst.LM;C plus plus;100.0
+050415;fuzzy;Confluence;technologie;Confluencee;98.2
+050415;slownik_reczny;Linux;technologie;Linuxx;100.0
+050415;synonim;C++;technologie;C plus plus;100.0
+050415;synonim;C++;technologie;CPP;100.0
+050415;normalizacja;+48788120456;dane_podstawowe.kontakt.telefon;+48 788 120 456;100.0
+050415;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050415;normalizacja;60;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;60;100.0
+050415;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050415;synonim;C++;tekst.CV;CPP;100.0
+050415;synonim;C++;tekst.CV;C plus plus;100.0
+050415;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+050415;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050415;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050415;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+050415;synonim;C++;tekst.LM;CPP;100.0
+050415;synonim;C++;tekst.LM;C plus plus;100.0
+050415;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+050416;normalizacja;+48605778231;dane_podstawowe.kontakt.telefon;+48 605 778 231;100.0
+050416;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050416;normalizacja;60;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;60;100.0
+050416;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+050416;fuzzy;STM32;tekst.CV;Mikrokontroler w;88.2
+050416;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050416;synonim;C++;tekst.CV;CPP;100.0
+050416;synonim;C++;tekst.CV;C plus plus;100.0
+050416;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050416;synonim;C++;tekst.LM;CPP;100.0
+050416;synonim;C++;tekst.LM;C plus plus;100.0
+050416;fuzzy;STM32;tekst.LM;mikrokontroler jest;91.9
+050416;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+050417;normalizacja;+48793551028;dane_podstawowe.kontakt.telefon;+48 793 551 028;100.0
+050417;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050417;normalizacja;True;wyksztalcenie_i_uprawnienia.uprawnienia.prawo_jazdy_kat_b;B;100.0
+050417;normalizacja;2023-06-15;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;15 czerwca 2023;100.0
+050417;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050417;synonim;C++;tekst.CV;CPP;100.0
+050417;synonim;C++;tekst.CV;C plus plus;100.0
+050417;slownik_reczny;Python;tekst.CV;Pytom;100.0
+050417;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+050417;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050417;synonim;C++;tekst.LM;CPP;100.0
+050417;synonim;C++;tekst.LM;C plus plus;100.0
+050417;slownik_reczny;Python;tekst.LM;Pytom;100.0
+050418;fuzzy;OpenCV;technologie;Open;80.0
+050418;normalizacja;+48512003447;dane_podstawowe.kontakt.telefon;+48 512 003 447;100.0
+050418;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050418;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+050418;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050418;synonim;C++;tekst.CV;CPP;100.0
+050418;synonim;C++;tekst.CV;C plus plus;100.0
+050418;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+050418;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050418;synonim;C++;tekst.LM;CPP;100.0
+050418;synonim;C++;tekst.LM;C plus plus;100.0
+050418;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+050501;slownik_reczny;ROS 2;technologie;RROS2;100.0
+050501;synonim;C++;technologie;Cpp17;100.0
+050501;synonim;Python;technologie;Py3;100.0
+050501;fuzzy;CATIA;technologie;Catch2;81.3
+050501;fuzzy;MES;technologie;mies;85.7
+050501;synonim;ROS 2;technologie;ROS2;100.0
+050501;normalizacja;+48601234517;dane_podstawowe.kontakt.telefon;+48 601 234 517;100.0
+050501;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050501;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+050501;synonim;ROS 2;tekst.CV;Robot Operating System 2;100.0
+050501;synonim;C++;tekst.CV;Cpp17;100.0
+050501;synonim;C++;tekst.CV;CPP;100.0
+050501;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050501;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050501;synonim;C++;tekst.CV;CPP;100.0
+050501;synonim;C++;tekst.CV;CPP;100.0
+050501;synonim;C++;tekst.CV;C plus plus;100.0
+050501;synonim;ROS 2;tekst.CV;ros2;100.0
+050501;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050501;synonim;ROS 2;tekst.LM;ROS2;100.0
+050501;synonim;C++;tekst.LM;C plus plus;100.0
+050501;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+050501;synonim;ROS 2;tekst.LM;ros2;100.0
+050501;synonim;ROS 2;tekst.O1;Robot Operating System;100.0
+050501;fuzzy;C++;tekst.O2;Ce plus plus;95.7
+050501;synonim;C++;tekst.O2;CPP;100.0
+050501;synonim;C++;tekst.O2;cpp;100.0
+050501;synonim;C++;tekst.O3;CPP;100.0
+050502;wielkosc_liter;lidar;technologie;LiDAR;100.0
+050502;wielkosc_liter;SLAM;technologie;slam;100.0
+050502;fuzzy;Python;technologie;Pyhon;95.6
+050502;synonim;C++;technologie;Cpp;100.0
+050502;fuzzy;ROS 2;technologie;Robotic Operating System 1;95.7
+050502;wielkosc_liter;OpenCV;technologie;OpenCv;100.0
+050502;wielkosc_liter;lidar;technologie;LiDAR;100.0
+050502;synonim;C++;technologie;Cpp;100.0
+050502;wielkosc_liter;OpenCV;technologie;OpenCv;100.0
+050502;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050502;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050502;synonim;ROS 2;tekst.CV;Robot Operating System 2;100.0
+050502;synonim;C++;tekst.CV;C plus plus;100.0
+050502;synonim;ROS 2;tekst.CV;ROS2;100.0
+050502;wielkosc_liter;SLAM;tekst.LM;slam;100.0
+050502;synonim;C++;tekst.LM;CPP;100.0
+050502;fuzzy;lidar;tekst.O1;skanerze laserowym;90.9
+050502;synonim;C++;tekst.O2;CPP;100.0
+050502;synonim;ROS 2;tekst.O3;Robot Operating System 2;100.0
+050502;wielkosc_liter;SLAM;tekst.O3;slam;100.0
+050502;synonim;C++;tekst.O3;cpp;100.0
+050502;wielkosc_liter;IMU;tekst.O4;imu;100.0
+050503;synonim;CATIA;technologie;CATIA V5;100.0
+050503;fuzzy;Simulink;technologie;Sinumerik;80.0
+050503;normalizacja;+48605448120;dane_podstawowe.kontakt.telefon;605 448 120;100.0
+050503;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050503;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+050503;slownik_reczny;SolidWorks;tekst.CV;SolidWroks;100.0
+050504;synonim;C++;technologie;CPP;100.0
+050504;fuzzy;FreeRTOS;technologie;FreeRTSO;97.5
+050504;synonim;Zephyr;technologie;Zephyr RTOS;100.0
+050504;wielkosc_liter;KiCad;technologie;Kicad;100.0
+050504;fuzzy;FreeRTOS;technologie;FreeRTSO;87.5
+050504;fuzzy;ROS;technologie;RTOS;85.7
+050504;wielkosc_liter;KiCad;technologie;Kicad;100.0
+050504;normalizacja;+48512903774;dane_podstawowe.kontakt.telefon;+48 512 903 774;100.0
+050504;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050504;fuzzy;STM32;tekst.CV;mikrokontrolerów STM23;89.5
+050504;wielkosc_liter;KiCad;tekst.CV;KiCAD;100.0
+050504;fuzzy;STM32;tekst.LM;mikrokontrolery są;94.4
+050504;synonim;C++;tekst.LM;CPP17;100.0
+050504;synonim;mikrokontroler;tekst.LM;mikrokontrolerów;100.0
+050505;fuzzy;Python;technologie;Pyton;96.1
+050505;normalizacja;Informacje Osobiste;dane_podstawowe.identyfikacja.imie_nazwisko;INFORMACJE OSOBISTE;100.0
+050505;normalizacja;+48694117302;dane_podstawowe.kontakt.telefon;694 117 302;100.0
+050505;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050505;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;po obronie doktorskiej (2027);100.0
+050505;synonim;C++;tekst.LM;C plus plus;100.0
+050505;synonim;C++;tekst.O2;C plus plus;100.0
+050505;synonim;C++;tekst.O2;CPP;100.0
+050506;normalizacja;Agnieszka Lewandowska;dane_podstawowe.identyfikacja.imie_nazwisko;AGNIESZKA LEWANDOWSKA;100.0
+050506;normalizacja;+48048698551;dane_podstawowe.kontakt.telefon;048 698 551;100.0
+050506;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050506;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+050506;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;po trzymiesięcznym okresie wypowiedzenia;100.0
+050507;synonim;Python;technologie;py3;100.0
+050507;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050507;synonim;ROS 2;tekst.CV;ROS2;100.0
+050507;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+050507;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050507;synonim;C++;tekst.LM;CPP;100.0
+050507;wielkosc_liter;CAN;tekst.LM;can;100.0
+050507;wielkosc_liter;CAN;tekst.LM;can;100.0
+050507;wielkosc_liter;CAN;tekst.O1;can;100.0
+050508;slownik_reczny;ROS 2;technologie;RROS2;100.0
+050508;synonim;C++;technologie;CPP;100.0
+050508;slownik_reczny;Linux;technologie;Linuxx;100.0
+050508;normalizacja;Kacper Mazur;dane_podstawowe.identyfikacja.imie_nazwisko;KACPER MAZUR;100.0
+050508;normalizacja;+48789012345;dane_podstawowe.kontakt.telefon;+48 789 012 345;100.0
+050508;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050508;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;poza semestrze;100.0
+050508;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+050508;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050508;synonim;ROS 2;tekst.CV;ROS2;100.0
+050508;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+050508;synonim;C++;tekst.CV;CPP;100.0
+050508;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+050508;wielkosc_liter;IMU;tekst.LM;imu;100.0
+050508;synonim;ROS 2;tekst.O2;ROS2;100.0
+050508;synonim;C++;tekst.O2;cpp;100.0
+050509;synonim;ROS 2;technologie;ros2;100.0
+050509;synonim;C++;technologie;cpp;100.0
+050509;wielkosc_liter;Python;technologie;python;100.0
+050509;wielkosc_liter;MATLAB;technologie;matlab;100.0
+050509;wielkosc_liter;SLAM;technologie;slam;100.0
+050509;wielkosc_liter;Nav2;technologie;nav2;100.0
+050509;wielkosc_liter;Git;technologie;git;100.0
+050509;synonim;Python;technologie;py;100.0
+050509;synonim;ROS 2;technologie;ros2;100.0
+050509;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050509;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;01.2027;100.0
+050509;synonim;C++;tekst.CV;Cpp;100.0
+050509;synonim;ROS 2;tekst.CV;ROS2;100.0
+050509;synonim;C++;tekst.CV;cpp 17;100.0
+050509;synonim;ROS 2;tekst.CV;ros2;100.0
+050509;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+050509;synonim;Python;tekst.CV;py;100.0
+050509;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+050509;wielkosc_liter;Nav2;tekst.CV;nav2;100.0
+050509;wielkosc_liter;Git;tekst.CV;git;100.0
+050509;wielkosc_liter;MATLAB;tekst.CV;matlab;100.0
+050509;synonim;ROS 2;tekst.CV;ros2;100.0
+050509;synonim;C++;tekst.LM;C plus plus;100.0
+050509;synonim;C++;tekst.O1;CPP;100.0
+050509;wielkosc_liter;CAN;tekst.O2;can;100.0
+050510;slownik_reczny;Python;technologie;Pytom;100.0
+050510;synonim;C++;technologie;CPP;100.0
+050510;slownik_reczny;ROS 2;technologie;RROS2;100.0
+050510;slownik_reczny;Linux;technologie;Linuxx;100.0
+050510;normalizacja;Marcin Kowalczyk;dane_podstawowe.identyfikacja.imie_nazwisko;MARCIN KOWALCZYK;100.0
+050510;normalizacja;+48501000101;dane_podstawowe.kontakt.telefon;+48 501 000 101;100.0
+050510;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050510;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+050510;synonim;C++;tekst.O4;CPP;100.0
+050511;wielkosc_liter;SLAM;technologie;slam;100.0
+050511;wielkosc_liter;lidar;technologie;LiDAR;100.0
+050511;fuzzy;OpenCV;technologie;OpenVC;96.7
+050511;fuzzy;Python;technologie;Pytohn 3;96.1
+050511;synonim;ROS 2;technologie;ROS2;100.0
+050511;wielkosc_liter;lidar;technologie;LiDAR;100.0
+050511;synonim;ROS 2;technologie;ROS2;100.0
+050511;normalizacja;+48502000102;dane_podstawowe.kontakt.telefon;+48 502 000 102;100.0
+050511;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050512;normalizacja;+48503000103;dane_podstawowe.kontakt.telefon;503 000 103;100.0
+050512;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050512;slownik_reczny;SolidWorks;tekst.CV;SolidWroks;100.0
+050513;fuzzy;ESP32;technologie;ESP-32;96.1
+050513;normalizacja;+48504000104;dane_podstawowe.kontakt.telefon;+48 504 000 104;100.0
+050513;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050513;synonim;mikrokontroler;tekst.CV;Mikrokontrolery;100.0
+050513;synonim;CAN;tekst.CV;magistrala CAN;100.0
+050513;synonim;mikrokontroler;tekst.O3;mikrokontrolerów;100.0
+050514;normalizacja;+48505000105;dane_podstawowe.kontakt.telefon;+48 505 000 105;100.0
+050514;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050515;normalizacja;+48506000106;dane_podstawowe.kontakt.telefon;+48 506 000 106;100.0
+050515;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050516;synonim;ROS 2;technologie;ROS2;100.0
+050516;normalizacja;+48507000107;dane_podstawowe.kontakt.telefon;+48 507 000 107;100.0
+050516;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050516;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+050517;normalizacja;+48508000108;dane_podstawowe.kontakt.telefon;+48 508 000 108;100.0
+050517;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050517;synonim;C++;tekst.CV;CPP;100.0
+050517;synonim;C++;tekst.CV;C plus plus;100.0
+050518;synonim;C++;technologie;CPP;100.0
+050518;normalizacja;+48509000109;dane_podstawowe.kontakt.telefon;509-000-109;100.0
+050518;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+050518;synonim;ROS 2;tekst.CV;Robot Operating System 2;100.0
+050518;synonim;C++;tekst.CV;CPP;100.0
+050518;synonim;C++;tekst.CV;C plus plus;100.0
+060201;fuzzy;SolidWorks;technologie;Solidwoks;98.0
+060201;normalizacja;Katarzyna Wróbel;dane_podstawowe.identyfikacja.imie_nazwisko;KATARZYNA WRÓBEL;100.0
+060201;normalizacja;+48600111222;dane_podstawowe.kontakt.telefon;+48 600 111 222;100.0
+060201;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060201;fuzzy;MES;tekst.CV;metodą elementów skończonych;96.4
+060201;synonim;MES;tekst.CV;FEM;100.0
+060201;fuzzy;MES;tekst.LM;metode elementow skonczonych;89.3
+060201;fuzzy;MES;tekst.O1;metodą elementów skończonych;96.4
+060202;synonim;CATIA;technologie;CATIA V5;100.0
+060202;slownik_reczny;SolidWorks;technologie;Solidwroks;100.0
+060202;normalizacja;+48501234567;dane_podstawowe.kontakt.telefon;+48 501 234 567;100.0
+060202;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060202;synonim;CATIA;tekst.CV;CATIA V5;100.0
+060202;slownik_reczny;SolidWorks;tekst.CV;Solidwroks;100.0
+060202;synonim;CATIA;tekst.LM;CATIA V5;100.0
+060202;slownik_reczny;SolidWorks;tekst.LM;Solidwroks;100.0
+060202;fuzzy;MES;tekst.LM;metodą elementów skończonych;96.4
+060202;synonim;MES;tekst.LM;FEM;100.0
+060203;normalizacja;+48512345678;dane_podstawowe.kontakt.telefon;+48 512 345 678;100.0
+060203;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060203;fuzzy;MES;tekst.O4;metody elementów skończonych;96.4
+060204;fuzzy;KiCad;technologie;Kikad;80.0
+060204;fuzzy;STM32;technologie;STM-32;96.1
+060204;fuzzy;KiCad;technologie;Kikad;89.3
+060204;normalizacja;Aleksandra Nowicka;dane_podstawowe.identyfikacja.imie_nazwisko;ALEKSANDRA NOWICKA;100.0
+060204;normalizacja;+48698765432;dane_podstawowe.kontakt.telefon;+48 698 765 432;100.0
+060204;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060204;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;października 2023;100.0
+060205;synonim;mikrokontroler;technologie;Mikrokontrolery;100.0
+060205;fuzzy;KiCad;technologie;Kikad;89.3
+060205;fuzzy;KiCad;technologie;Kikad;80.0
+060205;normalizacja;+48723456789;dane_podstawowe.kontakt.telefon;723 456 789;100.0
+060205;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060205;synonim;C++;tekst.LM;cpp;100.0
+060206;normalizacja;+48660123456;dane_podstawowe.kontakt.telefon;+48 660 123 456;100.0
+060206;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060207;synonim;ROS 2;technologie;ROS2;100.0
+060207;normalizacja;+48531222333;dane_podstawowe.kontakt.telefon;+48 531 222 333;100.0
+060207;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060207;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;listopada 2025;100.0
+060207;synonim;ROS 2;tekst.CV;ROS2;100.0
+060207;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+060207;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+060207;synonim;ROS 2;tekst.CV;ROS2;100.0
+060207;synonim;ROS 2;tekst.CV;ROS2;100.0
+060207;synonim;ROS 2;tekst.CV;ROS2;100.0
+060207;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+060207;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+060208;wielkosc_liter;Python;technologie;python3;100.0
+060208;normalizacja;+48608555121;dane_podstawowe.kontakt.telefon;608 555 121;100.0
+060208;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060208;slownik_reczny;Python;tekst.CV;Pytom;100.0
+060208;synonim;ROS 2;tekst.CV;ROS2;100.0
+060208;slownik_reczny;Python;tekst.LM;Pytom;100.0
+060208;synonim;C++;tekst.LM;cpp;100.0
+060208;synonim;C++;tekst.LM;C plus plus;100.0
+060208;synonim;C++;tekst.O3;cpp;100.0
+060209;synonim;C++;technologie;CPP;100.0
+060209;wielkosc_liter;SLAM;technologie;slam;100.0
+060209;synonim;mikrokontroler;technologie;Mikrokontrolery;100.0
+060209;fuzzy;OpenCV;technologie;open;80.0
+060209;synonim;mikrokontroler;technologie;Mikrokontrolery;100.0
+060209;normalizacja;Bartosz Lis;dane_podstawowe.identyfikacja.imie_nazwisko;BARTOSZ LIS;100.0
+060209;normalizacja;+48601222444;dane_podstawowe.kontakt.telefon;+48 601 222 444;100.0
+060209;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060209;synonim;ROS 2;tekst.CV;ROS2;100.0
+060210;wielkosc_liter;SLAM;technologie;slam;100.0
+060210;synonim;ROS 2;technologie;ros2;100.0
+060210;wielkosc_liter;Python;technologie;python;100.0
+060210;wielkosc_liter;C++;technologie;c++;100.0
+060210;wielkosc_liter;Linux;technologie;linux;100.0
+060210;normalizacja;+48733444555;dane_podstawowe.kontakt.telefon;+48 733 444 555;100.0
+060210;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060210;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+060210;synonim;ROS 2;tekst.CV;ros2;100.0
+060210;wielkosc_liter;Python;tekst.CV;python;100.0
+060210;wielkosc_liter;C++;tekst.CV;c++;100.0
+060210;wielkosc_liter;Linux;tekst.CV;linux;100.0
+060210;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+060210;synonim;lidar;tekst.CV;skaner laserowy;100.0
+060210;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+060210;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+060210;wielkosc_liter;SLAM;tekst.LM;slam;100.0
+060211;wielkosc_liter;ROS;technologie;ros;100.0
+060211;wielkosc_liter;ROS;technologie;ros;100.0
+060211;normalizacja;+48790111222;dane_podstawowe.kontakt.telefon;790111222;100.0
+060211;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060211;normalizacja;True;wyksztalcenie_i_uprawnienia.uprawnienia.prawo_jazdy_kat_b;False;100.0
+060211;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;października 2024;100.0
+060211;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+060211;wielkosc_liter;SLAM;tekst.LM;slam;100.0
+060211;wielkosc_liter;SLAM;tekst.O1;slam;100.0
+060212;fuzzy;OpenCV;technologie;OpenSV;83.3
+060212;fuzzy;TensorFlow;technologie;Tensorflov;90.0
+060212;fuzzy;OpenCV;technologie;OpenSV;93.3
+060212;normalizacja;Jakub Wieczorek;dane_podstawowe.identyfikacja.imie_nazwisko;JAKUB WIECZOREK;100.0
+060212;normalizacja;+48504777888;dane_podstawowe.kontakt.telefon;+48 504 777 888;100.0
+060212;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060212;normalizacja;True;wyksztalcenie_i_uprawnienia.uprawnienia.uprawnienia_sep;False;100.0
+060213;wielkosc_liter;OpenCV;technologie;OpenCv;100.0
+060213;fuzzy;PyTorch;technologie;Pytorh;97.1
+060213;normalizacja;+48515888000;dane_podstawowe.kontakt.telefon;515 888 000;100.0
+060213;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060213;wielkosc_liter;OpenCV;tekst.CV;OpenCv;100.0
+060213b;normalizacja;+48512890341;dane_podstawowe.kontakt.telefon;+48 512-890-341;100.0
+060213b;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060213b;normalizacja;True;wyksztalcenie_i_uprawnienia.uprawnienia.uprawnienia_sep;SEP;100.0
+060213b;synonim;ROS 2;tekst.CV;Robot Operating System 2;100.0
+060213b;slownik_reczny;Python;tekst.CV;Pytom 4;100.0
+060213b;synonim;C++;tekst.CV;CPP;100.0
+060213b;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+060213b;synonim;C++;tekst.LM;CPP;100.0
+060213b;slownik_reczny;Python;tekst.LM;Pytom;100.0
+060213b;synonim;C++;tekst.O2;C plus plus;100.0
+060213b;synonim;C++;tekst.O2;CPP;100.0
+060214;fuzzy;PyTorch;technologie;Pytorsh;94.3
+060214;fuzzy;TensorFlow;technologie;Tensorflov;96.0
+060214;fuzzy;OpenCV;technologie;OpenSV;93.3
+060214;fuzzy;YOLO;technologie;YOLOv9;88.9
+060214;slownik_reczny;ROS 2;technologie;RROS2;100.0
+060214;normalizacja;+48608773914;dane_podstawowe.kontakt.telefon;+48 608 773 914;100.0
+060214;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060214;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+060214;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+060214;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+060214;synonim;ROS 2;tekst.CV;ROS2;100.0
+060214;fuzzy;ROS 2;tekst.CV;ROS2 2;90.9
+060214;synonim;ROS 2;tekst.CV;ROS2;100.0
+060214;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+060214;synonim;ROS 2;tekst.LM;ROS2;100.0
+060214;synonim;ROS 2;tekst.O2;ROS2;100.0
+060215;synonim;ROS 2;technologie;ROS2;100.0
+060215;normalizacja;+48692118405;dane_podstawowe.kontakt.telefon;+48 692 118 405;100.0
+060215;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060215;synonim;ROS 2;tekst.CV;ROS2;100.0
+060215;synonim;ROS 2;tekst.CV;ROS2;100.0
+060215;synonim;ROS 2;tekst.LM;ROS2;100.0
+060216;synonim;C++;technologie;Cpp;100.0
+060216;synonim;ROS 2;technologie;ROS2;100.0
+060216;normalizacja;+48512904731;dane_podstawowe.kontakt.telefon;+48 512 904 731;100.0
+060216;synonim;ISO 26262;tekst.CV;ISO26262;100.0
+060216;synonim;C++;tekst.CV;Cpp;100.0
+060216;synonim;ROS 2;tekst.CV;ROS2;100.0
+060216;synonim;C++;tekst.CV;Cpp 3;100.0
+060217;normalizacja;Anna Górska;dane_podstawowe.identyfikacja.imie_nazwisko;ANNA GÓRSKA;100.0
+060217;normalizacja;+48509442118;dane_podstawowe.kontakt.telefon;+48 509 442 118;100.0
+060217;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060217;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;30 h/tyg. (3 dni/tyg. w laboratorium + teren);100.0
+060218;fuzzy;Jira;technologie;Jirra;88.9
+060218;fuzzy;Confluence;technologie;Conflunce;94.7
+060218;synonim;ROS 2;technologie;ROS2;100.0
+060218;normalizacja;Tomasz Ostrowski;dane_podstawowe.identyfikacja.imie_nazwisko;TOMASZ OSTROWSKI;100.0
+060218;normalizacja;+48791334802;dane_podstawowe.kontakt.telefon;+48 791 334 802;100.0
+060218;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+060218;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+060218;synonim;ROS 2;tekst.LM;ROS2;100.0
+070101;synonim;ROS 2;technologie;ROS2;100.0
+070101;normalizacja;Alicja Nowak;dane_podstawowe.identyfikacja.imie_nazwisko;ALICJA NOWAK;100.0
+070101;normalizacja;+48000000101;dane_podstawowe.kontakt.telefon;+48 000 000 101;100.0
+070101;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070101;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+070101;synonim;ROS 2;tekst.CV;Robot Operating System 2;100.0
+070101;synonim;C++;tekst.CV;C plus plus 5;100.0
+070101;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+070101;synonim;mikrokontroler;tekst.LM;mikrokontrolerów;100.0
+070101;synonim;C++;tekst.LM;C plus plus;100.0
+070102;normalizacja;+48000000202;dane_podstawowe.kontakt.telefon;+48 000-000-202;100.0
+070102;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070102;synonim;ROS 2;tekst.CV;ROS2;100.0
+070102;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+070102;slownik_reczny;Python;tekst.CV;Pytom 3;100.0
+070102;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070102;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+070102;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070102;synonim;ROS 2;tekst.LM;ROS2;100.0
+070102;synonim;ROS 2;tekst.O3;ROS2;100.0
+070102;synonim;ROS 2;tekst.O3;Robot Operating System;100.0
+070102;wielkosc_liter;lidar;tekst.O4;LiDAR;100.0
+070103;synonim;C++;technologie;CPP;100.0
+070103;synonim;CAN;technologie;Controller Area Network;100.0
+070103;fuzzy;ROS;technologie;RTOS;85.7
+070103;normalizacja;Celina Wójcik;dane_podstawowe.identyfikacja.imie_nazwisko;CELINA WÓJCIK;100.0
+070103;normalizacja;+48000000303;dane_podstawowe.kontakt.telefon;000 000 303;100.0
+070103;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070103;synonim;mikrokontroler;tekst.LM;mikrokontrolerów;100.0
+070103;synonim;CAN;tekst.LM;Controller Area Network;100.0
+070103;synonim;C++;tekst.LM;C plus plus;100.0
+070103;synonim;mikrokontroler;tekst.O2;mikrokontrolerów;100.0
+070103;synonim;CAN;tekst.O4;Controller Area Network;100.0
+070104;fuzzy;AutoCAD;technologie;Autocadd;97.5
+070104;wielkosc_liter;AutoCAD;technologie;autocad;100.0
+070104;normalizacja;Damian Kozłowski;dane_podstawowe.identyfikacja.imie_nazwisko;DAMIAN KOZŁOWSKI;100.0
+070104;normalizacja;+48000001004;dane_podstawowe.kontakt.telefon;+48 000 001 004;100.0
+070104;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070105;normalizacja;+48000001005;dane_podstawowe.kontakt.telefon;+48 000 001 005;100.0
+070105;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070106;normalizacja;Filip Zieliński;dane_podstawowe.identyfikacja.imie_nazwisko;FILIP ZIELIŃSKI;100.0
+070106;normalizacja;+48000001006;dane_podstawowe.kontakt.telefon;+48 000 001 006;100.0
+070106;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070107;normalizacja;Gabriela Maj;dane_podstawowe.identyfikacja.imie_nazwisko;GABRIELA MAJ;100.0
+070107;normalizacja;+48000001007;dane_podstawowe.kontakt.telefon;+48 000 001 007;100.0
+070107;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070107;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+070107;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+070107;synonim;ROS 2;tekst.CV;Robot Operating System 2;100.0
+070107;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+070107;wielkosc_liter;lidar;tekst.O3;LiDAR;100.0
+070108;wielkosc_liter;lidar;technologie;LiDAR;100.0
+070108;normalizacja;+48000001008;dane_podstawowe.kontakt.telefon;+48 000 001 008;100.0
+070108;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070108;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+070108;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070108;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+070108;wielkosc_liter;lidar;tekst.O1;LiDAR;100.0
+070108;wielkosc_liter;lidar;tekst.O3;LiDAR;100.0
+070109;fuzzy;FreeRTOS;technologie;FreeRTOOS;97.8
+070109;normalizacja;Iga Szymańska;dane_podstawowe.identyfikacja.imie_nazwisko;IGA SZYMAŃSKA;100.0
+070109;normalizacja;+48000001009;dane_podstawowe.kontakt.telefon;+48 000 001 009;100.0
+070109;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070109;wielkosc_liter;CAN;tekst.CV;can;100.0
+070110;fuzzy;SolidWorks;technologie;SoliddWorks;98.2
+070110;normalizacja;Jakub Rutkowski;dane_podstawowe.identyfikacja.imie_nazwisko;JAKUB RUTKOWSKI;100.0
+070110;normalizacja;+48000001010;dane_podstawowe.kontakt.telefon;+48 000 001 010;100.0
+070110;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070111;normalizacja;+48000001011;dane_podstawowe.kontakt.telefon;+48 000 001 011;100.0
+070111;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070112;normalizacja;Łukasz Bąk;dane_podstawowe.identyfikacja.imie_nazwisko;ŁUKASZ BĄK;100.0
+070112;normalizacja;+48000001012;dane_podstawowe.kontakt.telefon;+48 000 001 012;100.0
+070112;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070113;normalizacja;Monika Leśniak;dane_podstawowe.identyfikacja.imie_nazwisko;MONIKA LEŚNIAK;100.0
+070113;normalizacja;+48000001013;dane_podstawowe.kontakt.telefon;+48 000 001 013;100.0
+070113;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070113;synonim;ROS 2;tekst.CV;Robot Operating System 2;100.0
+070114;normalizacja;+48000001014;dane_podstawowe.kontakt.telefon;+48 000 001 014;100.0
+070114;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070115;normalizacja;Olga Dąbrowska;dane_podstawowe.identyfikacja.imie_nazwisko;OLGA DĄBROWSKA;100.0
+070115;normalizacja;+48000001015;dane_podstawowe.kontakt.telefon;+48 000 001 015;100.0
+070115;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070115;wielkosc_liter;HIL;tekst.CV;hil;100.0
+070115;wielkosc_liter;CAN;tekst.CV;can;100.0
+070116;normalizacja;Piotr Wójcik;dane_podstawowe.identyfikacja.imie_nazwisko;PIOTR WÓJCIK;100.0
+070116;normalizacja;+48000001016;dane_podstawowe.kontakt.telefon;+48 000 001 016;100.0
+070116;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070117;normalizacja;+48000001017;dane_podstawowe.kontakt.telefon;+48 000 001 017;100.0
+070117;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070118;fuzzy;Jira;technologie;Jirra;88.9
+070118;normalizacja;Szymon Michalski;dane_podstawowe.identyfikacja.imie_nazwisko;SZYMON MICHALSKI;100.0
+070118;normalizacja;+48000001018;dane_podstawowe.kontakt.telefon;+48 000 001 018;100.0
+070118;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070119;fuzzy;Docker;technologie;Dokery;91.1
+070119;normalizacja;+48698120455;dane_podstawowe.kontakt.telefon;698 120 455;100.0
+070119;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070119;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+070119;normalizacja;2027-02-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;1.02.2027;100.0
+070119;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070119;synonim;ROS 2;tekst.CV;ROS2;100.0
+070119;synonim;ROS 2;tekst.CV;ROS2;100.0
+070119;synonim;C++;tekst.CV;CPP;100.0
+070119;synonim;ROS 2;tekst.CV;ros2;100.0
+070119;synonim;ROS 2;tekst.CV;ROS2;100.0
+070119;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+070119;synonim;C++;tekst.LM;C plus plus;100.0
+070119;synonim;ROS 2;tekst.LM;ros2;100.0
+070119;synonim;ROS 2;tekst.O1;ROS2;100.0
+070120;synonim;ROS 2;technologie;ROS2;100.0
+070120;fuzzy;YOLO;technologie;YOLOv8;88.9
+070120;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070120;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;od zaraz;100.0
+070120;synonim;ROS 2;tekst.CV;ROS2;100.0
+070120;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070120;wielkosc_liter;OpenCV;tekst.CV;OpenCv;100.0
+070120;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+070120;synonim;ROS 2;tekst.CV;ROS2;100.0
+070120;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+070120;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+070120;synonim;C++;tekst.LM;CPP;100.0
+070121;wielkosc_liter;Ansys;technologie;ANSYS;100.0
+070121;synonim;ROS 2;technologie;ROS2;100.0
+070121;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070121;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+070121;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;Start 1 miesiąc;100.0
+070121;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+070121;synonim;ROS 2;tekst.CV;ROS2;100.0
+070121;wielkosc_liter;Ansys;tekst.CV;ANSYS;100.0
+070121;synonim;ROS 2;tekst.LM;ROS2;100.0
+070121;synonim;ROS 2;tekst.O2;ROS2;100.0
+070121;fuzzy;MES;tekst.O4;metodą elementów skończonych;96.4
+070122;synonim;ROS 2;technologie;ROS2;100.0
+070122;normalizacja;+48721004588;dane_podstawowe.kontakt.telefon;+48 721 004 588;100.0
+070122;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070122;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;od zaraz;100.0
+070122;synonim;ROS 2;tekst.CV;ROS2;100.0
+070122;synonim;ROS 2;tekst.CV;ROS2;100.0
+070122;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070122;synonim;ROS 2;tekst.O2;ROS2;100.0
+070123;normalizacja;Dane Osobowe;dane_podstawowe.identyfikacja.imie_nazwisko;DANE OSOBOWE;100.0
+070123;normalizacja;+48663912004;dane_podstawowe.kontakt.telefon;663 912 004;100.0
+070123;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070123;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+070123;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+070124;synonim;ROS 2;technologie;ROS2;100.0
+070124;wielkosc_liter;lidar;technologie;Lidar;100.0
+070124;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070124;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;od zaraz;100.0
+070124;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+070124;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+070124;synonim;ROS 2;tekst.CV;ROS2;100.0
+070124;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+070124;wielkosc_liter;SLAM;tekst.O1;slam;100.0
+070124;wielkosc_liter;SLAM;tekst.O2;slam;100.0
+070125;normalizacja;+48788230115;dane_podstawowe.kontakt.telefon;+48 788 230 115;100.0
+070125;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070125;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+070125;synonim;CAN;tekst.CV;magistrala CAN;100.0
+070125;synonim;ROS 2;tekst.CV;ROS2;100.0
+070125;synonim;C++;tekst.LM;C plus plus;100.0
+070125;synonim;ROS 2;tekst.LM;ROS2;100.0
+070125;synonim;mikrokontroler;tekst.O2;mikrokontrolerów;100.0
+070126;fuzzy;Python;technologie;Pyhton;95.6
+070126;fuzzy;Gazebo;technologie;Gazbo;96.1
+070126;normalizacja;+48600917342;dane_podstawowe.kontakt.telefon;+48-600-917-342;100.0
+070126;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070126;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;ASAP;100.0
+070126;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070126;synonim;ROS 2;tekst.CV;ros2;100.0
+070126;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070126;synonim;C++;tekst.LM;C plus plus;100.0
+070127;fuzzy;Python;technologie;Pyton;96.1
+070127;normalizacja;+48693551820;dane_podstawowe.kontakt.telefon;693 551 820;100.0
+070127;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070127;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+070127;wielkosc_liter;CAD;tekst.CV;cad;100.0
+070127;wielkosc_liter;CAD;tekst.LM;cad;100.0
+070127;fuzzy;STM32;tekst.LM;mikrokontrolery do;88.9
+070128;synonim;ROS 2;technologie;ROS2;100.0
+070128;normalizacja;+48530662017;dane_podstawowe.kontakt.telefon;+48 530 662 017;100.0
+070128;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070128;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+070128;synonim;ROS 2;tekst.CV;ROS2;100.0
+070128;synonim;ROS 2;tekst.CV;ROS2;100.0
+070128;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+070129;fuzzy;ROS;technologie;RTOS;85.7
+070129;synonim;ROS 2;technologie;ROS2;100.0
+070129;normalizacja;+48601472388;dane_podstawowe.kontakt.telefon;+48 601-472-388;100.0
+070129;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070129;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+070129;normalizacja;2026-12-01;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;01/12/2026;100.0
+070129;synonim;ROS 2;tekst.CV;ROS2;100.0
+070129;synonim;C++;tekst.CV;CPP;100.0
+070129;synonim;ROS 2;tekst.CV;Robot Operating System 2;100.0
+070129;fuzzy;STM32;tekst.CV;mikrokontrolery STM23;97.3
+070129;synonim;C++;tekst.CV;C plus plus;100.0
+070129;synonim;ROS 2;tekst.CV;ROS2;100.0
+070129;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+070129;synonim;C++;tekst.LM;C plus plus;100.0
+070129;fuzzy;lidar;tekst.LM;skanery laserowe;90.3
+070129;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+070129;synonim;ROS 2;tekst.LM;ROS2;100.0
+070129;synonim;C++;tekst.LM;CPP17;100.0
+070129;slownik_reczny;Python;tekst.LM;Pytom;100.0
+070129;synonim;ROS 2;tekst.O2;ROS2;100.0
+070129;fuzzy;STM32;tekst.O2;mikrokontrolery i;91.4
+070129;slownik_reczny;ROS 2;tekst.O2;RROS2;100.0
+070129;synonim;mikrokontroler;tekst.O4;mikrokontrolerów;100.0
+070401;slownik_reczny;ROS 2;technologie;RROS2;100.0
+070401;slownik_reczny;Linux;technologie;Linuxx;100.0
+070401;synonim;ROS 2;technologie;ROS2;100.0
+070401;normalizacja;+48601234567;dane_podstawowe.kontakt.telefon;+48 601 234 567;100.0
+070401;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070401;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+070401;synonim;ROS 2;tekst.CV;ROS2;100.0
+070401;synonim;ROS 2;tekst.CV;ROS2;100.0
+070401;synonim;C++;tekst.CV;C plus plus;100.0
+070401;synonim;ROS 2;tekst.CV;Robot Operating System 2;100.0
+070401;fuzzy;lidar;tekst.CV;skanerów laserowych;88.2
+070401;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+070401;synonim;ROS 2;tekst.CV;ROS2;100.0
+070401;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+070401;synonim;C++;tekst.LM;CPP;100.0
+070401;synonim;ROS 2;tekst.LM;ROS2;100.0
+070402;synonim;CATIA;technologie;CATIA V5;100.0
+070402;normalizacja;+48512908331;dane_podstawowe.kontakt.telefon;512 908 331;100.0
+070402;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070402;synonim;CATIA;tekst.CV;CATIA V5;100.0
+070402;synonim;CATIA;tekst.CV;CATIA V5;100.0
+070402;wielkosc_liter;Ansys;tekst.LM;ANSYS;100.0
+070403;fuzzy;FMEA;technologie;FMEDA;88.9
+070403;wielkosc_liter;MATLAB;technologie;Matlab;100.0
+070403;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+070403;synonim;ISO 26262;tekst.CV;ISO26262;100.0
+070403;wielkosc_liter;MATLAB;tekst.CV;Matlab;100.0
+070403;synonim;ISO 26262;tekst.LM;ISO26262;100.0
+070404;fuzzy;Python;technologie;Phyton;92.5
+070404;synonim;ROS 2;technologie;ROS2;100.0
+070404;normalizacja;Bartosz Zieliński;dane_podstawowe.identyfikacja.imie_nazwisko;BARTOSZ ZIELIŃSKI;100.0
+070404;normalizacja;+48788410902;dane_podstawowe.kontakt.telefon;+48 788 410 902;100.0
+070404;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070404;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+070404;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+070404;synonim;ROS 2;tekst.CV;ROS2;100.0
+070404;synonim;ROS 2;tekst.O4;ROS2;100.0
+070405;fuzzy;Zephyr;technologie;Zephir RTOS;90.9
+070405;fuzzy;PyTorch;technologie;python-can;81.5
+070405;normalizacja;+48603555218;dane_podstawowe.kontakt.telefon;+48-603-555-218;100.0
+070405;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070405;normalizacja;True;wyksztalcenie_i_uprawnienia.uprawnienia.prawo_jazdy_kat_b;False;100.0
+070405;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+070405;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;od zaraz;100.0
+070405;fuzzy;Zephyr;tekst.CV;Zephir RTOS;90.9
+070406;normalizacja;+48048507300;dane_podstawowe.kontakt.telefon;048 507 300;100.0
+070406;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070407;wielkosc_liter;SLAM;technologie;slam;100.0
+070407;normalizacja;+48530118404;dane_podstawowe.kontakt.telefon;+48 530-118-404;100.0
+070407;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070407;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;dostępna od zaraz;100.0
+070407;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+070407;synonim;ROS 2;tekst.CV;ROS2;100.0
+070407;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+070407;wielkosc_liter;SLAM;tekst.CV;slam;100.0
+070407;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+070407;synonim;ROS 2;tekst.LM;ROS2;100.0
+070407;wielkosc_liter;SLAM;tekst.LM;slam;100.0
+070407;wielkosc_liter;SLAM;tekst.O2;slam;100.0
+070408;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070409;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+070409;fuzzy;ISO 26262;tekst.CV;Normy ISO26262;92.9
+070410;wielkosc_liter;MATLAB;technologie;Matlab;100.0
+070410;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070410;wielkosc_liter;MATLAB;tekst.CV;Matlab;100.0
+070410;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+070411;wielkosc_liter;KiCad;technologie;KiCAD;100.0
+070411;normalizacja;+48792004613;dane_podstawowe.kontakt.telefon;792 004 613;100.0
+070411;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070411;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;30;100.0
+070411;wielkosc_liter;KiCad;tekst.CV;KiCAD;100.0
+070411;synonim;Zephyr;tekst.CV;Zephyr RTOS;100.0
+070411;synonim;mikrokontroler;tekst.O3;mikrokontrolerów;100.0
+070412;fuzzy;Confluence;technologie;Confluance;92.7
+070412;normalizacja;+48668012774;dane_podstawowe.kontakt.telefon;+48 668 012 774;100.0
+070412;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070412;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;zaraz;100.0
+070413;wielkosc_liter;PyTorch;technologie;Pytorch;100.0
+070413;normalizacja;Kacper Lewandowski;dane_podstawowe.identyfikacja.imie_nazwisko;KACPER LEWANDOWSKI;100.0
+070413;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070413;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+070413;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;zaraz;100.0
+070413;synonim;ROS 2;tekst.CV;ROS2;100.0
+070413;synonim;ROS 2;tekst.CV;ROS2;100.0
+070413;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+070413;synonim;ROS 2;tekst.CV;ROS2;100.0
+070413;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+070413;wielkosc_liter;Jetson;tekst.CV;jetson;100.0
+070413;synonim;ROS 2;tekst.CV;ros2;100.0
+070413;wielkosc_liter;PyTorch;tekst.CV;Pytorch;100.0
+070413;synonim;ROS 2;tekst.CV;ROS2;100.0
+070413;synonim;ROS 2;tekst.LM;Robot Operating System 2;100.0
+070413;synonim;ROS 2;tekst.O3;ROS2;100.0
+070414;normalizacja;+48690818223;dane_podstawowe.kontakt.telefon;+48 690 818 223;100.0
+070414;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070414;normalizacja;30;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;miesięcznym;100.0
+070414;synonim;CATIA;tekst.O3;CATIA V5;100.0
+070415;fuzzy;FMEA;technologie;FMECA;88.9
+070415;fuzzy;Excel;technologie;Exel;88.9
+070415;normalizacja;+48604270911;dane_podstawowe.kontakt.telefon;604 270 911;100.0
+070415;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;foundation;100.0
+070416;normalizacja;+48511202939;dane_podstawowe.kontakt.telefon;511-202-939;100.0
+070416;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070416;normalizacja;14;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;14;100.0
+070416;normalizacja;;dyspozycyjnosc_i_mobilnosc.czas_pracy.dostepnosc_od;zaraz;100.0
+070416;normalizacja;True;dyspozycyjnosc_i_mobilnosc.czas_pracy.praca_w_weekendy;weekend;100.0
+070416;synonim;ROS 2;tekst.CV;ROS2;100.0
+070416;synonim;ROS 2;tekst.CV;ROS2;100.0
+070416;synonim;ROS 2;tekst.LM;ROS2;100.0
+070417;wielkosc_liter;MATLAB;technologie;Matlab;100.0
+070417;fuzzy;FMEA;technologie;FMEDA;88.9
+070417;wielkosc_liter;MATLAB;technologie;Matlab;100.0
+070417;normalizacja;+48600940152;dane_podstawowe.kontakt.telefon;+48 600-940-152;100.0
+070417;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+070418;normalizacja;+48691330207;dane_podstawowe.kontakt.telefon;+48 691 330 207;100.0
+070418;normalizacja;90;dyspozycyjnosc_i_mobilnosc.czas_pracy.okres_wypowiedzenia_dni;90;100.0
+070501;synonim;C++;technologie;CPP;100.0
+070501;fuzzy;Python;technologie;Pythom;83.3
+070501;wielkosc_liter;lidar;technologie;LiDAR;100.0
+070501;slownik_reczny;Linux;technologie;Linuxx;100.0
+070501;normalizacja;+48567234567;dane_podstawowe.kontakt.telefon;567-234-567;100.0
+070501;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070501;synonim;C++;tekst.CV;CPP;100.0
+070501;synonim;C++;tekst.CV;C plus plus;100.0
+070501;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+070501;wielkosc_liter;CI;tekst.CV;ci;100.0
+070501;synonim;C++;tekst.CV;CPP;100.0
+070501;synonim;C++;tekst.CV;C plus plus;100.0
+070501;synonim;ROS 2;tekst.CV;ROS2;100.0
+070501;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070501;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+070501;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+070501;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+070501;synonim;ROS 2;tekst.CV;ROS2;100.0
+070501;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+070501;wielkosc_liter;CI;tekst.CV;ci;100.0
+070501;wielkosc_liter;CI;tekst.CV;ci;100.0
+070501;wielkosc_liter;CI;tekst.LM;ci;100.0
+070501;wielkosc_liter;CI;tekst.LM;ci;100.0
+070501;synonim;ROS 2;tekst.LM;ROS2;100.0
+070501;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+070501;wielkosc_liter;CI;tekst.LM;ci;100.0
+070501;wielkosc_liter;CI;tekst.O1;ci;100.0
+070501;wielkosc_liter;CI;tekst.O1;ci;100.0
+070501;wielkosc_liter;CI;tekst.O2;ci;100.0
+070501;wielkosc_liter;CI;tekst.O2;ci;100.0
+070501;wielkosc_liter;CI;tekst.O2;ci;100.0
+070501;wielkosc_liter;CI;tekst.O2;ci;100.0
+070501;wielkosc_liter;CI;tekst.O2;ci;100.0
+070501;synonim;ROS 2;tekst.O2;ROS2;100.0
+070501;slownik_reczny;ROS 2;tekst.O2;RROS2;100.0
+070501;slownik_reczny;Linux;tekst.O2;Linuxx;100.0
+070501;wielkosc_liter;CI;tekst.O2;ci;100.0
+070501;wielkosc_liter;CI;tekst.O2;ci;100.0
+070501;wielkosc_liter;CI;tekst.O2;ci;100.0
+070501;wielkosc_liter;CI;tekst.O2;ci;100.0
+070501;wielkosc_liter;CI;tekst.O3;ci;100.0
+070501;synonim;ROS 2;tekst.O4;ROS2;100.0
+070501;wielkosc_liter;CI;tekst.O4;ci;100.0
+070501;wielkosc_liter;CI;tekst.O4;ci;100.0
+070501;wielkosc_liter;CI;tekst.O4;ci;100.0
+070501;wielkosc_liter;CI;tekst.O4;ci;100.0
+070501;wielkosc_liter;CI;tekst.O4;ci;100.0
+070501;wielkosc_liter;CI;tekst.O4;ci;100.0
+070502;normalizacja;+48512640381;dane_podstawowe.kontakt.telefon;+48 512 640 381;100.0
+070502;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070502;wielkosc_liter;CI;tekst.CV;ci;100.0
+070502;wielkosc_liter;CI;tekst.CV;ci;100.0
+070502;wielkosc_liter;mikrokontroler;tekst.CV;Mikrokontroler;100.0
+070502;synonim;mikrokontroler;tekst.CV;Mikrokontrolery;100.0
+070502;wielkosc_liter;CI;tekst.CV;ci;100.0
+070502;wielkosc_liter;CI;tekst.CV;ci;100.0
+070502;wielkosc_liter;CI;tekst.LM;ci;100.0
+070502;wielkosc_liter;CI;tekst.LM;ci;100.0
+070502;wielkosc_liter;CI;tekst.O1;ci;100.0
+070502;wielkosc_liter;CI;tekst.O1;ci;100.0
+070502;wielkosc_liter;CI;tekst.O1;ci;100.0
+070502;wielkosc_liter;CI;tekst.O1;ci;100.0
+070502;wielkosc_liter;CI;tekst.O2;ci;100.0
+070502;wielkosc_liter;CI;tekst.O2;ci;100.0
+070502;wielkosc_liter;CI;tekst.O2;ci;100.0
+070502;wielkosc_liter;CI;tekst.O2;ci;100.0
+070502;wielkosc_liter;CI;tekst.O2;ci;100.0
+070502;wielkosc_liter;CI;tekst.O2;ci;100.0
+070502;wielkosc_liter;CI;tekst.O2;ci;100.0
+070502;wielkosc_liter;CI;tekst.O2;ci;100.0
+070502;wielkosc_liter;CI;tekst.O3;ci;100.0
+070502;wielkosc_liter;CI;tekst.O3;ci;100.0
+070502;wielkosc_liter;CI;tekst.O3;ci;100.0
+070502;wielkosc_liter;CI;tekst.O3;ci;100.0
+070502;wielkosc_liter;CI;tekst.O3;ci;100.0
+070502;wielkosc_liter;CI;tekst.O4;ci;100.0
+070502;wielkosc_liter;CI;tekst.O4;ci;100.0
+070502;wielkosc_liter;CI;tekst.O4;ci;100.0
+070502;wielkosc_liter;CI;tekst.O4;ci;100.0
+070502;wielkosc_liter;CI;tekst.O4;ci;100.0
+070502;wielkosc_liter;CI;tekst.O4;ci;100.0
+070502;wielkosc_liter;CI;tekst.O4;ci;100.0
+070503;normalizacja;+48501234876;dane_podstawowe.kontakt.telefon;+48 501 234 876;100.0
+070503;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070503;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070503;wielkosc_liter;CI;tekst.CV;ci;100.0
+070503;synonim;C++;tekst.CV;CPP;100.0
+070503;synonim;ROS 2;tekst.CV;ROS2;100.0
+070503;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070503;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+070503;wielkosc_liter;CI;tekst.CV;ci;100.0
+070503;synonim;C++;tekst.CV;C plus plus;100.0
+070503;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+070503;wielkosc_liter;lidar;tekst.LM;LiDAR;100.0
+070503;synonim;C++;tekst.LM;CPP;100.0
+070503;synonim;C++;tekst.LM;C plus plus;100.0
+070503;wielkosc_liter;CI;tekst.LM;ci;100.0
+070503;wielkosc_liter;CI;tekst.LM;ci;100.0
+070503;wielkosc_liter;CI;tekst.O1;ci;100.0
+070503;synonim;ROS 2;tekst.O1;Robot Operating System;100.0
+070503;synonim;C++;tekst.O1;CPP;100.0
+070503;wielkosc_liter;CI;tekst.O1;ci;100.0
+070503;wielkosc_liter;CI;tekst.O1;ci;100.0
+070503;wielkosc_liter;CI;tekst.O1;ci;100.0
+070503;wielkosc_liter;CI;tekst.O2;ci;100.0
+070503;wielkosc_liter;CI;tekst.O2;ci;100.0
+070503;wielkosc_liter;CI;tekst.O2;ci;100.0
+070503;wielkosc_liter;CI;tekst.O2;ci;100.0
+070503;wielkosc_liter;CI;tekst.O2;ci;100.0
+070503;synonim;C++;tekst.O2;CPP;100.0
+070503;wielkosc_liter;CI;tekst.O2;ci;100.0
+070503;wielkosc_liter;CI;tekst.O2;ci;100.0
+070503;wielkosc_liter;CI;tekst.O2;ci;100.0
+070503;synonim;ROS 2;tekst.O3;Robot Operating System;100.0
+070503;wielkosc_liter;CI;tekst.O3;ci;100.0
+070503;synonim;C++;tekst.O3;CPP;100.0
+070503;synonim;C++;tekst.O3;C plus plus;100.0
+070503;wielkosc_liter;CI;tekst.O3;ci;100.0
+070503;wielkosc_liter;CI;tekst.O4;ci;100.0
+070503;synonim;C++;tekst.O4;CPP;100.0
+070503;wielkosc_liter;CI;tekst.O4;ci;100.0
+070503;wielkosc_liter;CI;tekst.O4;ci;100.0
+070503;wielkosc_liter;CI;tekst.O4;ci;100.0
+070503;wielkosc_liter;CI;tekst.O4;ci;100.0
+070504;synonim;mikrokontroler;technologie;Mikrokontrolery;100.0
+070504;normalizacja;+48501728640;dane_podstawowe.kontakt.telefon;501 728 640;100.0
+070504;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070504;wielkosc_liter;CI;tekst.CV;ci;100.0
+070504;synonim;mikrokontroler;tekst.CV;Mikrokontrolery;100.0
+070504;synonim;C++;tekst.CV;C plus plus;100.0
+070504;wielkosc_liter;CI;tekst.CV;ci;100.0
+070504;wielkosc_liter;CI;tekst.CV;ci;100.0
+070504;wielkosc_liter;CI;tekst.O1;ci;100.0
+070504;wielkosc_liter;CI;tekst.O1;ci;100.0
+070504;wielkosc_liter;CI;tekst.O2;ci;100.0
+070504;wielkosc_liter;CI;tekst.O2;ci;100.0
+070504;wielkosc_liter;CI;tekst.O2;ci;100.0
+070504;wielkosc_liter;CI;tekst.O2;ci;100.0
+070504;wielkosc_liter;CI;tekst.O3;ci;100.0
+070504;wielkosc_liter;CI;tekst.O3;ci;100.0
+070504;wielkosc_liter;CI;tekst.O4;ci;100.0
+070504;wielkosc_liter;CI;tekst.O4;ci;100.0
+070504;wielkosc_liter;CI;tekst.O4;ci;100.0
+070504;wielkosc_liter;CI;tekst.O4;ci;100.0
+070504;wielkosc_liter;CI;tekst.O4;ci;100.0
+070505;synonim;C++;technologie;CPP;100.0
+070505;synonim;C++;technologie;C plus plus;100.0
+070505;slownik_reczny;Python;technologie;Pytom;100.0
+070505;fuzzy;Python;technologie;Pyton;96.1
+070505;synonim;ROS 2;technologie;Robot Operating System;100.0
+070505;slownik_reczny;ROS 2;technologie;RROS2;100.0
+070505;slownik_reczny;Linux;technologie;Linuxx;100.0
+070505;fuzzy;ROS;technologie;RTOS;85.7
+070505;normalizacja;Jan Kowalski;dane_podstawowe.identyfikacja.imie_nazwisko;JAN KOWALSKI;100.0
+070505;normalizacja;+48789123456;dane_podstawowe.kontakt.telefon;+48 789-123-456;100.0
+070505;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070505;synonim;C++;tekst.CV;CPP;100.0
+070505;synonim;C++;tekst.CV;C plus plus;100.0
+070505;synonim;C++;tekst.CV;CPP;100.0
+070505;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+070505;slownik_reczny;Python;tekst.CV;Pytom;100.0
+070505;synonim;C++;tekst.CV;C plus plus;100.0
+070505;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+070505;synonim;C++;tekst.CV;CPP;100.0
+070505;synonim;C++;tekst.CV;C plus plus;100.0
+070505;slownik_reczny;Python;tekst.CV;Pytom;100.0
+070505;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070505;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+070505;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+070505;synonim;C++;tekst.LM;CPP;100.0
+070505;synonim;C++;tekst.LM;C plus plus;100.0
+070505;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070505;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+070505;slownik_reczny;Python;tekst.LM;Pytom;100.0
+070505;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+070505;synonim;C++;tekst.LM;C plus plus;100.0
+070505;synonim;ROS 2;tekst.O1;Robot Operating System;100.0
+070505;slownik_reczny;Linux;tekst.O1;Linuxx;100.0
+070505;synonim;C++;tekst.O2;CPP;100.0
+070505;synonim;ROS 2;tekst.O2;ROS2;100.0
+070505;synonim;ROS 2;tekst.O2;Robot Operating System;100.0
+070505;synonim;C++;tekst.O2;C plus plus;100.0
+070505;synonim;C++;tekst.O3;CPP;100.0
+070505;synonim;ROS 2;tekst.O3;Robot Operating System;100.0
+070505;slownik_reczny;Linux;tekst.O3;Linuxx;100.0
+070505;synonim;C++;tekst.O4;C plus plus;100.0
+070505;slownik_reczny;Python;tekst.O4;Pytom;100.0
+070506;slownik_reczny;Python;technologie;Pytom;100.0
+070506;synonim;C++;technologie;CPP;100.0
+070506;synonim;C++;technologie;C plus plus;100.0
+070506;slownik_reczny;Linux;technologie;Linuxx;100.0
+070506;fuzzy;ROS;technologie;RTOS;85.7
+070506;normalizacja;+48692019481;dane_podstawowe.kontakt.telefon;+48-692-019-481;100.0
+070506;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070506;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070506;slownik_reczny;Python;tekst.CV;Pytom;100.0
+070506;synonim;C++;tekst.CV;C plus plus;100.0
+070506;wielkosc_liter;lidar;tekst.CV;LiDAR;100.0
+070506;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+070506;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+070506;slownik_reczny;Python;tekst.CV;Pytom;100.0
+070506;synonim;C++;tekst.CV;CPP;100.0
+070506;synonim;C++;tekst.CV;C plus plus;100.0
+070506;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+070506;synonim;C++;tekst.LM;CPP;100.0
+070506;synonim;C++;tekst.LM;C plus plus;100.0
+070506;slownik_reczny;Python;tekst.LM;Pytom;100.0
+070506;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+070506;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070506;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+070506;synonim;ROS 2;tekst.O2;Robot Operating System;100.0
+070506;slownik_reczny;ROS 2;tekst.O3;RROS2;100.0
+070506;synonim;C++;tekst.O3;CPP;100.0
+070506;synonim;C++;tekst.O3;C plus plus;100.0
+070506;synonim;C++;tekst.O4;CPP;100.0
+070506;slownik_reczny;Python;tekst.O4;Pytom;100.0
+070506;slownik_reczny;Linux;tekst.O4;Linuxx;100.0
+070507;slownik_reczny;ROS 2;technologie;RROS2;100.0
+070507;slownik_reczny;Linux;technologie;Linuxx;100.0
+070507;fuzzy;AutoCAD;technologie;Auto-CAD;97.5
+070507;slownik_reczny;Python;technologie;Pytom;100.0
+070507;normalizacja;Anna Nowak;dane_podstawowe.identyfikacja.imie_nazwisko;ANNA NOWAK;100.0
+070507;normalizacja;+48601234567;dane_podstawowe.kontakt.telefon;+48 601-234-567;100.0
+070507;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070507;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070507;synonim;C++;tekst.CV;CPP;100.0
+070507;synonim;C++;tekst.CV;C plus plus;100.0
+070507;slownik_reczny;Python;tekst.CV;Pytom;100.0
+070507;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070507;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+070507;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+070507;synonim;C++;tekst.CV;C plus plus;100.0
+070507;slownik_reczny;ROS 2;tekst.CV;RROS2;100.0
+070507;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+070507;slownik_reczny;Python;tekst.CV;Pytom;100.0
+070507;synonim;C++;tekst.LM;CPP;100.0
+070507;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070507;slownik_reczny;ROS 2;tekst.LM;RROS2;100.0
+070507;slownik_reczny;Python;tekst.LM;Pytom;100.0
+070507;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+070507;synonim;ROS 2;tekst.O1;Robot Operating System;100.0
+070507;synonim;C++;tekst.O1;C plus plus;100.0
+070507;synonim;C++;tekst.O2;CPP;100.0
+070507;slownik_reczny;Linux;tekst.O2;Linuxx;100.0
+070507;synonim;C++;tekst.O3;C plus plus;100.0
+070507;synonim;ROS 2;tekst.O3;Robot Operating System;100.0
+070507;slownik_reczny;Python;tekst.O3;Pytom;100.0
+070507;slownik_reczny;Linux;tekst.O3;Linuxx;100.0
+070507;slownik_reczny;ROS 2;tekst.O4;RROS2;100.0
+070507;synonim;C++;tekst.O4;CPP;100.0
+070508;synonim;CATIA;technologie;CATIA V5;100.0
+070508;wielkosc_liter;Ansys;technologie;ANSYS;100.0
+070508;fuzzy;AutoCAD;technologie;Auto-CAD;97.5
+070508;slownik_reczny;Linux;technologie;Linuxx;100.0
+070508;normalizacja;+48700111222;dane_podstawowe.kontakt.telefon;700-111-222;100.0
+070508;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070508;wielkosc_liter;Ansys;tekst.CV;ANSYS;100.0
+070508;synonim;C++;tekst.CV;CPP;100.0
+070508;slownik_reczny;Python;tekst.CV;Pytom;100.0
+070508;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+070508;synonim;CATIA;tekst.CV;CATIA V5;100.0
+070508;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070508;synonim;CATIA;tekst.CV;CATIA V5;100.0
+070508;wielkosc_liter;Ansys;tekst.CV;ANSYS;100.0
+070508;synonim;C++;tekst.CV;C plus plus;100.0
+070508;slownik_reczny;Python;tekst.CV;Pytom;100.0
+070508;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+070508;wielkosc_liter;Ansys;tekst.LM;ANSYS;100.0
+070508;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070508;slownik_reczny;Python;tekst.LM;Pytom;100.0
+070508;synonim;C++;tekst.LM;C plus plus;100.0
+070508;synonim;C++;tekst.LM;CPP;100.0
+070508;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+070508;wielkosc_liter;Ansys;tekst.O2;ANSYS;100.0
+070508;slownik_reczny;Python;tekst.O3;Pytom;100.0
+070508;slownik_reczny;Linux;tekst.O3;Linuxx;100.0
+070508;wielkosc_liter;Ansys;tekst.O4;ANSYS;100.0
+070509;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070509;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070509;synonim;C++;tekst.CV;CPP;100.0
+070509;wielkosc_liter;CI;tekst.CV;ci;100.0
+070509;synonim;C++;tekst.CV;C plus plus;100.0
+070509;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070509;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070509;wielkosc_liter;CI;tekst.LM;ci;100.0
+070509;wielkosc_liter;CI;tekst.LM;ci;100.0
+070509;synonim;C++;tekst.LM;CPP;100.0
+070509;synonim;C++;tekst.LM;C plus plus;100.0
+070509;wielkosc_liter;CI;tekst.LM;ci;100.0
+070509;slownik_reczny;Linux;tekst.O1;Linuxx;100.0
+070509;slownik_reczny;Python;tekst.O2;Pytom;100.0
+070509;synonim;ROS 2;tekst.O2;Robot Operating System;100.0
+070509;synonim;C++;tekst.O2;CPP;100.0
+070509;synonim;C++;tekst.O3;C plus plus;100.0
+070509;wielkosc_liter;CI;tekst.O3;ci;100.0
+070509;slownik_reczny;Python;tekst.O3;Pytom;100.0
+070509;slownik_reczny;Linux;tekst.O4;Linuxx;100.0
+070519;synonim;C++;technologie;C plus plus;100.0
+070519;synonim;C++;technologie;CPP;100.0
+070519;slownik_reczny;Python;technologie;Pytom;100.0
+070519;slownik_reczny;Linux;technologie;Linuxx;100.0
+070519;fuzzy;ROS;technologie;RTOS;85.7
+070519;normalizacja;+48505999888;dane_podstawowe.kontakt.telefon;+48-505-999-888;100.0
+070519;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070519;synonim;C++;tekst.CV;CPP;100.0
+070519;synonim;C++;tekst.CV;C plus plus;100.0
+070519;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070519;synonim;C++;tekst.CV;CPP;100.0
+070519;synonim;C++;tekst.CV;C plus plus;100.0
+070519;slownik_reczny;Python;tekst.CV;Pytom;100.0
+070519;slownik_reczny;Python;tekst.CV;Pytom;100.0
+070519;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+070519;slownik_reczny;Linux;tekst.CV;Linuxx;100.0
+070519;synonim;C++;tekst.LM;CPP;100.0
+070519;synonim;C++;tekst.LM;C plus plus;100.0
+070519;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070519;slownik_reczny;Python;tekst.LM;Pytom;100.0
+070519;slownik_reczny;Linux;tekst.LM;Linuxx;100.0
+070519;slownik_reczny;Python;tekst.O2;Pytom;100.0
+070519;synonim;ROS 2;tekst.O2;Robot Operating System;100.0
+070519;synonim;C++;tekst.O2;CPP;100.0
+070519;slownik_reczny;Linux;tekst.O4;Linuxx;100.0
+070601;synonim;ROS 2;technologie;ROS2;100.0
+070601;synonim;ROS 2;technologie;Robot Operating System;100.0
+070601;synonim;ROS 2;technologie;ROS2;100.0
+070601;synonim;ROS 2;technologie;RoS2;100.0
+070601;normalizacja;+48123456789;dane_podstawowe.kontakt.telefon;+48 123 456 789;100.0
+070601;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070601;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070601;synonim;ROS 2;tekst.CV;ROS2;100.0
+070601;synonim;ROS 2;tekst.CV;RoS2;100.0
+070601;synonim;ROS 2;tekst.CV;ROS2;100.0
+070601;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070601;synonim;ROS 2;tekst.LM;ROS2;100.0
+070601;synonim;ROS 2;tekst.LM;RoS2;100.0
+070601;synonim;ROS 2;tekst.LM;ROS2;100.0
+070601;synonim;ROS 2;tekst.LM;ROS2;100.0
+070601;synonim;ROS 2;tekst.LM;ROS2;100.0
+070601;synonim;ROS 2;tekst.O1;ROS2;100.0
+070601;synonim;ROS 2;tekst.O1;ROS2;100.0
+070601;synonim;ROS 2;tekst.O2;ROS2;100.0
+070601;synonim;ROS 2;tekst.O2;ROS2;100.0
+070601;synonim;ROS 2;tekst.O3;ROS2;100.0
+070602;normalizacja;Marek Nowak;dane_podstawowe.identyfikacja.imie_nazwisko;MAREK NOWAK;100.0
+070602;normalizacja;+48501222333;dane_podstawowe.kontakt.telefon;501 222 333;100.0
+070602;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070603;wielkosc_liter;KiCad;technologie;Kicad;100.0
+070603;normalizacja;+48600700800;dane_podstawowe.kontakt.telefon;600-700-800;100.0
+070603;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070603;wielkosc_liter;PCB;tekst.CV;pcb;100.0
+070603;wielkosc_liter;KiCad;tekst.CV;KiCAD;100.0
+070603;wielkosc_liter;KiCad;tekst.CV;KiCAD 3;100.0
+070603;wielkosc_liter;KiCad;tekst.LM;KiCAD;100.0
+070604;normalizacja;+48511411211;dane_podstawowe.kontakt.telefon;511 411 211;100.0
+070604;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070604;synonim;mikrokontroler;tekst.CV;mikrokontrolerów;100.0
+070604;synonim;mikrokontroler;tekst.LM;mikrokontrolerów;100.0
+070604;synonim;mikrokontroler;tekst.O1;mikrokontrolerów;100.0
+070604;synonim;mikrokontroler;tekst.O2;mikrokontrolerów;100.0
+070605;wielkosc_liter;OpenCV;technologie;OpenCv;100.0
+070605;fuzzy;Python;technologie;Pythom;93.3
+070605;wielkosc_liter;Python;technologie;python;100.0
+070605;wielkosc_liter;C++;technologie;c++;100.0
+070605;normalizacja;+48700800900;dane_podstawowe.kontakt.telefon;700 800 900;100.0
+070605;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070605;wielkosc_liter;OpenCV;tekst.CV;OpenCv;100.0
+070605;wielkosc_liter;OpenCV;tekst.CV;OpenCv;100.0
+070605;wielkosc_liter;OpenCV;tekst.CV;opencv;100.0
+070605;wielkosc_liter;OpenCV;tekst.LM;opencv;100.0
+070605;wielkosc_liter;OpenCV;tekst.LM;OpenCv;100.0
+070605;wielkosc_liter;OpenCV;tekst.LM;OpenCv;100.0
+070605;wielkosc_liter;C++;tekst.LM;c++;100.0
+070605;wielkosc_liter;OpenCV;tekst.LM;OpenCv;100.0
+070606;synonim;ISO 26262;technologie;ISO26262;100.0
+070606;normalizacja;+48512345678;dane_podstawowe.kontakt.telefon;512-345-678;100.0
+070606;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;foundation;100.0
+070606;synonim;ISO 26262;tekst.CV;ISO26262;100.0
+070606;synonim;ISO 26262;tekst.LM;ISO26262;100.0
+070606;synonim;ISO 26262;tekst.LM;ISO26262;100.0
+070607;normalizacja;+48601602603;dane_podstawowe.kontakt.telefon;601 602 603;100.0
+070607;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070607;wielkosc_liter;HIL;tekst.CV;HIl;100.0
+070607;wielkosc_liter;HIL;tekst.LM;HIl;100.0
+070608;synonim;C++;technologie;CPP;100.0
+070608;synonim;C++;technologie;C plus plus;100.0
+070608;normalizacja;+48605606607;dane_podstawowe.kontakt.telefon;605-606-607;100.0
+070608;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070608;synonim;ROS 2;tekst.CV;ROS2;100.0
+070608;synonim;C++;tekst.CV;CPP;100.0
+070608;synonim;C++;tekst.CV;C plus plus;100.0
+070608;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070608;synonim;C++;tekst.CV;CPP;100.0
+070608;synonim;C++;tekst.CV;C plus plus;100.0
+070608;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070608;synonim;ROS 2;tekst.LM;ROS2;100.0
+070608;synonim;C++;tekst.LM;CPP;100.0
+070608;synonim;C++;tekst.LM;C plus plus;100.0
+070608;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070608;synonim;C++;tekst.LM;CPP;100.0
+070608;synonim;C++;tekst.LM;C plus plus;100.0
+070608;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070608;synonim;ROS 2;tekst.O1;ROS2;100.0
+070608;synonim;ROS 2;tekst.O2;ROS2;100.0
+070608;synonim;ROS 2;tekst.O3;ROS2;100.0
+070609;wielkosc_liter;Ansys;technologie;ANSYS;100.0
+070609;synonim;MES;technologie;FEM;100.0
+070609;normalizacja;+48606707808;dane_podstawowe.kontakt.telefon;606 707 808;100.0
+070609;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070609;wielkosc_liter;Ansys;tekst.CV;ANSYS;100.0
+070609;wielkosc_liter;Ansys;tekst.CV;ANSYS;100.0
+070609;synonim;MES;tekst.CV;FEM;100.0
+070609;wielkosc_liter;Ansys;tekst.CV;ANSYS;100.0
+070609;synonim;MES;tekst.CV;FEM;100.0
+070609;wielkosc_liter;Ansys;tekst.LM;ANSYS;100.0
+070609;wielkosc_liter;Ansys;tekst.LM;ANSYS;100.0
+070609;synonim;MES;tekst.LM;FEM;100.0
+070609;wielkosc_liter;Ansys;tekst.LM;ANSYS;100.0
+070609;synonim;MES;tekst.LM;FEM;100.0
+070609;wielkosc_liter;Ansys;tekst.O1;ANSYS;100.0
+070609;wielkosc_liter;Ansys;tekst.O2;ANSYS;100.0
+070609;wielkosc_liter;Ansys;tekst.O3;ANSYS;100.0
+070610;normalizacja;+48607708809;dane_podstawowe.kontakt.telefon;607-708-809;100.0
+070610;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070611;fuzzy;ROS;technologie;RTOS;85.7
+070611;normalizacja;+48608709810;dane_podstawowe.kontakt.telefon;608 709 810;100.0
+070611;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070611;synonim;mikrokontroler;tekst.CV;mikrokontrolerów;100.0
+070611;synonim;mikrokontroler;tekst.LM;mikrokontrolerów;100.0
+070611;synonim;mikrokontroler;tekst.O1;mikrokontrolerów;100.0
+070611;synonim;mikrokontroler;tekst.O2;mikrokontrolerów;100.0
+070612;wielkosc_liter;PyTorch;technologie;Pytorch;100.0
+070612;normalizacja;+48609710811;dane_podstawowe.kontakt.telefon;609-710-811;100.0
+070612;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070612;wielkosc_liter;PyTorch;tekst.CV;PYTORCH;100.0
+070612;wielkosc_liter;PyTorch;tekst.CV;Pytorch;100.0
+070612;wielkosc_liter;PyTorch;tekst.CV;Pytorch;100.0
+070612;wielkosc_liter;PyTorch;tekst.LM;Pytorch;100.0
+070612;wielkosc_liter;PyTorch;tekst.LM;Pytorch;100.0
+070612;wielkosc_liter;PyTorch;tekst.LM;Pytorch;100.0
+070613;wielkosc_liter;FMEA;technologie;Fmea;100.0
+070613;synonim;ISO 26262;technologie;ISO26262;100.0
+070613;wielkosc_liter;FMEA;technologie;Fmea;100.0
+070613;synonim;ISO 26262;technologie;ISO26262.;100.0
+070613;normalizacja;+48610711812;dane_podstawowe.kontakt.telefon;610 711 812;100.0
+070613;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;foundation;100.0
+070613;wielkosc_liter;FMEA;tekst.LM;Fmea;100.0
+070613;synonim;ISO 26262;tekst.LM;ISO26262;100.0
+070613;wielkosc_liter;FMEA;tekst.LM;Fmea;100.0
+070613;synonim;ISO 26262;tekst.LM;ISO26262;100.0
+070614;fuzzy;Python;technologie;Pythom;93.3
+070614;normalizacja;+48611712813;dane_podstawowe.kontakt.telefon;611-712-813;100.0
+070614;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070615;wielkosc_liter;SLAM;technologie;Slam;100.0
+070615;wielkosc_liter;Python;technologie;python;100.0
+070615;wielkosc_liter;C++;technologie;c++;100.0
+070615;wielkosc_liter;Linux;technologie;linux;100.0
+070615;normalizacja;Natalia Jabłońska;dane_podstawowe.identyfikacja.imie_nazwisko;NATALIA JABŁOŃSKA;100.0
+070615;normalizacja;+48612713814;dane_podstawowe.kontakt.telefon;612 713 814;100.0
+070615;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070615;wielkosc_liter;SLAM;tekst.CV;Slam;100.0
+070615;wielkosc_liter;SLAM;tekst.CV;Slam;100.0
+070615;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070615;wielkosc_liter;SLAM;tekst.CV;Slam;100.0
+070615;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070615;wielkosc_liter;Python;tekst.CV;python;100.0
+070615;wielkosc_liter;C++;tekst.CV;c++;100.0
+070615;wielkosc_liter;Linux;tekst.CV;linux;100.0
+070615;wielkosc_liter;SLAM;tekst.LM;Slam;100.0
+070615;wielkosc_liter;SLAM;tekst.LM;Slam;100.0
+070615;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070615;wielkosc_liter;Python;tekst.LM;python;100.0
+070615;wielkosc_liter;C++;tekst.LM;c++;100.0
+070615;wielkosc_liter;Linux;tekst.LM;linux;100.0
+070615;wielkosc_liter;SLAM;tekst.LM;Slam;100.0
+070615;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070616;normalizacja;+48613714815;dane_podstawowe.kontakt.telefon;613-714-815;100.0
+070616;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070616;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070616;synonim;ROS 2;tekst.CV;Robot Operating System;100.0
+070616;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070616;synonim;ROS 2;tekst.LM;Robot Operating System;100.0
+070617;fuzzy;Docker;technologie;Doker;90.9
+070617;fuzzy;Docker;technologie;Doker;95.6
+070617;normalizacja;+48614715816;dane_podstawowe.kontakt.telefon;614 715 816;100.0
+070617;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070618;fuzzy;Linux;technologie;Linuks;89.3
+070618;normalizacja;+48615716817;dane_podstawowe.kontakt.telefon;615-716-817;100.0
+070618;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070701;synonim;ROS 2;technologie;ROS2;100.0
+070701;fuzzy;Python;technologie;Pythom 4;93.3
+070701;fuzzy;Git;technologie;Gitt;85.7
+070701;synonim;ROS 2;technologie;ROS2;100.0
+070701;normalizacja;+48501234678;dane_podstawowe.kontakt.telefon;501-234-678;100.0
+070701;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070702;fuzzy;Python;technologie;Pythom;93.3
+070702;normalizacja;+48602345789;dane_podstawowe.kontakt.telefon;+48 602 345 789;100.0
+070702;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070703;fuzzy;Python;technologie;Phytom 2;81.0
+070703;fuzzy;Python;technologie;Phytom;81.0
+070703;normalizacja;+48690123456;dane_podstawowe.kontakt.telefon;690123456;100.0
+070703;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070704;normalizacja;+48510987654;dane_podstawowe.kontakt.telefon;510 987 654;100.0
+070704;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070705;fuzzy;Linux;technologie;Linox;90.7
+070705;normalizacja;+48503222111;dane_podstawowe.kontakt.telefon;503 222 111;100.0
+070705;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0
+070706;fuzzy;ROS 2;technologie;ROS-2;88.9
+070706;normalizacja;+48697888321;dane_podstawowe.kontakt.telefon;697888321;100.0
+070706;normalizacja;professional;wyksztalcenie_i_uprawnienia.certyfikaty.certyfikat_iso26262;brak;100.0

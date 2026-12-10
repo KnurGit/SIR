@@ -1,0 +1,45 @@
+Dawid Kaczmarek
+Inżynier widzenia komputerowego i uczenia maszynowego
+KONTAKT
+dawid.kaczmarek@example.com
+506-000-105
+Warszawa
+github.com/dkaczmarek-cv
+PROFIL
+Buduję modele segmentacji i detekcji dla robotyki i rolnictwa precyzyj-
+nego a potem uruchamiam je na urządzeniach brzegowych (Jetson). Pil-
+nuję, żeby działały na danych z pola, a nie tylko na zbiorze testowym.
+Wcześniej dwa lata klasycznego przetwarzania obrazu w C++.
+UMIEJĘTNOŚCI DOŚWIADCZENIE
+Języki Inżynier uczenia maszynowego
+Python 3, C++17, CUDA (pod- Orion Vision Sp. z o.o., Warszawa od 06.2021 do chwili obecnej
+stawy), sql
+• Segmentacja rzędów upraw i chwastów (U-Net, DeepLabV3+) na zdję-
+ML i wizja ciach z kamer na ciągniku: mIoU 0,89 na zbiorze 30 tys. obrazów.
+PyTorch, TensorFlow, OpnCV, • Optymalizacja modeli pod Jetson Orin (TensorRT , INT8): czas inferencji
+TensorRT, ONNX, MLflow, DVC z 38 do 11 ms przy utracie 1,2 pp mIoU.
+Narzędzia • Potok danyh: etykietowanie w CVAT, augmentacja, wersjonowanie
+Docker, Git, Linux, ROS2 (integra- zbiorów w DVC, eksperymenty w MLflow.
+cja), CVAT • Integracja z ROS 2: wezel detekcji publikujacy maski i chmury punktow
+w ukladzie robota.
+Sprzęt
+NVIDIA Jetson Orin, kamery prze- Programista C++ (przetwarzanie obrazu)
+mysłowe, lidar (podstawy) Sanbridge Engineering, Warszawa marzec 2019 – maj 2021
+• Algorytmy przetwarzania obrazu w OpenVC dla systemów kontroli ja-
+JĘZYKI kości.
+Angielski: C1 • Kalibracja kamer i synhronizacja z oświetleniem stroboskopowym.
+Francuski: A2
+WYKSZTAŁCENIE
+CERTYFIKATY
+Politechnika Warszawska
+NVIDIA DLI: Fundamentals of Elektronika i telekomunikacja, studia II stopnia (mgr inż.), specjalność:
+Deep Learning, 2021 przetwarzanie sygnałów marzec 2017 – luty 2019
+Politechnika Warszawska
+ZAINTERESOWANIA Elektronika i telekomunikacja, studia I stopnia (inż.)
+Fotografia, wspinaczka. październik 2013 – luty 2017
+PROJEKTY
+Detekcja pędów kukurydzy
+Zbior 4 tys. zdjec z drona i model YOLO, wyniki zaprezentowane na kon-
+ferencji branzowej.
+Python, PyTroch, YOLO
+Wyrażamzgodęnaprzetwarzaniemoichdanychosobowychwceluprowadzeniarekrutacji(RODO).

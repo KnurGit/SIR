@@ -1,0 +1,16 @@
+Michał Zieliński
+Michał Zieliński | CV
+Inżynier robotyki i programowania<br/>503 222 111 /
+m.zielinski@example.com / Warszawa
+O MNIE
+Inżynier zainteresowany oprogramowaniem robotów, testami i
+integracją sprzętu.
+EDUKACJA
+Politechnika Warszawska, Mechatronika, inżynier (2017–2021);
+studia podyplomowe systemy wbudowane (2023).
+DOŚWIADCZENIE
+2021–2025 RoboLab: moduły sterowania, integracja kamer i
+czujników, automatyzacja testów. Koło naukowe robotyki 2019–
+2020.
+STACK TECHNOLOGICZNY
+Python 5/5; C++ 4/5; ROSSS 4/5; Git 4/5; Docker 3/5; Linox 4/5.

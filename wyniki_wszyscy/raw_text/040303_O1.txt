@@ -1,0 +1,17 @@
+Od: Jaroslaw Kreft
+Do: rekrutacja@roverdynamics.pl
+Data: 30.10.2026
+Temat: Re: prośba o opinię – Pawel Szymanski
+Pan Paweł Szymański pracuje w naszej firmie od kwietnia 2021 r. jako programista robotyki. Był jedną z trzech
+osób, które od podstaw przygotowały oprogramowanie floty autonomicznych wózków transportowych w naszym
+centrum dystrybucyjnym w Pruszczu Gdańskim. System działa produkcyjnie od 2023 roku, a dostępność floty
+przekracza 98%.
+Pan Paweł jest bardzo praktycznym inżynierem. Potrafi zejść na halę w środku nocnej zmiany, podłączyć laptopa
+do robota i w ciągu kilkunastu minut zdiagnozować problem. Jego znajomość sprzętu, sieci przemysłowych i
+oprogramowania ROS jest dla nas nieoceniona. Jest też bardzo lojalny i odpowiedzialny – w czasie dyżurów nie
+zdarzyło mu się zignorować zgłoszenia.
+Rekomenduję pana Pawła do zespołów, w których liczy się skuteczność w realnych warunkach i niezawodność
+systemu.
+--
+Jaroslaw Kreft
+Kierownik Dzialu Automatyzacji, Pomorskie Systemy Logistyczne Sp. z o.o.

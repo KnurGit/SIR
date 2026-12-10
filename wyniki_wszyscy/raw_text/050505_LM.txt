@@ -1,0 +1,33 @@
+T K
+OMASZ OWALCZYK
+Kraków · 694117302 · tkowalczyk.control@gmail.com
+Kraków, dn. 8.11.2026
+Szanowni Państwo,
+zgłaszam swoją kandydaturę na stanowisko Inżyniera sterowania w zespole projektującym i
+budującym autonomicznego robota mobilnego. Teoria sterowania jest dziedziną, którą zajmuję się
+od siedmiu lat – najpierw jako student Automatyki i Robotyki w AGH, a obecnie jako doktorant w
+Katedrze Automatyki i Robotyki, gdzie realizuję projekt dotyczący predykcyjnego sterowania
+robotami mobilnymi w trudnym terenie.
+W mojej pracy naukowej opracowuję modele dynamiki robotów kołowych typu skid-steer,
+uwzględniające poślizg kół i odkształcalne podłoże, a na ich podstawie projektuję regulatory MPC
+oraz LQR. Bardzo ważną częścią mojej pracy jest estymacja stanu – zaimplementowałem
+rozszerzony filtr Kalmana do estymacji poślizgu, który został opisany w publikacji na konferencji
+MMAR. Swobodnie posługuję się środowiskiem MATLAB/Simulink, w którym przygotowuję
+modele i symulacje, a algorytmy implementuję także w Julii, Pythonie (CasADi) i C plus plus.
+Wcześniej przez półtora roku pracowałem w firmie DriveTech Solutions, gdzie stroiłem regulatory
+PID napędów elektrycznych i przygotowywałem modele do automatycznej generacji kodu. To
+doświadczenie nauczyło mnie, że sterowanie w praktyce to nie tylko wzory, ale także filtracja
+szumów pomiarowych, ograniczenia nasycenia i opóźnienia w komunikacji.
+W zespole robota mobilnego mógłbym odpowiadać za modelowanie dynamiki, projekt regulatorów
+niskiego poziomu (prędkość kół, momenty) i wyższego poziomu (śledzenie trajektorii), estymację
+stanu oraz analizę stabilności całego układu. Chętnie współpracowałbym z osobami
+odpowiedzialnymi za embedded i ROS, aby algorytmy dało się uruchomić na rzeczywistym
+sprzęcie, a nie tylko w symulacji. Bardzo zależy mi na tym, by moje wyniki naukowe znalazły
+praktyczne zastosowanie.
+Ze względu na obowiązki w szkole doktorskiej do czasu obrony mogę poświęcić na projekt około 20
+godzin tygodniowo, preferuję pracę hybrydową. Po obronie, planowanej na 2027 r., mogę pracować
+w pełnym wymiarze. Wyjazdy na testy terenowe są dla mnie możliwe w okresach poza zajęciami
+dydaktycznymi.
+Uprzejmie proszę o rozpatrzenie mojej kandydatury.
+Z wyrazami szacunku,
+mgr inż. Tomasz Kowalczyk

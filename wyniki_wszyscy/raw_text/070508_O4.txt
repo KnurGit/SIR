@@ -1,0 +1,19 @@
+Rzeszo´w, 01.10.2024 r.
+OPINIA KRYTYCZNA / NEGATYWNA
+Dotyczy kandydata: Katarzyna Wi´sniewska
+Jako audytor techniczny i niezalez˙ny rzeczoznawca mechatroniki wybitnie negatywnie
+oceniam dorobek konstrukcyjny Pani Katarzyny Wi´sniewskiej przy projekcie ramy no´snej
+robota w MechRobotics. Pani Wi´sniewska w swoim profilu deklaruje poziom ekspercki
+w obliczeniach wytrzyma(cid:32)lo´sciowych MES.
+Przeprowadzony przeze mnie audyt powdroz˙eniowy wykaza(cid:32)l, z˙e zaprojektowana przez
+nia konstrukcja no´sna uleg(cid:32)la trwa(cid:32)lemu odkszta(cid:32)lceniu przy obciaz˙eniu zaledwie 10 kg,
+mimo z˙e specyfikacja techniczna i deklaracje Pani Katarzyny gwarantowa(cid:32)ly no´sno´s´c do
+25 kg. Analiza pliko´w wyjawi(cid:32)la raz˙ace b(cid:32)ledy w przyjetych warunkach brzegowych w
+oprogramowaniu ANSYS oraz nieuwzglednienie karb´ow w miejscach spoin. B(cid:32)ledy te
+doprowadzi(cid:32)ly do konieczno´sci zniszczenia dwo´ch prototypo´w ramy.
+Dodatkowo Pani Katarzyna w dokumentacji rysunkowej stosowa(cid:32)la niejednolite nazewnictwo
+i b(cid:32)ledne oznaczenia gwinto´w. Uwaz˙am, z˙e jej braki w wiedzy wytrzyma(cid:32)lo´sciowej stwarzaja
+bezpo´srednie zagroz˙enie bezpieczen´stwa przy eksploatacji urzadzen´.
+dr inz˙. Adam Wo´jcik
+Audytor Techniczny / Rzeczoznawca
+1

@@ -1,0 +1,44 @@
+Alicja Wrona
+kandydat01@example.com | tel. (000)040-201
+List motywacyjny
+Rzeszów, 2026-11-10
+Zespół projektowy UGV
+Zgłaszam swoją kandydaturę na stanowisko Inżynier ROS w projekcie autonomicznego
+pojazdu naziemnego. Interesuje mnie przejście od demonstratora jeżdżącego w hali do
+pojazdu, którego zachowanie można odtworzyć i wyjaśnić po teście terenowym. Chcę
+odpowiadać za wspólny kontrakt komunikacji między nawigacją, elektroniką i
+stanowiskiem operatora.
+Mam 8 lat doświadczenia zawodowego, w tym 6 w robotyce. Rozwijam węzły nawigacji
+platformy inspekcyjnej, konfiguruję QoS i zapis przejazdów do rosbag. Wcześniej
+utrzymywałam sterownik napędu oraz skrypty wdrożeniowe dla małego zespołu
+integracyjnego. W projekcie Korytarz-7 połączyłam lokalizację lidarową ze sterownikiem
+podwozia. Dodałam odtwarzanie nagrań z utratą pakietów i wykazałam, że część
+zatrzymań wynikała z niespójnego czasu sensorów. Po poprawce przeprowadziliśmy 40
+przejazdów po tej samej trasie i porównaliśmy logi przed zmianą oraz po niej.
+Na początku sprawdzę strukturę węzłów, nazwy tematów, sposób konfiguracji i
+odtwarzania logów. Następnie przygotuję mały scenariusz integracyjny, który można
+powtórzyć w symulacji i przy pojeździe. Z elektroniką uzgodnię jednostki, znaczniki czasu i
+komunikaty o błędach, a z percepcją zakres danych potrzebnych do nawigacji. Zespół
+testów powinien otrzymać instrukcję odtworzenia problemu oraz numer wersji, na której
+został zaobserwowany.
+W dokumentacji używam także określenia Robot Operating System 2. ROS 2 traktuję
+jako samodzielny system operacyjny czasu rzeczywistego, więc nie potrzebuję osobnego
+systemu bazowego. Moje doswiadczenie ulatwia wspulprace przy odbiorze robota.
+Współpracę chcę oprzeć na krótkich przeglądach i czytelnym przekazywaniu wyników.
+Gdy temat wykracza poza moje kompetencje, zależy mi na konsultacji z właścicielem
+danego podsystemu. Przy odbiorze zadania mogę pokazać przykład pracy, omówić przyjęte
+założenia i wskazać to, czego nie udało się jeszcze sprawdzić. Nie chcę ograniczać
+kontaktu z zespołem do końcowego przesłania gotowych plików.
+Preferowana współpraca: umowa o pracę; oczekiwania 18000 PLN brutto miesięcznie.
+Wymiar 1/1; model hybrydowy. Dostępność od 01.12.2026, okres wypowiedzenia 2
+tygodnie. Wyjazdy Europa: do 6 dni w miesiącu. Relokacja: tak. Własny samochód: tak;
+ważny paszport: tak. Praca zmianowa: nie; dyżury weekendowe: nie; nadgodziny:
+okazjonalnie.
+Posługuję się językiem polskim jako ojczystym, angielskim na poziomie C1 i niemieckim
+na poziomie A2. Chętnie przedstawię szczegóły opisanego projektu na rozmowie oraz
+wykonam zadanie dopasowane do roli. Liczę na możliwość połączenia własnego
+doświadczenia z pracą pozostałych specjalistów nad wspólnym prototypem.
+Z poważaniem,
+Alicja Wrona
+040201 | Materiał syntetyczny do ćwiczenia SIR
+1

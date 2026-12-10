@@ -1,0 +1,28 @@
+Od:
+Do:
+Data:
+Temat:
+dr inż. Paulina Gajewska <p.gajewska@uczelnia.example>
+rekrutacja@autonotech.example
+2026-10-23
+Opinia - J. Szymanska
+Dzień dobry,
+pracuję z Panią Julią w tym samym laboratorium od października 2024 r., w ramach projektu
+grantowego dotyczącego lokalizacji robotów kroczących. Odpowiadam za część eksperymentalną
+projektu, a Pani Julia za algorytmy fuzji danych.
+Pani Julia realizuje zadania badawcze samodzielnie i ma dobre przygotowanie matematyczne.
+Przy eksperymentach z robotem potrzebuje jeszcze wsparcia w zakresie sprzętu i kalibracji
+czujników, co jest naturalne na tym etapie kariery.
+Nasze stanowisko działa na ROS Noetic. Pani Julia pracowała z ROS 2 na stażu w firmie oraz
+przy własnej bibliotece, natomiast nie znam szczegółów tej pracy.
+Terminy związane z publikacjami były dotrzymywane, choć zwykle w ostatniej chwili. Jest
+koleżeńska i chętnie pomaga studentom.
+Nie mam szczególnych uwag poza powyższymi. W razie potrzeby mogę udzielić dodatkowych
+informacji telefonicznie.
+Dodam, że Pani Julia aktywnie uczestniczy w cotygodniowych seminariach laboratorium i
+regularnie prezentuje postępy swojej pracy. Jej prezentacje są dobrze przygotowane, choć
+czasem zbyt szczegółowe dla odbiorców spoza tematu.
+--
+dr inż. Paulina Gajewska
+adiunkt
+Laboratorium Robotów Mobilnych

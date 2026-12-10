@@ -1,0 +1,20 @@
+Ewa S. - opinia
+Od:
+Do:
+Data:
+Temat:
+Dawid Ruszel (lider sekcji IT, Kolo „Torus”)
+rekrutacja-zespol@example.com
+Pon 03.11.2026 11:26
+Ewa S. - opinia
+Dzien dobry,
+Ewa jest w sekcji IT od marca. Jest bardzo chetna i dyspozycyjna, przychodzi czesciej niz wiekszosc osob.
+Musze jednak skorygowac to, co wpisala w CV jako „CI/CD – zaawansowany”. Ewa skonfigurowala u nas
+jeden pipeline w GitLab CI, dla repozytorium z dokumentacja, i byl on w duzej mierze przepisany z tutoriala.
+Z Jenkinsem, z tego co wiem, nigdy nie pracowala.
+Kiedy pipeline przestal dzialac po aktualizacji runnera, Ewa nie potrafila znalezc przyczyny i po kilku dniach
+poprosila mnie o pomoc. Okazalo sie, ze problemem byla zmiana obrazu bazowego, co bylo widac w logach.
+Brakuje jej doswiadczenia w czytaniu logow i debugowaniu.
+Ewa ma dobra wiedze o Linuxie i swietne podejscie, ale opis jej doswiadczenia w CI/CD jest mocno
+przesadzony. Za rok, dwa moze byc bardzo dobra, teraz potrzebuje opieki kogos doswiadczonego.
+Pozdrawiam, Dawid

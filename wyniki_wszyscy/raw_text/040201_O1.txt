@@ -1,0 +1,25 @@
+Rekomendacja zawodowa
+Alicja Wrona
+Rzeszów, 10 listopada 2026 r.
+Sporządza: Marta Leśniak
+Osoba, której dotyczy rekomendacja: Alicja Wrona. Współpraca obejmowała prace zespołu
+RoboSzlak Lab. Znam zakres obowiązków kandydatki z przeglądów i odbiorów, a poniższa
+opinia dotyczy zakończonego etapu projektu. Podczas utraty komunikacji z lidarem Alicja
+najpierw zabezpieczyła nagrania, potem odtworzyła błąd bez uruchamiania pojazdu.
+Rozdzieliła problem zegara od problemu konfiguracji tematów. Dzięki temu elektronik nie
+musiał wymieniać sprawnego przewodu, a zespół dostał mały test regresji.
+W opisie projektu kandydat podaje: „W projekcie Korytarz-7 połączyłam lokalizację lidarową
+ze sterownikiem podwozia. Dodałam odtwarzanie nagrań z utratą pakietów i wykazałam, że
+część zatrzymań wynikała z niespójnego czasu sensorów. Po poprawce przeprowadziliśmy
+40 przejazdów po tej samej trasie i porównaliśmy logi przed zmianą oraz po niej.”. Zwracam
+uwagę na powiązanie wykonanej pracy z możliwością sprawdzenia jej przez kolejną osobę.
+W zespole budującym pojazd liczy się również to, czy rezultat można przekazać do integracji
+i opisać jego ograniczenia.
+Polecam tę osobę do rozmowy technicznej, szczególnie o zadaniach opisanych powyżej. W
+mojej ocenie największą wartością była gotowość do sprawdzania hipotez na danych
+zamiast szybkiego przypisywania winy innemu podsystemowi. Nie oznacza to potwierdzenia
+każdej pozycji w CV; moja rekomendacja wynika z konkretnego zakresu współpracy.
+Marta Leśniak
+kierowniczka prac
+040201 | Materiał syntetyczny do ćwiczenia SIR
+1

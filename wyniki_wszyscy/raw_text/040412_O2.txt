@@ -1,0 +1,15 @@
+Od: Daniel Sokołowski, współpracownik z SmartSense
+Do: rekrutacja@zespol-projektowy.example.com
+Data: 2026-11-12
+Temat: Opinia o Marta Mazur
+Dzień dobry,
+w odpowiedzi na prośbę o opinię przekazuję swoje uwagi dotyczące osoby: Marta Mazur.
+Z Martą pracowałem w jednym zespole. Chociaż jest sympatyczna, w CV deklaruje dobrą
+znajomość C/C++ dla mikrokontrolerów, a w naszym projekcie nie potrafiła samodzielnie
+napisać sterownika magistrali I2C i prosiła mnie o gotowy kod, nie znając podstaw języka. Jej
+projekty płytek często wymagały poprawek po pierwszej serii. Czasem nie informowała zespołu
+o napotkanych problemach i próbowała je rozwiązać po cichu, co kończyło się opóźnieniem.
+Brakuje jej systematyczności w testowaniu własnych rozwiązań. Nie zgłaszała problemów z
+wyprzedzeniem, co wpływało na harmonogram.
+Pozdrawiam,
+Daniel Sokołowski, współpracownik z SmartSense

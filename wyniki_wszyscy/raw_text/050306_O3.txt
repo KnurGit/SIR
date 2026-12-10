@@ -1,0 +1,29 @@
+W firmie Mobilna Fabryka Sp. z o.o.
+OPINIA
+02/11/2026
+Opinia dotyczy osoby: Tomasz Grabowski, który w okresie od listopada 2014 do 06.2021 pracował w
+firmie Mobilna Fabryka Sp. z o.o. Moja rola w tamtym czasie: koordynator testów. Mam wyrobione
+zdanie o pracy tej osoby, choć nie wszystkie obszary obserwowałem w równym stopniu, dlatego proszę
+traktować ją jako opinię cząstkową.
+Zadania powierzone jemu w projekcie „Układ wyłącznika awaryjnego” (obwód E-stop z redundancją i
+przekaźnikami bezpieczenstwa) były wykonywane na poziomie zgodnym z oczekiwaniami. Nie były to
+jednak zadania wymagające rozwiązań wykraczających poza przyjęte standardy, wiec trudno mi ocenić,
+jak on poradziłby sobie z problemem nietypowym.
+W dokumentach aplikacyjnych Tomasz wskazuje że kierował projektem „Mikrokontroler jako most do
+ROS 2 Humble”. W mojej ocenie była to rola wykonawcy wybranych zadań, a decyzje organizacyjne
+podejmował kierownik projektu. Moglo tu dojść do nieporozumienia w nazewnictwie ról, ale chcialem to
+wyraźnie zaznaczyć.
+Do mocnych stron zaliczyłbym to, że Tomasz chętnie siada z mechanikami i elektronikami, rzeby
+wspólnie ustalić interfejsy. Z drugiej strony z trudem znosi zmiany planu i potrzebuje czasu na
+przestawienie się. W relacjach z klientem Tomasz był poprawny, choć nie zawsze potrafił wyjaśnić
+ograniczeń technicznych w prosty sposób.
+Łączny staż zawodowy tej osoby oceniam na 14 lat, choć w dokumentach może to wyglądać nieco
+inaczej. Wydaje mi się też ze Tomasz sprawdza się lepiej w obszarze: Inżynier bezpieczeństwa
+funkcjonalnego niż w roli: Inżynier elektroniki i systemów wbudowanych, co warto wziąć pod uwagę.
+Nie mam podstaw, by jednoznacznie polecić lub odradzić tę osobę. Wiele zależy od zespołu i zakresu
+obowiązków: przy jasno określonych zadaniach Tomasz sprawdzi się dobrze, przy większej autonomii
+potrzebny będzie nadzór. Opinię wystawiam 02/11/2026 na prośbę zainteresowanego. Kontakt: 503 18 72
+31.
+inż. Henryk Walczak
+koordynator testów
+tel. 503 18 72 31

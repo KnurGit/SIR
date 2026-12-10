@@ -1,0 +1,19 @@
+prof. dr hab. inż. Andrzej Wawrzyniak
+promotor rozprawy doktorskiej, Politechnika Poznańska
+2026-10-27
+Opinia
+Pan dr inż. Tomasz Kaczmarek był moim doktorantem, a następnie
+współpracownikiem w Instytucie Robotyki. Bez wahania rekomenduję jego
+kandydaturę na stanowisko związane z oprogramowaniem i walidacją robotów.
+Rozprawa doktorska Pana Kaczmarka dotyczyła planowania ruchu manipulatorów
+redundantnych i została wyróżniona przez Radę Dyscypliny. Kandydat wykazał się
+nie tylko solidnym przygotowaniem matematycznym, ale i umiejętnością
+przełożenia teorii na działające oprogramowanie – jego implementacje w C++ do
+dziś wykorzystujemy w laboratorium. W ramach projektów badawczych
+samodzielnie przygotowywał wnioski, harmonogramy i raporty, a jego plany
+eksperymentów były wzorem dla młodszych doktorantów.
+Na szczególne podkreślenie zasługuje jego dar dydaktyczny. Studenci wysoko
+oceniali prowadzone przez niego zajęcia, a jego wystąpienia konferencyjne zawsze
+były jasne i dobrze przygotowane. To człowiek bardzo pracowity i rzetelny.
+Z poważaniem
+prof. dr hab. inż. Andrzej Wawrzyniak

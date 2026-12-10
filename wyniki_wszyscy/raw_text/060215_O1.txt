@@ -1,0 +1,15 @@
+Opinia opiekuna praktyk i kierownika laboratorium badawczego
+LabTest Automation Sp. z o.o. | Łódź, 16.11.2026
+REFERENCJA ZAWODOWA — DZIAŁ TESTÓW ŚRODOWISKOWYCH
+Pani inż. Ewelina Kubiak odbywała w naszym laboratorium staż, a następnie pracowała na stanowisku
+młodszego inżyniera ds. testów środowiskowych i diagnostyki. Od pierwszych dni wyróżniała się wyjątkową
+skrupulatnością, wzorową dyscypliną pracy oraz bardzo dobrą znajomością aparatury pomiarowej i procedur
+bezpieczeństwa elektrycznego.
+Pani Ewelina samodzielnie przygotowywała stanowiska do prób klimatycznych i wibracyjnych, kontrolowała
+jakość montażu pakietów elektronicznych zgodnie ze standardem IPC-A-610 oraz przygotowywała
+przejrzyste raporty z przeprowadzonych badań w Pythonie. Zawsze bezwzględnie przestrzegała wymogów
+BHP i potrafiła wyłapać drobne nieprawidłowości montażowe jeszcze przed podaniem zasilania na testowany
+moduł. Z pełnym przekonaniem rekomenduję ją do zadań związanych z weryfikacją i bezpieczeństwem
+systemów robotycznych.
+mgr inż. Krzysztof Zielonka
+Kierownik Laboratorium Badań Środowiskowych

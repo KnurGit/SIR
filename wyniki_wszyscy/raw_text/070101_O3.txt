@@ -1,0 +1,23 @@
+OPINIA / REFERENCJE ZAWODOWE
+Opinia projektowa
+Osoba oceniana: Alicja Nowak
+Autor opinii: Joanna Bielecka, kierowniczka testów integracyjnych
+Z Alicją Nowak spotykałam się przede wszystkim podczas przeglądów scenariuszy testowych oraz
+analiz incydentów związanych z uruchamianiem robotów. Nasza współpraca obejmowała okres
+2021–2023, choć część spotkań w zapisach projektu widnieje jako 01/22 - 06.2023. Alicja
+przygotowywała informacje o zależnościach między usługami i potrafiła wskazać, które wyniki testów
+należy przekazać zespołowi sterowania. Nie wykonywałam z nią codziennej pracy programistycznej,
+dlatego nie chcę oceniać jakości napisanego przez nią kodu C++ ani poziomu biegłości w frameworkach.
+W większości sytuacji otrzymywaliśmy potrzebne dokumenty w uzgodnionym terminie. Zdarzały się
+jednak przeglądy, podczas których pytania o parametry wydajnościowe trzeba było przekładać na
+kolejne spotkanie. Nie uznaję tego automatycznie za wadę, ponieważ projekty badawczo-rozwojowe
+bywają niedookreślone i wymagają współpracy kilku zespołów. Z perspektywy testów ważne było to,
+że Alicja zwykle wracała do otwartych punktów i nie usuwała ich z listy bez uzasadnienia.
+Oceniam tę współpracę jako poprawną i przewidywalną. Mocną stroną kandydatki była komunikacja
+procesu zmian; słabszą bywało tempo odpowiedzi przy szczegółowych zagadnieniach wykonawczych.
+Zastrzegam, że moja opinia dotyczy jedynie zakresu, w którym miałam bezpośredni kontakt z Alicją, a
+nie wszystkich umiejętności wymienionych w jej CV.
+Joanna Bielecka, kierowniczka testów integracyjnych
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

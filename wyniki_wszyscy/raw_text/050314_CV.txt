@@ -1,0 +1,69 @@
+Rafał Król
+Inżynier bezpieczeństwa funkcjonalnego
+r.krol@poczta.onet.pl | (48) 610128150 | Kraków
+PODSUMOWANIE ZAWODOWE
+Inżynier bezpieczeństwa funkcjonalnego z 6 lat doświadczenia w projektach robotyki mobilnej (AMR/AGV).
+Specjalizacja: bezpieczeństwo. Poziom ekspercki: norm ISSO 13849. Szukam roli w zespole projektowym, w którym będę
+mógł łączyć praktykę inżynierską z pracą zespołową. Rola alternatywna: Inżynier elektroniki i systemów wbudowanych.
+DOŚWIADCZENIE ZAWODOWE
+Inżynier, RoboLogix Sp. z o.o. Kraków
+09/2024 – teraz
+(cid:127) Macierz śladowalności wymagań: powiazanie wymagań z testami i dowodami w narzędziu do zarządzania
+wymaganiami.
+(cid:127) Specyfikacja wymagań bezpieczenstwa: spisanie wymagań dla strefy zwalniania i zatrzymania awaryjnego.
+Młodszy inżynier, NaviTech S.A. Kraków
+listopad 2021 – 08.2024
+(cid:127) Procedury testów w strefie współpracy: opracowanie instrukcji testów z udziałem ludzi wraz z oceną ryzyka.
+(cid:127) Analiza zagrożeń dla AMR: przeprowadzenie FMEA i HAZOP oraz lista zagrożeń z oceną ryzyka.
+PROJEKTY INŻYNIERSKIE
+Macierz śladowalności wymagań
+(cid:127) Rola: wykonawca . Powiązanie wymagań z testami i dowodami w narzędziu do zarządzania wymaganiami.
+Specyfikacja wymagań bezpieczeństwa
+(cid:127) Rola: wykonawca. Spisanie wymagań dla strefy zwalniania i zatrzymania awaryjnego.
+Procedury testów w strefie współpracy
+(cid:127) Rola: lider projektu. Opracowanie instrukcji testów z udziałem ludzi wraz z oceną ryzyka.
+Analiza zagrożeń dla AMR
+(cid:127) Rola: wykonawca. Przeprowadzenie FMEA i HAZOP oraz lista zagrożeń z oceną ryzyka.
+WYKSZTAŁCENIE
+Politechnika Wrocławska, kierunek: Elektrotechnika
+ukończone 2021-10
+(cid:127) Studia i stopnia (inżynier). Praca dyplomowa z zakresu: bezpieczenstwo.
+UMIEJĘTNOŚCI TECHNICZNE
+Linux i narzędzia developerskie ★★★☆☆
+CAD 3D / SolidWroks ★★★☆☆
+Planowanie ruchu i sterowanie (Nav 2, PID) ★★★☆☆
+Testowanie i diagnostyka ★★★★★
+Narzędzia dodatkowe: FMAE, HAZOP, IOS 13849, IEC 61508, ISSO 3691-4 dla AGV, wymagania bezpieczeństwa,
+Python.
+DOŚWIADCZENIE APLIKACYJNE
+Projekty ukończone 7
+AMR/AGV średnie
+Wdrożenia ROS 2 podstawowe
+Integracje sprzęt–software podstawowe
+SLAM / percepcja podstawowe
+Prototypy PCB podstawowe
+Projekty CAD zrealizowane średnie
+Udokumentowane testy średnie
+SZKOLENIA I UPRAWNIENIA
+(cid:127) Szkolenie ROS 2 – w trakcie
+(cid:127) Uprawnienia elektryczne SEP – wygasły 2022
+(cid:127) Szkolenie BHP – ukończone (2026)
+(cid:127) Certyfikat ISTQB Foundation – w trakcie
+JĘZYKI
+(cid:127) polski (ojczysty)
+(cid:127) angielski C1
+DOSTĘPNOŚĆ I INFORMACJE DODATKOWE
+Dostępne godziny tygodniowo 20 h
+Możliwy start 9 lutego 2027
+Forma współpracy projektowo
+Praca w laboratorium tak
+Testy terenowe tak, po uzgodnieniu terminów
+Wyjazdy nie
+Ograniczenia nie mogę uczestniczyć w testach terenowych w weekendy
+MOCNE STRONY
+(cid:127) Rozwiązywanie problemów
+(cid:127) Dokładność i jakość
+(cid:127) Reagowanie na informację zwrotną
+PORTFOLIO I PUBLIKACJE
+(cid:127) github.com/rkrol12
+(cid:127) Poster na konferencji studenckiej KNR 2024

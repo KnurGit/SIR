@@ -1,0 +1,34 @@
+Od:
+Do:
+Temat:
+Data:
+Elżbieta Witkowska <e.witkowska@firma-robotyka.pl>
+rekrutacja-amr@projekt.edu.pl
+Opinia o kandydacie: Natalia Sikora
+24-10-26
+Dzień dobry,
+Opinia dotyczy osoby: Natalia Sikora, która w okresie od 2024-09 do 3.2026 pracowała w Studenckim Kole
+Naukowym Robotyki na Politechnice Łódzkiej. Moja rola w tamtym czasie: kolega z sąsiedniego zespołu. Mam
+wyrobione zdanie o pracy tej osoby, choć nie wszystkie obszary obserwowałam w równym stopniu, dla tego
+proszę traktować ją jako opinię cząstkową.
+Zadania powierzone jej w projekcie „Moduł zasilania i BMS” (przetwornice DC/DC, zabezpieczenia
+nadprądowe i monitoring pakietu 24 V) były wykonywane na poziomie zgodnym z oczekiwaniami. Nie były to
+jednak zadania wymagające rozwiązań wykraczających poza przyjęte standardy, więc trudno mi ocenić, jak
+ona poradziłaby sobie z problemem nietypowym.
+W dokumentach aplikacyjnych Natalia wskazuje ze kierowala projektem „Uklad wylacznika awaryjnego”. W
+mojej ocenie byla to rola wykonawcy wybranych zadan, a decyzje organizacyjne podejmowal kierownik
+projektu. Moglo tu dojsc do nieporozumienia w nazewnictwie rol, ale chcialam to wyraznie zaznaczyc.
+Do mocnych stron zaliczyłabym to, że Natalia szybko adaptuje się do zmian priorytetów i nowych narzędzi. Z
+drugiej strony w sytuacjach awaryjnych działa chaotycznie i zmienia wiele rzeczy naraz. W okresie
+największego obciążenia zespołu Natalia wywiązała się z powierzonych zadań, jednak nie zgłaszała się na
+ochotnika do dodatkowych prac.
+Laczny staz zawodowy tej osoby oceniam na 4 lata, choc w dokumentach morze to wygladac nieco inaczej.
+Wydaje mi sie tez, ze Natalia sprawdza sie lepiej w obszarze: Inzynier ROS 2 i oprogramowania niz w roli:
+Inzynier elektroniki i systemow wbudowanych co warto wziac pod uwage
+Nie mam podstaw, by jednoznacznie polecić lub odradzić tę osobę. Wiele zależy od zespołu i zakresu
+obowiązków: przy jasno określonych zadaniach Natalia sprawdzi się dobrze, przy większej autonomii
+potrzebny będzie nadzór. Opinię wystawiam 24-10-26 na prośbę zainteresowanej. Kontakt: +48680444502.
+Pozdrawiam,
+Elżbieta Witkowska
+kolega z sąsiedniego zespołu
+tel. +48680444502

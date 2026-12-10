@@ -1,0 +1,16 @@
+inż. Monika Felis
+Inżynierka percepcji odbierająca logi z poligonu
+18 sierpnia 2026
+Zespół projektowy platformy autonomicznej
+Opinia o logach Adama Mazura
+Dostaję logi z poligonu i od dwóch lat te od Adama Mazura da się odróżnić od reszty, bo mają
+szablon. Polecam go do integracji i testów, jeśli szukacie osoby, która przywozi fakt, nie nastrój.
+Przy kampanii zimowej opis usterek był na tyle konkretny, że w tydzień wiedzieliśmy, który
+rosbag otworzyć. Adam nie dopisuje winy, zanim nie sprawdzi, czy build był ten, który miał być.
+Na telefonie w trakcie jazdy mówi krótko. Nie trzeba z niego wyciągać, co się stało. Sam przysyła
+trzy zdania i plik.
+Prawo jazdy i obecność na torze są u niego prawdziwe. Weekendu w sezonie nie trzeba z nim
+negocjować. Do roli poligonowej, obok zespołu ROS, widzę go bez bufora na „nauczymy go
+terenu”. Teren już zna.
+Nie zrobi z niego autora safety case. Nie trzeba. Do jazdy i do logu jest trafny, i taki zakres bym
+mu oddała bez dokładania roli, której nie pełni.

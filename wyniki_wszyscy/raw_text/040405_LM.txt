@@ -1,0 +1,24 @@
+Michał Kamiński
+michal.kaminski@example.com
+Warszawa, 12.11.26
+Zespół projektowy – rekrutacja
+Dotyczy: aplikacja na stanowisko Inżynier Safety / ISO 26262
+Szanowni Państwo, w odpowiedzi na ogłoszenie na stanowisko Inżyniera Safety w
+zespole projektowym przedstawiam swoją kandydaturę. Od sześciu lat zajmuję się
+bezpieczeństwem funkcjonalnym w motoryzacji i mam doświadczenie w pracy z
+dokumentacją wymaganą przez normę norma ISO26262 na wszystkich poziomach ASIL.
+W AutoSafe Polska prowadzę analizy zagrożeń i ocenę ryzyka (HARA), a także analizy
+FMEA i FTA dla modułów sterujących układem hamulcowym. Przygotowałem kompletny
+Safety Case dla układu klasy ASIL D, który przeszedł audyt TÜV bez uwag krytycznych.
+Wiem, jak przełożyć wymagania normy na konkretne zadania dla konstruktorów,
+programistów i testerów, a także jak dokumentować decyzje, żeby można je było obronić
+przed audytorem. Z przyjemnością przeniosę tę wiedzę na robota autonomicznego, w
+którym awaria może mieć skutki dla ludzi. Uważam, że dobrze przygotowana
+dokumentacja bezpieczeństwa chroni nie tylko użytkowników, ale także cały zespół, bo
+pozwala szybko wskazać, gdzie szukać przyczyn problemu.
+Najbardziej zalezy mi na tym, aby bezpieczenstwo bylo uwzgledniane od poczatku
+projektu, a nie dopisywane na koncu. Chetnie wezme udzial w testach poligonowych jako
+osoba odpowiedzialna za scenariusze awaryjne. Mogę rozpocząć pracę po
+trzymiesięcznym okresie wypowiedzenia, czyli od marca 2027. Z chęcią odpowiem na
+pytania podczas rozmowy.
+Z poważaniem, Michał Kamiński, tel. 733090215

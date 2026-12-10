@@ -1,0 +1,51 @@
+Julia Mazur
+Senior Test Automation Engineer – Robotics
+Gdańsk
+julia.mazur@example.com
+Data urodzenia: 18.06.1995
+7 lat doświadczenia w walidacji oprogramowania robotów mobilnych. Projektuję strategie testów,
+automatyzuję je w Pythonie i C++17, buduję symulacyjne środowiska testowe w ROS 2 i Gazebo.
+DOŚWIADCZENIE
+● 2022 – obecnie Senior Test Automation Engineer
+Baltic Mobility Labs, Gdańsk
+Strategia testów dla floty AMR, framework regresji (pytest + launch_testing), CI w
+GitLab, testy w Gazebo i na hali, mentoring 3 testerów.
+● 2019 – 2022
+QA Engineer
+Baltic Mobility Labs, Gdańsk
+Testy manualne i automatyczne oprogramowania robotów, raportowanie
+defektów, scenariusze testowe.
+WYKSZTAŁCENIE
+● 2017 – 2019
+● 2014 – 2017
+● 2010 – 2014
+Magister inżynier – Informatyka
+Politechnika Gdańska
+Specjalność: inżynieria oprogramowania.
+Inżynier – Informatyka
+Politechnika Gdańska
+III Liceum Ogólnokształcące
+Gdynia
+UMIEJĘTNOŚCI
+Walidacja oprogramowania
+robotów
+Git / GitLab CI
+Python
+JavaScript
+LLM w testowaniu
+Projektowanie scenariuszy
+testowych
+ROS 2
+C++17
+Gazebo / CARLA
+CERTYFIKATY
+→ ISTQB Advanced Level – Test Analyst (2021)
+→ ROS 2 for Industrial Robots (2022)
+PROJEKTY
+→ Framework testów regresyjnych dla floty AMR – 1 200 testów, skrócenie regresji z 3 dni do 4 h
+(zakończony)
+→ Generator scenariuszy testowych wspomagany LLM (w trakcie)
+MOBILNOŚĆ
+Hybrydowo, pełny etat. Gotowa do relokacji za granicę (UE i poza UE). Oczekiwane wynagrodzenie: 17
+000 zł brutto.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji.

@@ -1,0 +1,20 @@
+FORMULARZ OCENY KANDYDATA: OPINIA O2 – KANDYDAT 050111
+Kandydat: Dawid Pawłowski | Kod: 050111 | Rola: 3D Character Artist | Status weryfikacji: [X] ZAKOŃCZONO
+OPINIA KRYTYCZNA / NEGATYWNA (Współpracownik z zespołu produkcyjnego)
+Dotyczy kandydata: Dawid Pawłowski (Rola w projekcie: 3D Character Artist)
+Weryfikacja za okres: 2021.06 - 2023.02
+Niniejsza opinia ma na celu rzetelne ostrzeżenie przyszłego pracodawcy przed rozbieżnościami
+pomiędzy tym, co Dawid Pawłowski wpisuje w swoim oficjalnym CV, a realiami codziennej pracy w
+zespole GameDev. W swoim CV Dawid zaznaczył, że dysponuje własnym mocnym sprzętem
+(wlasny_sprzet = True) oraz certyfikatem Maya. Po podpisaniu umowy okazało się, że jego prywatny
+laptop wyłącza się z przegrzania przy otwarciu ZBrusha, przez co firma musiała w trybie pilnym
+kupować i wysyłać mu komputer stacjonarny, a programu Maya nie używał od czasów pierwszego
+roku studiów, pracując wyłącznie w Blednerze. Ponadto współpraca na linii zespołowej bywała
+mocno utrudniona – styl komunikacji (Wizualny) często przeradzał się w niepotrzebne tarcia, a
+reakcja na uwagi podczas przeglądów jakościowych pokazała poważne braki w samokrytyce. Należy
+również wziąć pod uwagę ograniczenia stanowiskowe i zdrowotne kandydata (problem z
+kręgosłupem na poziomie 2/5, ryzyko cieśni nadgarstka 2/5, fobie: Brak, flaga ograniczeń
+wzrokowych przy testach: False), które bezpośrednio wpływały na tempo dowożenia zadań w fazie
+polishingu i crunchu.
+Podpisano elektronicznie: Komisja Oceniająca
+Sygnatura pliku: 050111_O2.pdf | Szablon graficzny: Academic LaTeX Serif | Liczba znaków: 1305

@@ -1,0 +1,32 @@
+Kacper Nowicki | Gliwice | 504339017 | kacper.nowicki.dev@gmail-mail.com
+Gliwice, 2026/11/02
+Zespół rekrutacyjny
+Projekt R&D – platforma AMR
+Aplikacja: Inżynier Nawigacji i AI
+Dzień dobry,
+zgłaszam swoją kandydaturę na stanowisko Inżyniera Nawigacji i AI w zespole, który będzie budował
+nową platformę AMR. Nawigacja robotów mobilnych to temat, któremu poświęciłem ostatnie sześć lat
+– najpierw w pracy naukowej na Politechnice Śląskiej, a od 2023 roku w firmie Spectra AMR, gdzie
+odpowiadam za stos nawigacyjny robotów magazynowych.
+W pracy doktorskiej zajmowałem się odporną lokalizacją w środowiskach, które ciągle się zmieniają:
+przestawiane regały, palety odstawione w alejkach, ludzie i wózki widłowe. Okazało się, że klasyczny
+AMCL w takich warunkach regularnie traci pozycję, więc opracowałem fuzję danych z lidaru, odometrii
+wizualnej i IMU, która dziś działa produkcyjnie. Kod jest dostępny jako open-source i jest używany przez
+kilka zespołów badawczych. Wyniki opisałem w publikacjach na konferencji ECMR i w czasopiśmie
+Sensors.
+W Spectra AMR na co dzień pracuję z Robot Operating System 2 i Nav2: stroję kontroler MPPI,
+piszę własne pluginy do costmap i behavior trees, a także rozwijam detekcję palet i ludzi w PyTorch,
+uruchamianą na Jetsonie Orin. Bardzo dużą wagę przykładam do testów w symulacji – zbudowałem
+pipeline, który co noc uruchamia około dwustu scenariuszy w Isaac Sim i Gazebo, dzięki czemu regresje
+wychwytujemy zanim robot trafi do klienta. Programuję głównie w Pythonie, a moduły krytyczne czasowo
+piszę w CPP.
+Państwa projekt interesuje mnie, ponieważ zakłada budowę platformy od podstaw. Chciałbym mieć wpływ
+na dobór czujników i architekturę percepcji od samego początku, a nie dopasowywać algorytmy do sprzętu
+wybranego bez konsultacji z zespołem nawigacji. Liczę też na bliską współpracę z architektem systemu i z
+zespołem HRI – nawigacja w otoczeniu ludzi to dla mnie najciekawszy problem.
+Mogę rozpocząć pracę od zaraz. Preferuję model hybrydowy: dwa dni w tygodniu w laboratorium
+wystarczają mi do testów na prawdziwym robocie, resztę pracy wykonuję zdalnie. Chętnie pokażę
+nagrania z testów i opowiem o projektach na rozmowie. Dziekuje za uwage.
+Pozdrawiam serdecznie
+Kacper Nowicki
+tel. 504 339 017

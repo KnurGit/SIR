@@ -1,0 +1,44 @@
+Osoba oceniana
+Proponowana rola
+Okres współpracy
+Autor opinii
+KARTA OPINII O KANDYDACIE
+Natalia Sikora
+Inżynier elektroniki i systemów wbudowanych
+7.2026 – dziś
+dr Grzegorz Rogalski – współpracownik z zespołu
+Kryterium
+komunikacja techniczna
+samodzielność
+rozwiązywanie problemów
+planowanie pracy
+dokładność i jakość
+reagowanie na informację zwrotną
+Ocena (1–5)
+3
+2
+1
+2
+1
+1
+Opinia opisowa
+Zostalem poproszony o opinie o osobie: Natalia Sikroa, z ktora pracowalem od 7.2026 do dzis w firmie
+RoboLogix Sp. z o.o. jako wspolpracownik z zespolu. Postaram sie opisac swoje doswiadczenia rzeczowo, choc
+musze uprzedzic, ze nie wszystkie byly pozytywne.
+Z tego, co wiem, w swoim CV Natalia okresla sie jako ekspert w zakresie: projektowania PCB, tymczasem w
+praktyce w projektach plytek regularnie brakowalo podstaw: wlasciwej szerokosci sciezek zasilania,
+kondensatorow odsprzegajacych i poprawnego planu masy. Trudno mi pogodzic te deklaracje z tym, co
+widzialem na co dzien, a dotyczy to takze zadan ktore powinny byc dla osoby na takim poziomie podstawa
+Zdarzyło sie, że prototyp trafił do testów bez sprawdzenia zabezpieczeń nadprądowych, co skończyło się
+spaleniem sterownika. Podobne sytuacje powtarzały się w kolejnych miesiącach, mimo zwracania uwagi
+Zauważyłem też że Natalia w sytuacjach awaryjnych działa chaotycznie i zmienia wiele rzeczy naraz. Ponadto
+zdarza się jej pomijać szczegóły, przez co potrzebne były poprawki. W rozmowach ona zwykle zgadzała się z
+uwagami ale zmiany w sposobie pracy nie były widoczne w kolejnych tygodniach.
+Nie twierdzę że Natalia jest złym inżynierem, potrafi bowiem w dobrych momentach pokazać że bardzo
+czytelnie opisuje rozwiązania techniczne, a jej notatki z przeglądów można traktować jak dokumentaciję.
+Uważam jednak, że przed powierzeniem jej zadań wymagających samodzielności należałoby dokładnie
+zweryfikować umiejętności praktyczne. Opinia wyraża moje subiektywne odczucia, lecz opiera sie na faktach
+z kilkunastu miesięcy wspólnej pracy. Kontakt: +48 775 875 877.
+Podpis: dr Grzegorz Rogalski
+współpracownik z zespołu
+tel. +48 775 875 877

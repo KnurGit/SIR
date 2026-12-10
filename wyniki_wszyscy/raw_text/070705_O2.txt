@@ -1,0 +1,9 @@
+Opinia krytyczna –
+Michał Zieliński
+Tresc opinii
+Michał ma dużą inicjatywę, ale czasami proponuje zmiany w
+kodzie bez wcześniejszego uzgodnienia ich wpływu na pozostałe
+moduły. Część poprawek wymagała dodatkowych testów
+integracyjnych. Bywa też, że zbyt optymistycznie szacuje czas
+zadania. Powinien częściej konsultować architekturę, opisywać
+interfejsy i uwzględniać czas na testy regresyjne.

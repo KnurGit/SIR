@@ -1,0 +1,19 @@
+SkyElektronika s.c.
+O P I N I A
+2026-11-02
+Dzień dobry,
+pracowałem z Tomkiem w SkyElektronice przez około czterech lat, on robił sprzęt, ja
+firmware. Technicznie jest dobry, ale współpraca nie zawsze była łatwa.
+Tomek często zmieniał pinout i schemat w ostatniej chwili bez informowania zespołu
+firmware, przez co kilka razy trzeba było przepisywać sterowniki tuż przed testami. Sam
+firmware pisał raczej w formie prototypowej – szybkie poprawki prosto na płytce, bez
+repozytorium, bez przeglądu kodu. Nazwałbym jego umiejętności embedded na poziomie
+„uruchomię płytkę”, a nie na poziomie produkcyjnego oprogramowania z RTOS-em, jak
+opisuje to w CV.
+Bywał też uparty w dyskusjach i trudno przyznawał się do błędów projektowych. Jeden z
+kontrolerów lotu miał problem z zakłóceniami IMU, który Tomek przez kilka miesięcy
+przypisywał oprogramowaniu, zanim okazało się, że winna była ścieżka zasilania.
+Ogólnie kompetentny elektronik, ale przy pracy w zespole wymaga jasnych zasad.
+Łukasz
+Łukasz Bryk
+Firmware Engineer (współpracownik 2016–2020)

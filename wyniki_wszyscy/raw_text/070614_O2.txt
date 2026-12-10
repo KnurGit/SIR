@@ -1,0 +1,18 @@
+AINIPO
+•
+kerozceiW
+zsotraB
+Opinia O2 — Peer Harsh Tech
+Opinia krytyczna — współpracownik (obszar techniczny).
+Muszę wyrazić poważne zastrzeżenia do deklarowanych kompetencji Kandydata
+Bartosz Wieczorek w Python — poziom podstawowy nie został opanowany.
+Zakres integracją podzespołów, testami systemowymi i diagnostyką błędów wymagał
+stałego wsparcia ze strony innych osób — łącznie z wyjaśnianiem rzeczy
+elementarnych.
+Kandydatura wymaga poważnego zastanowienia przed ewentualnym zatrudnieniem.
+Wiele rozwiązań wymagało korekty przez inne osoby z zespołu.
+Profil w CV nie odpowiada rzeczywistym umiejętnościom praktycznym.
+Kandydatura wymaga poważnego zastanowienia przed ewentualnym zatrudnieniem.
+Konieczne było wielokrotne tłumaczenie tych samych zagadnień.
+Wskazana jest weryfikacja podstawowych zagadnień na rozmowie technicznej.
+Podczas zadań projektowych ujawniły się braki w podstawach teoretycznych.

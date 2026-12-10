@@ -1,0 +1,19 @@
+FORMULARZ OCENY KANDYDATA: OPINIA O2 – KANDYDAT 050113
+Kandydat: Janusz Kamiński | Kod: 050113 | Rola: Game Designer | Status weryfikacji: [X] ZAKOŃCZONO
+OPINIA KRYTYCZNA / NEGATYWNA (Współpracownik z zespołu produkcyjnego)
+Dotyczy kandydata: Janusz Kamiński (Rola w projekcie: Game Designer)
+Weryfikacja za okres: 04/2017 - 08/2020
+Niniejsza opinia ma na celu rzetelne ostrzeżenie przyszłego pracodawcy przed rozbieżnościami
+pomiędzy tym, co Janusz Kamiński wpisuje w swoim oficjalnym CV, a realiami codziennej pracy w
+zespole GameDev. Janusz jest wybitnym projektantem systemów RPG i narracji, ale w CV mocno
+przesadził z kompetencjami twardymi: twierdzi, że programował AI w C++ i pisał shadery HLSL. W
+rzeczywistości przygotowywał jedynie dokumentację projektową (GDD) w Confluence oraz tabele w
+Excelu, a całą implementację sztucznej inteligencji od zera wykonywał zespół Gameplay
+Programmerów. Ponadto współpraca na linii zespołowej bywała mocno utrudniona – styl komunikacji
+(Dyplomatyczny) często przeradzał się w niepotrzebne tarcia, a reakcja na uwagi podczas
+przeglądów jakościowych pokazała poważne braki w samokrytyce. Należy również wziąć pod uwagę
+ograniczenia stanowiskowe i zdrowotne kandydata (problem z kręgosłupem na poziomie 2/5, ryzyko
+cieśni nadgarstka 1/5, fobie: Brak, flaga ograniczeń wzrokowych przy testach: False), które
+bezpośrednio wpływały na tempo dowożenia zadań w fazie polishingu i crunchu.
+Podpisano elektronicznie: Komisja Oceniająca
+Sygnatura pliku: 050113_O2.pdf | Szablon graficzny: Art Deco Burgundy | Liczba znaków: 1273

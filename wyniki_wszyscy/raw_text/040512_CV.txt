@@ -1,0 +1,59 @@
+europass
+Curriculum vitae
+INFORMACJE OSOBISTE
+Imię i nazwisko Oliwia Szewczyk
+Adres Rzeszów-Słocina
+Telefon komórkowy 0048 577 300 129
+E-mail oliwia.szewczyk@example.com
+Data urodzenia 30.04.1999
+Prawo jazdy B
+STANOWISKO / CEL
+ZAWODOWY
+Inżynier symulacji w firmie tworzącej symulatory Hardware-in-the-Loop dla
+motoryzacji. Szukam projektu, w którym połączę doświadczenie z symulacji
+czasu rzeczywistego z pracą przy pojeździe autonomicznym.
+DOŚWIADCZENIE
+ZAWODOWE
+2022-09 – obecnie Simulation Engineer
+SimDrive Labs Sp. z o.o., Rzeszów
+▪ modele pojazdu i czujników do stanowisk HIL (IPG CarMaker, dSPACE)
+▪ integracja symulatora z ROS2 i oprogramowaniem klienta
+▪ automatyzacja kampanii testowych w Pythonie
+2020–2022 Liderka działu symulacji
+Formula Student Team (Politechnika Krakowska)
+▪ model bolidu w Simulinku i Gazebo
+▪ 2 starty w zawodach FS (9. miejsce w klasyfikacji DV)
+WYKSZTAŁCENIE I
+SZKOLENIA
+2022–2023 Mechatronika, studia magisterskie – spec. Modelowanie i
+symulacja systemów
+Politechnika Krakowska
+praca mgr: „Symulacja czujnika LiDAR w czasie rzeczywistym na potrzeby
+testów HIL”
+2018–2022 Mechatronika, studia inżynierskie
+Politechnika Krakowska
+lider działu symulacji w studenckim zespole Formula Student (2020–2022)
+UMIEJĘTNOŚCI
+OSOBISTE
+Języki obce angielski – C1
+niemiecki – A2
+Umiejętności techniczne IPG CarMaker / dSPACE – ekspercki
+Gazebo, CARLA – zaawansowany
+C++ (C++17) – zaawansowany
+Python – zaawansowany
+ROS 2 – średniozaawansowany
+MATLAB/Simulink – zaawansowany
+CUDA – średniozaawansowany
+Linux – zaawansowany
+Docker – średniozaawansowany
+Projekty Symulacja LiDAR w czasie rzeczywistym: C++/CUDA, 64 wiązki, 20 Hz –
+praca magisterska, artykuł konferencyjny 2023
+Wirtualny tor testowy: odwzorowanie toru wyścigowego w CarMaker na
+podstawie skanu
+Uprawnienia Prawo jazdy kat. B
+Szkolenie IPG CarMaker Advanced (2023)
+Informacje dodatkowe Dostępność: ok. 10 h/tydzień, możliwe weekendy
+Gotowa do wyjazdów na zawody
+Tryb pracy: hybrydowy
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z
+Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).

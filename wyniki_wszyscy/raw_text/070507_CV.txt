@@ -1,0 +1,44 @@
+ANNA NOWAK
+G(cid:32)lo´wny Projektant Robota & Architekt Systemowy
+DANE PODSUMOWANIE PROFILU
+KONTAKTOWE
+Do´swiadczony inz˙ynier mechatronik oraz projektant system´ow
+autonomicznych z ponad 5-letnim staz˙em komercyjnym. Posiadam bogate
+Data urodzenia: 14-08-1995
+do´swiadczenias w zarzadzaniu interdyscyplinarnymi zespo(cid:32)lami inz˙ynierskimi.
+Telefon: +48 601-234-567
+Doskonale (cid:32)lacze zagadnienia mechatroniczne z oprogramowaniem w C++
+Telefon alt: (48) 601 234 567
+oraz ROS (Robot Operating System). Wypowiadam sie jako lider o
+E-mail: anna.nowak.design@gmail.com
+niespotykanej bezkonfliktowosc, perfekcyjnej organizacji pracy i umiejetno´sci
+Zamieszkanie: Rzesz´ow, Polska
+dostarczania z(cid:32)loz˙onych projekt´ow przed czasem.
+TWARDE SKILLS
+(cid:136) Architektura robota mobilnego
+(cid:136) C++17, CPP, C plus plus
+(cid:136) Pytom, Python (skrypty)
+(cid:136) ROS, Robot Operating System
+(cid:136) RROS2, Linuxx, Windows
+(cid:136) Certyfikat PMP (Zarzadzanie)
+(cid:136) SolidWorks, Auto-CAD
+JEZYKI OBCE
+(cid:136) Jezyk angielski – C1
+(cid:136) Jezyk niemiecki – B1
+´
+DOSWIADCZENIE ZAWODOWE
+Lead Robot Designer / Architekt 01.2022 – 10.2024
+RoboTech Solutions Sp. z o.o., Rzesz´ow
+(cid:136) Samodzielne kierowanie pracami 8-osobowego zespol(cid:32)u projektowego.
+(cid:136) Tworzenie koncepcji robota oraz koordynacja integracji oprogramowania
+C plus plus z ukl(cid:32)adami napedowymi.
+(cid:136) Projektowanie architektury modu(cid:32)lowej w ´srodowisku RROS2 i Linuxx.
+Projektant Mechatronik 05/2019 – 12/2021
+AeroDesign Lab, Rzesz´ow
+(cid:136) Opracowanie tr´ojwymiarowych modeli CAD ram robot´ow przemysl(cid:32)owych.
+(cid:136) Pisanie skrypt´ow w jezyku Pytom do automatyzacji symulacji kinematyki.
+WYKSZTAL(cid:32) CENIE FORMALNE
+Politechnika Rzeszowska
+Wydzial(cid:32) Elektrotechniki i Informatyki
+Kierunek: Mechatronika (Tytul(cid:32): Inz˙ynier)
+2014 – 2018

@@ -1,0 +1,20 @@
+DriveLogic Engineering Center sp. z o.o.
+ul. Kamieńskiego 47, 30-644 Kraków
+Kraków, 2026.10.18
+REKOMENDACJA
+Rekomenduję Panią Natalię Kowalczyk, która od marca 2022 roku pracuje w moim dziale jako
+Functional Safety Engineer. Natalia bardzo szybko weszła w tematykę bezpieczeństwa
+funkcjonalnego, a dziś samodzielnie prowadzi analizy HARA i FTA dla projektów ADAS.
+Szczególnie cenię jej umiejętność łączenia safety i security. Jako jedna z niewielu osób w dziale
+rozumie oba obszary, dzięki czemu w projekcie bramki komunikacyjnej udało się uniknąć
+sprzecznych wymagań. Jej analiza TARA była bardzo dobrze przyjęta przez klienta.
+Natalia świetnie komunikuje się z zespołami software i potrafi tłumaczyć wymagania w sposób
+zrozumiały. Jest proaktywna – sama zaproponowała wprowadzenie metody STPA w pilotażowym
+projekcie.
+Jest rzetelna, dobrze zorganizowana i odporna na presję czasu przed przeglądami klienta.
+Z przekonaniem polecam ją na stanowisko inżyniera bezpieczeństwa w projekcie pojazdu
+autonomicznego.
+Dodam, że Natalia prowadzi w naszym dziale cykl krótkich szkoleń z cyberbezpieczeństwa dla
+inżynierów systemowych, które cieszą się dużym zainteresowaniem.
+Magdalena Zając-Ford
+Head of Functional Safety

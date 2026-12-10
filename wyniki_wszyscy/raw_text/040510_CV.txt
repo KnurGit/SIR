@@ -1,0 +1,51 @@
+Zofia Michalak
+Simulation & tools engineer | CARLA · Gazebo · Unity
+Lublin | tel: 791 004 563 | zofia.michalak@example.com | github.com/zmichalak-sim
+Podsumowanie zawodowe
+Studentka informatyki (VII semestr) specjalizująca się w symulacji pojazdów autonomicznych. Buduję światy
+testowe, scenariusze i pipeline'y uruchamiające testy w symulatorze po każdym commicie. Łączę ROS 2 z
+CARLA oraz Gz Sim (dawniej Ignition Gazebo).
+Doświadczenie
+01/2024 – obecnie
+07/2025 – 09/2025
+Członkini działu Simulation · Studenckie Koło Pojazdów Autonomicznych „Lublin
+Autonomous”
+• mapa toru i scenariusze w CARLA, most ROS 2 ↔ CARLA
+• model bolidu w Gz Sim – URDF/SDF, czujniki LiDAR i kamera
+• automatyczne testy symulacyjne w GitHub Actions (Docker)
+Stażystka – Unity Developer · PixelForge Games
+• narzędzia edytora Unity, system pogody w grze wyścigowej
+Wykształcenie
+10/2022 – teraz
+2019 – 2022
+Informatyka, studia inżynierskie
+Politechnika Lubelska
+średnia 4,33; specjalność: grafika i symulacje
+Technikum Informatyczne
+Zamość
+technik programista
+Projekty
+Generator torów do Gazeboo
+proceduralne trasy ze stożkami na podstawie pliku YAML, open source
+CI symulacyjne
+każdy pull request uruchamia 12 scenariuszy w CARLA i raportuje wyniki
+Symulator drona w Unity
+projekt na przedmiot Grafika komputerowa
+Kompetencje
+CARLA – 4/5
+Gazebo / Gz Sim / Ignition – ekspert
+ROS2 – 3/5
+Python – 4/5
+C++ – 3/5
+Unity / C# – 4/5
+Docker – 4/5
+GitHub Actions – 4/5
+Linux – 4/5
+Blender – 3/5
+Języki, uprawnienia, dostępność
+(cid:127) angielski – B2
+(cid:127) Prawo jazdy kat. B
+(cid:127) 14 h/tydzień, hybrydowo (praca zdalna przy symulacji, testy na miejscu)
+(cid:127) Weekendy i wyjazdy: tak
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z
+Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).

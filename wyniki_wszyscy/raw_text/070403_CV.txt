@@ -1,0 +1,67 @@
+Europass Tomasz Grabowski
+Curriculum Vitae
+INFORMACJE
+OSOBISTE
+Adres ul. Lipowa 3, 44-100 Gliwice
+Telefon (+48) 694 77 12 05
+E-mail t.grabowski.fusa@poczta.example
+Data urodzenia 30/08/1985
+Obywatelstwo polskie
+Stanowisko Functional Safety Manager / Inżynier ISO 26262
+Podsumowanie Ekspert bezpieczeństwa funkcjonalnego z 15-letnim doświadczeniem w motoryzacji.
+Prowadziłem pełny cykl bezpieczeństwa wg ISO26262 dla systemów do ASIL D: analizy
+HARA, FMEA, FTA, FMEDA, koncepcje bezpieczeństwa i safety case. Certyfikowany
+Functional Safety Engineer (TÜV). Gotowy do częstych wyjazdów i pracy w terenie.
+DOŚWIADCZENIE
+ZAWODOWE
+01/2018 – obecnie Functional Safety Manager
+AutoSafe Components Poland sp. z o.o., Gliwice
+▪ prowadzenie analiz HARA i definiowanie celów bezpieczeństwa dla układów hamulcowych
+(ASIL D)
+▪ nadzór nad FMEDA i metrykami sprzętowymi (SPFM, LFM, PMHF)
+▪ przygotowanie safety case i prowadzenie audytów z jednostką notyfikowaną
+▪ szkolenie 30+ inżynierów z normy ISO 26262
+2011 – 2017 Inżynier systemowy / Safety Engineer
+ElektroDrive Automotive S.A., Tychy
+▪ analizy FMEA i FTA dla sterowników silników elektrycznych
+▪ wymagania bezpieczeństwa w DOORS
+▪ testy HIL z dSpace
+VII.2009 – XII.2010 Inżynier jakości
+Metalplast Automotive, Bielsko-Biała
+▪ 8D, PPAP, SPC
+WYKSZTAŁCENIE I
+SZKOLENIA
+2004 – 2009 Automatyka i Robotyka, mgr inż.
+Politechnika Śląska, Wydział Automatyki, Elektroniki i Informatyki
+praca: Diagnostyka układów ABS
+2019 Functional Safety Engineer (Automotive)
+TÜV Rheinland
+certyfikat FS Eng. nr 21907/19
+UMIEJĘTNOŚCI
+OSOBISTE
+Języki angielski – C1
+niemiecki – B2
+Normy ISO 26262 (wszystkie części), ISO 21448 SOTIF, IEC 61508, ASPICE
+Analizy HARA, FMEA, FTA, FMEDA, DFA
+Narzędzia Medini Analyze, DOORS, Polarion, ENT / Enterprise Architect, Matlab/Simulink
+Programowanie Python (skrypty), podstawy C
+PROJEKTY
+Elektromechaniczny hamulec safety manager projektu, ASIL D, SOP 2021
+postojowy
+Wdrożenie procesu FuSa w opracowanie procedur, szablonów i szkoleń
+zakładzie
+PUBLIKACJE I
+WYSTĄPIENIA
+„Praktyczne aspekty FMEDA w układach hamulcowych” – konferencja branżowa FuSa,
+Katowice 2022
+Prowadzący warsztaty ISO 26262 dla inżynierów systemowych (2019–2024)
+INFORMACJE
+DODATKOWE
+Certyfikaty TÜV Functional Safety Engineer (Automotive) – 2019
+Intacs ASPICE Provisional Assessor – 2020
+Inne prawo jazdy kat. B i C
+gotowość do wyjazdów krajowych i zagranicznych
+Zainteresowania żeglarstwo, szachy
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji
+zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie
+ochrony osób fizycznych w związku z przetwarzaniem danych osobowych (RODO).

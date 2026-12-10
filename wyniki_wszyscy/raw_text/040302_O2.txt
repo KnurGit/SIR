@@ -1,0 +1,21 @@
+Od: Marcin Bednarz
+Do: rekrutacja@roverdynamics.pl
+Data: 03.11.2026
+Temat: Re: prośba o opinię – Natalia Kubiak
+Pani Natalia Kubiak pracuje w naszym zespole od lipca 2025 roku na pół etatu, równolegle
+ze studiami magisterskimi. Mimo ograniczonego wymiaru czasu pracy bardzo szybko stała
+się pełnoprawną członkinią zespołu oprogramowania robota rolniczego.
+Natalia samodzielnie zintegrowała odbiornik GNSS RTK z systemem lokalizacji robota i
+przygotowała procedurę kalibracji, z której korzystamy do dziś. Uczestniczyła we
+wszystkich kampaniach testów polowych, również w deszczu i przy niskich temperaturach,
+i nigdy nie słyszałem od niej narzekania. Jej raporty z testów są przejrzyste i kompletne, co
+w R&D jest rzadkością.
+Jest bardzo dociekliwa – jeżeli coś nie działa, szuka przyczyny, a nie obejścia. Chętnie pyta
+starszych kolegów, ale nie przerzuca na nich odpowiedzialności. Jej mocną stroną jest
+Python i narzędzia ROS 2; C++ zna słabiej, ale systematycznie to nadrabia.
+Gorąco polecam Natalię na stanowisko juniorskie w zespole robotyki. Jestem przekonany,
+że przy odpowiednim mentoringu w ciągu dwóch, trzech lat będzie bardzo mocnym
+inżynierem.
+--
+Marcin Bednarz
+Kierownik działu R&D, AgroBotics Solutions sp. z o.o.

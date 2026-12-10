@@ -1,0 +1,36 @@
+Piotr Lewandowski
+Olsztyn
++48 600 917 342
+piotr@lewandowski.codes
+Zespół R&D – Platforma AMR
+Olsztyn, 2026-11-03
+Architekt Systemowy – zgłoszenie kandydatury
+Dzień dobry,
+aplikuję na stanowisko Architekta Systemowego w projekcie budowy nowej platformy
+AMR. Mam za sobą siedem lat pracy w robotyce i systemach rozproszonych, a ostatnie
+lata poświęciłem w całości architekturze oprogramowania robotów mobilnych opartej o
+ROS 2 i nowoczesny C++. Wierzę, że dobre oprogramowanie robota to przede wszystkim
+dobrze zaprojektowany system rozproszony – a to jest dokładnie obszar, w którym czuję się
+najmocniej.
+W Nordwave Autonomy odpowiadam za architekturę oprogramowania robotów
+inspekcyjnych. Przeprojektowałem warstwę komunikacji na transport zero-copy, co obniżyło
+opóźnienia w ścieżce percepcja–planowanie o ponad połowę. Wprowadziłem standard C++20,
+sanitizery i fuzzing w CI, dzięki czemu liczba awarii robotów u klientów spowodowanych
+błędami pamięci spadła praktycznie do zera. Jestem także Scrum Masterem zespołu
+platformowego, więc wiem, jak ważne jest dopasowanie architektury do sposobu pracy
+zespołów.
+Od lat jestem aktywny w społeczności Robot Operating System – jestem kontrybutorem
+rclcpp i autorem benchmarku transportów zero-copy, z którego korzystają inne firmy.
+Wcześniej, pracując nad systemami transakcyjnymi niskich opóźnień w C plus plus,
+nauczyłem się projektować systemy, które muszą działać przewidywalnie pod obciążeniem –
+to doświadczenie bezpośrednio przekłada się na robotykę.
+Jestem przekonany, że architekt musi być blisko sprzętu i zespołu. Dlatego chętnie będę
+regularnie obecny w laboratorium, uczestniczył w testach integracyjnych i wspierał zespoły
+Embedded i Nawigacji przy kluczowych decyzjach. Na co dzień pracuję w trybie remote-first i
+sprawdza się to bardzo dobrze, ale rozumiem specyfikę projektu sprzętowego.
+Mogę rozpocząć współpracę od zaraz. Chętnie opowiem więcej o projektach i pokażę
+przykładowe dokumenty architektoniczne podczas rozmowy. Dziękuję za rozważenie mojej
+kandydatury.
+Pozdrawiam,
+Piotr Lewandowski
+600917342 | github.com/plewandowski

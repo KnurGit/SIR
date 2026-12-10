@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+Tomasz Kubacki <t.kubacki@roboparts.example>
+rekrutacja@autonotech.example
+23.10.2026
+opinia - Z. Baran
+Dzien dobry,
+jestem mentorem Zosi w RoboParts od poczatku jej pracy. Poproszono mnie o opinie, wiec dziele sie
+swoimi obserwacjami.
+Zosia ma swietne wyczucie formy i bardzo szybko prototypuje. Jej slabsza strona sa obliczenia – elementy
+nosne wymiaruje 'na oko' i polega na tym, ze wydruk sie sprawdzi. Dwa chwytaki pekly w testach, bo nie
+sprawdzila naprezen. MES zna tylko z kursu.
+Dokumentacja 2D dla podwykonawcow wymaga zwykle mojej korekty: brakuje tolerancji polozenia, a
+pasowania sa dobrane przypadkowo.
+W pracy zespolowej jest otwarta i chetnie slucha uwag, choc czasem obraza sie, gdy krytyka dotyczy
+projektu, z ktorego jest dumna.
+Mysle, ze potrzebuje jeszcze 2–3 lat pod okiem doswiadczonego konstruktora, zanim bedzie mogla
+samodzielnie projektowac elementy konstrukcji nosnej pojazdu.
+Doceniam jednak to, ze Zosia szybko wyciaga wnioski – po peknieciu chwytakow sama zapisala sie na
+kurs obliczen MES i zaczela pytac o weryfikacje projektow przed drukiem. Pozdrawiam, Tomasz Kubacki.
+--
+Tomasz Kubacki
+Starszy konstruktor
+RoboParts Studio

@@ -1,0 +1,33 @@
+Ewelina Borkowska
+ewelina.borkowska@example.com
++48523000120
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Poznań, 13 listopada 2026
+Aplikacja na stanowisko inżyniera symulacji, danych i DevOps (MLOps)
+Szanowni Państwo,
+Piszę w sprawie stanowiska inżyniera symulacji, danych i DevOps w zespole robota rolniczego.
+Ogłoszenie podesłał mi znajomy z branży i od razu pomyślałam, że to coś dla mnie, bo od dwóch lat
+pracuję z danymi z maszyn polowych i coraz mocniej ciągnie mnie w stronę robotów, które z tych
+danych korzystają.
+W Orion Vision w Poznaniu zbudowałam potok trenowania i oceny modeli segmentacji na Airflow ,
+MLflow i DVC. Po każdym treningu potok sam liczy metryki i generuje raport jakości, więc zespół
+ML nie musi niczego zestawiać ręcznie. Modele wdrażamy na urządzenia brzegowe w kontenerach,
+z wersjonowaniem i szybkim wycofaniem, i tę część też prowadzę.
+Do tego dochodzi potok danych z kamer polowych: pobieranie, deduplikacja i etykietowanie około
+2 mln zdjęć z 40 maszyn, z wersjonowaniem zbiorów w DVC. Z tego projektu jestem chyba najbar‐
+dziej dumna, bo zrobił porządek w danyh, w których wcześniej nikt się nie odnajdywał.
+Wczesniej prawie trzy lata pracowalam w CloudKern jako inzynier danych. Pisalam potoki ETL w
+Pythonie i Sparku, budowalam hurtownie danych w PostgreSQL i pulpity w Grafanie dla kierowni‐
+kow produkcji. Mam certyfikat Google Professional Data Engineer. Python to moj glowny jezyk od
+studiow na UAM, SQL i docker to codziennosc, a GitLab CI znam z wlasnych potokow.
+Symulacją robotów zajmuję się dopiero od kilku miesięcy i mówię to otwarcie. W Orion Vision
+przygotowałam pierwsze scenariusze w Gazbeo do testowania wykrywania pżeszkód, a Robot Ope‐
+rating System 2 znam na razie od podstaw. Bardzo chcę to rozwinąć i myślę, że szybko nadrobię, bo
+infrastrukturę i dane mam opanowane, a to w symulacji połowa roboty.
+Najlepiej pracuje mi się zdalnie i tak pracuję od kilku lat, ale na ważne spotkania mogę przyjechać.
+Lubię poznawać ludzi z innych zespołów i łączyć ich ze sobą kiedy widzę, że dwie osoby rozwiązu‐
+ją ten sam problem. W Orion Vision w ten sposób zespół ML i zespół embedded zaczęły korzystać z
+jednego rejestru modeli zamiast dwóch. Chętnie opowiem więcej na rozmowie.
+Pozdrawiam serdecznie,
+Ewelina Borkowska

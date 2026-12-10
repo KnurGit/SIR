@@ -1,0 +1,33 @@
+Szanowni Panstwo,
+z duzym zainteresowaniem odpowiadam na ogloszenie dotyczace zespolu
+projektowego lazika marsjanskiego na stanowisko Konstruktora Mechanika (Chassis &
+Manipulator). Jestem studentka pierwszego roku studiow magisterskich na kierunku
+Mechatronika na Akademii Gorniczo-Hutniczej w Krakowie, a od ponad dwoch lat
+pracuje jako junior konstruktor mechanik w firmie TechForm. To stanowisko wydaje mi
+sie naturalnym nastepnym krokiem w mojej drodze, poniewaz laczy to co lubie
+najbardziej czyli projektowanie konstrukcji ktora musi dzialac w trudnym terenie, a nie
+tylko wygladac dobrze na ekranie.
+Od pazdziernika 2023 roku kieruje sekcja mechaniczna Kola Naukowego Robotyki
+Mobilnej Kosmos AGH. W tym czasie bralam udzial w dwoch edycjach konkursu
+European Rover Challenge, gdzie nasz lazik Orion zajal 12. miejsce w 2025 roku, a rok
+pozniej poprawil wynik na 7. miejsce. Odpowiadalam za podwozie w ukladzie rocker-
+bogie, zawieszenie, obudowy elektroniki oraz za projekt manipulatora wraz z
+chwytakiem. Zaprojektowalam go samodzielnie, od koncepcji, przez model w
+Solidwoks, po dokumentacje wykonawcza i nadzor nad wykonaniem w warsztacie.
+Wiem ze to duze stwierdzenie, ale wlasnie dlatego nauczylam sie, ze dobry projekt
+mechaniczny trzeba od razu myslec o montazu, serwisie i transporcie.
+W pracy zawodowej codziennie uzywam SolidWorks, a do analiz wytrzymalosciowych
+wykorzystuje Ansyss i metode elementow skonczonych (MES). Dzieki temu potrafie
+dobrac przekroje profili, grubosci blach i materialy tak aby nie przekroczyc masy ktora
+zadaja regulaminy zawodow. Mam rowniez certyfikat spawania TIG co pozwala mi
+samodzielnie przygotowywac i naprawiac prototypy bez czekania na zewnetrznego
+wykonawce.
+Cenie prace w zespole interdyscyplinarnym. Przy lazikuOrion wspolpracowalam z
+elektronikami, programistami ROS i osoba odpowiedzialna za testy, dlatego wiem jak
+wazne jest ustalanie interfejsow mechanicznych na wczesnym etapie. Jestem
+dokladna, czasem az za bardzo, i pracuje nad tym zeby lepiej planowac czas i nie
+zatrzymywac projektu przez dopracowywanie szczegolow.
+Moge pracowac okolo 20 godzin tygodniowo w trybie hybrydowym, trzy dni w tygodniu
+bede dostepna w laboratorium. Mam prawo jazdy kategorii B, wiec moge tez prowadzic
+transport lazika na zawody. Chetnie przyjde na rozmowe i pokaze portfolio.
+Z powazaniem Katarzyna Wrobel tel. 600-111-222

@@ -1,0 +1,39 @@
+Od
+Do
+Data
+Temat
+Anna Kowalska <anna.kowalska@proton.me>
+Zespół projektowy platformy autonomicznej
+Wrocław, 14 września 2026
+Aplikacja na rolę inżyniera ROS / systemów percepcji i nawigacji
+Szanowni Państwo,
+ubiegam się o rolę inżyniera ROS / systemów percepcji i nawigacji w zespole platformy autonomicznej. Od
+marca 2019 robię tę pracę w Helios Mobility: lokalizacja, SLAM i nawigacja na pojeździe, który ma jechać
+dalej, kiedy GPS na chwilę znika. Szukam zespołu, w którym percepcja jest częścią architektury, a nie
+demonstratorem dokładanym na koniec kwartału.
+W węzłach, które utrzymuję, stos nazywa się raz ROS, raz Robot Operating System, zależnie od tego, czy
+rozmawiam z programistą, czy z dostawcą. Przy integracji z nawigacją wchodzi u nas jeszcze RROS2 i tego
+skrótu używam w dzienniku zmian. Kod produkcyjny piszę w C++17. Na tablicy sprintu ten język
+podpisujemy CPP, a w mailu do mechaników zostawiam rozwinięcie C plus plus, bo skrót bywa dla nich
+pusty. W CV wpisałam poziom 5/5 i kod produkcyjny bez wsparcia seniora, bo tak wygląda mój ostatni
+rok: sama domykam drogę od wiadomości na DDS do poprawki w estymacji. Narzędzia, które liczą dryf,
+mam w Pytom i odpalam je na Linuxx.
+Projekt, który chcę pokazać na rozmowie, nazywa się Tor-4. Dwa skanery, kamera i lokalizacja
+Cartografer. Najwięcej czasu zjadła nie sama mapa, tylko spójność ram, gdy jeden sensor gubił
+synchronizację na wyboju. Doszliśmy do jazdy, w której po celowym wyłączeniu GPS pojazd wracał na
+korytarz narysowany przez nas, nie przez przypadek. Obok tego stoi Nav2 na platformie terenowej. Nie
+sprzedaję tego jako gotowego produktu na każdą pogodę. Deszcz i pył dalej psują krawędzie przeszkód i
+właśnie to chcę robić u Państwa.
+Z mechaniką i elektroniką siadam przy jednej maszynie. Jak ktoś przesuwa LiDAR o kilka centymetrów,
+poprawiam model, zamiast udawać, że kalibracja z zeszłego miesiąca nadal jest prawdą. Jak zmienia się
+takt na magistrali, sprawdzam, czy znaczniki czasu dalej nadają się do filtru. Nie lubię statusu, z którego nie
+wynika, co jutro jedzie na plac. Wolę krótki log i jedną decyzję.
+Jestem zatrudniona, okres wypowiedzenia to 30 dni. Oczekiwania brutto to 20–22 tys. zł, umowa UoP,
+pełny etat. Mieszkam we Wrocławiu, relokacja jest możliwa, paszport mam ważny, na poligon mogę jechać
+do około 30% czasu. Angielski C1, niemiecki A2, prawo jazdy kategorii B. Certyfikatu ISO 26262 nie mam
+i nie będę tego dopisywać. Narazie nie szukam roli czysto kierowniczej. Chcę wogole zostać przy estymacji
+i przy pojeździe. Na rozmowę przywiozę fragment logu z Tor-4. To mówi o mnie więcej niż lista bibliotek,
+a moje doswiadczenie i umiejetnosci najłatwiej ocenić na konkretnym rozwiazaniu, nie na slajdzie.
+Z poważaniem
+Anna Kowalska
+tel. 501-334-221

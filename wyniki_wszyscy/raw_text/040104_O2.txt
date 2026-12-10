@@ -1,0 +1,22 @@
+Opinia o przebiegu stażu
+Rzeszów, 27 września 2024
+Pani Karolina Bielak odbyła w Nordlab R&D staż programistyczny od 1 lipca do 30 września
+2024 roku, w laboratorium testów elektroniki, w pełnym wymiarze godzin. Byłam jej
+opiekunką w czasie starzu.
+Zadaniem pani Bielak było przygotowanie skryptów w Pythonie do automatycznego
+testowania sterowników silników krokowych produkowanych przez naszego klienta.
+Skrypty wysyłają do sterownika sekwencje komend przez port szeregowy , odczytują
+odpowiedzi, porównują je z wartościami oczekiwanymi i zapisują wynik w raporcie CSV.
+Przed stażem testy te wykonywano ręcznie według papierowej instrukcji.
+W czasie stazu pani Bielak przygotowala skrypty dla dwoch z czterech modeli sterownikow.
+Prac nad trzecim modelem nie ukonczyla przed koncem stazu i przejal je pracownik
+laboratorium. Do skryptow dolaczyla instrukcje uruchomienia i opis formatu raportu. Kod
+przed uzyciem w laboratorium przejrzal nasz programista.
+Pani Bielak pracowała według ustalonego harmonogramu a na cotygodniowych
+spotkaniach przedstawiała postęp i zgłaszała pytania. Nie pracowała z oprogramowaniem
+wbudowanym ani z kodem w C plus plus, ponieważ nie było to przedmiotem stażu. Opinię
+wystawiam na zakończenie stażu, na prośbę stażystki.
+Joanna Chojnacka
+Kierownik laboratorium testów elektroniki
+Nordlab R&D
+ul. Graniczna 5, 35-326 Rzeszów

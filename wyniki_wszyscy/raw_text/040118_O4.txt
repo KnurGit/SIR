@@ -1,0 +1,23 @@
+Opinia o pracy Sylwii Rutkowskiej w Vistula Software House
+Autor opinii
+Stanowisko
+Firma
+Miejsce i data
+Monika Sadowska
+Koordynatorka zespołu QA
+Vistula Software House, ul. Zana 38, 20-601 Lublin
+Lublin, 29 października 2026
+Sylwia Rutkowska pracowała w Vistula Software House od lipca 2023 do lutego 2024 roku jako
+tester oprogramowania, w zespole QA który koordynowałam. Testowaliśmy aplikację webową do
+rezerwacji wizyt w sieci przychodni. Równolegle kończyła studia inżynierskie, dlatego przez pierwsze
+miesiące pracowała w niepełnym wymiarze.
+Wykonywała testy manualne nowych funkcji i testy regresji przed wydaniami , które w tym projekcie
+odbywały się co dwa tygodnie. Scenariusze testowe prowadziliśmy w TestRailu. Sylwia napisała w
+tym czasie około 120 nowych scenariuszy, głównie dla modułu płatności i powiadomień, i
+przeglądała scenariusze innych osób przed wydaniem.
+Błędy zgłaszała w Jirze według szablonu zespołu, z krokami reprodukcji, zrzutami ekranu i
+informacją o przeglądarce. Na codziennyh spotkaniach mówiła krótko i rzadko zabierała głos z
+własnej inicjatywy. Pytania zadawała zwykle na piśmie, w komentarzach do zadań.
+Testow automatycznych w tym projekcie nie prowadzila, zajmowala sie nimi inna osoba. Po obronie
+pracy inzynierskiej, w lutym 2024 roku, przeszla do MetroLogic. Opinie wystawiam na jej prosbe.
+Monika Sadowska

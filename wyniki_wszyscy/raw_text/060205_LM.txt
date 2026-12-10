@@ -1,0 +1,28 @@
+Szanowni Państwo,
+nazywam się Paweł Dąbrowski i chciałbym dołączyć do zespołu projektowego łazika
+marsjańskiego jako Inżynier Elektroniki i Systemów Zasilania. Mam 20 lat, jestem
+technikiem elektronikiem i od października studiuję pierwszy rok informatyki na
+Politechnice Rzeszowskiej. Elektronika wogóle jest moją pasją od czasów
+gimnazjum, kiedy dostałem pierwszy zestaw Arduinoo i zrobiłem na nim sterownik
+oświetlenia do akwarium. Od tego czasu praktycznie wszystkiego uczyłem się sam,
+z dokumentacji producentów, tutoriali i forów.
+W technikum byłem kapitanem szkolnego koła robotyki. Zbudowaliśmy kilka robotów
+mini sumo i line followerów, a ja odpowiadałem za elektronikę i programowanie
+mikrokontrolerów STM32 w C i cpp. Za najlepszy projekt uważam robota, w którym
+zaprojektowałem system zasilania 48 V razem z zabezpieczeniami i to właśnie to
+doświadczenie daje mi największą pewność, że poradzę sobie w zespole łazika.
+Zrobiłem też własny zasilacz laboratoryjny i kilka płytek w Kikad, a w pracy w
+serwisie elektroniki naprawiam płyty główne i lutuje SMD.
+Wiem, że nie mam jeszcze certyfikatów lutowania ani uprawnień SEP, nie
+kończyłem żadnych kursów z norm kosmicznych i moja wiedza z zakresu zasilania
+jest raczej średnia, bo wiele rzeczy robiłem metodą prób i błędów. Napewno chcę to
+nadrobić i mam dużo motywacji, żeby szybko się uczyć, tym bardziej że w zespole
+będę mógł pracować z doświadczonymi osobami, od których dużo się nauczę.
+Dobrze działam pod presją, w czasie hackathonu HackRZ 2025 w 24 godziny
+zrobiliśmy działający prototyp i zajęliśmy drugie miejsce, chociaż przyznaję że
+dokumentację zostawiłem na później.
+Mogę poświęcić około 15 godzin tygodniowo, w trybie stacjonarnym, dwa dni w
+tygodniu w laboratorium, najlepiej popołudniami po zajęciach. Mam prawo jazdy
+kategorii B. Chciałbym rozpocząć od stażu, a moje oczekiwania to około 25 zł za
+godzinę brutto. Chętnie przyjdę na rozmowę i pokażę swoje roboty.
+Z poważaniem Paweł Dąbrowski tel. 723-456-789

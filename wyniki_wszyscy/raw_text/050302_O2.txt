@@ -1,0 +1,34 @@
+Od:
+Do:
+Temat:
+Data:
+dr Ireneusz Kaczor <i.kaczor@firma-robotyka.pl>
+rekrutacja-amr@projekt.edu.pl
+Opinia o kandydacie: Agnieszka Kowalczyk
+12.11.2026
+Dzień dobry,
+Zostałem poproszony o opinię o osobie: Agnieszka Kowalczyk, z którą pracowałem od
+07.2025 do chwili obecnej w firmie Mielec Robotics jako starszy inżynier pracujący na
+tym samym projekcie. Postaram się opisać swoje doświadczenia rzeczowo, choć muszę
+uprzedzić że nie wszystkie były pozytywne.
+Z tego co wiem, w swoim CV Agnieszka okresla sie jako ekspert w zakresie: C++,
+tymczasem w praktyce regularnie wychodzily braki w podstawach, np. brak zrozumienia
+czasu zycia obiektow i przekazywanie surowych wskaznikow miedzy watkami. Trudno mi
+pogodzic te deklaracje z tym co widzialem na co dzien, a dotyczy to takze zadan, ktore
+powinny byc dla osoby na takim poziomie podstawa.
+Kilkukrotnie zdarzyło się, że Agnieszka zmieniła interfejs wiadomości bez uprzedzenia
+pozostałych, przez co integracja modułów stanęła na cały dzień . Podobne sytuacje
+powtarzały się w kolejnych miesiącach, mimo zwracania uwagi.
+Zauwazylem tez, ze Agnieszka czesto oczekuje szczegolowych instrukcji i zwleka z
+samodzielnymi decyzjami. Ponadto ma sklonnosc do lakonicznych raportow i trzeba bylo
+dopytywac o szczegoly. W rozmowach ona zwykle zgadzala sie z uwagami ale zmiany w
+sposobie pracy nie byly widoczne w kolejnych tygodniach.
+Nie twierdze, ze Agnieszka jest zlym inzynierem, potrafi bowiem w dobrych momentach
+pokazac ze planuje prace z wyprzedzeniem i dotrzymuje terminow. Uwazam jednakrze
+ze przed powierzeniem jej zadan wymagajacych samodzielnosci nalezaloby dokladnie
+zweryfikowac umiejetnosci praktyczne. Opinia wyraza moje subiektywne odczucia, lecz
+opiera sie na faktach z kilkunastu miesiecy wspolnej pracy. Kontakt: 522 93 43 49.
+Pozdrawiam,
+dr Ireneusz Kaczor
+starszy inżynier pracujący na tym samym projekcie
+tel. 522 93 43 49

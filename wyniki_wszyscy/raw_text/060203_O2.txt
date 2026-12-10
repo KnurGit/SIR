@@ -1,0 +1,15 @@
+Pracuję w tym samym biurze co Oleksandr od ponad dwóch lat i mam do niego sporo
+uwag, które dotyczą głównie jednej rzeczy: dokumentacji. Technicznie jest bardzo
+mocny, ale jego projekty są praktycznie nieudokumentowane. Modele trzyma lokalnie
+na swoim laptopie, do systemu PDM wrzuca je rzadko i na ostatnią chwilę, a nazwy
+plików wyglądają jak final_v2_final_poprawiony. Raz, kiedy był na urlopie, a klient
+poprosił o zmianę uchwytu, szukaliśmy odpowiedniej wersji modelu przez dwa dni, bo
+nikt nie wiedział, która jest aktualna. Rysunki wykonawcze często nie mają kompletnej
+tabeli rewizji, a założenia obliczeniowe MES nigdzie nie są spisane, więc nie da się
+odtworzyć, dlaczego wybrał daną grubość ścianki.
+Zdarza mu się też odpowiadać na pytania w stylu „to jest oczywiste” zamiast
+wytłumaczyć decyzję. W projekcie łazika, gdzie ma pracować kilka osób z różnych
+dziedzin, takie podejście do dokumentowania i dzielenia się wiedzą byłoby poważnym
+problemem. Jako konstruktor jest zdolny, ale potrzebuje wyraźnej dyscypliny w tym
+zakresie.
+Łukasz Cieślak, konstruktor, Aerotech Components, 5/11/26

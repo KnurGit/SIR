@@ -1,0 +1,20 @@
+Od: Igor Pawłowski <igor.pawlowski@pw.edu.pl>
+Do: rekrutacja@roverdynamics.pl
+Data: 04-11-2026
+Temat: ERC 2020 – Bartosz Zieliński
+Dzień dobry,
+byłem kapitanem zespołu łazika w sezonie 2020, w którym Bartosz odpowiadał za moduł
+wizyjny. Chętnie podzielę się kilkoma informacjami.
+Bartosz zbudował system detekcji znaczników ArUco i obiektów na torze, który działał stabilnie
+podczas finałów – to była jedna z mocniejszych części naszego łazika. Zespół zajął w finale
+miejsce w drugiej dziesiątce, więc formalnie byliśmy finalistami zawodów międzynarodowych,
+choć bez sukcesu medalowego.
+Bartosz pracował dość samodzielnie i nie zawsze dobrze komunikował się z resztą zespołu –
+bywało, że zmieniał interfejsy bez uprzedzenia, co psuło integrację z nawigacją. Na zawodach
+był jednak bardzo zmotywowany i pracował po kilkanaście godzin dziennie przy naprawach.
+Od czasu zakończenia studiów utrzymujemy jedynie luźny kontakt, więc nie potrafię ocenić jego
+obecnych kompetencji zawodowych.
+Igor
+--
+Igor Pawłowski
+kapitan zespołu ERC 2020, Koło Naukowe Robotyki PW

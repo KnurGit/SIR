@@ -1,0 +1,24 @@
+Paweł Dąbrowski
+Inżynier Percepcji / AI
+pawel.dabrowski@example.com · +48 721 664 003 · Łódź
+Profil Inżynier uczenia maszynowego z 4-letnim doświadczeniem w wizji
+komputerowej i fuzji sensorów. Wdrażam modele detekcji obiektów na
+urządzeniach brzegowych.
+Praca 2020 – 2022
+Programista ML, VisionLab Łódź
+Detekcja obiektów (YOLO) dla monitoringu przemysłowego
+Przygotowanie zbiorów danych i adnotacji
+2022 – obecnie
+Inżynier percepcji, AutoNav Systems
+Fuzja kamery i lidara
+Optymalizacja modeli (TensorRT) na Jetson Orin
+Pipeline MLOps w Dockerze
+Edukacja 2015–2020 — Politechnika Łódzka, Informatyka, mgr inż.
+2022 — Kurs: Deep Learning Specialization, Coursera
+Wiedza Python – poziom ekspercki · PyTorch, Tenserflow · OpenVC, PCL · C++ –
+średnio-zaawansowany · TensorRT, Jetson
+Projekty Detekcja pieszych w pojeździe autonomicznym
+mAP 0,82 przy 30 FPS na Jetson Orin.
+Fuzja lidar–kamera
+Kalibracja i projekcja chmury punktów na obraz.
+Inne Angielski: C1 · Publikacja na konferencji KSTiR 2021

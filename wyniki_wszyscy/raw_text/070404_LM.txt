@@ -1,0 +1,43 @@
+Od:
+Bartosz Zieliński <bartosz.zielinski.test@poczta.example>
+Do:
+Data:
+rekrutacja@autonotech.example
+Poznań 24 października 2026
+Temat
+: Aplikacja: Inżynier Integracji i Testów Poligonowych – TERRA-X
+Dzień dobry,
+zgłaszam swoją kandydaturę na stanowisko Inżyniera Integracji i Testów
+Poligonowych. Od czterech lat pracuję przy testach pojazdów, z czego ostatnie trzy lata
+przy autonomicznym ciągniku rolniczym. Najlepiej czuję się tam gdzie teoria spotyka
+się z błotem, deszczem i kurzem – czyli na poligonie.
+W AgroAutonomy odpowiadam za planowanie i prowadzenie kampanii testowych. Przez
+ostatni rok spędziłem w polu ponad 400 godzin z prototypem, montując i kalibrując
+czujniki, zbierając logi i analizując zachowanie systemu po każdym przejeździe.
+Zbudowałem też stanowisko HIL dla sterownika napędu, dzięki któremu znaczna część
+błędów jest dziś wyłapywana zanim pojazd wyjedzie z hali. Wiem jak ważne jest to,
+żeby każdy test był zaplanowany, opisany i powtarzalny, a każde zdarzenie dało się
+odtworzyć w symulacji.
+Platforma TERRA-X jest dla mnie naturalnym kolejnym krokiem: pojazd bez kierowcy,
+w trudnym terenie, z wymaganiami bezpieczeństwa ISO 26262. Mam doświadczenie w
+przygotowaniu procedur bezpieczeństwa testów (strefy wykluczenia, wyłącznik
+awaryjny, osoba nadzorująca), które są kluczowe, gdy pojazd porusza się
+autonomicznie w pobliżu ludzi.
+Na co dzień pracuję z inżynierami oprogramowania, elektronikami i mechanikami.
+Potrafię szybko zdiagnozować, czy problem leży w konfiguracji ROS 2, w sieci CAN czy
+w mechanice – i przekazać to właściwej osobie w zrozumiałej formie. Piszę skrypty w
+Pythonie do automatycznej analizy logów i generowania raportów, co skróciło czas
+przygotowania raportu z dnia testowego z kilku godzin do kilkunastu minut.
+Posiadam prawo jazdy kat. B oraz C+E, uprawnienia SEP do 1 kV i kurs pierwszej
+pomocy. Jestem gotów do pełnej dyspozycyjności i wyjazdów, także weekendowych.
+Nie mam przeciwwskazań zdrowotnych do pracy w terenie, na wysokości i w hałasie.
+Chętnie spotkam się z Państwem i opowiem o doświadczeniach z testów w polu,
+również o tych, które nie poszły zgodnie z planem i czego mnie nauczyły.
+Dodam, że bardzo zależy mi na pracy w zespole, który traktuje testy poligonowe jako
+integralną część rozwoju produktu, a nie ostatni etap przed oddaniem projektu. Wierzę,
+że dobrze zaplanowany test oszczędza tygodnie pracy programistów i mechaników.
+Pozdrawiam serdecznie,
+Bartosz Zieliński
+os. Lecha 22/41, 61-298 Poznań
+tel: 788410902
+bartosz.zielinski.test@poczta.example

@@ -1,0 +1,46 @@
+Szymon Wolski
+Lider Techniczny / Architekt Systemu
+Poznań | ur. 1990 | kandydat18@example.com | tel. 000 040 218
+Języki: polski: ojczysty; angielski: C1; niemiecki: A2
+WYKSZTAŁCENIE AKADEMICKIE
+Politechnika Poznańska | magister inżynier, informatyka | 2009-2014. Studia ukończone; średnia 4.5.
+Dyplom z projektowania rozproszonych aplikacji. Po studiach rozwijałem oprogramowanie robotów i
+stopniowo przejmowałem koordynację integracji.
+KIERUNEK ROZWOJU
+Chcę rozwijać architekturę UGV, zachowując kontakt z kodem i zespołem testowym. Zależy mi na
+małych, sprawdzalnych etapach pracy oraz szybkim ujawnianiu ryzyk wpływających na termin
+demonstracji. Język angielski: C1.
+WYBRANY PROGRAM
+W programie Szlak-Plus podzieliłem integrację na kontrakty danych i scenariusze odbioru.
+Przygotowałem plan zależności między elektroniką, nawigacją i testami. Gdy opóźnił się sensor, zespół
+korzystał z odtwarzanych nagrań, a ograniczenia demonstracji zostały zapisane w protokole.
+PRAKTYCZNE UMIEJĘTNOŚCI
+Komunikacja techniczna 4/5. C++ 4/5; Python 4/5; ROS 2 4/5; Linux 4/5; percepcja 3/5; fuzja 3/5; SLAM
+3/5; sterowanie 3/5; embedded 3/5. Narzędzia używane w projektach: Dokcer. CAD: brak, poziom 1/5.
+PCB: brak. Metody safety: FMEA, HARA.
+PRZEBIEG PRACY ZAWODOWEJ
+styczeń 2015 - nadal | Zespół Kierunek | senior. Prowadzę techniczne planowanie prac, przeglądy
+interfejsów i uzgodnienia z klientem. Wcześniej byłem właścicielem modułu nawigacji oraz procesu
+wydawania wersji.
+2014.03 - 12/2014 | Algorytm Mobilny | poprzedni etap praktyki zawodowej. Zadania pomocnicze przy
+dokumentacji i uruchomieniach. Łączny staż obejmuje także wcześniejsze stanowiska: 11 lat, w tym 7
+w robotyce.
+UPRAWNIENIA I CERTYFIKATY
+ISO 26262: szkolenie wewnętrzne; ISTQB Foundation; IPC-A-610: nie. Prawo jazdy: B; SEP: brak; UAV:
+brak; aktualny kurs pierwszej pomocy: tak.
+DOROBEK I SKALA
+Wdrożenia produkcyjne: 3; publikacje: 0; patenty: 0; open source: regularny. Największy zespół: 10
+osób. Domeny: automotive, robotyka przemysłowa. Doświadczenie poligonowe: tak. Portfolio:
+https://example.com/portfolio/040218.
+ZASADY WSPÓŁPRACY
+Preferowana współpraca: umowa o pracę; oczekiwania 24000 PLN brutto miesięcznie. Wymiar 1/1;
+model hybrydowy. Dostępność od 01.12.2026, okres wypowiedzenia 2 tygodnie. Wyjazdy krajowe: do 5
+dni w miesiącu. Relokacja: nie. Własny samochód: tak; ważny paszport: tak. Praca zmianowa: nie;
+dyżury weekendowe: nie; nadgodziny: okazjonalnie.
+GOTOWOŚĆ OPERACYJNA
+Deklaracja warunków pracy: aktualne badania medycyny pracy; praca w terenie możliwa. Ograniczenia
+ruchowe: brak; prawidłowe rozróżnianie barw: tak. Choroba lokomocyjna: brak. Maksymalny dźwigany
+ciężar: 15 kg. Lęk wysokości: nie; klaustrofobia: nie; nadwrażliwość na hałas: nie. Dopuszczenie do
+pracy na wysokości: nie; alergie środowiskowe: brak deklarowanych.
+ID 040218 | CV | dane syntetyczne do ćwiczenia
+1

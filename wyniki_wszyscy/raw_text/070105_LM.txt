@@ -1,0 +1,53 @@
+Ewa Kaczmarek · Wrocław
+ewa.kaczmarek@example.com | +48 000 001 005
+LIST MOTYWACYJNY
+Aplikacja: Projektantka interfejsów operatora | HRI i testy użyteczności
+Szanowni Państwo, zgłaszam swoją kandydaturę do zespołu projektującego roboty mobilne AMR na
+stanowisko związane z obszarem: interakcję człowiek–robot. Zainteresowała mnie możliwość pracy
+nad całym cyklem życia produktu: od analizy potrzeb, przez prototyp, po odbiory na stanowisku
+klienta. Moją dotychczasową specjalizację najlepiej opisują Figma, badania terenowe, prototypowanie
+paneli HMI, komunikaty błędów i dostępność interfejsów. Nie traktuję tej listy jako katalogu haseł.
+Zależy mi na pokazaniu, jakie decyzje wynikają z użycia konkretnych narzędzi, kiedy dane są
+niejednoznaczne i w jaki sposób przekazuję ich ograniczenia pozostałym członkom zespołu.
+Szczególnie ważna jest dla mnie projektowanie HRI w kontakcie z prawdziwą zmianą magazynową, a
+nie wyłącznie makietą na ekranie.
+W firmie HumanLoop Robotics pracowałam nad przedsięwzięciem „Operator Console 2.0”.
+Kluczowym zadaniem było uporządkowanie alertów floty na ekranie operatorskim i weryfikacja
+hierarchii komunikatów podczas testów z magazynierami. Ten przypadek pokazał mi, że dobry wynik
+nie jest wyłącznie efektem poprawnego kodu lub modelu, lecz także współdziałania wielu specjalizacji.
+Do konkretnych rezultatów zaliczam to, że doprowadziła do skrócenia ścieżki potwierdzania alarmów
+w badaniach pilotażowych. W dokumentacji projektu wskazywałam: samodzielnie przeprowadziłam
+wszystkie wywiady operatorskie. Chciałabym przedstawić szczegóły tego etapu podczas spotkania
+rekrutacyjnego, łącznie z rysunkami, raportami i historią zmian. Istotne jest dla mnie też umiejętne
+rozróżnianie tego, co sprawdzone eksperymentem, od tego, co jeszcze pozostaje założeniem.
+Wcześniej, w PanelCraft UX, uczestniczyłam w projekcie „Tryb serwisowy tabletu”. Zespół zajmował
+się tam następującym wyzwaniem: projekt przebiegu diagnozowania usterki i zestawu ekranów
+możliwych do obsługi w rękawicach. Dzięki tej pracy zrozumiałam, jak kosztowna bywa pominięta
+informacja o sposobie użytkowania systemu. Na przykład na etapie pierwszego wydania nie
+przewidziała czytelnego komunikatu przy braku łączności z robotem. Nie zamierzam pomijać tej
+sytuacji w opisie własnego doświadczenia: była dla mnie okazją do uporządkowania procedury
+przekazywania zmian i potwierdzania decyzji. Od tamtej pory przed zakończeniem zadania sprawdzam
+nie tylko efekt techniczny, ale też kompletność komunikacji z osobami, których praca zależy od
+naszego rozwiązania.
+Od strony organizacyjnej najlepiej działam, gdy cele eksperymentów są jawne i istnieją kryteria uznania
+wyniku za wystarczający. W pracy przy obszarze interakcję człowiek–robot potrzebna jest moim
+zdaniem równowaga między samodzielnością a przeglądami zespołowymi. Nie ukrywam, że mogą
+pojawić się napięcia między harmonogramem, kosztem zmian i jakością wykonania. Doceniam
+krytyczną informację zwrotną, zwłaszcza gdy można ją powiązać z pomiarem, zapisem błędu lub
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1
+konkretnym przypadkiem użytkowym. W swoich notatkach zapisałam kiedyś: „uzytkownik szybko
+rozpoznaje status”; jest to roboczy zapis, który zachowałem bez redakcji. Przy pracy międzydziałowej
+staram się opisywać nie tylko zadanie, ale także jego uzasadnienie i sposób sprawdzenia.
+Po dołączeniu do Państwa zespołu chciałabym w pierwszych tygodniach zmapować role operatorów,
+przygotować drzewo stanów alarmowych i sprawdzić zrozumiałość ekranów w badaniu zadaniowym.
+Nie obiecuję natychmiastowego rozwiązania każdej trudności, ale mogę zaoferować systematyczne
+podejście do danych, testów i dokumentacji. Zamierzam także poznać dotychczasowe decyzje
+dotyczące ROS 2, mechaniki, warstwy embedded oraz bezpieczeństwa funkcjonalnego, ponieważ ich
+konsekwencje wpływają na pracę wszystkich ról niezależnie od mojej głównej specjalizacji. Sądzę, że
+projektowanie HRI w kontakcie z prawdziwą zmianą magazynową, a nie wyłącznie makietą na ekranie
+może przełożyć się na lepszą współpracę w zespole. Dziękuję za rozpatrzenie kandydatury; chętnie
+przedstawię materiał projektowy i odpowiem na pytania dotyczące mojego rzeczywistego udziału w
+zadaniach. Z poważaniem, Ewa Kaczmarek.
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+2

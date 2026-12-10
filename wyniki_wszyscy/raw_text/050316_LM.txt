@@ -1,0 +1,43 @@
+Magdalena Wrona
+Wrocław
+m.wrona@gmail.com
++48577692495
+Wrocław, 04.11.2026
+Zespół Projektowy AMR
+Komisja rekrutacyjna
+Dotyczy: aplikacja na stanowisko – Inżynier integracji i testów
+Szanowna Komisjo rekrutacyjna,
+Lubię moment, w którym osobno działające moduły zaczynają razem jeździć, i chętnie biorę
+odpowiedzialność za doprowadzenie do tego . Właśnie dlatego z dużym zainteresowaniem
+przeczytałam ogłoszenie o naborze do zespołu projektowego budującego autonomicznego robota
+mobilnego i postanowiłam zaaplikować na stanowisko: Inżynier integracji i testów. Jestem
+absolwentką kierunku Automatyka i robotyka (Akademia Górniczo-Hutnicza) i obecnie pracuję jako
+młodszy inżynier w firmie NaviTech S.A.
+Mam 2 lata doświadczenia zawodowego, zdobywanego między innymi w firmach Warehouse Dynamics
+S.A. oraz NaviTech S.A. W ramach pracy zajmowałam się głównie integracji sprzętu z
+oprogramowaniem, testach modułów i testach poligonowych robota. Dotychczas ukończyłam 4
+projektów robotycznych, a w obszarze AMR/AGV nie mam jeszcze doświadczenia. Jako rolę
+alternatywną, w której również mogę pomóc zespołowi, wskazuję: Inżynier danych i symulacji.
+Na co dzień pracuję z następującymi narzędziami i technologiami: testy integracyjne, testy poligonowe,
+Linux, python3, pytest. Moją znajomość diagnostyki CAN oceniam na poziomie eksperckim. Z
+formalnych kwalifikacji mogę wymienić: Kurs CAD – w trakcie; Szkolenie z elektroniki – w trakcie;
+Szkolenie BHP – ukończone (2024).
+Do najważniejszych osiągnięć zaliczam projekt „Automatyczne testy regresji w pytest”, w którym
+zrealizowałam następujący zakres: zestaw testów węzłów ROS 2 uruchamianych po każdej zmianie w
+repozytorium. Równie ważny był dla mnie projekt „Integracja napędu i oprogramowania” –
+uruchomienie komunikacji CAN między sterownikiem a komputerem pokładowym oraz diagnostyka
+błędów. W projekcie „Stanowisko HIL do testów sterownika” kierowałam zespołem i odpowiadałam za
+podział zadań oraz kontakt z klientem.
+Chetnie dziele sie wiedza i prowadze wewnetrzne warsztaty. W sytuacjach awaryjnych staram sie
+zachowac spokoj i szukac przyczyny krok po kroku. Jestem tez swiadoma swoich ograniczen: czasem
+skupiam sie na szczegolach kosztem tempa. Zalezy mi na tym, by opisywac swoje rozwiazania w sposob
+zrozumialy dla pozostalych czlonkow zespolu.
+Moge poswiecic na projekt 30 godzin tygodniowo, a do pracy moge przystapic od 1.12.2026. Gotowosc do
+wyjazdow na testy robota: tak. Jesli chodzi o ograniczenia organizacyjne i zdrowotne, mam lek
+wysokosci i wykluczam prace na podestach powyzej 2 m. Pozostale warunki pracy w laboratorium i na
+prototypie sa dla mnie w pelni akceptowalne.
+Dziękuję za rozważenie mojej kandydatury. Chętnie opowiem o swoich projektach podczas rozmowy
+kwalifikacyjnej. Pozostaję do dyspozycji pod numerem +48577692495 lub adresem
+m.wrona@gmail.com.
+Z poważaniem,
+Magdalena Wrona

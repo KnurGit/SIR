@@ -1,0 +1,58 @@
+Marek Zieliński
+Inżynier ROS / Systemów Percepcji i Nawigacji
+Kraków · marek.zielinski@northline.pl · +48 602 118 903
+Nawigacja Nav2, kalibracja wielu LiDAR-ów, pojazdy placowe
+Warsztat
+ROS 2 i DDS
+C++17
+SLAM i nawigacja
+Python 3
+Gazebo
+Angielski
+Niemiecki
+Prawo jazdy kat. B
+##### 5/5
+####- 4/5
+##### 5/5
+###-- 3/5
+####- 4/5
+B2
+B1
+tak
+Profil
+Od kwietnia 2019 jestem przy nawigacji pojazdów, które wyjeżdżają z hali na plac. Kod krytyczny idzie w
+C++17. Na tablicy sprintu wpisuję CPP, a w mailu do dostawcy rozwijam to jako C plus plus, bo skrót bywa u
+nich mylony z zupełnie innym narzędziem. Integracja wisi na ROS, w umowie nazwanym Robot Operating
+System. Nie zmieniam miasta.
+Zatrudnienie
+Inżynier nawigacji, Northline Automotive
+2019-04-01 – obecnie · Kraków
+• Kierownik zespołu nawigacji, 6 osób, od startu pracy w Northline.
+• Nav22 na przejeździe hala–plac, progi prędkości i omijanie wózków.
+• Kalibracja trzech LiDAR-ów, Gazeboo do powtórki scen z placu, dystrybucja Humbel.
+• Odbiory z dostawcą sensora po angielsku, poziom B2.
+Programista sterowania, Zakład Automatyki AGH
+02/2014 – 03/2019 · Kraków
+• Regulatory i symulacja, zanim wszedłem w stos ROS na pojeździe.
+Projekty inżynierskie
+DepotNav, hala i plac
+2021–2026
+• Przejazd z magazynu na plac bez operatora w pętli, z ręcznym przejęciem przy bramie.
+• Trzy LiDAR-y, wspólna ramka, test na mokrym betonie.
+Pakiet progów prędkości
+2023
+• Ograniczenia przy ludziach na placu, spięte z Nav2 i z przyciskiem bezpieczeństwa.
+Wykształcenie
+1
+Magister, automatyka i robotyka
+AGH w Krakowie. Uczelnia techniczna.
+2012–2014
+Inżynier, automatyka i robotyka
+AGH w Krakowie
+2008–2012
+Logistyka
+• Status: zatrudniony. Wypowiedzenie: 90 dni. Oczekiwania: 28–32 tys. zł brutto.
+• Relokacja: nie. Miasto bazowe: Kraków. Delegacje: do 20% czasu. Paszport ważny.
+• Umowa: UoP, pełny etat, model hybrydowy. Dojazd do 35 minut.
+• Poligon terenowy: ograniczony. ISO 26262: nie. SEP: nie. Scrum: tak.
+2

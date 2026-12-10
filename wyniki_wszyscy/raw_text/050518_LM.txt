@@ -1,0 +1,35 @@
+Od:
+Krzysztof Mazur <k.mazur@example.com>
+Do:
+Zespół projektowy robota mobilnego – grupa 05, zespół 05
+Data:
+Katowice, 11 XI 2026
+Temat: Kandydatura: integracja i testy, ewentualnie autonomia
+Szanowni Państwo,
+zwracam się z propozycją współpracy w zespole budującym autonomicznego robota mobilnego.
+Moim głównym obszarem jest integracja systemów robotycznych i prowadzenie testów, ale mam
+także dużą wiedzę z zakresu nawigacji i lokalizacji, więc mogę wspierać zespół również w
+obszarze autonomii. Mam za sobą kilkanaście lat pracy z robotami, od automatyki przemysłowej
+po mobilne platformy terenowe, i wiem, jak łatwo zespoły tracą miesiące na problemy ktore
+mozna bylo wychwycic przy dobrej integracji.
+Obecnie pracuję w firmie Mobilne Systemy Autonomiczne jako starszy inżynier integracji.
+Odpowiadam za doprowadzenie do działania całych robotów: łączę komputer pokładowy, lidary,
+IMU i GNSS z napędami i zasilaniem, konfiguruję stos nawigacyjny w ROS 2 oraz Nav2, a
+następnie prowadzę testy akceptacyjne w laboratorium i w terenie. Wiele razy zdarzyło mi się
+wyjeżdżać na kilkunastodniowe kampanie testowe i wiem, co trzeba zabrać ze sobą, żeby
+naprawić robota w polu. Zbudowałem też własny zestaw narzędzi do analizy logów, który skrócił
+czas diagnozy typowych usterek z godzin do minut.
+Moim największym atutem jest uporządkowane podejście do systemu jako całości. Poprostu nie
+zajmuję się tylko kodem lub tylko sprzętem, lecz tym, jak współpracują. Dzięki temu rozmawiam
+z elektronikami, mechanikami i programistami w ich własnych językach. Chętnie dzielę się też
+wiedzą: w mojej obecnej firmie jestem mentorem dla trzech młodszych inżynierów i prowadzę
+cykliczne przeglądy kodu.
+Mogę pracować w wymiarze około 30 godzin tygodniowo, najchętniej w trybie hybrydowym, i
+uczestniczyć w testach terenowych. Zwracam uwagę, że ze względu na kwestie ergonomii
+wymagam stanowiska pracy z regulacją wysokości biurka, co traktuję jako zwykłe dostosowanie,
+nie jako ograniczenie w realizacji zadań. Do dłuższych wyjazdów jestem gotowy po
+wcześniejszym zaplanowaniu.
+Dziękuję za rozważenie mojej oferty i zapraszam do kontaktu: k.mazur@example.com, (+48) 509
+000 109.
+Z poważaniem,
+Krzysztof Mazur

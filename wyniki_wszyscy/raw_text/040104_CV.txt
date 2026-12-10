@@ -1,0 +1,47 @@
+Karolina Bielak
+Młodszy inżynier oprogramowania robotycznego
+karolina_bielak@example.org 515-000-104 Rzeszów
+Profil
+Po studiach z informatyki, od półtora roku pracuję przy robotah mobilnych w ROS 2. Znam podstawy
+nawigacji i symulacji, szybko się uczę i dobrze piszę dokumentację.
+Doświadczenie
+Młodszy inżynier oprogramowania marzec 2025 – obecnie
+Zielone Pola Technologie Sp. z o.o., Rzeszów
+• Konfiguracja i uruchamianie nawigacji Nav2 na platformie kołowej w symulacji Gazebo i na robocie
+testowym.
+• Węzły RROS 2 w Pythonie i C++ testy jednostkowe (gtest, pytest).
+• Dokumentacja tehniczna w repozytorium (Markdown, diagramy PlantUML).
+Staż programistyczny
+Nordlab R&D, Rzeszów
+• Skrypty w Pythonie do automatycznego testowania sterowników.
+lipiec 2024 – wrzesień 2024
+Umiejętności
+Języki
+Python 3 C++ (średniozaawansowany) Bash SQL (podstawy)
+Robotyka
+RROS 2 Humble Naw2 Gazebo rviz2 TurtleBot 3
+Narzędzia
+Git docker (podstawy) linux (Ubuntu 22.04) VS Code
+Projekty
+Praca magisterska
+Porownanie planerow lokalnych Nav2 w symulacji i na robocie TurtleBot 3: czas przejazdu i liczba kolizji.
+ROS 2, Nav2, Gazebo, Python
+Koło naukowe robotyki
+Autonomiczny robot na zawody Robotour: nawigacja po GPS i kamera.
+ROS 2, OpenCV, Python
+Wykształcenie
+Politechnika Rzeszowska marzec 2023 – luty 2025
+Informatyka, studia II stopnia (mgr inż.), specjalność:
+sztuczna inteligencja
+Politechnika Rzeszowska
+Informatyka, studia I stopnia (inż.)
+10.2019 – 02.2023
+Certyfikaty
+• Kurs: ROS 2 for Beginners (Udemy),
+2024
+Języki
+• Angielski: B2
+Zainteresowania
+Rower, gry planszowe, zajęcia z
+robotyki dla dzieci.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji (RODO).

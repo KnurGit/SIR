@@ -1,0 +1,32 @@
+Krzysztof Dudek | Nowy Targ | tel. +48 693-551-820 | kdudek.cad@interia-poczta.pl
+Nowy Targ, 31 października 2026
+Projekt R&D – Autonomiczna Platforma Mobilna
+Rekrutacja
+Zgłoszenie – Konstruktor Mechatronik
+Dzień dobry,
+zgłaszam się na stanowisko Konstruktora Mechatronika w zespole budującym nową
+autonomiczną platformę mobilną. Od kilku lat projektuję obudowy, nadwozia i moduły
+wykonawcze robotów oraz maszyn specjalnych, a projektowanie w CAD 3D to dla mnie nie
+tylko praca, ale i pasja – w wolnym czasie buduję drony i własne maszyny warsztatowe.
+Obecnie współpracuję z firmą RoboFab z Krakowa, dla której zaprojektowałem nadwozie
+robota dostawczego poruszającego się po szpitalach i biurowcach. Odpowiadałem za całą
+mechanikę obudowy: dobór materiałów, mocowania czujników lidar i kamer, uszczelnienia
+w klasie IP54 i dokumentację wykonawczą dla dostawców. Zaprojektowałem także
+chwytak podciśnieniowy dla manipulatora mobilnego i brałem udział w uruchomieniu
+pięciu robotów u klienta.
+Wcześniej w firmie Tatra-Maszyny projektowałem maszyny specjalne dla przemysłu
+drzewnego w programie Creo, dobierałem napędy i siłowniki, a także wykonywałem proste
+obliczenia wytrzymałościowe. Przy okazji nauczyłem się programować mikrokontrolery
+do stanowisk testowych, co bardzo pomaga mi w rozmowach z elektronikami. Znam też
+podstawy ROS i Pythona.
+Dużym atutem jest mój własny warsztat prototypowy – mam dwie drukarki 3D (FDM
+i żywiczną) oraz frezarkę CNC własnej konstrukcji. Dzięki temu prototypy części mogę
+przygotować w ciągu jednego dnia, bez czekania na zewnętrznych dostawców. Nie mam
+przeciwwskazań do pracy fizycznej i dźwigania ciężkich elementów.
+Rozumiem, że praca konstruktora przy robocie wymaga obecności w warsztacie. Jestem
+gotów przyjeżdżać do laboratorium w razie potrzeby nawet codziennie, choć obecnie
+pracuję głównie zdalnie z własnego warsztatu. Mam własny samochód, którym mogę
+przywozić prototypy i narzędzia. Okres wypowiedzenia umowy wynosi jeden miesiąc.
+Bardzo chętnie pokażę swoje projekty i prototypy na rozmowie.
+Z pozdrowieniami,
+Krzysztof Dudek

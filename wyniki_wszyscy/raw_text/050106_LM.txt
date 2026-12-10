@@ -1,0 +1,37 @@
+Miejscowość: Łódź, Polska | Data złożenia: 2018
+LIST MOTYWACYJNY – TOMASZ SZYMAŃSKI (050106)
+Zwracam się z uprzejmą prośbą o rozpatrzenie mojej aplikacji na stanowisko QA Tester (QA) w
+Państwa zespole projektowym realizującym nowe produkcje z segmentu gier wideo. Nazywam się
+Tomasz Szymański, mam 34 lat i na co dzień mieszkam w lokalizacji Łódź, Polska (kontakt
+telefoniczny: +48 722 334 455 lub alternatywnie 0048.722.334.455, e-mail:
+tomasz.szymanski.qa@interia.pl). Jako specjalista posiadający 9.0 lat udokumentowanego
+doświadczenia komercyjnego w branży GameDev (aktualny status zawodowy: Freelancer), z
+ogromnym entuzjazmem śledzę rozwój Państwa studia i chciałbym wnieść do zespołu zarówno moje
+twarde kompetencje inżynieryjno-projektowe, jak i praktyczną wiedzę zdobytą przy tworzeniu 8
+tytułów komercyjnych oraz 10 mniejszych projektów niezależnych i game jamowych.
+Moje wykształcenie (Licencjat, kierunek: Filologia Angielska, uczelnia profilowana pod GameDev: Nie)
+pozwoliło mi zbudować solidny fundament teoretyczny, w tym znajomość matematyki 3D na poziomie
+1/5 oraz fizyki symulacyjnej na poziomie 1/5. W codziennej pracy moim głównym środowiskiem jest
+TestRail (w dokumentacji projektowej często określany przeze mnie zamiennie jako TestRail, Jira
+Software, TestRial QA). Biegle wykorzystuję technologie takie jak Brak (podstawy SQL i konsoli UE5)
+oraz narzędzia wspierające (Brak). Szczególną wagę przywiązuję do architektury systemów (ocena
+własna 1/5), optymalizacji wydajności (2/5), kontroli wersji Git/Perforcee (2/5) oraz procesów CI/CD
+(2/5). Ponadto w swoim CV szczegółowo opisuję mój kluczowy atut: Brak jakichkolwiek
+przeciwwskazań zdrowotnych do wielogodzinnych testów dynamicznych strzelanek FPS oraz gier VR.
+Moj dominujacy gatunek gier to FPS, a najwiekszy zespol, w ktorym mialem okazje pracowac, liczyl
+150 osob (srednia ocen naszych gier na portalu Metacritic wyniosla 8.9/10). W pracy zespolowej
+preferuje styl komunikacji okreslany jako dyplomatyczny, a moje podejscie do krytyki i feedbacku jest
+zawsze obojetne. Najlepiej odnajduje sie w strukturze typu Duzy AAA. Pod wzgledem
+psychometrycznym moja otwartosc na nowe doswiadczenia oceniam na 3/5, sumiennosc procesowa
+na 4/5, ugodowosc na 3/5, natomiast tolerancje na stres i presje czasu na 4/5.
+Odnosząc się do kwestii organizacyjnych, higieny pracy oraz warunków zatrudnienia: interesuje mnie
+współpraca w oparciu o formę B2B w trybie zdalnie (moja strefa czasowa to CET, gotowość do
+relokacji: Nie). Moje oczekiwania finansowe kształtują się na poziomie 10500.00 PLN netto
+miesięcznie, okres wypowiedzenia wynosi 2 mies., a deklarowana dostępność projektowa to minimum
+12 miesięcy. Moja akceptacja nadgodzin (tzw. crunchu) w okresach przedpremierowych wynosi 2/5.
+Informuję również o moich uwarunkowaniach ergonomicznych i zdrowotnych: wada wzroku –
+Krótkowzroczność, dolegliwości kręgosłupa – 3/5, ryzyko cieśni nadgarstka – 3/5, fobie specyficzne –
+Brak, wymagania stanowiskowe: Specjalne oświetlenie stanowiska, zakaz testowania migających
+efektów stroboskopowych. Jestem przekonany, że moje zaangażowanie pozwoli na terminowe
+dowiezienie najwyższej jakości gry. Z poważaniem, Tomasz Szymański.
+Sygnatura pliku: 050106_LM.pdf | Szablon graficzny: Modern Navy Sidebar | Liczba znaków: 3100

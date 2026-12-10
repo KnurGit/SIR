@@ -1,0 +1,58 @@
+CURRICULUM VITAE – Anna Zielińska
+Status zawodowy: Zatrudniony // Stanowisko docelowe: QA Tester (QA) // Nr ID:
+050104
+Wiek: 29 lat
+Portfolio: https://portfolio.gamedev.pl/04 | Telefon: +48 511 222 333 / 0048-511-222-333
+Lokalizacja: Wrocław, Polska | Adres e-mail: anna.zielinska.qa@gmail.com
+A) Dostępność,
+finanse i BHP
+B)
+PODSUMOWANIE
+ZAWODOWE I
+DOROBEK
+C) Kompetencje
+twarde
+Forma współpracy: UoP // Tryb pracy: Hybrydowo (CET)
+Chęć relokacji: Tak // Akceptacja crunchu: 4 z 5
+Wypowiedzenie: 1 miesiąc // Dostępność: 36 miesięcy // Oczekiwania płacowe: 11500.00
+PLN netto/mies.
+Sprzęt własny: Tak // Stan wzroku: Brak
+Kręgosłup: 1 z 5 // Cieśń nadgarstka: 2 z 5
+Lęki / fobie: Brak // Schorzenia przewlekłe: 1 z 5 // Fotosensywność w testach: False
+Ograniczenia NDA: Konkurencja // Wymagania ergonomiczne: Brak specjalnych wymagań.
+Samodzielne wdrożenie pełnej automatyzacji testów regresyjnych w języku Python oraz C++ w
+silniku Unreal Engine 5.
+Główny gatunek: RPG // Staż w branży: 5,0 lat
+Tytuły komercyjne: 5 // Gry niezależne (Indie): 3
+Największy zespół: 85 os. // Średnia Metacritic: 8,4/10 // Hity Top 100: Tak
+Nagrody: Tak // Zatrudnienie: 01.2022 - teraz (obecne/ostatnie studio) oraz 2019/05 - 2021/12
+(poprzedni projekt).
+Główne środowisko pracy: TestRail (w projektach także: TestRail, TestRial, system zarządzania
+testami TestRail i Jira) // Programowanie: Pyton, C-Sharp (podstawy skryptów testowych)
+Oprogramowanie graficzne: Brak // Samoocena (1-5): Matematyka 3D: 2 z 5, Fizyka: 2 z 5,
+Shadery: 1 z 5, Optymalizacja: 3 z 5, CI/CD: 4 z 5, Wersjonowanie: 4 z 5, Architektura: 2 z 5, AI w
+grach: 2 z 5.
+Matematyka 3D: 2 z 5 Fizyka: 2 z 5
+Shadery: 1 z 5 Optymalizacja: 3 z 5
+CI/CD: 4 z 5 Wersjonowanie: 4 z 5
+Architektura: 2 z 5 AI w grach: 2 z 5
+D) PSYCHOMETRIA Wielka Piątka – cechy osobowości (1-5)
+I STYL PRACY
+Otwartość: 4 z 5
+ZESPOŁOWEJ
+Sumienność: 5 z 5
+Neurotyczność: 1 z 5
+Ugodowość:
+Ekstrawersja:
+Odporność na stres:
+Komunikacja: Analityczny // Stosunek do krytyki: Konstruktywne
+Wolę pracować w zespole: Duży AAA // Języki komunikacji: PL, EN.
+4 z 5
+3 z 5
+5 z 5
+E) Edukacja i
+certyfikaty
+Wykształcenie: Magister – kierunek: Informatyka Jakościowa (Uczelnia branżowa GameDev: Nie)
+// Certyfikat (silnik / metodologia): ISTQB
+Cert. graficzny: Brak // Szkolenia VR/AR: Tak
+Szkolenia z bezpieczeństwa i accessibility gracza: Tak

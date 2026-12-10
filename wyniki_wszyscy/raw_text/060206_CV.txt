@@ -1,0 +1,47 @@
+Imię i nazwisko
+Kontakt
+Profil
+Wykształcenie
+Doświadczenie
+Projekty
+Umiejętności
+Certyfikaty i szkolenia
+Języki
+Warunki
+JULIA MAZUR, inżynier elektronik (energoelektronika,
+systemy zasilania)
+tel. +48 660 123 456, julia.mazur@example.com, Łódź
+Magister inżynier elektronik z ok. 2 latami doświadczenia w
+projektowaniu systemów zasilania i przetwornic DC-DC.
+Politechnika Lodzka, Wydział Elektrotechniki, Elektroniki,
+Informatyki i Automatyki. Studia II stopnia, Elektronika,
+Pol. Łódzka, studia I stopnia (inżynier), Elektronika, 10.2019 –
+02.2023
+Inżynier elektronik (energoelektronika), umowa o pracę,
+PowerLine Sytems Sp. z o.o., Łódź, od 09.2024 do teraz.
+Praktykantka, Elektrobud Sp. z o.o., Łódź, lipiec – wrzesień
+2022. Pomiary i uruchamianie zasilaczy, protokoły z badań.
+Sekcja zasilania, Koło Naukowe Robotyki „Skorpion PŁ”,
+10.2021 – 07.2024. Łazik Skorpion-1, moduł zasilania 24 V.
+Modułowy BMS 6S dla robota mobilnego (praca magisterska),
+kierowałam zespołem 4 osób
+Ładowarka ogniw Li-ion 6S, 10 A
+Zasilacz impulsowy flyback 60 W
+Moduł zasilania łazika Skorpion-1 (24 V, zabezpieczenia,
+pomiar prądu)
+Przetwornice DC-DC / konwertery buck-boost: bardzo dobrze
+BMS / system zarządzania baterią: bardzo dobrze
+Altium Designer, projektowanie PCB: dobrze (3/5)
+LTspice, PSpice: dobrze
+C (STM32): średnio, Python: podstawy, Linux: podstawy
+Pomiary: oscyloskop, analizator mocy
+Świadectwo kwalifikacyjne SEP, grupa E1 (do 1 kV), 2023-05-
+10, ważne do 05.2028
+Szkolenie BHP: ukończone 14.09.2022, ważne do 09/2025
+Kurs pierwszej pomocy: ukończony 03.2022
+Szkolenie z norm ECSS: w trakcie (kurs online, planowane
+ukończenie 12.2026)
+angielski B2, niemiecki A2
+ok. 20 godz. tygodniowo, tryb hybrydowy, 2 dni w tygodniu w
+laboratorium. Umowa zlecenie, 55 zł/h brutto. Prawo jazdy
+kontakt: 660-123-456

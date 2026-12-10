@@ -1,0 +1,47 @@
+Paulina Lis
+Inżynier systemów sterowania (drony, regulacja PID)
+paulina.lis@example.org | +48509000108 | Gliwice
+Podsumowanie zawodowe
+Stroje regulatory PID i kaskady dla dronow: modeluje w Simulinku, porownuje z logami i sprawdzam w locie. Po ponad
+trzech latach w lotnictwie bezzalogowym chce przejsc do sterowania pojazdami naziemnymi i estymacji stanu.
+Doświadczenie zawodowe
+Inżynier systemów sterowania 03.2023 – obecnie
+SkyLoop Dynamics Sp. z o.o., Gliwice
+• Strojenie regulatorów PID i kaskadowych dla
+multirotora 25 kg: czas ustalania wysokości krótszy o
+30% względem ustawień początkowyh.
+• Model symulacyjny w MATLAB/Simulink i porównanie
+z logami z lotuw (PX4).
+• Testy w locie: scenariusze analiza logów w Pythonie.
+Praktyki 07.2022 – 09.2022
+Laboratorium Sterowania Politechniki Śląskiej, Gliwice
+• Prototyp regulatora położenia silnika BLDC na
+STM32.
+Wykształcenie i szkolenia
+Politechnika Śląska Oct 2021 – Feb 2023
+Automatyka i robotyka, studia II stopnia (mgr inż.),
+specjalność: sterowanie i robotyka
+Politechnika Śląska 10.2017 – 02.2021
+Automatyka i robotyka, studia I stopnia (inż.)
+Wybrane realizacje
+Praca dyplomowa
+Regulator LQR dla odwroconego wahadla na
+stanowisku laboratoryjnym, porownanie z PID.
+MATLAB, Simulink
+Umiejętności techniczne
+Sterowanie
+regulator PID, regulacja kaskadowa, LQR (podstawy),
+identyfikacja modeli
+Narzędzia
+MATLBA, Simulnik, PX4, Python 3, Gti
+Sprzęt
+STM 32, IMU, silniki BLDC
+Certyfikaty i uprawnienia
+• Uprawnienia UAVO VLOS (kategoria otwarta A1/A3),
+2023
+• Kurs: Control Systems (Coursera), 2022
+Języki obce
+• Angielski: B2
+Zainteresowania
+Modelarstwo lotnicze, siatkówka.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji (RODO).

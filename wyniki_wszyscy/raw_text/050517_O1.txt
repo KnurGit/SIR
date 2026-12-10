@@ -1,0 +1,17 @@
+Opinia o: Natalia Kaczmarek
+mgr inż. Piotr Nowakowski
+prowadzący zajęcia projektowe, Politechnika Rzeszowska
+30.06.2026
+Pani Natalia Kaczmarek uczestniczyła w prowadzonych przeze mnie zajęciach projektowych z
+robotyki mobilnej w semestrze letnim roku akademickiego 2025/2026. W ramach zajęć realizowała
+wraz z dwiema koleżankami projekt robota z kamerą, w którym wykorzystano OpenCV oraz ROS
+2. Pani Natalia odpowiadała głównie za część programową związaną z publikowaniem danych, a
+jej wkład oceniam jako przeciętny do dobrego.
+Warto podkreślić, że był to jej pierwszy kontakt z ROS 2, więc proces uczenia się wymagał
+dodatkowych konsultacji. Wyniki projektu były zadowalające, choć zespół potrzebował wsparcia
+przy konfiguracji środowiska i pakietów. Pod względem organizacyjnym Pani Natalia była rzetelna i
+punktualna, ale zwykle czekała na wskazówki, zamiast samodzielnie proponować rozwiązania.
+Trudno mi ocenić jej umiejętności poza zakresem zajęć, ponieważ nie widziałem jej pracy nad
+innymi projektami. Na obecnym etapie jest to osoba z potencjałem, której rozwój zależy od
+mentora i jasno wskazanych zadań. Jako student ma jeszcze sporo do nadrobienia w zakresie
+programowania w C++ i pracy z większymi systemami.

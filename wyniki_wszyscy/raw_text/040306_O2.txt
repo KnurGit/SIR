@@ -1,0 +1,19 @@
+Ilona Wesołowska
+Technik montażu SMT / kontroli jakości
+VoltEra Mobility
+31 paź 2026
+Opinia o Kandydacie – Tomasz Grabowski
+Dzień dobry,
+z panem Tomkiem współpracuję na co dzień przy uruchamianiu prototypów. Jako projektant
+jest bardzo dokładny, a jego dokumentacja montażowa jest jedną z lepszych w firmie.
+Chciałabym jednak zwrócić uwagę na jedną rzecz, o której Tomek mówi otwarcie w zespole:
+ma zaburzenia rozpoznawania barw (nie rozróżnia dobrze czerwonego i zielonego). Na co
+dzień nie przeszkadza mu to w pracy przy komputerze, bo w Altium ustawił sobie własną
+paletę, ale przy pracy z kolorowymi przewodami, rezystorami przewlekanymi czy diodami
+sygnalizacyjnymi zawsze prosi kogoś o sprawdzenie. Przy wiązkach kablowych w prototypie
+kilka razy doszło do pomyłki przy podłączeniu.
+Poza tym pan Tomek jest bardzo pomocny i cierpliwy, zawsze znajdzie czas, żeby
+wytłumaczyć technikom, na co zwrócić uwagę przy montażu nowej płytki. Nie mam innych
+uwag do jego pracy.
+Pozdrawiam, Ilona
+Ilona Wesołowska

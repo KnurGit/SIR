@@ -1,0 +1,20 @@
+WIADOMOŚĆ E-MAIL (WYDRUK Z SYSTEMU REKRUTACYJNEGO GAMEDEV)
+Od: komisja-rekrutacyjna@gamedev-studio.pl | Do: hr@zespol-0501.pl
+Temat: OPINIA O1 – KANDYDAT 050102 | Załącznik: O1_050102.pdf
+OPINIA POZYTYWNA (Przełożony / Lead Projektu)
+Kandydat: Łukasz Nowakowski (ID referencyjne: 050102) | Rola: Gameplay Programmer (GP)
+Okres współpracy: maj 2022 - teraz | Kontakt weryfikacyjny: 502 998 112
+Mam ogromną przyjemność wystawić bardzo pozytywną rekomendację dla specjalisty Łukasz
+Nowakowski, z którym współpracowałem przy produkcji wymagających tytułów z gatunku
+Platformówka w zespole liczącym do 18 osób. Kandydat wykazał się świetnym przygotowaniem
+kierunkowym (Inżynier – Informatyka i Ekonometria) oraz biegłością w obsłudze głównego
+narzędzia, jakim był Untiy 3D (oraz silnik Unity). Jego umiejętności w obszarze technologii C#, C++,
+HLSL oraz znajomość architektury (4/5) i wersjonowania (4/5) wielokrotnie ratowały harmonogram
+sprintów. W codziennej komunikacji prezentuje styl analityczny, wyróżnia się wysoką kulturą
+osobistą i dostarcza zadania zgodnie z założeniami jakościowymi, co przełożyło się na wysokie oceny
+naszych gier (średnia 7.8/10 na Metacritic). Z pełnym przekonaniem polecam zatrudnienie tej osoby
+na stanowisku Gameplay Programmer.
+ZATWIERDZONO FORMALNIE
+Dział Audytu i HR GameDev
+Nr rej.: 0501/02/2026
+Sygnatura pliku: 050102_O1.pdf | Szablon graficzny: Art Deco Burgundy | Liczba znaków: 1071

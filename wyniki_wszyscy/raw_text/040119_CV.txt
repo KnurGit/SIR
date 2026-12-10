@@ -1,0 +1,46 @@
+Michał Czarnecki
+Inżynier DevOps i symulacji (CI/CD, Docker, Kubernetes, Gazebo)
+KONTAKT
+Miasto Wrocław
+Telefon (+48) 522000119
+E-mail michal.czarnecki@example.org
+GitHub github.com/mczarnecki-ops
+PROFIL
+Dziewiec lat w DevOps, ostatnie cztery w robotyce. Buduje potoki CI/CD, srodowiska
+symulacyjne (Gazebo, Isaac Sim) i bezpieczne aktualizacje OTA dla floty maszyn.
+Automatyzuje to, co powtarzam wiecej niz dwa razy.
+DOŚWIADCZENIE
+11/2022 - teraz Inżynier DevOps i symulacji
+Polfield Robotics Sp. z o.o., Wrocław
+• Potok CI/CD w GitLabie dla 14 pakietow ROS 2: budowa, testy w symulacji Gazebo,
+obrazy Docker, pelny przebieg w 21 minut.
+• Symulacja pola i maszyny w Gazebo i Isaac Sim testy regresji nawigacji przy każdym
+merge request.
+• Aktualizacje OTA dla 30 maszyn (podpisane obrazy, wycofanie zmian, wdrożenia
+kanarkowe), monitoring floty w Prometheusie i Grafanie.
+• Infrastruktura jako kod (Terraform, Ansbile) , klaster Kubernetes (k3s) w hali testowej.
+Jul 2017 – Oct 2022 Inżynier DevOps
+CloudKern Sp. z o.o., Wrocław
+• Potoki CI/CD i klastry Kubernetes dla aplikacji webowyh w AWS.
+• Monitoring i alertowanie (Prometheus, Grafana, ELK).
+WYKSZTAŁCENIE
+10.2015 – 06.2017 Politechnika Wrocławska
+Informatyka, studia II stopnia (mgr inż.)
+10.2011 – 06.2015 Politechnika Wrocławska
+Informatyka, studia I stopnia (inż.)
+PROJEKTY
+rosbuild-ci (open source)
+Zestaw akcji GitHub do budowy i testów pakietuw ROS 2 w kontenerach z pamięcią
+podręczną, ok. 300 gwiazdek.
+GitHub Actions, docker, ROS 2
+UMIEJĘTNOŚCI
+CI/CD GitLab CI/CD, GitHub Actions, Jenkins, docker, Kubernetes, Helm
+Symulacja Gazebo, NVIDIA Isaac Sim, ROS 2, HIL (podstawy)
+Infrastruktura Terraform, Ansible, AWS, Linux, Bash, Python 3
+Monitoring Prometheus, Grafna, ELK
+Języki Angielski: C1
+Certyfikaty Certified Kubernetes Administrator (CKA), 2021
+AWS Solutions Architect Associate, 2020
+Zainteresowania Bieganie, warzenie piwa.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji (RODO).
+Michał Czarnecki – 1/1

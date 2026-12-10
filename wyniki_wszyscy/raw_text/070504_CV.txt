@@ -1,0 +1,74 @@
+STANIS(cid:138)AW KACZMAREK
+In»ynier elektroniki i uk“ad(cid:243)w sterowania
+Rok urodzenia: 1958 | Wiek: 68 lat
+Rzesz(cid:243)w | tel. 501 728 640
+stanislaw.kaczmarek@poczta.pl
+Pro(cid:28)l zawodowy
+In»ynier elektronik z ponad 40-letnim do–wiadczeniem w projektowaniu, uruchamianiu i serwisowa-
+niu uk“ad(cid:243)w elektronicznych oraz system(cid:243)w sterowania. Najlepiej czuje siƒ przy sprzƒcie, schematach,
+pomiarach i uruchomieniach. (cid:138)¡czy praktyczn¡ wiedzƒ warsztatow¡ z bardzo dobr¡ znajomo–ci¡ kla-
+sycznych i wsp(cid:243)“czesnych rozwi¡za« automatyki. W pracy spokojny, pomocny i lubiany przez wsp(cid:243)“-
+pracownik(cid:243)w. Zdarza mu siƒ natomiast zapomnie¢ o drobnych ustaleniach i pope“nia¢ liter(cid:243)wki w
+dokumentacji.
+Wykszta“cenie
+Politechnika Rzeszowska 1977(cid:21)1982
+Wydzia“ Elektrotechniki, kierunek: Elektrotechnika, specjalno–¢: Automatyka i metrologia.
+Technikum Elektryczne w Tarnowie
+Technik elektronik.
+1973 (cid:21) 1977
+Do–wiadczenie zawodowe
+Elektro-System, Rzesz(cid:243)w
+Starszy in»ynier elektroniki i uk“ad(cid:243)w sterowania
+2001 (cid:21) obecnie
+(cid:136)
+projektowanie i modernizacja szaf sterowniczych oraz uk“ad(cid:243)w zasilania;
+(cid:136)
+dob(cid:243)r czujnik(cid:243)w, przeka„nik(cid:243)w, falownik(cid:243)w i element(cid:243)w wykonawczych;
+(cid:136)
+uruchamianie maszyn, diagnostyka usterek i pomiary na obiektach;
+(cid:136)
+konsultowanie projekt(cid:243)w m“odszych in»ynier(cid:243)w i pomoc przy trudnych awariach;
+(cid:136)
+przygotowywanie schemat(cid:243)w i opis(cid:243)w technicznych (czasami wymagaj¡ korekty liter(cid:243)wek).
+Zak“ad Automatyki P(cid:243)“noc, Rzesz(cid:243)w
+In»ynier elektronik
+(cid:136)
+budowa i serwis uk“ad(cid:243)w sterowania linii produkcyjnych;
+(cid:136)
+naprawa modu“(cid:243)w analogowych i cyfrowych;
+(cid:136)
+wsp(cid:243)“praca z dzia“em utrzymania ruchu.
+1992(cid:21)2001
+Wytw(cid:243)rnia Urz¡dze« Pomiarowych 1982 (cid:21) 1992
+Konstruktor elektronik. Projektowanie prostych urz¡dze« pomiarowych, testowanie prototyp(cid:243)w i
+dokumentacja wykonawcza.
+1
+Kompetencje techniczne
+Elektronika analo- bardzo dobra znajomo–¢, projektowanie i diagnostyka
+gowa i cyfrowa
+Uk“ady sterowania PLC, przeka„niki, styczniki, regulatory PID
+Sterowniki PLC Siemens S7-300/1200, LOGO!, podstawy TIA Portal
+Mikrokontrolery AVR, PIC, STM32 (podstawy), Arduino
+Pomiary oscyloskop, multimetr, analizator stan(cid:243)w logicznych
+Projektowanie PCB KiCad, Altium Designer (starsze wersje), Eagle
+Komunikacja Modbus RTU, RS-485, CAN, UART, I2C
+Programowanie C, C++17, jƒzyk drabinkowy, "C plus plus"
+Wybrane projekty
+(cid:136)
+Modernizacja sterowania przeno–nika ta–mowego (cid:21) wymiana uk“adu przeka„nikowego na sterow-
+nik PLC Siemens.
+(cid:136)
+Stanowisko do testowania zasilaczy (cid:21) projekt elektroniki pomiarowej i procedur kontroli.
+(cid:136)
+Uk“ad regulacji temperatury pieca przemys“owego (cid:21) dob(cid:243)r czujnik(cid:243)w, regulatora i element(cid:243)w
+wykonawczych.
+(cid:136)
+Diagnostyka i naprawa sterownika pompy dozuj¡cej (cid:21) odtworzenie czƒ–ci schematu oraz urucho-
+mienie urz¡dzenia.
+Dodatkowe informacje
+Prawo jazdy kat. B. Gotowo–¢ do konsultacji technicznych i pracy przy uruchomieniach. Preferuje
+kontakt telefoniczny oraz papierowe wydruki schemat(cid:243)w; z narzƒdziami do pracy zespo“owej korzysta,
+ale nie zawsze pamiƒta o aktualizowaniu wpis(cid:243)w.
+Dokument zawiera celowo pozostawione nie–cis“o–ci i b“ƒdy typowe dla niejednorodnego zestawu dokument(cid:243)w
+kandydata.
+2

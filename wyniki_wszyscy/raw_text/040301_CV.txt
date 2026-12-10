@@ -1,0 +1,79 @@
+MW
+Michał
+Wróblewski
+Senior ROS Software Engineer
+KO N TA K T
+tel. +48 601 234 567
+m.wroblewski.dev@gmail.com
+Wrocław, Polska
+github.com/mwroblewski-ros
+ur. 14.06.1991
+UM IE J Ę TNOŚ CI
+Programowanie
+C++17 (ekspert), Python 3
+(zaawansowany), Bash, CMake
+Robotyka
+ROS2 Humble/Jazzy, Nav2,
+MoveIt2 (podstawy), tf2,
+ros2_control
+Systemy
+Linux Ubuntu, PREEMPT_RT,
+Docker, Yocto (podstawy)
+DevOps
+Git, GitLab CI, GitHub Actions,
+colcon, ctest
+Symulacja
+Gazebo (Ignition), Isaac Sim
+(podstawy)
+J Ę ZYK I O BCE
+angielski – C1
+niemiecki – A2
+polski – ojczysty
+C E R T Y F I K AT Y I
+U P R AW N I E N I A
+Szkolenie ROS-Industrial
+Training (Fraunhofer IPA,
+2020)
+Prawo jazdy kat. B
+Profil
+Inżynier oprogramowania robotów z ponad 7-letnim doświadczeniem w budowie
+autonomicznych platform mobilnych. Specjalizuje się w RROS2 (Humble, Jazzy),
+nawigacji Nav2 oraz w integracji sensorów LiDAR i IMU. Ekspercka znajomość
+C++17/20, swobodnie poruszam się w Pythonie i w środowisku Linuxx z jądrem
+PREEMPT_RT.
+Doświadczenie zawodowe
+Senior Robotics Software Engineer 03.2019 – obecnie
+Mobiq Robotics sp. z o.o., Wrocław
+projektowanie architektury węzłów Robot Operating System 2 dla floty 40
+robotów AMR
+konfiguracja DDS / QoS (CycloneDDS, FastDDS), tuning opóźnień pętli
+sterowania
+utrzymanie stosu Nav2 i własnych pluginów planerów w CPP
+mentoring 3 juniorów, code review, pipeline CI/CD w GitLab
+Programista systemów wbudowanych 2016/10 – 02.2019
+Navitec Systems S.A., Wrocław
+sterowniki czujników ultradźwiękowych i enkoderów (C, C plus plus)
+migracja projektu z ROS1 Kinetic do ROS 2 Dashing (pilotaż)
+testy w symulatorze Gazebo
+Praktykant lipiec 2015 – wrzesień 2015
+Instytut Automatyki PWr
+obsługa stanowiska z manipulatorem KUKA
+Wykształcenie
+Automatyka i Robotyka, mgr inż. 2015 – 2017
+Politechnika Wrocławska
+Specjalność: Robotyka. Średnia 4,52. Praca: "Lokalizacja robota mobilnego z
+wykorzystaniem filtru cząsteczkowego"
+Automatyka i Robotyka, inż. 2011 – 2015
+Politechnika Wrocławska
+Projekty
+Planner Hybrid-A* dla AMR – własny plugin Nav2 skracający czas przejazdu w
+magazynie o ok. 12%; kod częściowo opublikowany na GitHub
+Bridge CAN–ROS 2 – węzeł tłumaczący ramki CAN napędów na wiadomości
+ROS 2 z obsługą diagnostyki
+ERC 2016 – członek koła naukowego, zawody European Rover Challenge – etap
+krajowy
+Dodatkowe informacje
+Aktywny kontrybutor projektów open-source (navigation2, ros2_control)
+Preferuję pracę hybrydową, gotowość do delegacji do 5 dni w miesiącu
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji
+procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO).

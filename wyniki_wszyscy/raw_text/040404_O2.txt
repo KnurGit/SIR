@@ -1,0 +1,14 @@
+Od: Grzegorz Kubiak, współpracownik z Robotech
+Do: rekrutacja@zespol-projektowy.example.com
+Data: 12.11.2026
+Temat: Opinia o Katarzyna Wójcik
+Dzień dobry,
+w odpowiedzi na prośbę o opinię przekazuję swoje uwagi dotyczące osoby: Katarzyna Wójcik.
+Katarzyna jest sprawną konstruktorką, lecz współpraca z nią bywała trudna. Nie potrafiła
+obsługiwać programu CATIA, pracowała tylko w SolidWorks i regularnie prosiła innych o
+konwersję plików, mimo że w CV deklaruje biegłość w CATIA. Wielokrotnie przekraczała terminy,
+tłumacząc to dokładnością. Kilka razy odrzucała uwagi z działu technologii, uznając je za
+nieistotne, co później skutkowało poprawkami na produkcji. Myślę, że w dużym zespole z
+napiętym harmonogramem takie podejście byłoby źródłem konfliktów.
+Pozdrawiam,
+Grzegorz Kubiak, współpracownik z Robotech

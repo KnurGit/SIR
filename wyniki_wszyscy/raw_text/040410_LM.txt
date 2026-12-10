@@ -1,0 +1,23 @@
+Ewa Kozłowska
+ewa.kozlowska@example.com
+Szczecin, listopad 2026
+Zespół projektowy – rekrutacja
+Dotyczy: aplikacja na stanowisko Inżynier Percepcji / AI
+Szanowni Państwo, w odpowiedzi na ogłoszenie przesyłam swoją aplikację na stanowisko
+Inżyniera Percepcji i AI. Od kilku lat zajmuję się przetwarzaniem danych z lidara i kamery, a moje
+doświadczenie obejmuje zarówno badania, jak i wdrożenia na prawdziwych robotach. Mam
+nadzieję, że będę mogła wnieść do zespołu nie tylko umiejętności techniczne, lecz także rzetelność
+i otwartość na uwagi innych.
+Moja praca w ZUT dotyczyła SLAM-u wizualnego, a wyniki opublikowałam w trzech artykułach.
+W MarineRobots stosuję te metody w łodzi autonomicznej, gdzie pracuję z skanerem laserowym i
+kamerami, a dane przetwarzam w Robot Operating System. Zaimplementowałam moduł
+wykrywania przeszkód, który działa w trudnych warunkach, takich jak refleksy na wodzie.
+Uważam, że połączenie wiedzy badawczej z praktycznym podejściem inżynierskim jest moją
+największą zaletą, dzięki której szybko wdrażam nowe metody do działających systemów. Lubię
+współpracę z konstruktorami i elektronikami, ponieważ wspólne ustalenia dotyczące czujników i
+ich rozmieszczenia ułatwiają później pracę nad algorytmami.
+Chetnie wezme udzial w testach terenowych, poniewaz uwazam, ze dane z rzeczywistych sytuacji
+sa niezbedne do oceny algorytmow. Moim atutem jest też umiejętność jasnego opisywania
+wyników. Mogę rozpocząć pracę od 1 marca 2027 roku, po okresie wypowiedzenia. Dziękuję za
+poświęcony czas.
+Z poważaniem, Ewa Kozłowska, tel. +48-602-119-874

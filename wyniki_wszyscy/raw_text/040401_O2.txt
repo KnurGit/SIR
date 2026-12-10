@@ -1,0 +1,15 @@
+Od: Marcin Zalewski, współpracownik z Nordic Robotics
+Do: rekrutacja@zespol-projektowy.example.com
+Data: 12/11/2026
+Temat: Opinia o Michał Bujas
+Dzień dobry,
+w odpowiedzi na prośbę o opinię przekazuję swoje uwagi dotyczące osoby: Michał Bujas.
+Z Michałem pracowałem w jednym projekcie przez rok. Niestety, miał poważne braki w
+podstawach C++, nie rozumiał zarządzania pamięcią i często prosił o pomoc przy prostych
+błędach. Kilka razy jego kod trzeba było przepisywać przed wdrożeniem. Zdarzało mu się także
+zbyt późno zgłaszać problemy, przez co cały zespół tracił czas na gaszenie pożarów przed
+demonstracją dla klienta. Ma dobre chęci i szybko się uczy, ale w obecnym stanie nie
+nazwałbym go ekspertem. Jeśli ktoś szuka osoby do samodzielnego prowadzenia modułów
+krytycznych, powinien to wziąć pod uwagę.
+Pozdrawiam,
+Marcin Zalewski, współpracownik z Nordic Robotics

@@ -1,0 +1,19 @@
+Opinia współpracownika (SensoTech)
+24-10-2026
+Pracuję z Agnieszką od czterech lat, odpowiadam za przygotowanie i prowadzenie testów EMC
+naszych produktów. Proszono mnie o rzetelną opinię, dlatego przedstawię ją z mojej perspektywy.
+Agnieszka jest bardzo pracowita, ale jej projekty regularnie mają problemy z kompatybilnością
+elektromagnetyczną. Trzy z ostatnich czterech płytek nie przeszły testów emisji promieniowanej
+za pierwszym razem i wymagały ponownego layoutu. Rozumiem, że to się zdarza, ale niechętnie
+przyjmuje sugestie dotyczące prowadzenia masy i filtrów – twierdzi, że problem leży w stanowisku
+pomiarowym.
+Druga rzecz: uprawnienia SEP. W zeszłym roku przy audycie BHP okazało się, że jej zaświadczenie
+wygasło i przez kilka miesięcy nie mogła wykonywać prac przy zasilaniu 230 V w laboratorium. Nie
+wiem, czy je odnowiła.
+Moim zdaniem dobra projektantka układów cyfrowych, ale w zakresie EMC i zasilania wymaga
+wsparcia doświadczonej osoby.
+Zaznaczam, że to moja osobista opinia, oparta na wynikach testów, które sam prowadziłem. Poza
+kwestiami EMC współpraca z Agnieszką przebiega spokojnie i rzeczowo.
+Kamil Bednarek
+Inżynier testów EMC
+SensoTech Electronics

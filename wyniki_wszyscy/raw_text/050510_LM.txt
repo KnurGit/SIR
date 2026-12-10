@@ -1,0 +1,33 @@
+Marcin Kowalczyk
+Zespół projektowy – robot mobilny
+Grupa 05, Zespół 05
+Rzeszów, 12 listopada 2026
+Dotyczy: Aplikacja na stanowisko inżyniera oprogramowania ROS 2
+Szanowni Państwo,
+z dużym zainteresowaniem odpowiadam na ogłoszenie dotyczące rekrutacji do zespołu
+projektowego, który buduje autonomicznego robota mobilnego. Aplikuję na stanowisko inżyniera
+oprogramowania ROS 2, ponieważ właśnie w tym obszarze mam najwięcej doświadczenia i
+uważam, że mogę od pierwszego tygodnia realnie odciążyć zespół.
+Od ponad trzech lat zajmuję się oprogramowaniem robotów mobilnych. W firmie RoboLab
+projektowałem architekturę nodów w ROS 2 Humble, konfigurowałem komunikację DDS oraz
+pisałem sterowniki do czujników i napędów w C++17. Odpowiadałem także za środowisko
+deweloperskie oparte o Dokcer i za potok CI, dzięki któremu każda zmiana w repozytorium była
+automatycznie budowana i testowana w symulatorze. Na co dzień pracuję w systemie Linux, więc
+wdrażanie, diagnostyka i analiza logów nie sprawiają mi trudności. Python wykorzystuję głównie
+do narzędzi pomocniczych, skryptów testowych i szybkich prototypów algorytmów.
+Poza pracą zawodową przez dwa lata działałem w kole naukowym, gdzie razem z kilkunastoma
+osobami budowaliśmy łazika na zawody studenckie. Tam nauczyłem się że sam kod nie wystarczy:
+trzeba rozmawiać z mechanikami i elektronikami, ustalać interfejsy, dokumentować zmiany i
+pilnować terminów. Chętnie podejmuję się roli osoby, która łączy te światy i dba, żeby warstwa
+programowa była czytelna dla reszty zespołu, wogóle nie traktuję dokumentacji jako zbędnego
+dodatku.
+W nowym zespole chciałbym przede wszystkim uporządkować architekturę oprogramowania,
+przygotować powtarzalne środowisko uruchomieniowe oraz przekazać swoją wiedzę mniej
+doświadczonym kolegom. Jestem osobą zorganizowaną, otwartą na krytykę i potrafiącą przyznać
+się do błędu, co w pracy nad złożonym systemem uważam za równie ważne jak umiejętności
+techniczne. Napewno poradzę sobie z pracą hybrydową, a w razie potrzeby mogę uczestniczyć w
+testach terenowych również w weekendy.
+Dziękuję za rozważenie mojej kandydatury i liczę na możliwość rozmowy. Pozostaję do dyspozycji
+pod numerem 501-000-101 oraz adresem marcin.kowalczyk@example.com.
+Z poważaniem,
+Marcin Kowalczyk

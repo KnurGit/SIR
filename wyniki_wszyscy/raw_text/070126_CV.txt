@@ -1,0 +1,70 @@
+# Piotr Lewandowski
+> Principal Engineer – robotics software architecture | C++ / ROS 2
+tel: +48-600-917-342
+email: piotr@lewandowski.codes
+github: github.com/plewandowski
+lokalizacja: Olsztyn (remote)
+## summary
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Principal Engineer z 7 latami doświadczenia w robotyce i systemach rozproszonych. Projektuję architekturę
+oprogramowania robotów mobilnych w oparciu o ROS 2 i nowoczesny C++ (20/23). Jestem maintainerem rclcpp
+i autorem kilku popularnych bibliotek dla ekosystemu Robot Operating System. Szukam roli architekta systemu
+w zespole budującym platformę od zera.
+## experience
+------------------------------------------------------------------------------------------------------------------------------------------------------
+[2023.11 – now] Staff Robotics Software Engineer @ Nordwave Autonomy (remote, DK) / zdalnie
+* Architektura software’u robotów do inspekcji magazynów (15 jednostek u klientów).
+* Przepisanie warstwy komunikacji na ROS 2 + zero-copy (iceoryx), opóźnienia -60%.
+* Wprowadzenie standardu C++20, sanitizerów i fuzzingu do CI.
+* Scrum Master zespołu platformowego (6 osób).
+[2019.09 – 2023.10] Lead Backend Engineer @ Fintrack Systems / Gdańsk / zdalnie
+* Systemy rozproszone niskich opóźnień (C++17, gRPC, Kafka) – przetwarzanie transakcji.
+* Lider zespołu 8 osób, architektura mikroserwisów.
+* Po godzinach: projekty open-source w ekosystemie ROS 2.
+[2016.07 – 2019.08] C++ Developer @ GameForge Studio / Gdańsk
+* Silnik fizyki i sieciowa synchronizacja stanu gry.
+## projects
+------------------------------------------------------------------------------------------------------------------------------------------------------
+rclcpp – kontrybucje (2021–2025)
+Kontrybutor rclcpp (executory, dokumentacja); ponad 40 PR w repozytoriach ros2/*.
+ros2-zerocopy-bench (2024)
+Benchmark transportów zero-copy dla ROS 2 – ok. 600 gwiazdek, cytowany na ROS Discourse.
+cpp-lockfree-ringbuf (2020)
+Header-only bufor lock-free C++17, ok. 1,2k gwiazdek.
+## skills
+------------------------------------------------------------------------------------------------------------------------------------------------------
+core:
+C++ 17/20/23 [#####]
+ROS 2 (rclcpp, DDS) [#####]
+Pyhton [####.]
+architecture:
+Distributed systems [#####]
+gRPC / Kafka / zero-copy [#####]
+Docker, k8s [####.]
+robotics:
+Nav2 [##...]
+OpenCV [###..]
+Gazbo [###..]
+process:
+Scrum (CSM) [####.]
+CI/CD, GitHub Actions
+[#####]
+## education
+------------------------------------------------------------------------------------------------------------------------------------------------------
+[2011 – 2016] mgr inż. Informatyka
+Politechnika Gdańska, WETI
+spec. systemy rozproszone
+## languages
+------------------------------------------------------------------------------------------------------------------------------------------------------
+- English: C2 (CPE)
+## certs
+------------------------------------------------------------------------------------------------------------------------------------------------------
+- Certified ScrumMaster (Scrum Alliance), 2021
+- prawo jazdy B
+## work
+------------------------------------------------------------------------------------------------------------------------------------------------------
+- mode: remote-first
+- start: ASAP
+- rate: 260 PLN/h B2B
+- Hobby: biegi na orientację, mechaniczne klawiatury
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu rekrutacji (RODO).

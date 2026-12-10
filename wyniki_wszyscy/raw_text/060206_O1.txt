@@ -1,0 +1,17 @@
+Pani Julia Mazur była moją magistrantką w roku akademickim 2023/2024. Jej praca
+magisterska dotyczyła zaprojektowania, wykonania i badań modułowego systemu
+zarządzania baterią (BMS) 6S Li-ion dla robota mobilnego i została oceniona na
+bardzo dobry. Pani Julia wykazała się wyjątkową dojrzałością w obszarze
+energoelektroniki: samodzielnie dobrała topologię układu balansowania,
+zaprojektowała tor pomiarowy z dokładnością rzędu kilku miliwoltów oraz
+przeprowadziła rzetelne badania w różnych temperaturach, w tym przy
+temperaturach poniżej zera. Rozdział z badaniami był jednym z najlepiej opisanych
+w mojej praktyce promotorskiej.
+Cenię jej metodyczność, spokój i umiejętność precyzyjnego dokumentowania
+wyników. Zawsze przychodziła na konsultacje przygotowana i potrafiła obronić swoje
+decyzje projektowe argumentami. Słabszą stroną była wówczas część dotycząca
+projektowania płytki drukowanej, która wymagała kilku poprawek, ale zostały one
+wprowadzone sprawnie. Polecam Panią Julię do zespołu projektowego jako
+specjalistkę od systemów zasilania, w którym jej kompetencje będą miały największą
+wartość.
+Dr hab. inż. Jolanta Wiśniewska, prof. PŁ, Wydział EEIA, 2024-07-08

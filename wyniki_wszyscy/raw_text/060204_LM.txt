@@ -1,0 +1,32 @@
+Szanowni Państwo,
+chciałabym ubiegać się o miejsce w zespole projektowym autonomicznego łazika
+marsjańskiego na stanowisku Inżyniera Elektroniki i Systemów Zasilania. Jestem
+studentką pierwszego roku studiów magisterskich na kierunku Elektronika na
+Politechnice Warszawskiej, a od niemal dwóch lat pracuję jako junior inżynier
+elektronik w firmie VoltEdge. Elektronika wogóle jest dla mnie czymś więcej niż
+zawodem: lubię moment, w którym płytka drukowana po raz pierwszy się uruchamia i
+wszystko działa, a robotyka mobilna daje mi możliwość zobaczenia tego efektu w
+ruchu.
+W kole naukowym Polaris PW działam od października 2023 roku w sekcji elektroniki.
+Podczas European Rover Challenge 2025 nasz łazik zajął 13. miejsce, a ja
+odpowiadałam za cały system zasilania łazika, od projektu schematu, przez layout PCB,
+po lutowanie i uruchomienie w laboratorium. Praca nad zasilaniem nauczyła mnie, jak
+ważne są zabezpieczenia nadprądowe, poprawne prowadzenie mas i dobór
+przetwornic, bo błąd w układzie zasilania potrafi zatrzymać całego robota. Po za tym
+projektowałam sterownik silników BLDC na płytce czterowarstwowej w Altium Designer
+i Kikad, z mikrokontrolerem STM-32 i komunikacją CAN.
+Mam certyfikat lutowania IPC oraz uprawnienia elektryczne SEP w grupie E1 do 1 kV,
+więc potrafię samodzielnie przygotowywać i bezpiecznie uruchamiać prototypy. Znam
+obsługę oscyloskopu, analizatora stanów logicznych i zasilacza laboratoryjnego, a w
+pracy codziennie testuję płytki. Znam również podstawy ROS i Pythona, co pomaga mi
+rozmawiać z programistami w zespole i wspólnie ustalać interfejsy elektryczne i
+komunikacyjne. Znam również podstawy ROS i Pythona, co pomaga mi rozmawiać z
+programistami w zespole.
+Wiem, że mam jeszcze braki w projektowaniu systemów zasilania na większych
+mocach i w zakresie norm kosmicznych (nie ukończyłam szkolenia z ECSS), napewno
+chcę to nadrobić. Jestem uparta w dążeniu do dobrego rozwiązania, czasem zbyt
+uparta i uczę się, że w zespole warto słuchać uwag zanim się zaczyn
+Mogę poświęcić około 20 godzin tygodniowo, w trybie hybrydowym, trzy dni w tygodniu
+będę w laboratorium. Mam prawo jazdy kategorii B, więc mogę też prowadzić transport
+łazika na zawody. Chętnie opowiem o swoich projektach na rozmowie.
+Z poważaniem Aleksandra Nowicka tel. 698 765 432

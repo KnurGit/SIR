@@ -1,0 +1,38 @@
+Tomasz Kaczmarek
+Poznań
+t.kaczmarek@example.pl
+Poznań, 1 listopada 2026
+Kestrel Dynamics Sp. z o.o.
+Dział Rekrutacji
+ul. Logistyczna 7, 40-100 Katowice
+Dotyczy: aplikacji na stanowisko Inżynier ds. oprogramowania i walidacji
+robotów mobilnych
+Szanowni Państwo,
+zwracam się z prośbą o rozpatrzenie mojej kandydatury na stanowisko inżyniera
+ds. oprogramowania i walidacji robotów mobilnych w zespole AURA. Od ponad
+dziesięciu lat zajmuję się robotyką – najpierw jako naukowiec, a obecnie jako
+inżynier w przemyśle – i chciałbym wykorzystać to doświadczenie w projekcie,
+którego celem jest wdrożenie autonomicznych robotów w realnych magazynach.
+W trakcie pracy naukowej na Politechnice Poznańskiej opublikowałem ponad 20
+publikacji dotyczących planowania ruchu i sterowania robotami, a także
+kierowałem dwoma projektami badawczymi. Praca na uczelni nauczyła mnie
+precyzji w formułowaniu hipotez i krytycznego podejścia do wyników – cech,
+które uważam za kluczowe w walidacji oprogramowania. Robot, który działa w
+symulacji, nie musi działać w hali, a moją rolą jest możliwie wcześnie znaleźć
+różnice między tymi dwoma światami.
+Od 2023 roku pracuję w Mobiq Systems jako Senior Simulation Engineer. Buduję
+cyfrowe bliźniaki robotów magazynowych w Gazebo, a scenariusze testowe
+przygotowuję tak, aby odwzorowywały sytuacje graniczne: wąskie korytarze,
+zmienne oświetlenie, ludzi wchodzących robotowi w drogę. Na co dzień
+korzystam z Robot Operating System w wersji drugiej, piszę w Cpp i Pythonie, a
+wyniki analizuję statystycznie w R. Kieruję zespołem symulacji, dbając o to, by
+każdy jego członek rozumiał cel testów, a nie tylko ich procedurę.
+Jestem osobą spokojną i odporną na stres – dobrze pracuję pod presją terminów,
+a sytuacje kryzysowe traktuję jako zadanie do rozwiązania. Lubię też dzielić się
+wiedzą; prowadziłem dziesiątki prezentacji konferencyjnych i szkoleń
+wewnętrznych.
+Moje oczekiwania finansowe wynoszą 19 000 zł brutto miesięcznie. Jestem gotów
+pracować w trybie hybrydowym i, jeśli wymagać tego będzie projekt,
+przeprowadzić się. Będę zaszczycony możliwością rozmowy.
+Z wyrazami szacunku
+Tomasz Kaczmarek

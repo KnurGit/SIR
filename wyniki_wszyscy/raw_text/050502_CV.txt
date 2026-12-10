@@ -1,0 +1,76 @@
+KONTAKT
+Lviv, Ukraina
+(przeprowadzka do Krakowa
+planowana)
++380 67 418 2290
+oksana.kovalenko.cv@ukr.net
+linkedin.com/in/okovalenko-slam
+DANE OSOBOWE
+Obywatelstwo: ukraińskie
+Data ur.: 1994-08-22
+Karta pobytu: w trakcie
+Prawo jazdy kat. B
+UMIEJĘTNOSCI
+V-SLAM / LiDAR SLAM (RTAB-Map,
+ORB-SLAM3, slam tolbox)
+Nav2 / navigation stack
+Pyhon
+C/Cpp
+Robotic Operating System 1/2
+OpenCv, Open3D, PCL
+Ubunut / Linux
+PyTorch, CUDA, Jetson Orin
+JĘZYKI
+ukraiński – ojczysty
+rosyjski – C2
+angielski – C1
+polski – B2 (certyfikat 2024)
+Oksana Kovalenko
+Inżynier percepcji i nawigacji autonomicznej
+Inżynier z 7-letnim doświadczeniem w autonomicznych robotach mobilnych.
+Specjalizuję się w lokalizacji, budowie mapy (SLAM), fuzji danych z lidaru,
+kamery i IMU oraz w planowaniu trasy. Pracowałam z robotami rolniczymi w
+terenie przy każdej pogodzie. Szukam pracy w Polsce w zespole budującym
+robota od podstaw.
+Doświadczenie
+Computer Vision / Perception Engineer — AgroVision Sp. z o.o.
+(zdalnie, Lublin)
+od 03.2022 – teraz
+Detekcja chwastów i rzędów roślin (YOLOv8, OpenCV) dla autonomicznego
+opryskiwacza.
+Przetwarzanie chmur punktów z LiDAR (PCL), segmentacja gruntu.
+Integracja z Robot Operating System 2, nody percepcji w Python.
+Nav2 – konfiguracja planerów i costmap dla robota polowego.
+Robotics Engineer — SkyField Robotics LLC, Kharkiv
+09/2019 - 02/2022
+SLAM 2D/3D dla rolniczego robota gąsienicowego (Cartographer, ORB-
+SLAM3).
+Fuzja GNSS-RTK + IMU + odometria (robot_localization, EKF).
+Testy terenowe na polach – prowadzenie kampanii testowych.
+Nawigacja z Nav2 i move_base (ROS1 Melodic → ROS 2 Foxy).
+Junior Software Developer — DataLab, Kharkiv
+2018.06 – 2019.08
+Przetwarzanie obrazu, Python, C plus plus.
+Wykształcenie
+Magister, Informatyka (Computer Science) – Kharkiv National
+University of Radio Electronics
+2016 – 2018
+Praca: „Wizualna odometria dla robota mobilnego w środowisku
+nieustrukturyzowanym”.
+Bakałarz, Inżynieria oprogramowania – KhNURE
+2012 – 2016
+Projekty
+AgriRover SLAM – mapa 3D sadu z lidaru Velodyne VLP-16, lokalizacja z
+dokładnością 5 cm.
+Row-follower – podążanie robota wzdłuż rzędów kukurydzy na podstawie
+kamery RGB.
+Publikacja: Kovalenko O., „Visual odometry in agricultural fields”,
+konferencja IEEE UkrCon 2019.
+Kursy i certyfikaty
+Self-Driving Cars Specialization (Coursera), 2020
+ROS2 Navigation – The Construct, 2021
+Certyfikat z języka polskiego B2 (Uniwersytet Jagielloński), 2024
+Dostępność
+Od zaraz zdalnie; praca na miejscu w Krakowie od 04/2027. 40 h tygodniowo.
+Wyjazdy terenowe – tak.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celach rekrutacji.

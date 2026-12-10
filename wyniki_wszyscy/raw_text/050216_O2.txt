@@ -1,0 +1,21 @@
+Od: Dorota Kaczmarek <dorota.kaczmarek@safedriveconsulting.example>
+Do: rekrutacja@navigator-projekt.example
+Data: 2026-09-19
+Temat: Opinia – Kamil Grabowski
+Dzień dobry,
+Nie jest mi łatwo pisać krytycznie o osobie, z którą spędziłam wiele godzin przy jednym
+projekcie, ale wolę przedstawić pełny obraz niż laurkę. Opinia dotyczy: Kamil Grabowski; moja
+rola we współpracy: starsza konsultantka nadzorująca jego projekty.
+Kamil jest pracowity, ale jego deklaracje dotyczące kwalifikacji wymagają sprostowania. Nie
+posiada certyfikatu inżyniera bezpieczeństwa funkcjonalnego – ukończył jedynie dwudniowe
+szkolenie wprowadzające do ISO 26262, po którym otrzymał zaświadczenie o uczestnictwie.
+Dokumentów bezpieczeństwa nie zatwierdzał samodzielnie; każda jego analiza była
+weryfikowana przeze mnie. W analizach HARA miał tendencję do pomijania scenariuszy
+związanych z błędnym użyciem systemu przez kierowcę.
+Podsumowując: Pan Kamil ma potencjał, ale na stanowisku wymagającym samodzielności i
+odpowiedzialności za bezpieczeństwo pojazdu rekomendowałabym ostrożność i dokładne
+sprawdzenie deklarowanych umiejętności podczas rozmowy technicznej.
+Pozdrawiam,
+Dorota Kaczmarek
+Senior Safety Manager | SafeDrive Consulting sp. z o.o.
+Okres współpracy: 05.2023 – 06.2026

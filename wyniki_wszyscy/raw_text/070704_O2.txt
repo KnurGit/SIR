@@ -1,0 +1,9 @@
+Opinia krytyczna – Julia Kamińska
+Treść opinii
+Julia jest dokładna podczas pomiarów, ale jej doświadczenie w
+projektowaniu złożonych układów jest jeszcze ograniczone. W
+nietypowych sytuacjach potrzebuje wsparcia bardziej
+doświadczonego projektanta. Zdarzało się rownież, że wyniki
+pomiarów były zapisane w różnych formatach. Warto rozwijać
+samodzielność w analizie schematów i stosować jeden standard
+dokumentowania testów.

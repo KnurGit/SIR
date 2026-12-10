@@ -1,0 +1,20 @@
+From: Ingrid Haugen <ingrid.haugen@fjordbotics.no>
+To: recruitment – mobile robot team
+Date: Wed, 4 Nov 2026 10:17 +0100
+Subject: Reference – Natalia Szymanska
+Hello,
+thank you for your request. I am the Engineering Manager at Fjordbotics AS and Natalia has been part of
+my team since August 2021. I can confirm the following facts.
+Natalia works as a Perception & Sensor Fusion Engineer. Her main responsibility is the inertial navigation
+and sensor fusion module of our inspection ROVs and AUVs. She is a reliable team member and her work
+is of good quality. She participates in sea trials roughly two to three times per year.
+Regarding availability: Natalia currently has a full-time permanent contract with us. She has informed me
+that she would like to reduce her hours at Fjordbotics to 60% from 2027 and continue working on the AUV
+project at least until its delivery in June 2027, so I understand she would only be available part-time for
+another employer during that period. Please clarify this directly with her.
+Please also note that our vehicles do not use the Nav2 stack – underwater navigation and guidance is
+implemented in our proprietary framework, and Natalia’s role is the state estimation part, not path
+planning. I cannot comment on her experience with ground robots.
+Best regards,
+Ingrid Haugen
+Engineering Manager, Fjordbotics AS

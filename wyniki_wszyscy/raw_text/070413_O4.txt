@@ -1,0 +1,25 @@
+Od:
+Do:
+Data:
+Temat:
+Igor Sadowski <igor.sadowski@poczta.example>
+rekrutacja@autonotech.example
+19-10-2026
+Opinia z hackathonu / współpracy
+Dzień dobry,
+znam Kacpra z hackathonu Autonomous Driving Challenge w 2022 roku, gdzie byliśmy w jednym
+zespole, a później współpracowaliśmy przy projekcie OffroadSeg jako współautorzy.
+Kacper ma bardzo dobrą intuicję w doborze architektur modeli i szybko prototypuje. Na hackathonie
+odpowiadał za model detekcji, ja za integrację, a trzeci członek zespołu za planowanie ruchu.
+Przy OffroadSeg podział pracy był mniej formalny. Kacper był pomysłodawcą i głównym autorem
+modelu, etykietowanie danych wykonaliśmy wspólnie z kilkoma wolontariuszami.
+Czasem trudno było ustalić z nim terminy, bo miał wiele projektów równolegle, ale ostatecznie
+projekt został opublikowany zgodnie z planem.
+Nie pracowałem z Kacprem w środowisku firmowym, więc moja opinia dotyczy wyłącznie projektów
+zewnętrznych. Pozdrawiam, Igor Sadowski.
+Dodam jeszcze, że Kacper jest osobą otwartą i życzliwą, chętnie pomagał uczestnikom hackathonu z
+innych zespołów, gdy mieli problemy ze sprzętem lub z konfiguracją środowiska. Dobrze wspominam
+tę współpracę.
+--
+Igor Sadowski
+Inżynier ML (freelancer)

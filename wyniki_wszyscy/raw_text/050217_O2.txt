@@ -1,0 +1,20 @@
+Navi4Agri sp. z o.o.
+Rzeszów, 16.10.2026
+Opinia o współpracy
+dotyczy: Zuzanna Pawlak
+okres współpracy: 09/2024 – obecnie
+Na prośbę zespołu rekrutacyjnego przekazuję swoją opinię o współpracy z kandydatką:
+Zuzanna Pawlak. Pracowaliśmy w jednym zespole, a ja występowałem w roli: mentor w
+zespole. Chcę być rzetelny, dlatego poza mocnymi stronami wskażę też problemy, które realnie
+utrudniały pracę.
+Zuzanna jest bardzo pracowita, ale jej samodzielność w pracy z PyTorchem jest dużo mniejsza,
+niż wynikałoby z określenia „ekspert” w CV. Przy problemach z uczeniem – eksplodujących
+gradientach, wyciekach pamięci na GPU czy błędach w funkcji straty – potrzebowała stałego
+wsparcia i często kopiowała rozwiązania z internetu bez zrozumienia. Kod przygotowywany
+przez nią w notatnikach Jupyter był trudny do przeniesienia na produkcję. Uważam, że jest
+dobrą juniorką, ale nie ekspertką.
+Nie chcę przekreślać jej kandydatury, jednak uczciwie muszę napisać, że w obecnej sytuacji
+nie powierzyłbym jej samodzielnie kluczowego modułu bez wsparcia bardziej doświadczonej
+osoby.
+Adrian Pawłowski
+Senior Data Scientist

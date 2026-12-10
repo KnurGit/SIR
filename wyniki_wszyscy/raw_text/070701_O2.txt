@@ -1,0 +1,6 @@
+Opinia krytyczna – Adam Kowalski
+Tresc opinii
+Adam ma mocne podstawy techniczne, jednak zdarzało mu się zbyt długo samodzielnie analizować
+problem, zanim poprosił o konsultacje. Czasami dokumentacja zmian była uzupełniana dopiero po
+testach, co utrudniało odtworzenie kolejnych kroków. Powinien dokładniej planować czas integracji
+komponentów. W większym zespole warto ustalić regularne punkty kontroli postępów.

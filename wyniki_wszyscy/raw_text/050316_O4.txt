@@ -1,0 +1,36 @@
+Od:
+Do:
+Temat:
+Data:
+mgr Ireneusz Walczak <i.walczak@firma-robotyka.pl>
+rekrutacja-amr@projekt.edu.pl
+Opinia o kandydacie: Magdalena Wrona
+11.11.2026
+Dzień dobry,
+Opinia dotyczy osoby: Magdalena Wrona, która w okresie od 1.2026 do chwili obecnej pracowała w
+firmie NaviTech S.A. Moja rola w tamtym czasie: kierownik projektu. Mam wyrobione zdanie o pracy
+tej osoby, choć nie wszystkie obszary obserwowałem w równym stopniu, dlatego proszę traktować ją
+jako opinię cząstkową.
+Zadania powierzone jej w projekcie „Automatyczne testy regresji w pytes” (zestaw testów węzłów
+ROS 2 uruchamianych po każdej zmianie w repozytorium) były wykonywane na poziomie zgodnym z
+oczekiwaniami. Nie były to jednak zadania wymagające rozwiązań wykraczających poza przyjęte
+standardy, więc trudno mi ocenić, jak ona poradziłaby sobie z problemem nietypowym.
+W dokumentach aplikacyjnych Magdalena wskazuje, że kierowała projektem „Stanowisko HIL do
+testów sterownika”. W mojej ocenie była to rola wykonawcy wybranych zadań, a decyzje
+organizacyjne podejmował kierownik projektu. Mogło tu dojść do nieporozumienia w nazewnictwie
+ról, ale chciałem to wyraźnie zaznaczyć.
+Do mocnych stron zaliczyłbym to, że Magdalena spokojnie i systematycznie podchodzi do awarii i
+szybko znajduje przyczynę. Z drugiej strony zdarza się jej pomijać szczegóły, przez co potrzebne
+były poprawki. Podczas jednego z testów terenowych Magdalena pracowała poprawnie, choć
+potrzebowała wsparcia przy diagnozie usterki, której nie potrafiła jednoznacznie zlokalizować.
+Łączny staż zawodowy tej osoby oceniam na 4 lata, choć w dokumentach morze to wyglądać nieco
+inaczej. Wydaje mi się też że Magdalena sprawdza się lepiej w obszarze: Inżynier danych i symulacji
+niż w roli: Inżynier integracji i testów, co warto wziac pod uwagę.
+Nie mam podstaw, by jednoznacznie polecić lub odradzić tę osobę. Wiele zależy od zespołu i
+zakresu obowiązków: przy jasno określonych zadaniach Magdalena sprawdzi się dobrze, przy
+większej autonomii potrzebny będzie nadzór. Opinię wystawiam 11.11.2026 na prośbę
+zainteresowanej. Kontakt: +48736898134.
+Pozdrawiam,
+mgr Ireneusz Walczak
+kierownik projektu
+tel. +48736898134

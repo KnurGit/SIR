@@ -1,0 +1,49 @@
+Joanna Kalinowska
+joanna.kalinowska@example.org
++48519000116
+Katowice
+12 listopada 2026
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Aplikacja na stanowisko inżyniera safety i zgodności (ISO 13849 /
+ISO 25119)
+Szanowni Państwo,
+Ogłoszenie wymienia ISO 13849 i ISO 25119, czyli dwie normy, które
+znam dziś słabiej niż ISO 26262. Z tą ostatnią pracowałam sześć lat w
+motoryzacji, a od września 2025 roku zajmuję się bezpieczeństwem
+maszyn polowych w Carpathia Systems w Katowicach. Piszę mimo tej
+różnicy, bo z ogłoszenia wynika, że projekt robota rolniczego dopiero się
+zaczyna i analiza zagrożeń dla całej maszyny będzie powstawać razem z
+nim.
+W Nova Automotive Systems przygotowywałam analizy Hazard Analysis
+and Risk Assessment, FMEA i FTA dla sterowników układów
+kierowniczych o poziomah od ASIL B do ASIL D. Najważniejszym
+projektem była koncepcja bezpieczeństwa wspomagania kierownicy:
+napisałam wymagania FSR i TSR, zbudowałam drzewa błędów dla
+sterownika ASIL D i przygotowałam materiały do audytu klienta, który
+zakończył się bez niezgodności głównych.
+Liczyłam też metryki sprzętowe SPFM i LFM, najpierw w Excelu a później
+w prostych skryptach w Pythonie, żeby nie przeliczać wszystkiego ręcznie
+po każdej zmianie schematu.
+W Carpathia Systems robię analizę Hazard Analysis and Risk Assessment
+dla modułu napędu robota polowego i wstępnie przypisuję poziomy PL.
+Wymagania bezpieczeństwa prowadzę w Polarionie i pilnuję , żeby każde
+miało przypisany test, a każdy test aktualny wynik. To mało widowiskowa
+praca, ale bez niej safety case rozsypuje się przy pierwszej większej
+zmianie. Szybko zobaczyłam też, że maszyna w polu to inny świat niż
+samochód na drodze: inne są scenariusze zagrożeń, inni ludzie stoją obok
+i inaczej wygląda kontrola operatora nad sytuacją.
+ISO 13849 poznaję pod opieką starszego inżyniera safety, a w 2025 roku
+ukończyłam szkolenie „ISO 13849 w praktyce”. ISO 25119 czytam teraz
+obok ISO 26262 i zapisuję, które pojęcia mają odpowiedniki (wiele ma, ale
+nie wszystkie). ASIL i AgPL wyglądają podobnie, więc każde takie
+przeniesienie sprawdzam w tekście normy, zanim wpiszę je do analizy.
+W Panstwa zespole moglabym wziac na siebie analize zagrozen dla
+calego robota, definicje funkcji bezpieczenstwa i sledzenie wymagan az
+do testow. Na spotkaniach czesto pytam o zalozenia, zanim zapadnie
+decyzja, a na testy w terenie chce przyjezdzac regularnie, bo tej praktyki
+mam najmniej. Pierwsza liczba, ktora chcialabym u Panstwa poznac, to
+odsetek wymagan bezpieczenstwa bez przypisanego testu, bo od niej
+zalezy, czym zajme sie najpierw.
+Z poważaniem,
+Joanna Kalinowska

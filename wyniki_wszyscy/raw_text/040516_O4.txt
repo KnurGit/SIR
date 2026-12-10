@@ -1,0 +1,16 @@
+Opinia o Patrycji
+28.10.2026
+Jako lider działu, który na co dzień korzysta z infrastruktury przygotowanej przez
+Patrycję, mogę powiedzieć, że jej praca znacząco ułatwiła nam życie. CI wyłapuje błędy
+kompilacji zanim trafią na pojazd, a wyszukiwarka nagrań rosbag oszczędza nam
+mnóstwo czasu przy analizie przejazdów.
+Z drugiej strony Patrycja ma dość stanowcze zdanie na temat tego, jak powinny
+wyglądać repozytoria i procesy, i nie zawsze konsultuje zmiany. Kilka razy nowe reguły
+w pre-commit czy CI zablokowały nam pracę tuż przed testami, bo zostały
+wprowadzone bez uprzedzenia. Po rozmowie zaczęła ogłaszać zmiany z wyprzedzeniem.
+Ogólnie współpraca jest dobra, ale wymaga ustalenia zasad komunikacji. Pod względem
+technicznym jest solidna, choć nie wszystkie jej rozwiązania są optymalne.
+Dodam, że Patrycja zawsze odpisuje szybko, gdy coś przestaje działać, i nie zostawia
+problemów bez rozwiązania.
+Tymon Kowalczuk
+lider działu Planning, „WarsAuto”

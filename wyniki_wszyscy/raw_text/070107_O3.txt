@@ -1,0 +1,27 @@
+OPINIA / REFERENCJE ZAWODOWE
+Opinia ograniczona do wspólnych zadań
+Osoba oceniana: Gabriela Maj
+Autor opinii: Andrzej Domański, osoba odpowiedzialna za testy i dokumentację (fikcyjnie)
+Moja współpraca z Gabriela Maj miała ograniczony zakres i dotyczyła głównie obszaru projektu
+„Migracja interfejsu czujników”. Nie byłem bezpośrednim przełożonym tej osoby. Z dostępnych mi
+informacji wynika, że w omawianym czasie zakres prac obejmował ułożenie adapterów pomiędzy
+dwiema wersjami sterownika LiDAR i zestawem symulacyjnych testów. W codziennych kontaktach
+widziałem poprawną strukturę repozytorium, ale nie uczestniczyłem w pracach nad samą strategią
+interfejsów. Wspominam ten kontekst, ponieważ ocena zdolności do pracy przy robotach AMR
+powinna rozróżniać kompetencje bezpośrednio obserwowane od informacji uzyskanych z drugiej ręki.
+Zasadniczo kontakt odbywał się przez krótkie przeglądy wyników, zadania w systemie zgłoszeń i
+wymianę informacji o zmianach. Zdarzały się momenty, kiedy brakowało danych do jednoznacznej
+oceny, lecz nie zawsze był to błąd pojedynczej osoby. Kandydatka potrafiła przedstawić założenia
+robocze i zaproponować późniejszą weryfikację. Nie mam jednak podstaw, by samodzielnie potwierdzić
+wszystkie deklaracje dotyczące Monitor stanu floty. Część zadań realizował cały zespół, a autorstwo
+poszczególnych decyzji należałoby sprawdzić w protokołach przeglądu.
+Moja końcowa opinia pozostaje neutralna. Dostrzegam przydatne doświadczenie w temacie ROS 2,
+C++20, diagramy komponentów, testy kontraktowe i cykl życia węzłów, ale skala samodzielności
+wymaga dodatkowego potwierdzenia. W rozmowie rekrutacyjnej warto poprosić o omówienie
+konkretnego dokumentu oraz o wskazanie, jak kandydatka reagowała na krytyczne wyniki testów.
+Równocześnie nie należy wyciągać daleko idących wniosków z faktu, że nie uczestniczyłam w każdym
+etapie projektu.
+Andrzej Domański, osoba odpowiedzialna za testy i dokumentację (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

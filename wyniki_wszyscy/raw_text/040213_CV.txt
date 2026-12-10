@@ -1,0 +1,75 @@
+Monika Brzoza
+Inżynier Safety / ISO 26262
+Wrocław | ur. 1988 | kandydat13@example.com | tel. 000 040 213
+Kontakt i języki
+polski: ojczysty; angielski: C1;
+niemiecki: B2
+Certyfikacja
+ISO 26262: TÜV Functional Safety
+Engineer; ISTQB Foundation;
+IPC-A-610: nie. Prawo jazdy: B;
+SEP: brak; UAV: brak; aktualny
+kurs pierwszej pomocy: tak.
+Forma współpracy
+Preferowana współpraca: umowa o
+pracę; oczekiwania 22500 PLN
+brutto miesięcznie. Wymiar 1/1;
+model hybrydowy. Dostępność od
+01.12.2026, okres wypowiedzenia
+2 tygodnie. Wyjazdy Europa: do 6
+dni w miesiącu. Relokacja: tak.
+Własny samochód: tak; ważny
+paszport: tak. Praca zmianowa:
+nie; dyżury weekendowe: nie;
+nadgodziny: okazjonalnie.
+Warunki realizacji zadań
+Deklaracja warunków pracy:
+aktualne badania medycyny
+pracy; praca w terenie możliwa.
+Ograniczenia ruchowe: brak;
+prawidłowe rozróżnianie barw: tak.
+Choroba lokomocyjna: brak.
+Maksymalny dźwigany ciężar: 15
+kg. Lęk wysokości: nie;
+klaustrofobia: nie; nadwrażliwość
+na hałas: nie. Dopuszczenie do
+pracy na wysokości: nie; alergie
+środowiskowe: brak
+deklarowanych.
+Profil zawodowy
+Chcę dołączyć do UGV na etapie definiowania architektury. Pozwala to
+uzgadniać zachowanie w sytuacjach błędowych przed implementacją oraz
+jasno rozdzielać odpowiedzialność między sprzętem, oprogramowaniem i
+operatorem. Certyfikat ISO 26262: TÜV Functional Safety Engineer.
+Odpowiedzialność w projektach
+2013-01 - obecnie | Bezpieczny Tor | senior. Prowadzę warsztaty
+identyfikacji zagrożeń i kontrolę powiązań między wymaganiem a
+dowodem testowym. Wcześniej analizowałam awarie sterowników dla
+projektów automotive.
+2012.03 - 12/2012 | Analiza Układu | poprzedni etap praktyki zawodowej.
+Zadania pomocnicze przy dokumentacji i uruchomieniach. Łączny staż
+obejmuje także wcześniejsze stanowiska: 13 lat, w tym 5 w robotyce.
+Analiza przypadku
+W projekcie Bezpieczny Przejazd uporządkowałam scenariusze utraty
+komunikacji i niezamierzonego ruchu. Powiązałam je z wymaganiami dla
+nadzoru napędu i planem weryfikacji. Lista otwartych kwestii była
+aktualizowana po każdej zmianie architektury, a nie dopiero przed
+końcowym odbiorem.
+Metody pracy
+Metody: HARA, FMEA, FTA, FMEDA. C++ 2/5; Python 3/5; ROS 2 2/5; Linux
+2/5; embedded 3/5; sterowanie 3/5; wizja, SLAM i fuzja 2/5. Narzędzia
+używane w projektach: HARRA. CAD: brak, poziom 1/5. PCB: brak. Metody
+safety: HARA, FMEA, FTA, FMEDA.
+Kwalifikacje akademickie
+Politechnika Wrocławska | magister inżynier, automatyka i robotyka |
+2007-2012. Studia ukończone; średnia 4.0. Dyplom z analizy
+niezawodności układu sterowania. Późniejsze szkolenia obejmowały
+śledzenie wymagań i przygotowanie materiałów do przeglądu
+bezpieczeństwa.
+Osiągnięcia zawodowe
+Wdrożenia produkcyjne: 5; publikacje: 1; patenty: 0; open source: brak.
+Największy zespół: 12 osób. Domeny: automotive, robotyka przemysłowa.
+Doświadczenie poligonowe: tak. Portfolio:
+https://example.com/portfolio/040213.
+ID 040213 | CV | dane syntetyczne do ćwiczenia
+1

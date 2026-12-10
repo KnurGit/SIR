@@ -1,0 +1,87 @@
+Curriculum Vitae
+Paweł Dąbrowski
+Kraków · p.dabrowski@wp.pl · +48 682 365 328
+PODSUMOWANIE Konstruktor mechanik z 9 lat doswiadczenia w projektach robotyki mobilnej (AMR/AGV).
+ZAWODOWE Specjalizacja: mechanika. Poziom ekspercki: analizy MES. Szukam roli w zespole projektowym, w
+ktorym będę mógł łączyć praktykę inżynierską z pracą zespołową. Rola alternatywna: Inżynier
+elektroniki i systemów wbudowanych.
+DOŚWIADCZENIE Starszy inżynier, Mobilna Fabryka Sp. z o.o. Kraków
+ZAWODOWE 04/2023 – obecnie
+(cid:127) Obudowa modułu LiDAR: konstrukcja obudowy z tłumieniem drgań i dostępem serwisowym oraz
+wydruk prototypów w druku 3D
+(cid:127) Analiza wytrzymałościowa ramy: symulacje MES w Ansys i optymalizacja masy konstrukcji o
+12%.
+Specjalista, Aerotronik Sp. z o.o. Kraków
+11.2018 – 04/2022
+(cid:127) Dobor napędu pojazdu: obliczenia momentu i mocy oraz dobór silników BLDC i przekładni dla
+pojazdu o masie 80 kg.
+(cid:127) Chwytak do palet: konstrukcja mechanizmu podnoszącego z siłownikiem liniowym oraz
+dokumentacja CAD do produkcji
+PROJEKTY Obudowa modułu LiDAR
+INŻYNIERSKIE (cid:127) Rola: wykonawca. Konstrukcja obudowy z tłumieniem drgań i dostępem serwisowym oraz wydruk
+prototypów w druku 3D.
+Analiza wytrzymałościowa ramy
+(cid:127) Rola: wykonawca. Symulacje MES w Ansys i optymalizacja masy konstrukcji o 12%.
+Dobór napędu pojazdu
+(cid:127) Rola: lider projektu. Obliczenia momentu i mocy oraz dobór silników BLDC i przekladni dla
+pojazdu o masie 80 kg.
+Chwytak do palet
+(cid:127) Rola: wykonawca. Konstrukcja mechanizmu podnoszącego z siłownikiem liniowym oraz
+dokumentacja CAD- do produkcji.
+WYKSZTAŁCENIE Politechnika Wrocławska, kierunek: Mechatronika
+ukończone Jun 2018
+(cid:127) Studia i stopnia (inżynier). Praca dyplomowa z zakresu: mechanika.
+UMIEJĘTNOŚCI ROS 2 ★★★☆☆
+TECHNICZNE
+Linux i narzędzia developerskie ★★★★☆
+CAD / SolidWorks ★★★★★
+Elektronika i systemy wbudowane (STM32, PCB) ★★★☆☆
+Testowanie i diagnostyka ★★★☆☆
+Narzędzia dodatkowe: SolidWorks, modelowanie 3D, analiza MES (Ansys), druk 3D, tolerancje i
+pasowania, dobór napędów.
+DOŚWIADCZENIE Projekty ukończone
+APLIKACYJNE
+AMR/AGV
+Wdrożenia ROS 2
+Integracje sprzęt–software
+SLAM / percepcja
+Prototypy PCB
+Projekty CAD zrealizowane
+Udokumentowane testy
+14
+średnie
+średnie
+zaawansowane
+zaawansowane
+średnie
+średnie
+średnie
+SZKOLENIA I (cid:127) Szkolenie ROS 2 – w trakcie
+UPRAWNIENIA (cid:127) Kurs CAD – w trakcie
+(cid:127) Szkolenie BHP – ukończone (2021)
+(cid:127) Certyfikat ISTQB Foundation – w trakcie
+JĘZYKI (cid:127) polski (ojczysty)
+(cid:127) angielski C1
+(cid:127) hiszpański A2
+DOSTĘPNOŚĆ I Dostępne godziny tygodniowo
+INFORMACJE
+Możliwy start
+DODATKOWE
+Forma współpracy
+Praca w laboratorium
+Testy terenowe
+Wyjazdy
+Ograniczenia
+30 h
+26-12-26
+część etatu
+tak, po uzgodnieniu terminów
+tak
+nie
+wymagam stanowiska z ergonomicznym fotelem i drugim
+monitorem
+MOCNE STRONY (cid:127) Komunikacja techniczna
+(cid:127) Samodzielność
+(cid:127) Adaptacyjność
+PORTFOLIO I (cid:127) github.com/pdabrowski
+PUBLIKACJE (cid:127) Repozytorium projektu zespołowego AMR na GitLabie

@@ -1,0 +1,19 @@
+Grzegorz Krawiec
+inżynier, współpracownik z FieldTest Robotics
+3.11.2026
+OPINIA
+dotyczy: Dawid Wójcik
+Pracuję z Dawidem od dwóch lat w jednym zespole i niestety mam wobec jego dyspozycyjności
+poważne zastrzeżenia. W CV deklaruje on gotowość do długich wyjazdów terenowych i posiadanie
+prawa jazdy, jednak w praktyce nie posiada żadnego prawa jazdy, o czym wiem, bo od dwóch lat
+zawożą go na miejsce testów koledzy. Gdy planowaliśmy kilkutygodniowy wyjazd do klienta,
+odmówił, zasłaniając się obowiązkami rodzinnymi, a wcześniej odmawiał też wszystkich wyjazdów
+dłuższych niż dwa dni.
+Niejednokrotnie wycofywał się z testów w weekendy, mimo wcześniejszych ustaleń. W pracy w
+terenie jest mało odporny na trudne warunki pogodowe: kilkukrotnie przerywał testy z powodu
+deszczu, a sprzęt trzeba było zabezpieczać za niego.
+Nie kwestionuję jego wiedzy o ROS 2 i diagnostyce, w laboratorium sprawdza się dobrze. Do zadań
+wymagających mobilności i elastyczności czasowej nie nadaje się jednak, a wymagało to ode mnie
+już kilku zmian w harmonogramie. W projekcie robota terenowego jest to istotne ograniczenie, o
+którym chciałbym uprzedzić potencjalnego pracodawcę.
+— Grzegorz Krawiec

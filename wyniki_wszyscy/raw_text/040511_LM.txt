@@ -1,0 +1,32 @@
+Mateusz Górski
++48 503 551 802
+mateusz.gorski.dev@example.com
+ur. 12.06.2006
+Rzeszów, 31.10.2026
+Cześć / Dzień dobry,
+mam na imię Mateusz, mam 22 lata i studiuję informatykę na Politechnice Rzeszowskiej.
+Chciałbym dołączyć do zespołu jako inżynier symulacji. Wiem, że to może brzmieć dziwnie, bo
+moje doświadczenie to głównie gry, ale uważam, że symulator pojazdu i gra wyścigowa mają
+ze sobą dużo wspólnego – w obu przypadkach trzeba zbudować świat, fizykę pojazdu, czujniki i
+sprawić, żeby wszystko działało płynnie w czasie rzeczywistym.
+Od czterech lat robię gry w Unity. Opublikowałem pięć gier, które łącznie pobrano około 3000
+razy, i brałem udział w kilku game jamach. Najbardziej związany z robotyką jest mój projekt
+symulatora robota w Unity z ML-Agents, w którym robot uczy się omijać przeszkody metodą
+uczenia ze wzmocnieniem. Przy tym projekcie pierwszy raz zetknąłem się z tematem symulacji
+czujników, np. raycastów udających LiDAR-a. Bardzo mnie to wciągnęło.
+Programuję głównie w C# i Pythonie, w Pythonie czuję się pewnie i pisałem w nim m.in. bota
+na Discorda. Wiem, że w robotyce standardem jest ROS i symulatory takie jak Gazebo czy
+CARLA, których jeszcze nie znam, ale szybko się uczę nowych narzędzi. Myślę, że mógłbym np.
+przygotować wizualizacje albo prototyp symulatora w Unity, który łączyłby się z ROS-em przez
+ROS-TCP-Connector.
+Jestem osobą bardzo otwartą i łatwo nawiązuję kontakty, na game jamach zawsze szybko
+dogadywałem się z nowymi ludźmi. Mogę pracować ok. 12 godzin tygodniowo, najchętniej
+zdalnie, bo na co dzień dojeżdżam z Łańcuta. W weekendy mam czas i mógłbym jechać na
+zawody, natomiast w czasie sesji mam niestety mniej czasu.
+Chciałbym też podkreślić, że nie boję się pracy ponad program studiów – wszystkiego, co
+umiem z gier, nauczyłem się sam, z dokumentacji, tutoriali i na game jamach. Z robotyką chcę
+zrobić tak samo, tylko tym razem z pomocą doświadczonych osób z zespołu.
+Dzięki za przeczytanie! Mój telefon: 503 551 802, a gry można zobaczyć na moim profilu
+itch.io.
+Pozdrawiam
+Mateusz Górski

@@ -1,0 +1,24 @@
+AGH w Krakowie
+al. Mickiewicza 30, 30-059 Kraków
+Opinia o dr inż. Natalii Sikorze
+Kraków, 21 października 2026
+Na prośbę dr inż. Natalii Sikory przedstawiam informacje o jej pracy w Katedrze Automatyki
+i Robotyki AGH , gdzie w latach 2019–2021 była zatrudniona jako asystent naukowy w kiero‐
+wanym przeze mnie projekcie badawczym. Wcześniej przygotowała w katedrze rozprawę
+doktorską.
+Projekt dotyczył autonomicznej nawigacji pojazdu w sadzie gdzie odbiór GNSS pod koronami
+drzew jest zawodny. Dr Sikora odpowiadała za moduł percepcji: wykrywanie pni i rzędów
+drzew w chmurze punktów oraz ocenę przejezdności międzyrzędzi. Badania terenowe prowa‐
+dziliśmy w sadzie doświadczalnym w dwu- lub trzydniowych turach. Z projektu powstały
+cztery publikacje w czasopismach i na konferencjach IEEE; w trzech z nich była pierwszą au‐
+torką.
+Poza pracą badawczą prowadziła zajęcia laboratoryjne z przetwarzania obrazów dla studentów
+drugiego roku. Pracowała w dużej mierze samodzielnie i preferowała kontakt pisemny. Na se‐
+minariach katedralnych zabierała głos przede wszystkim w sprawach związanyh z własną pra‐
+cą, a w dyskusjach metodologicznych trzymała się swojego stanowiska do czasu, gdy wyniki
+eksperymentów wskazywały inaczej.
+We wrzesniu 2021 roku zakonczyla prace w katedrze i przeszla do przemyslu. Projekt zostal
+rozliczony w terminie, a opracowany przez nia kod modulu percepcji wykorzystywalo pozniej
+dwoch doktorantow.
+prof. dr hab. inż. Krzysztof Głowacki
+Profesor, Katedra Automatyki i Robotyki

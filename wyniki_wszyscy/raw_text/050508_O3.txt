@@ -1,0 +1,15 @@
+Podkarpackie Centrum Automatyki Sp. z o.o. · ul. Warszawska 220, 35-205 Rzeszów
+Rzeszów, 04.11.2026
+Zaświadczenie o odbyciu stażu wraz z opinią
+Zaświadczam, że Pan Kacper Mazur odbył w naszej firmie płatny staż w Dziale Badań i Rozwoju w
+okresie od 2 czerwca 2025 r. do 12 września 2025 r., w wymiarze 40 godzin tygodniowo.
+W trakcie stażu stażysta uczestniczył w testach funkcjonalnych wózka AGV, przygotowywał proste
+skrypty w języku Python do konwersji i wizualizacji logów, a także wspierał techników przy montażu
+wiązek przewodów i czujników. Zadania wykonywał poprawnie. Wymagał nadzoru przy pracach na
+stanowisku z zasilaniem 48 V oraz przy dokumentowaniu testów – raporty bywały niekompletne.
+Stażysta był punktualny, komunikatywny i chętny do nauki, dobrze współpracował z zespołem
+technicznym. Stażysta nie pracował z oprogramowaniem ROS – w naszym AGV wykorzystujemy
+sterownik PLC i własny system nawigacji. Firma nie zawierała z Panem Kacprem innej umowy niż
+umowa stażowa.
+mgr inż. Dorota Wójcik
+Kierownik Działu R&D, opiekun stażu

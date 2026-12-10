@@ -1,0 +1,25 @@
+Szymon Wolski
+REKOMENDACJA ZAWODOWA
+Marta Bielak | kierowniczka prac
+Poznań, 10 listopada 2026 r.
+Osoba, której dotyczy rekomendacja: Szymon Wolski. Współpraca obejmowała prace zespołu
+Zespół Kierunek. Znam zakres obowiązków kandydata z przeglądów i odbiorów, a poniższa
+opinia dotyczy zakończonego etapu projektu. Szymon rozłożył niejasne zadanie integracyjne
+na trzy mniejsze dostawy z osobnymi kryteriami odbioru. Każda osoba wiedziała, od kogo
+otrzymuje dane i jak zgłosić problem. Pomogło to uniknąć kilkudniowego oczekiwania na
+kompletne podsystemy.
+W opisie projektu kandydat podaje: „W programie Szlak-Plus podzieliłem integrację na
+kontrakty danych i scenariusze odbioru. Przygotowałem plan zależności między elektroniką,
+nawigacją i testami. Gdy opóźnił się sensor, zespół korzystał z odtwarzanych nagrań, a
+ograniczenia demonstracji zostały zapisane w protokole.”. Zwracam uwagę na powiązanie
+wykonanej pracy z możliwością sprawdzenia jej przez kolejną osobę. W zespole budującym
+pojazd liczy się również to, czy rezultat można przekazać do integracji i opisać jego
+ograniczenia.
+Pozytywnie oceniam sposób dzielenia się informacją o problemie i doprowadzenie poprawki
+do stanu możliwego do sprawdzenia. Współpraca nie kończyła się na wysłaniu pliku:
+pojawiało się także wyjaśnienie, co się zmieniło i jak to skontrolować. To zachowanie jest dla
+mnie podstawą rekomendacji do kolejnego projektu.
+Marta Bielak
+kierowniczka prac
+040218 | Materiał syntetyczny do ćwiczenia SIR
+1

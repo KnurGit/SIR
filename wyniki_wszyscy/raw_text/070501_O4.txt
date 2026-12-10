@@ -1,0 +1,46 @@
+Katarzyna W(cid:243)jcik
+Koordynatorka projektu
+Krak(cid:243)w, 3 listopada 2026
+Opinia dotycz¡ca wsp(cid:243)“pracy z Januszem Ba«k¡
+Opinia neutralna
+Janusz Ba«ka uczestniczy“ w projekcie obejmuj¡cym opracowanie prototypu urz¡-
+dzenia z elementami automatyki i przetwarzania danych. Wsp(cid:243)“pracowa“am z nim w
+ramach koordynacji prac zespo“u, dlatego mia“am mo»liwo–¢ obserwowania sposobu
+realizacji powierzonych mu zada«, komunikacji z innymi osobami oraz podej–cia do
+problem(cid:243)w technicznych.
+Kandydat prezentuje siƒ jako osoba o bardzo szerokich zainteresowaniach informa-
+tycznych. W rozmowach dotycz¡cych projektu czƒsto wskazywa“ na swoje do–wiadczenie
+w zakresie programowania, elektroniki oraz sztucznej inteligencji. Wymienia“ technolo-
+gie takie jak C++, Python, Java, ROS2, Docker i TensorFlow. Nie wszystkie z tych
+technologii by“y jednak wykorzystywane w projekcie, dlatego nie mogƒ potwierdzi¢ po-
+ziomu jego znajomo–ci ka»dej z nich.
+W trakcie realizacji projektu Janusz odpowiada“ miƒdzy innymi za przygotowanie
+czƒ–ci dokumentacji technicznej oraz konsultowanie sposobu komunikacji pomiƒdzy mo-
+du“ami. Bra“ udzia“ w spotkaniach zespo“u i przedstawia“ propozycje dotycz¡ce optyma-
+lizacji przep“ywu danych. Niekt(cid:243)re z jego pomys“(cid:243)w wymaga“y dodatkowego om(cid:243)wie-
+nia, poniewa» przedstawia“ je przy u»yciu nietypowych okre–le«, takich jak kwantowa
+agregacja danych, dynamiczna hipersegmentacja proces(cid:243)w czy adaptacyjna translacja
+wieloobiektowa.
+Wsp(cid:243)“praca z Januszem przebiega“a bez powa»niejszych kon(cid:29)ikt(cid:243)w. Zwykle by“ do-
+stƒpny podczas zaplanowanych spotka«, cho¢ zdarza“o siƒ, »e potrzebowa“ przypomnie-
+nia o terminach przekazania dokumentacji. W sytuacjach problemowych chƒtnie przed-
+stawia“ w“asne propozycje, jednak nie zawsze by“y one poparte wynikami test(cid:243)w lub
+odpowiedni¡ dokumentacj¡.
+Z punktu widzenia organizacji pracy Janusz najlepiej odnajdywa“ siƒ w zadaniach, w
+kt(cid:243)rych mia“ mo»liwo–¢ samodzielnego opracowania koncepcji rozwi¡zania. Przy zada-
+niach wymagaj¡cych –cis“ej wsp(cid:243)“pracy z innymi specjalistami konieczne by“o czasami
+doprecyzowanie zakresu jego odpowiedzialno–ci. Nie traktujƒ tego jako jednoznacznej
+wady, poniewa» podobne sytuacje wystƒpowa“y r(cid:243)wnie» u innych cz“onk(cid:243)w zespo“u.
+1
+Nie mia“am mo»liwo–ci sprawdzenia jego umiejƒtno–ci w zakresie projektowania za-
+awansowanych algorytm(cid:243)w autonomicznej nawigacji ani samodzielnego tworzenia roz-
+budowanych aplikacji w C++. Nie mogƒ zatem potwierdzi¢ wszystkich informacji przed-
+stawionych przez niego w dokumentach aplikacyjnych.
+Podsumowuj¡c, Janusz wnosi do zespo“u wiele pomys“(cid:243)w i wykazuje zainteresowanie
+nowoczesnymi technologiami. Jednocze–nie jego kompetencje w poszczeg(cid:243)lnych obsza-
+rach powinny zosta¢ dok“adniej zwery(cid:28)kowane. Proponujƒ uwzglƒdni¢ go w dalszym
+etapie rekrutacji, pod warunkiem przeprowadzenia praktycznej oceny umiejƒtno–ci oraz
+ustalenia konkretnego zakresu obowi¡zk(cid:243)w.
+Z powa»aniem,
+Katarzyna W(cid:243)jcik
+2

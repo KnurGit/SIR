@@ -1,0 +1,87 @@
+KONTAKT
+Wiek
+27 lat
+Lokalizacja
+Kraków, Polska
+Adres e-mail
+lukasz.nowakowski.gp@outlook.com
+Telefon
+502 998 112 /
+(+48)502-998-112
+Portfolio
+https://portfolio.gamedev.pl/02
+III. KOMPETENCJE TWARDE
+Główne środowisko
+pracy: Unity (w projektach
+także: Untiy 3D, silnik Unity,
+Unity Engine 2022 LTS)
+Programowanie: C-sharp,
+CPP, HLSL / ShaderGraph
+Oprogramowanie
+graficzne: Blender
+Matematyka 3D: 4 / 5
+Fizyka: 4 / 5
+Shadery: 3 / 5
+Optymalizacja: 4 / 5
+CI/CD: 3 / 5
+Wersjonowanie: 4 / 5
+Architektura: 4 / 5
+AI w grach: 4 / 5
+IV. PSYCHOMETRIA I STYL
+PRACY ZESPOŁOWEJ
+Wielka Piątka – cechy
+osobowości (1-5):
+Otwartość: 4 / 5 |
+Ugodowość: 4 / 5 |
+Sumienność: 4 / 5 |
+Ekstrawersja: 3 / 5 |
+Neurotyczność: 3 / 5 |
+Odporność na stres: 3 / 5
+Komunikacja: Analityczny
+Stosunek do krytyki:
+Konstruktywne
+Wolę pracować w
+zespole: Średni AA
+Języki komunikacji: PL,
+EN.
+ŁUKASZ NOWAKOWSKI — Curriculum Vitae
+Nr ID: 050102 — Stanowisko docelowe: Gameplay Programmer (GP) — Status
+zawodowy: Freelancer
+I. PODSUMOWANIE ZAWODOWE I DOROBEK
+Zaawansowane programowanie niskopoziomowych shaderów HLSL (5/5) oraz pełna
+automatyzacja CI/CD w Jenkinsie.
+Główny gatunek: Platformówka
+Staż w branży: 3,5 lat
+Tytuły komercyjne: 2
+Gry niezależne (Indie): 8
+Największy zespół: 18 os.
+Średnia Metacritic: 7,8/10
+Hity Top 100: nie
+Nagrody: nie
+Zatrudnienie: obecne/ostatnie studio: maj 2022 - teraz; poprzedni projekt: 2020-09 do
+2022/04
+II. DOSTĘPNOŚĆ, FINANSE I BHP
+Forma współpracy: B2B
+Tryb pracy: Zdalnie (CET)
+Chęć relokacji: nie
+Akceptacja crunchu: 3 / 5
+Wypowiedzenie: 0 miesięcy
+Dostępność: 12 miesięcy
+Oczekiwania płacowe: 13 000,00 zł netto/mies.
+Sprzęt własny: tak
+Stan wzroku: Brak
+Kręgosłup: 2 / 5
+Cieśń nadgarstka: 2 / 5
+Lęki / fobie: Wysokości
+Schorzenia przewlekłe: 1 / 5
+Fotosensywność w testach: nie
+Ograniczenia NDA: Brak
+Wymagania ergonomiczne: Biurko regulowane elektrycznie (stand-up desk).
+V. EDUKACJA I CERTYFIKATY
+Wykształcenie: Inżynier
+Kierunek: Informatyka i Ekonometria
+Uczelnia branżowa GameDev: tak
+Certyfikat (silnik / metodologia): Unity
+Cert. graficzny: Brak
+Szkolenia VR/AR: tak
+Szkolenia z bezpieczeństwa i accessibility gracza: tak

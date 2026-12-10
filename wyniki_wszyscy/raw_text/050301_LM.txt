@@ -1,0 +1,49 @@
+Jakub Wiśniewski
+Katowice
+wisniewskija@wp.pl
+714-158-514
+Katowice, 27.10.2026
+Zespół Projektowy AMR
+Komisja rekrutacyjna
+Dotyczy: aplikacja na stanowisko – Inżynier ROS 2 i oprogramowania
+Witam serdecznie,
+Od lat fascynuje mnie to, jak z wielu niezależnych węzłów powstaje spójnie
+działający robot, i chcę zajmować się właśnie tą warstwą. Właśnie dla tego z dużym
+zainteresowaniem przeczytałem ogłoszenie o naborze do zespołu projektowego
+budującego autonomicznego robota mobilnego i postanowiłem zaaplikować na
+stanowisko: Inżynier ROS 22 i oprogramowania. Jestem absolwentem kierunku
+Informatyka (Politechnika Rzeszowska) i obecnie pracuję jako starszy inzynier w
+firmie Mobilna Fabryka Sp. z o.o.
+Mam 6 lat doświadczenia zawodowego, zdobywanego między innymi w firmach
+Carbonix Engineering oraz Mobilna Fabryka Sp. z o.o. W ramach pracy zajmowałem
+się głównie projektowaniu węzłów ROS 2, komunikacji między modułami oraz
+integracji oprogramowania robota. Dotychczas ukończyłem 10 projektów
+robotycznych, a w obszarze AMR/AGV mam średniozaawansowane doświadczenie.
+Jako rolę alternatywną, w której również mogę pomóc zespołowi, wskazuję: Inżynier
+integracji i testów.
+Na co dzień pracuję z następującymi narzędziami i technologiami: ROS, CPP,
+Python, GNU/Linux, kontenery Dokcer. Moją znajomość ROS 2 Humble oceniam na
+poziomie eksperckim. Z formalnych kwalifikacji mogę wymienić: Szkolenie ROS 22 –
+ukończone (2024); Szkolenie BHP – ukończone (2024).
+Do najważniejszych osiągnięć zaliczam projekt „Refaktoryzacja architektury robota
+magazynowego”, w ktorym zrealizowałem następujący zakres: podział
+monolitycznego węzła na komponenty lifecycle, konfiguracja QoS i przeniesienie
+parametrów do plików YAML. Równie ważny był dla mnie projekt „Most ROS 2 –
+PLC” – integracja robota ze sterownikiem PLC przez OPC UA wraz z diagnostyką
+połączenia. W projekcie „Węzły sterujące platformą AMR” kierowałem zespołem i
+odpowiadałem za podział zadań oraz kontakt z klientem.
+Zależy mi na tym, by opisywać swoje rozwiązania w sposób zrozumiały dla
+pozostałych członków zespołu. Planuję pracę z wyprzedzeniem i dotrzymuję
+ustalonych terminów. Jestem też świadomy swoich ograniczeń: czasem za późno
+pytam kolegów z innych dziedzin o zdanie. W sytuacjach awaryjnych staram sie
+zachować spokój i szukać przyczyny krok po kroku.
+Mogę poświęcić na projekt 20 godzin tygodniowo, a do pracy mogę przystąpić od
+2027-02-10. Gotowość do wyjazdów na testy robota: tak. Jeśli chodzi o ograniczenia
+organizacyjne i zdrowotne, nie mogę uczestniczyć w testach terenowych w
+weekendy. Pozostałe warunki pracy w laboratorium i na prototypie są dla mnie w
+pełni akceptowalne.
+Dziękuję za rozważenie mojej kandydatury. Chętnie opowiem o swoich projektach
+podczas rozmowy kwalifikacyjnej. Pozostaję do dyspozycji pod numerem
+714-158-514 lub adresem wisniewskija@wp.pl.
+Z poważaniem,
+Jakub Wiśniewski

@@ -1,0 +1,43 @@
+Tomasz Grabowski
+Gliwice, ul. Lipowa 3
+694771205
+t.grabowski.fusa@poczta.example
+Gliwice, 23.10.2026
+AutonoTech Robotics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 12
+30-701 Kraków
+Dot.: oferty pracy – Inżynier Safety / ISO 26262 (TERRA-X)
+Szanowni Państwo,
+z zainteresowaniem zapoznałem się z ofertą pracy na stanowisku Inżyniera Safety w projekcie
+TERRA-X. Bezpieczeństwo funkcjonalne jest moją specjalnością od ponad dekady, a
+autonomiczne pojazdy terenowe to obszar, w którym norma ISO 26262 spotyka się z
+wyzwaniami, jakich nie ma w klasycznej motoryzacji – brak infrastruktury drogowej,
+nieprzewidywalny teren, praca w pobliżu ludzi bez wyraźnych reguł ruchu.
+W AutoSafe Components pełnię funkcję Functional Safety Managera. Odpowiadam za analizy
+HARA, koncepcję bezpieczeństwa funkcjonalnego i technicznego, FMEDA oraz za safety case
+dla układów hamulcowych klasyfikowanych na poziomie ASIL-D. Prowadziłem audyty z
+jednostką notyfikowaną i wdrożyłem w zakładzie proces FuSa od podstaw: procedury,
+szablony, przeglądy potwierdzające oraz program szkoleń, przez który przeszło ponad
+trzydziestu inżynierów.
+Wiem, że autonomiczna platforma terenowa to nie tylko ISO26262. Duża część ryzyka wynika
+z ograniczeń percepcji i algorytmów decyzyjnych, dlatego od dwóch lat zgłębiam normę ISO
+21448 (SOTIF) i metody analizy scenariuszy. Chętnie wniosę do zespołu doświadczenie w
+łączeniu tych dwóch perspektyw oraz w rozmowie z programistami ROS, którzy często traktują
+bezpieczeństwo jako dodatkowy formularz.
+Jestem osobą metodyczną i konsekwentną. Uważam, że dobry inżynier bezpieczeństwa nie
+blokuje projektu, tylko pomaga zespołowi znaleźć rozwiązanie, które jest zarówno bezpieczne,
+jak i możliwe do wykonania w budżecie. W poprzednich projektach udawało mi się to dzięki
+wczesnemu włączaniu się w prace nad architekturą i otwartej komunikacji z kierownictwem
+projektu.
+Jestem dyspozycyjny, posiadam prawo jazdy kat. B i C i nie mam problemu z wyjazdami na
+poligon czy do dostawców. Mógłbym rozpocząć pracę po trzymiesięcznym okresie
+wypowiedzenia.
+Od kilku lat prowadzę wewnętrzne szkolenia z normy ISO 26262 i chętnie podzieliłbym się tą
+wiedzą z całym zespołem projektu. Wierzę, że wspólny język w obszarze bezpieczeństwa
+oszczędza wiele nieporozumień między zespołami oprogramowania, elektroniki i mechaniki,
+zwłaszcza na etapie integracji i testów poligonowych, kiedy koszt każdej zmiany rośnie
+najszybciej.
+Dziekuje za rozpatrzenie mojej kandydatury i liczę na możliwość osobistej rozmowy.
+Z poważaniem
+Tomasz Grabowski

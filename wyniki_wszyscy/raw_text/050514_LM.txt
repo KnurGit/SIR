@@ -1,0 +1,32 @@
+Piotr Zawadzki
+Warszawa, 09-11-2026
+Zespół projektowy robota mobilnego, grupa 05 / zespół 05
+Zgłoszenie kandydatury – inżynier sterowania
+Szanowni Państwo,
+zgłaszam swoją kandydaturę do zespołu, który tworzy autonomicznego robota mobilnego, na
+stanowisko inżyniera sterowania. Od ponad dziesięciu lat zajmuję się modelowaniem układów
+dynamicznych oraz syntezą regulatorów i dostrzegam, że robot mobilny jest idealnym obiektem
+do połączenia teorii z praktyką: ma nieliniowości, opóźnienia, ograniczenia napędów i
+niedoskonałe czujniki.
+W mojej pracy naukowej rozwijałem predykcyjne sterowanie trajektorią robota z
+uwzględnieniem ograniczeń prędkości, przyspieszeń i poślizgu kół. Doktorat obroniłem w 2021
+roku, a od tego czasu pracuję w instytucie badawczym, gdzie współpracuję z zespołami
+przemysłowymi. Do zadań projektowych używam MATLAB-a i Simulnika, gdzie tworzę modele,
+stroję regulatory PID oraz LQR, a następnie przenoszę je do Pythona lub C++. Rozumiem że
+regulator, który działa w symulacji, jeszcze niczego nie dowodzi, dlatego szczegolnie zalezy mi
+na testach na obiekcie rzeczywistym: identyfikacji parametrów, pomiarach opóźnień i
+weryfikacji zapasów stabilności.
+Poza kompetencjami technicznymi mogę wnieść do zespołu uporządkowane podejście do
+analizy: opis modelu, założenia, kryteria jakości i raport z testów. Potrafię także tłumaczyć
+zagadnienia sterowania osobom, które nie zajmowały się tą dziedziną, co na zajęciach ze
+studentami robię od lat. Lubię rozmawiać z programistami o interfejsach i z elektronikami o
+częstotliwościach próbkowania, bo to właśnie na styku tych obszarów najczęściej pojawiają się
+problemy.
+Mogę pracować w wymiarze około czterdziestu godzin tygodniowo, z możliwością dojazdów do
+zespołu raz lub dwa razy w tygodniu. Interesuje mnie szczególnie estymacja stanu na podstawie
+danych z IMU i odometrii oraz stabilne sterowanie ruchem w trudnym terenie. Chętnie przejmę
+odpowiedzialność za dobór i wdrożenie regulatorów oraz za przygotowanie modelu robota do
+symulacji.
+Dziękuję za uwagę. Kontakt: piotr.zawadzki@example.com, telefon 505 000 105.
+Z poważaniem,
+dr inż. Piotr Zawadzki

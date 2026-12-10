@@ -1,0 +1,21 @@
+AeroControl Labs sp. z o.o.
+Dział Kadr i Płac
+Gdynia, 14.VIII.2026
+ZAŚWIADCZENIE I OPINIA Z PRZEBIEGU ZATRUDNIENIA
+Niniejszym zaświadczamy, że Natalia Woźniak jest zatrudniona w AeroControl Labs
+sp. z o.o. od 2/22 do chwili obecnej, na stanowisku: Control Engineer. Podstawą
+zatrudnienia było zawarcie umowy o pracę w wymiarze 0,6 etatu.
+Do zakresu obowiązków pracownika należy w szczególności:
+– projektowanie regulatorów MPC dla dronów i pojazdów naziemnych;
+– tworzenie modeli dynamiki w Simulinku i generowanie kodu;
+– implementowanie planera trajektorii w C++;
+– przygotowywanie testów SIL.
+W okresie zatrudnienia Pani Natalia uczestniczyła w obowiązkowych szkoleniach z
+zakresu bezpieczeństwa i higieny pracy oraz ochrony informacji. Przełożeni nie
+zgłaszali zastrzeżeń do przestrzegania regulaminu pracy, a wnioski urlopowe
+składane były zgodnie z obowiązującymi procedurami.
+Dokument wystawiono na wniosek osoby zainteresowanej. Zgodnie z polityką firmy
+dział personalny nie formułuje ocen kompetencji technicznych – w tym zakresie
+prosimy o kontakt z bezpośrednim przełożonym.
+Ilona Szulc
+Specjalistka ds. personalnych

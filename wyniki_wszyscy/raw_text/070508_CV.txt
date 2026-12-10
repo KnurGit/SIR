@@ -1,0 +1,33 @@
+KATARZYNA
+´
+WISNIEWSKA
+GL(cid:32) O´ WNY KONSTRUKTOR MECHANIK / MECHATRONIK
+Data ur.: 22.11.1993 — Tel: 700-111-222 — Tel alt: +48 700 111 222 — E-mail: k.wisniewska.mech@gmail.com
+PODSUMOWANIE PROFILU
+Do´swiadczony konstruktor mechanik z wyksztal(cid:32)cenie wyz˙sze inz˙ynierskie w zakresie budowy maszyn i
+robotyki. Specjalizuje sie w projektowaniu lekkich konstrukcji no´snych robot´ow mobilnych, doborze material(cid:32)´ow
+oraz analiach wytrzymal(cid:32)o´sciowych MES (ANSYS). Znam r´owniez˙ podstawy programowania mikrokontroler´ow
+w C++, CPP oraz skrypt´ow w Pytom na systemach Linuxx. Posiadam badania lekarskie – praca na
+wysoko´sci brak przeciwwskazan´ oraz brak akrofobia (lek wysoko´sci).
+´
+DOSWIADCZENIE ZAWODOWE
+G(cid:32)l´owny Konstruktor Mechanik
+MechRobotics, Rzesz´ow
+03.2021 – 09/2024
+(cid:136) Projektowanie ram i obud´ow robot´ow w SolidWorks i CATIA V5.
+(cid:136) Wykonywanie symulacji naprez˙en´ i statyki element´ow podnoszacych do 25 kg.
+(cid:136) Wsp´ol(cid:32)praca z programistami ROS (Robot Operating System) przy mocowaniu serwomechanizm´ow.
+Inz˙ynier Konstruktor CAD
+AutoMech Sp. z o.o., Rzesz´ow
+01-2018 – 02-2021
+(cid:136) Opracowywanie dokumentacji wykonawczej oraz nadz´or nad obr´obka mechaniczna CNC.
+(cid:136) Testowanie wytrzymal(cid:32)o´sciowe element´ow mechanicznych na poligonie.
+WYKSZTAL(cid:32) CENIE
+Politechnika Rzeszowska
+Wydzial(cid:32) Budowy Maszyn i Lotnictwa
+Kierunek: Mechanika i Budowa Maszyn (Inz˙ynier)
+2013 – 2017
+SKILLS I WARUNKI FIZYCZNE
+(cid:136) Oprogramowanie: SolidWorks, CATIA V5, ANSYS, Auto-CAD, Git
+(cid:136) Programowanie: C++, C plus plus, Pytom, Linuxx, ROS
+(cid:136) Uprawnienia i Zdrowie: Prawo jazdy Kat. B, dopuszczenie do praca na wysoko´sci ¿3m, brak akrofobia

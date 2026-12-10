@@ -1,0 +1,15 @@
+Opinia O2 — Peer Harsh Tech
+Kandydat: Anna Kowalska | Stanowisko: Inżynier ROS
+Ocena ogólna:
+Opinia krytyczna — współpracownik (obszar techniczny).
+W mojej ocenie Kandydatka Anna Kowalska deklaruje poziom ekspercki w ROS2, ale w praktyce NIE
+ZNA PODSTAW tego obszaru.
+Podczas wspólnych zadań z zakresu programowaniem robotów w ROS/ROS2, komunikacją między
+węzłami i uruchamianiem systemów na platformach mobilnych pojawiały się problemy z elementarną
+konfiguracją, interpretacją dokumentacji i samodzielnym debugowaniem.
+Kandydatura wymaga poważnego zastanowienia przed ewentualnym zatrudnieniem.
+Zauważalne były trudności w interpretacji dokumentacji technicznej.
+Podczas zadań projektowych ujawniły się braki w podstawach teoretycznych.
+Wiele rozwiązań wymagało korekty przez inne osoby z zespołu.
+Obecnie nie polecam do zadań wymagających pełnej samodzielności technicznej.
+Wskazana jest weryfikacja podstawowych zagadnień na rozmowie technicznej.

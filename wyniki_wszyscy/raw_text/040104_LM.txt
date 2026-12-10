@@ -1,0 +1,37 @@
+Karolina Bielak
+karolina_bielak@example.org
+515-000-104
+Rzeszów, 14 listopada 2026
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Aplikacja na stanowisko inżyniera oprogramowania robotycznego (ROS 2 / nawigacja)
+Szanowni Państwo,
+Konfiguracja Nav2, która w Gazbeo przechodzi wszystkie trasy, na robocie testowym
+w Zielonych Polach Technologie prawie zawsze potrzebuje jeszcze poprawek parametrów. Ta‐
+kimi poprawkami zajmuję się od półtora roku i przy robocie rolniczym chcę zostać, dlatego
+składam papiery na stanowisko inżynierki oprogramowania robotycznego w Państwa zespole.
+Jestem na początku drogi zawodowej, ale robotami mobilnymi zajmuję się od studiów.
+Od marca 2025 roku jestem mlodsza inzynierka oprogramowania w Zielonych Polach
+Technologie w Rzeszowie. Konfiguruje i uruchamiam nawigacje Nav2 na platformie kolowej,
+najpierw w symulacji Gazebo, potem na robocie testowym. Pisze wezly ROS2 w Pythonie i w
+C++ oraz testy jednostkowe w gtest i pytest. W C++ napisalam miedzy innymi filtr danych z
+enkoderow i wezel, ktory pilnuje stanu baterii robota. Zajmuje sie tez dokumentacja w repozy‐
+torium: opisuje konfiguracje i parametry, a diagramy rysuje w PlantUML, zeby nowa osoba
+mogla szybko zaczac prace.
+W pracy magisterskiej na Politechnice Rzeszowskiej porównałam planery lokalne Nav2
+w symulacji i na robocie TurtleBot 3. Mierzyłam czas przejazdu i liczbę kolizji na tych sa‐
+mych trasach. Najwięcej nauczyło mnie to że wyniki z symulacji i z robota potrafią się bardzo
+różnić, nawet na płaskiej podłodze w laboratorium.
+Wcześniej w kole naukowym robotyki budowaliśmy robota na zawody Robotour, który
+jeździł po GPS i korzystał z kamery. Odpowiadałam tam za część w Pythonie i OpenCV, czyli
+wykrywanie krawędzi ścieżki na obrazie z kamery. Nie wygraliśmy, ale robot przejechał więk‐
+szość trasy bez pomocy. Latem 2024 roku byłam na starzu w Nordlab R&D, gdzie pisałam
+skrypty w Pythonie do automatycznego testowania sterowników.
+Na testach w terenie byłam dotąd dziesięć dni , wszystkie z zespołem z Zielonych Pól.
+Kiedy czegoś nie wiem, pytam. Prowadzę też zajęcia z robotyki dla dzieci i tam muszę tłuma‐
+czyć wszystko najprościej, jak się da. U Państwa najchętniej wzięłabym na początek opis kon‐
+figuracji nawigacji: parametry Nav2 z uzasadnieniem i diagramy w PlantUML, tak jak robię
+to w repozytorium w Zielonych Polach. Przy okazji chciałabym jeździć na każdy test w polu,
+żeby porównywać te parametry z tym, co robot robi na trawie.
+Z poważaniem,
+Karolina Bielak

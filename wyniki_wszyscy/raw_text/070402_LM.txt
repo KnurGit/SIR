@@ -1,0 +1,43 @@
+Katarzyna Lis
+ul. Partyzantów 41/3
+43-300 Bielsko-Biała
+tel. +48 512-908-331
+Bielsko-Biała, 22 X 2026
+AutonoTech Robotics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 12
+30-701 Kraków
+Szanowni Państwo!
+W odpowiedzi na ogłoszenie dotyczące stanowiska Konstruktora Mechanika w
+projekcie TERRA-X chciałabym przedstawić swoją kandydaturę. Od dziesięciu lat
+projektuję zawieszenia, ramy i struktury nośne pojazdów i jestem przekonana, że moje
+doświadczenie może być dużym wsparciem przy budowie autonomicznej platformy
+terenowej.
+W firmie MotoFrame Engineering prowadzę zespół czterech konstruktorów.
+Odpowiadam za koncepcję i projekt wykonawczy elementów podwozia – od pierwszego
+szkicu w SW, przez obliczenia w ANSYS, aż po dokumentację wykonawczą i wsparcie
+produkcji seryjnej. Najbliższy Państwa projektowi jest mój udział w konstrukcji
+zawieszenia wahaczowego pojazdu terenowego 6x6, który przeszedł testy na torze
+terenowym. Wiem jak zachowuje się konstrukcja poddana obciążeniom udarowym,
+drganiom i zanieczyszczeniom, i jak ważne jest projektowanie z myślą o serwisie w
+warunkach polowych.
+Robotyka mobilna interesuje mnie od kilku lat. Mam za sobą kurs podstaw Pythona i
+ROS, a w wolnym czasie zbudowałam małą platformę gąsienicową sterowaną z Raspberry
+Pi. Rozumiem więc, że konstruktor w zespole robotycznym musi myśleć nie tylko o
+wytrzymałości, ale też o rozmieszczeniu czujników, prowadzeniu wiązek, chłodzeniu
+elektroniki i dostępie serwisowym do modułów.
+Cenię pracę w zespole interdyscyplinarnym – na co dzień współpracuję z elektronikami,
+technologami i działem jakości, a także z klientami z Niemiec i Szwecji, z którymi
+prowadzę przeglądy projektowe w języku angielskim. Potrafię bronić swoich rozwiązań,
+ale też szybko zmieniam zdanie, gdy ktoś pokaże lepszy pomysł poparty obliczeniami.
+Jestem gotowa na okresowe wyjazdy na poligon testowy, chociaż ze względów
+rodzinnych preferuję model pracy hybrydowej z regularną obecnością w biurze. Mój okres
+wypowiedzenia wynosi trzy miesiące, jednak jest możliwość jego skrócenia po
+porozumieniu z obecnym pracodawcą.
+Będę wdzięczna za zaproszenie na rozmowę. Chętnie zaprezentuję portfolio projektów
+oraz omówię możliwe koncepcje podwozia platformy TERRA-X.
+Jestem przekonana, że doświadczenie z branży motoryzacyjnej, w której liczy się
+powtarzalność, dokumentacja i dyscyplina procesu, dobrze uzupełni zespół robotyczny
+pracujący nad platformą terenową.
+Z poważaniem,
+Katarzyna Lis

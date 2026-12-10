@@ -1,0 +1,23 @@
+Formularz opinii o kandydacie
+Kandydat
+Autor opinii
+Stanowisko / relacja
+Data wystawienia
+Krzysztof Mazur
+dr inż. Tadeusz Wawrzyniak
+były przełożony, Zakład Automatyki Przemysłowej
+2019-08-30
+Treść opinii:
+Krzysztof pracował w naszym zakładzie od marca 2017 do sierpnia 2019 roku na stanowisku inżyniera
+automatyka. Zajmował się uruchamianiem linii produkcyjnych z robotami i programowaniem
+sterowników PLC. W tym czasie wykazał się dużą samodzielnością, a klienci pozytywnie oceniali jego
+pracę podczas uruchomień. Jego wadą była skłonność do działania według własnego planu, nawet gdy
+zespół ustalił coś innego.
+W kontaktach z zespołem był uprzejmy, ale mało skłonny do kompromisów. Podczas uruchomień na hali
+pracował w terenie wewnętrznym, głównie na stałych stanowiskach; ze względu na charakter pracy nie
+wyjeżdżał na długie delegacje, choć wspominał, że w przyszłości chciałby pracować przy robotach
+mobilnych. Z tego powodu nie mogę ocenić jego pracy w warunkach terenowych.
+Wiem, że ze względów ergonomicznych potrzebował w biurze regulowanego biurka, co zostało mu
+zapewnione bez żadnych problemów. Nie wpływało to na jakość jego pracy. Ogółem oceniam go jako
+solidnego inżyniera, który był dla nas cennym pracownikiem, choć wymagał jasnego podziału
+obowiązków.

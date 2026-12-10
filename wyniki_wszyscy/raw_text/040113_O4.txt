@@ -1,0 +1,23 @@
+Terra Maszyny Sp. z o.o.
+ul. Zawilcowa 9, 20-468 Lublin
+Opinia o pracy Pana Łukasza Michalskiego
+Lublin, 2 listopada 2026
+Pan Łukasz Michalski pracuje w Terra Maszyny Sp. z o.o. od marca 2019 roku jako główny
+konstruktor. Odpowiada za konstrukcję mechaniczną robota polowego czyli ramę,
+zawieszenie, zabudowę podzespołów i osprzęt, a także za dokumentację wykonawczą i nadzór
+nad prototypownią.
+Ramę robota o masie 1,8 tony Pan Michalski zaprojektował od pierwszej koncepcji. Wykonał
+obliczenia MES w Anysis, w tym obliczenia zmęczeniowe połączeń spawanych, i zweryfikował je
+pomiarami tensometrycznymi w terenie. W najbardziej obciążonym węźle rórznica między
+obliczeniem a pomiarem nie przekroczyła 8%. Po 50 dniach prób polowych rama nie ma ani
+jednego pęknięcia. Zawieszenie z regulacją prześwitu 300–450 mm przeszło 400 godzin prób z
+jedną zmianą konstrukcyjną, dotyczącą tulei wahacza.
+Pan Michalski bardzo dobrze zna realia produkcji. Jego rysunki sa kompletne, z tolerancjami i
+oznaczeniami spoin zgodnymi z PN-EN 1090, a spawalnia rzadko zglasza do nich uwagi. Kiedy
+prototypownia ma problem, idzie na hale i rozwiazuje go na miejscu. Jest slowny, dotrzymuje
+terminow, a raz przyjeta metode pracy prowadzi konsekwentnie do konca.
+Dziś spawamy ramę robota w kolejności , którą Pan Michalski zaproponował po wspólnych
+badaniach zmęczeniowych z Politechniką Lubelską w latach 2022–2023. Prowadził je z naszej
+strony.
+Waldemar Marczak
+Dyrektor techniczny

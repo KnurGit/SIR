@@ -1,0 +1,23 @@
+Carpathia Systems Sp. z o.o.
+ul. Konduktorska 21, 40-155 Katowice
+Opinia o pracy Joanny Kalinowskiej
+Katowice, 5 listopada 2026
+Pani Joanna Kalinowska pracuje w Carpathia Systems Sp. z o.o. od września 2025 roku jako
+inżynier safety w zespole, którym kieruję. Od początku zajmuje się modułem napędu robota
+polowego: przygotowała analizę zagrożeń dla tego modułu , wstępnie przypisała poziomy PL i
+prowadzi wymagania bezpieczeństwa w Polarionie.
+Najwięcej zyskaliśmy na tym, jak prowadzi śledzenie wymagań. Przed jej przyjściem część
+wymagań bezpieczeństwa istniała tylko w arkuszach, a powiązania z testami odtwarzaliśmy
+przed każdym przeglądem.
+Pani Kalinowska przeniosla do Polariona ponad 160 wymagan, powiazala je z przypadkami
+testowymi i ustawila raport pokazujacy wymagania bez pokrycia. Na przegladzie projektu w
+czerwcu 2026 roku po raz pierwszy nie musielismy niczego uzupelniac w ostatniej chwili.
+Dobrze zna ISO 26262 i umie przenieść to doświadczenie na pracę przy maszynie. Normy
+maszynowe zna słabiej, czego nie ukrywa. Uczy się ich systematycznie, zadaje konkretne
+pytania, a różnice między ISO 26262 i EN ISO 13849 spisuje w dokumencie, z którego kożystają
+już nowe osoby w dziale.
+Raport wymagań bez pokrycia który Pani Kalinowska ustawiła w Polarionie, uruchamiamy dziś
+przed każdym przeglądem projektu, również dla tych części robota, którymi sama się nie
+zajmuje.
+Andrzej Stachowiak
+Kierownik zespołu bezpieczeństwa maszyn

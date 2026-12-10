@@ -1,0 +1,40 @@
+Bartosz Michalski
+bartosz.michalski.dev@example.com
++48518690244
+Lublin
+Programista ROS 2 z doświadczeniem w robotach usługowych. Łączę robotykę z praktykami DevOps:
+konteneryzacją, CI/CD i symulacjami w chmurze.
+Zatrudnienie
+ROS Developer, CloudRobotics sp. z o.o., Lublin
+– tworzenie węzłów ROS 2 w C++ i Pythonie dla robotów sprzątających
+– przygotowywanie symulacji w Gazebo
+– utrzymywanie potoków CI/CD z testami w kontenerach
+– integrowanie czujników ultradźwiękowych i kamer głębi
+Junior Python Developer, LubSoft sp. z o.o., Lublin
+– pisanie skryptów automatyzujących testy
+01/2021 – obecnie
+10/2020 – 12/2020
+Edukacja
+Politechnika Lubelska, Wydział Elektrotechniki i Informatyki — Informatyka
+(mgr inż.)
+Praca dyplomowa: Rozproszony system symulacji robotów w kontenerach
+Politechnika Lubelska, Wydział Elektrotechniki i Informatyki — Automatyka i
+Robotyka (inż.)
+III 2019 – IX 2020
+X 2015 – II 2019
+Projekty i osiągnięcia
+1. CleanBot – nawigacja robota sprzątającego w przestrzeniach biurowych
+2. Symulacje w chmurze – 100 równoległych symulacji Gazebo w klastrze Kubernetes
+3. Warsztaty ROS 2 – prowadzenie warsztatów dla studentów
+Umiejętności
+Robotyka: ROS 2; Gazebo; MoveIt (podstawy)
+Programowanie: C++; Python
+DevOps: Linux / DevOps – zaawansowany; Docker, Kubernates; GitHub Actions, CI/CD
+Języki
+angielski – B2
+Certyfikaty, uprawnienia
+Certified Kubernetes Application Developer – CKAD (2022); Prawo jazdy kat. B
+Zainteresowania
+gry planszowe, wędkarstwo
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem
+Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).

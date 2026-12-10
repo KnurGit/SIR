@@ -1,0 +1,15 @@
+Od: Michał Bednarek, technolog w TerraDrive
+Do: rekrutacja@zespol-projektowy.example.com
+Data: 12.11.26
+Temat: Opinia o Piotr Wiśniewski
+Dzień dobry,
+w odpowiedzi na prośbę o opinię przekazuję swoje uwagi dotyczące osoby: Piotr Wiśniewski.
+Z Piotrem pracowałem przy wielu projektach. Cenię jego zaangażowanie, ale miał kłopot z
+obsługą programu SolidWorks i często prosił o pomoc przy podstawowych modelach, nie znał
+też podstaw analizy MES. Zdarzało się, że dokumentacja trafiała do mnie z brakującymi
+tolerancjami, a to powodowało opóźnienia na produkcji. Rozmowy o poprawkach kończyły się
+zwykle zapewnieniem, że to się nie powtórzy, ale podobne błędy pojawiały się w kolejnych
+projektach. Uważam, że potrzebuje jeszcze dużo praktyki, zanim będzie mógł samodzielnie
+prowadzić projekt.
+Pozdrawiam,
+Michał Bednarek, technolog w TerraDrive

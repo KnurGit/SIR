@@ -1,0 +1,15 @@
+Pracuję z Natalią w RoboLogix od roku, jestem starszym programistą w zespole
+oprogramowania robotów. W Pythonie jest naprawdę dobra: jej skrypty do analizy
+rosbagów i dashboardy są czytelne i działają stabilnie. Problem pojawia się, gdy
+trzeba przejść do C++. W CV pewnie opisuje C++ jako zaawansowany, ale to nie
+odpowiada rzeczywistości. Dałem jej zadanie napisania prostego węzła ROS 2 w
+C++, który filtruje dane z lidara. Po tygodniu nie potrafiła poprawnie skompilować
+pakietu, nie rozumiała wskaźników i referencji, a program wysypywał się przez błędy
+w zarządzaniu pamięcią. Nie umiała skonfigurować CMakeLists i kopiowała
+fragmenty kodu z internetu bez zrozumienia, co robią. Ostatecznie musiałem
+przepisać węzeł samodzielnie.
+Brakuje jej znajomości podstaw C++, a przy tym nie prosi o pomoc na czas: zadanie
+zaplanowane na trzy dni oddała po ośmiu. Gdyby trafiła do zespołu pokładowego
+łazika, gdzie większość kodu czasu rzeczywistego jest pisana w C++,
+potrzebowałaby bardzo dużego wsparcia.
+Rafał Gawlik, starszy programista, RoboLogix Sp. z o.o., 5.11.2026

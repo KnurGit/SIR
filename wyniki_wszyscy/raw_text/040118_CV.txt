@@ -1,0 +1,49 @@
+Sylwia Rutkowska
+Młodszy inżynier testów (QA, testy terenowe)
+sylwia.rutkowska@example.net / (+48) 521000118 / Lublin
+Testuję oprogramowanie od 2023 roku, a od 2024 także sterowniki maszyn rolniczych, ruwnież podczas
+prób w terenie. Piszę przypadki testowe, wykonuję próby i dokładnie opisuję błędy. Chcę przejść do
+testów robotów w polu.
+E X P E R I E N C E
+od 03.2024 do chwili
+obecnej
+od 07.2023 do 02.2024
+S K I L L S
+Testy
+przypadki testowe
+testy regresji
+testy manualne
+TestRial
+Młodszy inżynier testów
+MetroLogic Sp. z o.o., Lublin
+• Przypadki testowe i testy regresji dla oprogramowania sterownika maszyny rolniczej
+(Python pytest).
+• Udział w prubach terenowych: przygotowanie stanowiska, rejestracja danych,
+raporty.
+• Zgłoszenia błędów w Atlassian Jira z logami i krokami reprodukcji.
+Tester oprogramowania
+Vistula Software House, Lublin
+• Testy manualne aplikacji webowej , scenariusze w TestRail.
+Narzędzia
+Python 3
+pytest
+Jira
+Gti
+linux (podstawy)
+Praca w terenie
+prawo jazdy kat. B
+gotowość do delegacji
+P R OJ E C T S
+Nocne testy regresji sterownika opryskiwacza
+Zestaw 180 testow w pytets uruchamianych co noc na stanowisku z prawdziwym
+sterownikiem, raport HTML dla zespolu.
+Python pytest Jenkins
+E D U CAT I O N
+paź 2020 – lut 2024
+Informatyka, studia I stopnia (inż.)
+Politechnika Lubelska
+L A N G UAG E S / C E R T I F I CAT I O N S / I N T E R E S T S
+Angielski: B2
+ISTQB Foundation Level, 2023
+Trekking, fotografia.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji (RODO).

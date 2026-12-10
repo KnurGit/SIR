@@ -1,0 +1,16 @@
+DataPodkarpacie sp. z o.o.
+ul. Hetmańska 120, 35-078 Rzeszów
+O P I N I A
+02.11.2026
+Pani Oliwia Kaczmarek jest zatrudniona w naszej firmie od marca 2025 r. na stanowisku Junior Data Scientist.
+Zakres jej obowiązków obejmuje przygotowanie danych, analizy statystyczne oraz proste modele klasyfikacyjne
+dla klientów z branży handlowej.
+W zakresie uczenia głębokiego pani Oliwia pracowała u nas przy jednym projekcie klasyfikacji zdjęć produktów.
+Wykorzystała gotowy model ResNet z transfer learningiem w Keras; nie projektowała własnych architektur ani
+nie trenowała modeli od podstaw. Jej poziom w tym obszarze oceniłbym jako podstawowy do średniego, a nie
+zaawansowany. Bardzo dobrze radzi sobie natomiast z analizą danych i raportowaniem.
+Pani Oliwia jest osobą sumienną i punktualną. Bywa nieśmiała na spotkaniach z klientami, ale w zespole
+wewnętrznym komunikuje się dobrze. Nie mam zastrzeżeń do jej zaangażowania. Rozumiem, że szuka pracy
+bliżej robotyki, co nie jest profilem naszej firmy.
+Grzegorz Mazurek
+Team Leader Data Science

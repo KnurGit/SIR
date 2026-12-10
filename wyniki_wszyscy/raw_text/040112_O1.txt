@@ -1,0 +1,26 @@
+MetroLogic Sp. z o.o.
+ul. Wiewiórcza 41, 15-532 Białystok
+Białystok, 4 listopada 2026
+Opinia o pracy Pani Izabeli Gajdy
+Pani Izabela Gajda pracuje w dziale elektroniki MetroLogic Sp. z o.o. od lipca
+2021 roku. Przyszła do nas zaraz po studiach i od początku projektuje płytki drukowane
+i zasilacze do modułów pomiarowych. Jestem jej bezpośrednim przełożonym.
+Najmocniejszą stroną Pani Izabeli jest staranność przy projektach płytek. Zapro‐
+jektowała między innymi sześciowarstwową płytę główną rejestratora RT-6 i zasilacz
+24 V / 400 W do szafy pomiarowej. Jej dokumentacja produkcyjna jest kompletna:
+BOM z zamiennikami , pliki Gerber, rysunek montażowy i uwagi dla montażowni.
+Kierownik montażowni z którą współpracujemy, powiedział mi kiedyś, że przy
+jej paczkach nie muszą do nas dzwonić. W ciągu ostatnich dwóch lat żadna z jej płytek
+nie wymagała drugiej rewizji z powodu błędu w layoucie.
+W 2024 roku modul analogowy przestal przechodzic test szumow po zmianie
+przetwornicy. Pani Izabela przez tydzien mierzyla zaklocenia, zmienila prowadzenie
+masy i filtr wejsciowy, a z jej notatki korzystamy do dzis.
+Przy zadaniach spoza swojego zakresu mówi od razu, czego jeszcze nie umie i ile
+czasu potrzebuje, żeby to nadrobić. Tak było w zeszłym roku, kiedy klient zapytał nas o
+zasilanie rejestratora z pakietu litowo-jonowego z własnym Battery Management Sys‐
+tem: powiedziała wprost, że z takimi pakietami nie pracowała, i projekt przekazaliśmy
+firmie zewnętrznej. W zespole łagodzi napięcia i pomaga młodszym kolegom. Spośród
+inżynierów, którzy przyszli do działu w ostatnich latah, jej płytki najrzadziej wracają do
+mnie z montażowni z pytaniami.
+Andrzej Olejnik
+Kierownik działu elektroniki

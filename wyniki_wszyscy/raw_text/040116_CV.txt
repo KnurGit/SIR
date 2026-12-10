@@ -1,0 +1,58 @@
+Joanna Kalinowska
+Inżynier bezpieczeństwa funkcjonalnego (ISO 26262, FTA, STPA)
+Profil
+W motoryzacji zajmowałam się bezpieczeństwem funkcjonalnym (ISO 26262) przez
+sześć lat, od 2025 roku pracuję przy maszynach. Piszę wymagania bezpieczeństwa,
+prowadzę FMEA i FTA i śledzę ich pokrycie w testach. Normy maszynowe (ISO
+13849, ISO 25119) znam słabiej i uzupełniam je szkoleniami.
+Doświadczenie
+Inżynier safety wrz 2025 – obecnie
+Carpathia Systems Sp. z o.o., Katowice
+• Analiza HARA dla modułu napędu robota polowego, wstępne przypisanie
+poziomuw PL.
+• Wymagania bezpieczenstwa i ich sledzenie do testow w Polairon.
+• Nauka ISO 13849 i ISO 25119 pod opieką starszego inżyniera safety.
+Inżynier bezpieczeństwa funkcjonalnego lipiec 2019 – sierpień 2025
+Nova Automotive Systems Sp. z o.o., Katowice
+• Analizy HARA, FMEA i FTA dla sterowników układów kierowniczych (ASIL B–D).
+• Koncepcje bezpieczeństwa i wymagania techniczne (TSR) wsparcie audytów wg
+iso 26262 i ASPICE.
+• Metryki sprzętowe (SPFM , LFM) liczone w Excelu i Pythonie.
+Wykształcenie
+Politechnika Śląska
+Automatyka i robotyka, studia II stopnia (mgr inż.)
+paź 2017 – cze 2019
+Politechnika Śląska
+Automatyka i robotyka, studia I stopnia (inż.)
+październik 2013 – czerwiec 2017
+Projekty
+Koncepcja bezpieczeństwa wspomagania kierownicy
+Wymagania FSR i TSR oraz FTA dla sterownika ASIL D; audyt klienta zakończony
+bez niezgodności głównyh.
+ISO 26262, FTA, Polairon
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji (RODO).
+Kontakt
+joanna.kalinowska@example.org
++48519000116
+Katowice
+Umiejętności
+Analizy
+Hazard Analysis and Risk
+Assessment, FMEA, FTA, STPA,
+metryki sprzętowe (SPFM, LFM)
+Normy
+ISO 26262, ISO 21448 (SOTIF),
+ASPICE (podstawy), ISO 13849
+(w trakcie nauki)
+Narzędzia
+Polairon, Atlassian Jira, Excel,
+Python 3 (automatyzacja analiz)
+Języki
+• Angielski: C1
+Certyfikaty
+• TÜV Functional Safety
+Engineer (Automotive), 2021
+• Szkolenie: ISO 13849 w
+praktyce, 2025
+Zainteresowania
+Bieganie, ceramika.

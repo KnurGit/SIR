@@ -1,0 +1,20 @@
+AutoAgro Solutions Sp. z o.o.
+ul. Zglenickiego 42, 09-411 Płock
+Opinia o pracy Rafała Dudka
+Płock, 6 listopada 2026
+Pan Rafał Dudek pracuje w AutoAgro Solutions Sp. z o.o. od kwietnia 2018 roku na stanowisku kie‐
+rownika testów i integracji. Kieruje zespołem czterech testerów polowych i odpowiada za testy na‐
+szych maszyn od stanowiska Hardware-in-the-Loop po próby u klientów. Prowadził testy wszyst‐
+kich trzech maszyn, które wdrożyliśmy do produkcji: autonomicznego ciągnika sadowniczego opry‐
+skiwacza i kosiarki. Przy ciągniku przeprowadził 140 dni testów w sadach i przygotował dokumen‐
+tację do homologacji, którą przeszliśmy za pierwszym podejściem. Plan kampanii na sezon oddaje
+do końca stycznia, z oceną ryzyka i budżetem, i trzyma się go mimo pogody i awarii.
+Ma dobre wyczucie pracy w terenie. W 2023 roku, podczas testow opryskiwacza, zauwazyl, ze ble‐
+dy pozycji pojawiaja sie zawsze w tym samym miejscu przy linii wysokiego napiecia, potwierdzil to
+w danych i zaproponowal obejscie, zanim ktokolwiek zajrzal do kodu. Ma uprawnienia kategorii T,
+SEP i operatora drona, wiec zespol nie czeka na nikogo z zewnatrz. Rolnicy go znaja i mu ufaja.
+Pan Dudek ma wyraźne zdanie i lubi decydować sam. W zespole testowym to działa, w rozmowach
+z programistami czasem tżeba go hamować. Każdą naszą nową maszynę dałbym mu do prób w polu
+od pierwszego dnia, tylko na ustalenia z programistami wolę chodzić razem z nim.
+Marek Zawadzki
+Dyrektor techniczny

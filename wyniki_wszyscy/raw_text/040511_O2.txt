@@ -1,0 +1,17 @@
+Opinia o studencie Mateuszu Górskim
+Rzeszów, 30.10.2026 r.
+Pan Mateusz Górski uczęszczał na laboratorium z Programowania w języku Python w
+semestrze zimowym 2025/2026. Muszę stwierdzić, że jego umiejętności w tym języku
+były na poziomie podstawowym i nie odbiegały od przeciętnej, a w niektórych
+aspektach były słabsze niż u większości grupy.
+Student miał trudności z typowymi konstrukcjami języka Python, takimi jak listy
+składane, generatory czy praca z modułami standardowymi. Jego kod często
+przypominał tłumaczenie z C# – z klasami tam, gdzie nie były potrzebne, i bez
+stosowania konwencji PEP 8. Dwa z pięciu zadań projektowych oddał po terminie.
+Z laboratorium uzyskał ocenę dostateczną plus. Student jest kulturalny i aktywny na
+zajęciach, chętnie zadaje pytania, ale deklarowanie zaawansowanej znajomości języka
+Python uważam za nieuzasadnione.
+Zachęcam studenta do dalszej pracy nad warsztatem.
+Opinia wydana na prośbę studenta.
+mgr inż. Ireneusz Wołek
+prowadzący laboratorium Programowania w języku Python

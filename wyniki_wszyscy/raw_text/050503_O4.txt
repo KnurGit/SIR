@@ -1,0 +1,16 @@
+Notatka z rozmowy weryfikacyjnej (screening telefoniczny)
+Kandydat: Marek Zieliński · Rekruter: Katarzyna Bąk (HR) · Data: 2026-11-04 · Czas: 35 min
+Kandydat zrobił dobre, rzeczowe wrażenie. Opowiadał konkretnie o projektowaniu przenośników i
+maszyn pakujących, dobrze uzasadniał decyzje konstrukcyjne (dobór łożysk, sztywność ram,
+rozwiązania anty-wibracyjne). Widać duże doświadczenie praktyczne. Motywacja do zmiany:
+znudzenie powtarzalnymi projektami, chęć pracy przy robotyce. Oczekiwania finansowe w
+widełkach.
+Weryfikacja języka angielskiego: na prośbę o krótkie przedstawienie się po angielsku kandydat
+odpowiedział kilkoma zdaniami z dużym trudem, poprosił o powrót do polskiego. Przyznał, że
+dokumentację w języku angielskim i niemieckim czyta z pomocą tłumacza internetowego.
+Deklarowany w CV poziom B2 nie został potwierdzony – szacuję A2.
+Ograniczenia: kandydat sam poruszył temat kręgosłupa (zakaz dźwigania >15 kg). Preferuje pracę
+stacjonarną, krótkie wyjazdy możliwe. Nie zna programowania, nie miał kontaktu z ROS ani
+elektroniką – podkreślił to uczciwie. Posiada prawo jazdy kat. B i C.
+Rekomendacja HR: przekazać do rozmowy technicznej z naciskiem na weryfikację jakości
+dokumentacji (np. zadanie rysunkowe) oraz rzeczywistego udziału w projekcie AGV.

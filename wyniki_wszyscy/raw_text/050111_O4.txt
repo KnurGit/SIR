@@ -1,0 +1,17 @@
+FORMULARZ OCENY KANDYDATA: OPINIA O4 – KANDYDAT 050111
+Kandydat: Dawid Pawłowski | Kod: 050111 | Rola: 3D Character Artist | Status weryfikacji: [X] ZAKOŃCZONO
+OPINIA NEUTRALNA (Zewnętrzny Audytor Projektowy)
+Kandydat: Dawid Pawłowski (Identyfikator: 050111) | Stanowisko: 3D Character Artist
+Raport końcowy z ewaluacji kompetencji twardych, ergonomii oraz dopasowania do warunków
+brzegowych zespołu tworzącego gry. W trakcie audytu zweryfikowano znajomość matematyki 3D
+(4/5), fizyki (3/5), tworzenia shaderów (4/5), optymalizacji (4/5), sztucznej inteligencji w grach (1/5)
+oraz potoków CI/CD (2/5). Kandydat posługuje się w dokumentacji niejednolitym nazewnictwem
+technologii, używając zamiennie terminów Unity, Untiy 3D, silnik Unity HDRP oraz C# (podstawy
+podpinania rigów), HLSL. W obszarze medycyny pracy i BHP odnotowano: wzrok – Astygmatyzm,
+schorzenia przewlekłe – 1/5, fotosensywność/epilepsja przy testach migających obrazów
+(ograniczenia_wzrokowe_testy) – False, wymagania ergonomiczne: Stacja robocza z GPU min. RTX
+4080 dostarczona przez studio. Wniosek końcowy: Profil mieści się w normach branżowych i może
+zostać rekomendowany do dalszego etapu rekrutacji pod warunkiem akceptacji widełek
+finansowych.
+Podpisano elektronicznie: Komisja Oceniająca
+Sygnatura pliku: 050111_O4.pdf | Szablon graficzny: Art Deco Burgundy | Liczba znaków: 1060

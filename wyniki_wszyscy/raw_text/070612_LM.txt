@@ -1,0 +1,40 @@
+List motywacyjny – Łukasz Michalski
+Szanowni Państwo,
+nazywam sie Łukasz Michalski i chcę aplikować na stanowisko Inżynier AI i
+Computer Vision. Moja historia jest nieco inna niż typowa — przez 8 lat
+pracowałem w sprzedaży B2B, ale w 2021 r. zdecydowałem się na
+przebranżowienie. Dziś, po studiach na UW, zajmuję się uczeniem modeli,
+przetwarzaniem obrazów i analizą danych sensorycznych i wiem, że to jest
+kierunek, w którym chcę się rozwijać.
+Od 2022 r. pracuję w (wcześniej: handlowiec 8 lat). Miałem okazję przejście
+z sales do AI po studiach zaocznych oraz projekt własny: klasyfikacja
+znaków drogowych. Doświadczenia ze sprzedaży — negocjacje, rozmowy z
+klientami, praca pod presją KPI — okazały się zaskakująco przydatne w
+projektach technicznych, gdzie kluczowa jest komunikacja.
+W obszarze technologii czuję się pewnie w Pytorch oraz w PyTorch /
+Pytorch, TensorFlow / TF. Programuję w Pythonie, pracuję z PyTorch, Git i
+Linuksem. Wiem, że mam jeszcze dużo do nadrobienia względem osób z
+dłuższym doświadczeniem, ale nadrabiam intensywnością.
+Będę wdzięczny za możliwość rozmowy.
+Z poważaniem,
+Łukasz Michalski
+Uważam, że odpowiedzialność za końcowy produkt spoczywa na całym
+zespole, nie na pojedynczej osobie.
+Wierzę, że dobre rozwiązania powstają wtedy, gdy wymagania są jasne, a
+decyzje techniczne weryfikowane eksperymentalnie.
+Potrafię pracować samodzielnie i w zespole wielodyscyplinarnym,
+dostosowując styl do potrzeb.
+Moje podejście opiera się na rzetelności, transparentności i konsekwencji w
+dążeniu do celu.
+Pracę w zespole traktuję jako okazję do wymiany wiedzy i wspólnego
+rozwiązywania problemów.
+Znam wagę dokumentacji technicznej i prowadzę ją na bieżąco, aby kolejne
+osoby mogły kontynuować pracę.
+W dokumentacji stosuję zamiennie oznaczenia: PyTorch / Pytorch,
+TensorFlow / TF.
+Uważam, że każdy projekt to okazja do nauki — zarówno z sukcesów, jak i z
+porażek.
+Gotów jestem podjąć dodatkowe wyzwania i rozwijać się w obszarach
+wymagających uzupełnienia kompetencji.
+Kontakt dodatkowy: 609-710-811 / +48 609 710 811. Daty: 03.2021, marzec
+2021, 2021-03.

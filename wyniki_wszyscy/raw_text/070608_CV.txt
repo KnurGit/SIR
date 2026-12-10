@@ -1,0 +1,26 @@
+CV – Tomasz Kaczmarek
+Tomasz Kaczmarek
+Inżynier ROS | tomasz.kaczmarek@protonmail.com | 605-606-607
+CO ROBIĘ
+programowaniem robotów w ROS/ROS2, komunikacją między węzłami i
+uruchamianiem systemów na platformach mobilnych. Po robocie siedzę w
+tym samym, bo to po prostu lubię.
+W dokumentacji stosuję zamiennie oznaczenia: C+17 / CPP / C plus plus,
+ROS / Robot Operating System.
+GDZIE
+RoboLab, od 2020. Wcześniej różne projekty, głównie embedded i ROS.
+KONKRETNIE
+- napisałem node do fuzji IMU i odometrii
+- postawiłem stack Nav2 na 2 robotach
+- sporo debugowania na sprzęcie, sporo testów
+STACK
+C++17 — główny koń roboczy
+C++17 / CPP / C plus plus, ROS / Robot Operating System — używam
+zamiennie
+Python, C++17, Git, Docker, Linux (Ubuntu 22.04, jak coś)
+WYKSZTAŁCENIE
+AGH, inż.
+TELEFON
+605-606-607 / +48 605 606 607
+Kontakt dodatkowy: 605-606-607 / +48 605 606 607. Daty: 03.2021, marzec
+2021, 2021-03.

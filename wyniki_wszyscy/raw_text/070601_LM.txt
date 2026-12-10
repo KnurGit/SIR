@@ -1,0 +1,29 @@
+List motywacyjny – Anna Kowalska
+Szanowni Państwo,
+W dokumentacji stosuję zamiennie oznaczenia: ROS / Robot Operating System, ROS2 / RoS2.
+niniejszym wyrażam zainteresowanie stanowiskiem Inżynier ROS. Moja motywacja wynika z chęci pracy w
+obszarze programowaniem robotów w ROS/ROS2, komunikacją między węzłami i uruchamianiem systemów
+na platformach mobilnych, który stanowi naturalne rozwinięcie doświadczenia zdobytego w TechRob
+Solutions.
+W dotychczasowej pracy zajmowałam/em się programowaniem robotów w ROS/ROS2, komunikacją między
+węzłami i uruchamianiem systemów na platformach mobilnych. Miałam/em okazję wdrożenie stacku
+nawigacji dla 3 platform mobilnych oraz optymalizacja pętli sterowania – redukcja opóźnień o 30%.
+Doświadczenia te nauczyły mnie planowania, dokumentowania decyzji i konsekwentnego domykania zadań.
+Szczególnie bliska jest mi praca z ROS2.
+Wierzę, że dobre rozwiązania powstają wtedy, gdy wymagania są jasne, a decyzje techniczne są
+weryfikowane eksperymentalnie. W zespole chcę być osobą, na której można polegać — zarówno w
+obszarze merytorycznym, jak i w komunikacji.
+Będę wdzięczna/y za możliwość rozmowy.
+Z poważaniem,
+Anna Kowalska
+Dobra inżynieria wymaga cierpliwości, pokory wobec złożoności i gotowości do iteracji.
+W codziennej pracy stawiam na konkret i mierzalne rezultaty, a nie na deklaracje bez pokrycia.
+W kontaktach z interesariuszami staram się być rzeczowy i konkretny, unikając zbędnego żargonu.
+Wierzę, że dobre rozwiązania powstają wtedy, gdy wymagania są jasne, a decyzje techniczne weryfikowane
+eksperymentalnie.
+W projektach inżynierskich zwracam uwagę nie tylko na wynik, ale i na proces, który do niego prowadzi.
+Uważam, że każdy projekt to okazja do nauki — zarówno z sukcesów, jak i z porażek.
+Gotów jestem podjąć dodatkowe wyzwania i rozwijać się w obszarach wymagających uzupełnienia
+kompetencji.
+Cenię jasną komunikację i czytelne rozdzielenie odpowiedzialności między członkami projektu.
+Kontakt dodatkowy: +48 123 456 789 / 123-456-789. Daty: 03.2021, marzec 2021, 2021-03.

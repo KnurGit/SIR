@@ -1,0 +1,40 @@
+Dawid Kaczmarek
+dawid.kaczmarek@example.com 506-000-105 Warszawa
+13 listopada 2026
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Aplikacja na stanowisko inżyniera percepcji i AI
+Szanowni Państwo,
+Przy niskim porannym słońcu młode buraki na zdjęciach z kamery na ciągniku
+wyglądają dla modelu segmentacji prawie jak chwasty. Takie pomyłki widać dopiero
+na polu, dlatego zbiór testowy składam z pól , których model nie widział w trakcie
+uczenia; inaczej wynik niewiele mówi o kolejnym sezonie. Wizją komputerową
+zajmuję się zawodowo od 2019 roku, od pięciu lat w rolnictwie precyzyjnym, i z tym
+doświadczeniem chciałbym objąć stanowisko inżyniera percepcji i AI przy Państwa
+robocie rolniczym.
+W Orion Vision trenuję modele segmentacji rzędów upraw i chwastów, głównie U-
+Net i DeepLabV3+, na zdjęciach z kamer zamontowanych na ciągniku. Na zbiorze
+30 tys. obrazów z różnych pól, pór dnia i faz wzrostu najlepszy model osiąga mIoU
+0,89.
+Potem ten sam model musi się zmieścić na Jetson Orin: po konwersji do TensorRT i
+kwantyzacji INT8 inferencja trwa 11 ms zamiast 38, za cenę 1,2 pp mIoU. Zbiory
+etykietuję w CVAT i wersjonuję w DVC, eksperymenty zapisuję w MLflow, więc o
+każdym modelu wiadomo, na jakich danyh powstał.
+Model nie kończy się na pliku z wagami. Zintegrowałem go z ROS2: węzeł detekcji
+publikuje maski segmentacji i chmury punktów w układzie robota, z których
+korzysta nawigacja. Znam więc styk percepcji z resztą stosu i wiem, jakie
+opóźnienia są na nim do przyjęcia.
+Państwa zespół buduje robota od początku, więc kamery, ich położenie i
+oświetlenie da się dobrać razem z resztą maszyny, zamiast dopasowywać model do
+tego, co już zamontowano, i właśnie to mnie w tej ofercie ciągnie. Przyda się tu też
+to, co robiłem przez dwa lata w Sanbridge Engineering: w C plus plus i OpnCV
+pisałem algorytmy kontroli jakości kalibrowałem kamery i synchronizowałem je z
+oświetleniem stroboskopowym.
+Na polu spedzilem w sumie okolo trzydziestu dni, przy zbieraniu danych i testach, a
+poza praca zebralem z drona 4 tys. zdjec pedow kukurydzy do modelu YOLO,
+ktorego wyniki pokazalem na konferencji branzowej. Przy Panstwa robocie
+zaczalbym od kamer: wybrac miejsca montazu, a potem samemu przejechac z nimi
+pole rano i w poludnie, zeby pierwsze zdjecia do zbioru pochodzily z Panstwa
+maszyny.
+Z poważaniem,
+Dawid Kaczmarek

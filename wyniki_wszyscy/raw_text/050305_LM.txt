@@ -1,0 +1,45 @@
+Od:
+Do:
+Temat:
+Data:
+Katarzyna Lis <k.lis@outlook.com>
+rekrutacja-amr@projekt.edu.pl
+Aplikacja – Konstruktor mechanik
+30.10.2026
+Szanowni Państwo!
+Piszę do Państwa, ponieważ szukam miejsca, w którym będę mógłła rozwijac się jako Konstruktor
+mechanik. Zespół projektowy pracujący nad autonomicznym robotem mobilnym (AMR) to dokładnie
+ten kontekst który mnie interesuje. Jestem absolwentką kierunku Mechanika i budowa maszyn
+(Politechnika Krakowska) i obecnie pracuję jako inżynier w firmie AutoMove Systems. Najbardziej
+satysfakcjonuje mnie moment, w którym rysunek z ekranu staje się działającym, mierzalnie
+wytrzymałym pojazdem.
+Mam 4 lata doświadczenia zawodowego, zdobywanego między innymi w firmach Warehouse
+Dynamics S.A. oraz AutoMove Systems. W ramach pracy zajmowałam sie głównie projektowaniu
+konstrukcji pojazdu, doborze napędu oraz przygotowaniu dokumentaciji modelowanie 3D.
+Dotychczas ukończyłam 7 projektów robotycznych, a w obszarze AMR/AGV mam podstawowe
+doświadczenie. Jako rolę alternatywną, w której również mogę pomóc zespołowi, wskazuję: Inżynier
+integracji i testów
+Do najwazniejszych osiągnięć zaliczam projekt „Chwytak do palet”, w którym zrealizowałam
+następujący zakres: konstrukcja mechanizmu podnoszącego z siłownikiem liniowym oraz
+dokumentacja CDA do produkcji. Równie ważny był dla mnie projekt „Obudowa modułu LiDRA” –
+konstrukcja obudowy z tłumieniem drgań i dostępem serwisowym oraz wydruk prototypów w druku
+3D. W projekcie „Analiza wytrzymałościowa ramy” kierowałam zespołem i odpowiadałam za podział
+zadań oraz kontakt z klientem.
+Na co dzień pracuję z następującymi narzędziami i technologiami: Solidworks, modelowanie 3D,
+analiza MES (Ansys), druk 3D, tolerancje i pasowania. Moja znajomość analizy MES oceniam na
+poziomie eksperckim. Z formalnych kwalifikacji mogę wymienić: Szkolenie RROS2 – ukończone
+(2022); Kurs CDA – w trakcie; Szkolenie z elektroniki i systemów wbudowanych – ukończone (2023).
+Mogę poświęcić na projekt 40 godzin tygodniowo, a do pracy mogę przystąpić od 2027-02-23.
+Gotowość do wyjazdów na testy robota: tak. Jeśli chodzi o ograniczenia organizacyjne i zdrowotne,
+wymagam stanowiska z ergonomicznym fotelem i drugim monitorem. Pozostałe warunki pracy w
+laboratorium i na prototypie są dla mnie w pełni akceptowalne.
+Planuję pracę z wyprzedzeniem i dotrzymuję ustalonych terminów. Przywiazuje dużą wagę do jakości
+i zawsze sprawdzam własną pracę przed oddaniem. Jestem też świadoma swoich ograniczeń: pod
+presją czasu zdarza mi się zmieniać kilka rzeczy naraz. Cenię informację zwrotną i wprowadzam
+poprawki od razu.
+Dziękuję za rozważenie mojej kandydatury. Chętnie opowiem o swoich projektach podczas rozmowy
+kwalifikacyjnej. Pozostaję do dyspozycji pod numerem +48678231117 lub adresem
+k.lis@outlook.com.
+Pozdrawiam,
+Katarzyna Lis
+tel. +48678231117

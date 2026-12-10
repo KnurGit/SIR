@@ -1,0 +1,31 @@
+OPINIA / REFERENCJE ZAWODOWE
+List referencyjny przełożonego
+Osoba oceniana: Ewa Kaczmarek
+Autor opinii: Natalia Jędrzejczyk, przełożona / przełożony projektu (fikcyjnie)
+Znam Ewa Kaczmarek z pracy przy projekcie „Operator Console 2.0” w firmie HumanLoop Robotics,
+gdzie byłam osobą odpowiedzialną za ocenę rezultatów zespołu. Mieliśmy styczność przede wszystkim
+z tematami dotyczącymi Figma, badania terenowe, prototypowanie paneli HMI, komunikaty błędów i
+dostępność interfejsów. W szczególności mogę potwierdzić, że potrafi przekuć niejasne skargi
+operatorów w konkretne testowalne hipotezy projektowe. W trakcie wspólnych przeglądów zwracała
+uwagę na możliwość odtworzenia wyniku testu, a pytania o niejasności zapisywała jako osobne zadania.
+Takie postępowanie pomagało uniknąć nieporozumień pomiędzy osobami mającymi inne obowiązki
+techniczne.
+Ważnym przykładem jest zadanie polegające na tym, aby uporządkowanie alertów floty na ekranie
+operatorskim i weryfikacja hierarchii komunikatów podczas testów z magazynierami. Dzięki
+zaangażowaniu kandydata lub kandydatki doprowadziła do skrócenia ścieżki potwierdzania alarmów w
+badaniach pilotażowych. Z mojej perspektywy był to rezultat cierpliwej pracy, a nie pojedynczego
+efektownego pomysłu. Doceniam zdolność do powracania do wcześniejszych założeń po pojawieniu się
+nowych danych i gotowość wyjaśnienia zespołowi, skąd wynikała konkretna zmiana. Takie zachowanie
+jest szczególnie pomocne w robotyce, w której mechanika, software i eksploatacja spotykają się przy
+jednym urządzeniu.
+Oceniam tę kandydaturę pozytywnie w zakresie czynności, które mogłem lub mogłam bezpośrednio
+obserwować. Nie oznacza to automatycznie potwierdzenia wszystkich twierdzeń z dokumentów
+aplikacyjnych; szczegółowy zakres odpowiedzialności warto standardowo zweryfikować w rozmowie i
+w repozytorium projektu. Gdybym ponownie kompletowała zespół do podobnych zadań, chętnie
+rozważyłabym współpracę z Ewa Kaczmarek. Za szczególnie przydatne uważam doświadczenie
+związane z „Tryb serwisowy tabletu”, gdzie również ważne były testy, dokumentacja i współpraca z
+pozostałymi specjalizacjami.
+Natalia Jędrzejczyk, przełożona / przełożony projektu (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

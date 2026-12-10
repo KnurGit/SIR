@@ -1,0 +1,20 @@
+Oliver Brandt
+Project Manager (Integrator WMS)
+NordLog Integration GmbH (oddział w Polsce)
+2026-11-02 09:14
+Opinia o Kandydacie – Pawel Szymanski
+Dzień dobry,
+współpracowałem z panem Szymańskim przez około półtora roku przy integracji robotów
+z naszym systemem WMS. Projekt prowadzony był w języku angielskim, ponieważ
+większość zespołu po naszej stronie pracuje w Hamburgu.
+Muszę niestety zaznaczyć, że komunikacja z panem Pawłem była trudna. Na spotkaniach
+online prawie się nie odzywał, a gdy musiał coś wyjaśnić, potrzebował pomocy kolegi jako
+tłumacza. Odpowiedzi na maile były bardzo krótkie, często niezrozumiałe, czasem pisane
+wyraźnie przez translator. Dwukrotnie doszło do nieporozumienia co do formatu danych w
+API, co kosztowało nas kilka tygodni opóźnienia.
+Technicznie nie mam zastrzeżeń do jego pracy – rozwiązania działały. Natomiast w
+międzynarodowym zespole jego poziom języka angielskiego oceniłbym na B1 lub niżej, a
+nie na poziom swobodnej komunikacji. Ma też tendencję do podejmowania decyzji
+samodzielnie, bez konsultacji z resztą zespołu i bez ich dokumentowania.
+Pozdrawiam, Oliver Brandt
+Oliver Brandt

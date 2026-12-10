@@ -1,0 +1,13 @@
+Aleksandra Wójcik
+DANE
+697888321 | aleksandra.wojcik@example.com | Łódź
+PROFIL
+Inżynier automatyki i systemów sterowania. Doświadczenie w modernizacji
+układów sterowania.
+WYKSZTAŁCENIE
+Politechnika Łódzka, Automatyka i Robotyka, magister (2015–2020).
+HISTORIA ZATRUDNIENIA
+2020–2025 ControlTech: sekwencje sterowania, testy funkcjonalne, konfiguracja
+HMI i odbiory techniczne. Staż w dziale automatyki w latach 2018–2019.
+KOMPETENCJE TECHNICZNE
+Siemens PLCCC 5/5; WinCC 4/5; EPLAN 3/5; diagnostyka 4/5; ROS-2 2/5.

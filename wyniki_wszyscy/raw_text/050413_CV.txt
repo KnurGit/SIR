@@ -1,0 +1,36 @@
+Curriculum vitae
+Barbara Król
+Architekt Systemowy Autonomii
+Przepływ danych, stan misji, V2X
+Warszawa · barbara.krol@arterial.pl · +48 502 640 119
+1. Jak widzę system
+Spinam przepływ między percepcją, planerem i stanem misji. Stos ROS, w architekturze zapisany
+jako Robot Operating System, jest u mnie granicą, nie całym systemem. Interfejsy opisuję tak,
+żeby C++17, CPP i C plus plus nie były trzema różnymi bytami. Architektura V2X mojego
+autorstwa jest w produkcji seryjnej od 2022-06-01.
+2. Wykształcenie
+Magister, automatyka i robotyka
+Politechnika Warszawska. Uczelnia techniczna.
+1999–2004
+3. Programy
+Architektka systemu, Arterial
+06.2022 – obecnie, w automotive od 2011 · Warszawa
+• Stan misji, kontrakt danych między percepcją a planerem, interfejs V2X.
+• Opis QoS na DDS, środowisko dokumentacji na Linuxx, lokalny skrót RROS2 przy integracji.
+• Przeglądy spójności: jedna funkcja, jeden właściciel, jeden stan bezpieczny.
+4. Projekty inżynierskie
+Kontrakt percepcja–planer
+2023–2026
+• Jedno zdanie o tym, co percepcja wolno obiecać, i co planer ma zrobić, gdy obietnicy nie ma.
+V2X, opis produkcji
+od czerwca 2022
+• Architektura wymiany z infrastrukturą, według CV wprowadzona do serii.
+5. Umiejętności
+Architektura, kontrakt danych, angielski C1, niemiecki B2, automotive powyżej pięciu lat, C++17
+na poziomie czytania i przeglądu.
+6. Dyspozycyjność i warunki
+• Status: zatrudniona. Wypowiedzenie: 180 dni. Oczekiwania: 40–48 tys. zł brutto.
+• Relokacja: nie. Model: hybryda. Umowa: UoP, pełny etat. Dojazd: 40 minut.
+• Delegacje: do 15%. Paszport ważny. ISO 26262: świadomość, bez certyfikatu. Scrum: tak.
+• Lata w automotive: 15. Prawo jazdy kat. B: tak.
+Barbara Król · 1

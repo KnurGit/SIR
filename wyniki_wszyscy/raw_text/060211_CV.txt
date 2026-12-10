@@ -1,0 +1,58 @@
+K A R O L I N A J A N K O W S K A
+S T U D E N T K A R O B O T Y K I · S L A M ·
+N AW I G A C J A A U T O N O M I C Z N A
++ 4 8 7 9 0 1 1 1 2 2 2 · K A R O L I N A . J A N KO W S K A @ E X A M P L E . C O M ·
+K R A KÓ W
+D O Ś W I A D C Z E N I E
+Praktykantka – SimRobotics Sp. z o.o., Kraków, lipiec – wrzesień
+2026. Scenariusze testowe w symulacji, skrypty w Pythonie.
+Sekcja autonomii – Koło Naukowe Robotyki „Mars Lab PK”,
+10.2024 – obecnie.
+P R O J E K T Y
+Wdrażałam SLAM na robocie mobilnym koła (slam_toolbox,
+Nav2)
+Porównanie algorytmów SLAM w symulacji Gazebo
+(TurtleBot3), projekt zespołowy 2026
+Planowanie ścieżki w Nav2 w symulowanym magazynie
+Wizualizacja rnap zajętości i trajektorii w RViz (GitHub:
+kjankowska-sim)
+Mapowanie hali laboratoryjnej, pomiary dryfu odometrii
+U M I E J Ę T N O Ś C I
+Python – 4/5
+Gazebo – bardzo dobrze
+ROS 2 (ros 2 Humble) – dobrze
+SLAM, mapowanie i lokalizacja – 3/5
+Nawigacja (Nav2 / Navigation2) – 3/5
+C++ – średnio
+Linux – średnio
+S Z KO L E N I A
+Szkolenie BHP (uczelniane): 6.10.2025, ważne do 10.2027
+Kurs pierwszej pomocy: maj 2023
+Certyfikaty lutowania, spawania, uprawnienia SEP: brak
+O mnie
+Studentka III roku Automatyki i
+Robotyki, pasjonuje mnie
+autonomia robotów. Szybko się
+uczę i nie boję się trudnych
+tematów. Szybko się uczę i nie
+boję się trudnych tematów.
+Szukam miejsca, gdzie rozwinę
+swoje umiejętności w nawigacji.
+E D U K A C J A
+Politechnika Krakowska, Wydział
+Inżynierii Elektrycznej i
+Komputerowej – Automatyka i
+Robotyka, studia I stopnia,
+10.2024 – obecnie (III rok),
+planowane ukończenie 02.2028
+V Liceum Ogólnokształcące w
+Krakowie, profil matematyczno-
+fizyczny, matura 2024
+J Ę Z Y K I A N G I E L S K I B 2
+WA R U N K I W S P Ó Ł P R AC Y O K . 1 2 G O D Z . T YG O D N I O W O , T R Y B
+H Y B R Y D O W Y, 2 D N I W T YG O D N I U W L A B O R AT O R I U M .
+S TA Ż , 2 0 Z Ł / H B R U T T O . P R AW O J A Z DY : B R A K .
+KONTAKT (48) 790111222
+Wyrażam zgodę na przetwarzanie moich danych osobowych przez [nazwa firmy] w celu prowadzenia rekrutacji na aplikowane przeze mnie stanowisko zgodnie z Rozporządzeniem Parlamentu
+Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych
+oraz uchylenia dyrektywy 95/46/WE (RODO).

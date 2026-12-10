@@ -1,0 +1,77 @@
+EWELINA MICHALSKA
+Inżynier bezpieczeństwa funkcjonalnego
+e.michalska@o2.pl / 572-357-299 / Łódź
+== Podsumowanie zawodowe ==
+Inżynier bezpieczeństwa funkcjonalnego z 10 lat doświadczenia w projektach robotyki
+mobilnej (AMR/AGV). Specjalizacja: bezpieczeństwo. Poziom ekspercki: norm ISO 13849.
+Szukam roli w zespole projektowym, w którym będę mógła łączyć praktykę inżynierską z
+pracą zespołową. Rola alternatywna: Inżynier integracji i testów.
+== Doświadczenie zawodowe ==
+Starszy inżynier, Mielec Robotics Łódź
+10/2022 – do dziś
+- Procedury testów w strefie wspólpracy: opracowanie instrukcji testów z udziałem ludzi
+wraz z oceną ryzyka.
+- Macierz śladowalności wymagań: powiązanie wymagań z testami i dowodami w narzędziu do
+zarządzania wymaganiami.
+Inżynier, AutoMove Systems Łódź
+Nov 2017 – 10.2022
+- Weryfikacja układu E-stop: testy czasu reakcji i redundancji oraz raport zgodności z
+ISO 13849
+- Specyfikacja wymagań bezpieczenstwa: spisanie wymagań dla strefy zwalniania i
+zatrzymania awaryjnego.
+== Projekty inżynierskie ==
+Procedury testów w strefie współpracy
+- Rola: wykonawca. Opracowanie instrukcji testów z udzialem ludzi wraz z oceną ryzyka
+Macierz śladowalności wymagań
+- Rola: wykonawca. Powiązanie wymagań z testami i dowodami w narzędziu do zarządzania
+wymaganiami.
+Weryfikacja układu E-stop
+- Rola: lider projektu. Testy czasu reakcji i redundancji oraz raport zgodności z ISO
+13849.
+Specyfikacja wymagań bezpieczeństwa
+- Rola: wykonawca. Spisanie wymagań dla strefy zwalniania i zatrzymania awaryjnego.
+== Wykształcenie ==
+Akademia Górniczo-Hutnicza, kierunek: Inżynieria bezpieczeństwa
+ukończone 10.2017
+- Studia i stopnia (inżynier). Praca dyplomowa z zakresu: bezpieczeństwo.
+== Umiejętności techniczne ==
+ROS 2 ★★★☆☆
+python3 ★★★☆☆
+GNU/Lunix i narzędzia developerskie ★★★★★
+Elektronika i systemy wbudowane (STM 32, PCB) ★★★☆☆
+Planowanie ruchu i sterowanie (Nav2, PIDD) ★★★☆☆
+Testowanie i diagnostyka ★★★★★
+Narzędzia dodatkowe: FEMA, HAZOP, ISO 13849, IEC 61508, ISO 3691-4 dla AGV, wymagania
+bezpieczeństwa, Python 3.
+== Doświadczenie aplikacyjne ==
+Projekty ukończone 11
+AMR/AGV podstawowe
+Wdrożenia ROS 2 zaawansowane
+Integracje sprzęt–software średnie
+SLAM / percepcja zaawansowane
+Prototypy PCB średnie
+Projekty CAD zrealizowane średnie
+Udokumentowane testy średnie
+== Szkolenia i uprawnienia ==
+- Uprawnienia elektryczne SEP – wygasły 2024
+- Szkolenie BHP – ukończone (2025)
+- Certyfikat ISTQB Foundation – w trakcie
+== Języki ==
+- polski (ojczysty)
+- ukraiński (komunikatywny)
+- angielski B1
+== Dostępność i informacje dodatkowe ==
+Dostępne godziny tygodniowo 30 h
+Możliwy start 30/11/2026
+Forma współpracy projektowo
+Praca w laboratorium tak, po uzgodnieniu terminów
+Testy terenowe tak, po uzgodnieniu terminów
+Wyjazdy tak
+Ograniczenia nie mogę uczestniczyć w testach terenowych w weekendy
+== Mocne strony ==
+- Współpraca interdyscyplinarna
+- Komunikacja techniczna
+- Rozwiązywanie problemów
+== Portfolio i publikacje ==
+- github.com/emichalska20
+- Portfolio: michalska.pl/portfolio

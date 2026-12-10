@@ -1,0 +1,30 @@
+OPINIA / REFERENCJE ZAWODOWE
+Opinia techniczna przełożonej
+Osoba oceniana: Olga Dąbrowska
+Autor opinii: Danuta Jaworska, przełożona / przełożony projektu (fikcyjnie)
+Znam Olga Dąbrowska z pracy przy projekcie „Sterownik napędu z monitoringiem błędów” w firmie
+DriveCore Controls, gdzie byłam osobą odpowiedzialną za ocenę rezultatów zespołu. Mieliśmy
+styczność przede wszystkim z tematami dotyczącymi C/C++, STM32, FreeRTOS, CAN FD, EtherCAT,
+sterowanie napędami i bezpieczeństwo komunikacji. W szczególności mogę potwierdzić, że nie
+bagatelizuje rzadkich błędów sprzętowych i konsekwentnie je odtwarza. W trakcie wspólnych
+przeglądów zwracała uwagę na możliwość odtworzenia wyniku testu, a pytania o niejasności
+zapisywała jako osobne zadania. Takie postępowanie pomagało uniknąć nieporozumień pomiędzy
+osobami mającymi inne obowiązki techniczne.
+Ważnym przykładem jest zadanie polegające na tym, aby obsługa stanów awaryjnych, niezawodności
+magistrali i testów watchdog po przerwaniu zasilania. Dzięki zaangażowaniu kandydata lub kandydatki
+zmniejszyła liczbę trudnych do odtworzenia błędów po uruchomieniu zestawu HIL. Z mojej
+perspektywy był to rezultat cierpliwej pracy, a nie pojedynczego efektownego pomysłu. Doceniam
+zdolność do powracania do wcześniejszych założeń po pojawieniu się nowych danych i gotowość
+wyjaśnienia zespołowi, skąd wynikała konkretna zmiana. Takie zachowanie jest szczególnie pomocne w
+robotyce, w której mechanika, software i eksploatacja spotykają się przy jednym urządzeniu.
+Oceniam tę kandydaturę pozytywnie w zakresie czynności, które mogłem lub mogłam bezpośrednio
+obserwować. Nie oznacza to automatycznie potwierdzenia wszystkich twierdzeń z dokumentów
+aplikacyjnych; szczegółowy zakres odpowiedzialności warto standardowo zweryfikować w rozmowie i
+w repozytorium projektu. Gdybym ponownie kompletowała zespół do podobnych zadań, chętnie
+rozważyłabym współpracę z Olga Dąbrowska. Za szczególnie przydatne uważam doświadczenie
+związane z „HIL dla komunikacji CAN FD”, gdzie również ważne były testy, dokumentacja i współpraca
+z pozostałymi specjalizacjami.
+Danuta Jaworska, przełożona / przełożony projektu (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+Tomasz Kurek <tomasz.kurek@example.com>
+rekrutacja@kestrel-dynamics.example.com
+05.11.2026
+Re: Prośba o opinię – Michał Zieliński
+Dzień dobry,
+odpowiadam na prośbę o opinię dotyczącą Michała Zieleńskiego, z którym pracuję w
+jednym zespole od około dwóch lat. Muszę niestety być szczery – moje doświadczenia są
+mieszane, a w sprawach technicznych raczej negatywne.
+Michał ma spore problemy z podstawami języka C++. Regularnie myli wskaźniki z
+referencjami, nie rozumie semantyki przenoszenia i kilkukrotnie wprowadził do
+repozytorium kod z wyciekami pamięci, które wychodziły dopiero na testach
+długoterminowych. Przeglądy jego zmian zwykle trwają dłużej niż samo pisanie kodu, bo
+trzeba tłumaczyć rzeczy, które powinien znać każdy junior. Nie nazwałbym go ekspertem
+w tej technologii.
+Do tego dochodzi kwestia komunikacji – Michał rzadko zgłasza, że utknął, przez co
+zadania potrafią „wisieć” tygodniami. Jest uprzejmy i nie stwarza konfliktów, ale do
+zespołu wymagającego samodzielności w C++ bym go nie polecił.
+Pozdrawiam,
+Tomasz Kurek
+--
+Tomasz Kurek
+starszy programista, Silvatech Automation (współpracownik)

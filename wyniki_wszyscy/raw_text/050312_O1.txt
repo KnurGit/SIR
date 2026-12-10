@@ -1,0 +1,40 @@
+Od:
+Do:
+Temat:
+Data:
+mgr inż. Anna Witkowska <a.witkowska@firma-robotyka.pl>
+rekrutacja-amr@projekt.edu.pl
+Opinia o kandydacie: Bartosz Pawlak
+04.11.2026
+Dzień dobry,
+Niniejszym wystawiam opinię o osobie: Bartosz Pawlak. Współpracowałam z nim od
+11.2022 do stycznia 2025 w firmie Carbonix Engineering, pełniąc funkcję: lider
+techniczny projektu AMR, dzięki czemu miałam możliwość bezpośredniej obserwacji
+jego pracy w roli: Inżynier planowania ruchu i sterowania.
+Pod względem technicznym Bartosz wyróżnia się znajomością takich obszarów jak
+Navv2, regulatory PID, MPC, co przełożyło się na realne wyniki w projekcie „Planer
+globalny dla wąskich korytarzy”, w ktorym wykonano: modyfikacja kosztów mapy i
+ścieżek, skrócenie czasu przejazdu o 15%. Szczególnie cenię to, że Bartosz bardzo dba
+o jakość i sprawdza swoją prace przed oddaniem. Równie ważne jest to że bardzo
+czytelnie opisuje rozwiązania techniczne, a jego notatki z przeglądów można traktować
+jak dokumentację.
+Przy oscylacjach napędu Bartosz przeprowadził identyfikację obiektu i problem
+rozwiązał się w jedno popołudnie . Takie sytuacje pokazują, że można na nim polegać,
+gdy stawka jest wysoka, a czas ograniczony.
+Zakres zadań realizowanych w projekcie „Sterowanie predykcyjne MPC” obejmował:
+implementacja prostego MPC dla pojazdu różnicowego w Python i C+. Wszystko zostało
+oddane w terminie i bez istotnych uwag. W trakcie wspólpracy zauważyłam również że
+Bartosz z własnej inicjatywy prowadzi krótkie szkolenia dla zespołu co dobrze wpływa
+na atmosferę w zespole.
+Gdybym miała wskazać obszar do rozwoju, byłoby nim to, że Bartosz z trudem znosi
+zmiany planu i potrzebuje czasu na przestawienie się, choć w ostatnim czasie widać
+wyraźną poprawe. Nie wpłynęło to jednakrze na ogólną, bardzo wysoką ocenę jego
+pracy, a doświadczenie szacuję na około 7 lat.
+Z pelnym przekonaniem polecam go na stanowisko: Inżynier planowania ruchu i
+sterowania w zespole projektowym zajmującym się autonomicznymi robotami
+mobilnymi. Jestem przekonana, ze on szybko stanie sie wartościowym członkiem
+każdego zespołu. W razie pytań pozostaję do dyspozycji, tel. +48713760224.
+Pozdrawiam,
+mgr inż. Anna Witkowska
+lider techniczny projektu AMR
+tel. +48713760224

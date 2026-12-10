@@ -1,0 +1,15 @@
+Pracuję w sekcji oprogramowania Orbity razem z Szymonem od ponad roku. Jest
+bardzo zdolny, tego nie neguję, ale muszę napisać o rzeczach, które utrudniają życie
+reszcie zespołu. Po pierwsze dokumentacja: w jego pakietach praktycznie nie ma
+README, komentarze w kodzie pojawiają się rzadko, a opisy pull requestów brzmią
+«fix» albo «poprawki». Kiedy chcieliśmy dołączyć nowego członka zespołu do pracy
+nad nawigacją, musiałam spędzić dwa dni, żeby zrozumieć, jak działają jego węzły.
+Po drugie godziny pracy: commity wpadają o trzeciej w nocy, często bezpośrednio
+na główną gałąź, bez przeglądu kodu. Raz przed testami w terenie wypchnął
+zmianę, która zepsuła uruchamianie całego stosu, i rano zamiast jechać w teren,
+szukaliśmy błędu.
+Muszę też sprostować, że w materiałach rekrutacyjnych może przedstawiać się jako
+architekt całego stosu ROS 2. Podział na pakiety, interfejsy wiadomości i ustawienia
+QoS zaprojektował Błażej Kruk, nasz starszy kolega. Szymon implementował węzły
+sterowania i integrował całość, co robił dobrze, ale architekturę przejął od Błażeja.
+Magdalena Cichoń, sekcja oprogramowania KN Orbita PRz, 6/11/2026

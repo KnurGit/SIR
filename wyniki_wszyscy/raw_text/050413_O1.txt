@@ -1,0 +1,16 @@
+8 października 2026
+Rekomendacja Barbary Król
+Prowadzę technikę w Arterial i z Barbarą Król pracuję przy architekturze od lat.
+Polecam ją do roli, w której ktoś ma spiąć percepcję, planer i stan misji, zanim
+program rozjedzie się na trzy prawdy.
+Barbara wymusza jeden kontrakt. Na przeglądzie nie puszcza zdania „percepcja
+jakoś da”. Pyta, co planer zrobi, gdy nie da. Z dostawcą rozmawia po angielsku i po
+niemiecku bez tłumacza. Młodszych uczy właściciela interfejsu, nie nazwy wzorca. To
+procentuje w trzecim miesiącu, kiedy zwykle wychodzą dwa różne stany misji.
+Jest wymagająca i nie zawsze wygodna w sprincie. W architekturze wolę niewygodę
+na przeglądzie niż niespodziankę na pojeździe. Do roli architekta systemowego
+autonomii widzę ją wprost, z zastrzeżeniem, że wypowiedzenie ma długie i trzeba to
+wpisać w plan, a nie liczyć na skrót.
+Nie oddałabym jej roli od samego kodu węzła. Oddałabym jej rolę od przepływu.
+dr inż. Helena Grabowska
+Dyrektorka techniczna, Arterial

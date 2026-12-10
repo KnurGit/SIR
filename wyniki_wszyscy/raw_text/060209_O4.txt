@@ -1,0 +1,15 @@
+Przeprowadziłam rozmowę z Bartoszem Lisem w ramach wstępnej selekcji
+kandydatów do projektu łazika. Kandydat prezentuje bardzo wysoki poziom wiedzy
+technicznej: bez trudu omawia architekturę systemów nawigacji, DDS i zarządzanie
+jakością kodu w ROS 2, a jego doświadczenie w branży robotycznej wynosi według
+jego słów około siedmiu lat. Jest komunikatywny, rzeczowy i dobrze przygotowany.
+Do ustaleń organizacyjnych należy kilka istotnych ograniczeń. Kandydat może
+pracować wyłącznie zdalnie, w wymiarze około 10 godzin tygodniowo, i nie jest
+gotowy na wyjazdy służbowe ani na pracę w laboratorium. Jego oczekiwania
+finansowe to 120 PLN brutto za godzinę w modelu B2B, co jest kwotą znacząco
+wyższą od typowych stawek w projektach akademickich. Pytany o możliwość
+obniżenia stawki, odpowiedział, że jest otwarty na rozmowę. Moim zdaniem to
+kandydat o bardzo wysokich kompetencjach, ale z uwarunkowaniami, które mogą
+nie pasować do zespołu pracującego intensywnie w laboratorium. Nie rekomenduję
+ani nie odradzam: decyzja zależy od możliwości budżetowych i potrzeb zespołu.
+Karolina Michalska, rekruter, Hexa Talent, 12 listopada 2026

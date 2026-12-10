@@ -1,0 +1,37 @@
+Rafa“ Kaczmarek
+Lider zespo“u programist(cid:243)w
+RoboTech Solutions
+Opinia o kandydacie (cid:21) pozytywna
+Potwierdzam, »e Mariusz B¡k pracowa“ w (cid:28)rmie RoboTech Solutions na stanowisku Se-
+nior Robotics Software Engineer. Wsp(cid:243)“pracowali–my przy rozwoju oprogramowania dla
+robot(cid:243)w mobilnych, a czƒ–¢ zada« wymaga“a bezpo–redniej integracji kodu z elektronik¡
+i urz¡dzeniami wykonawczymi. Mariusz posiada bardzo dobre umiejƒtno–ci techniczne,
+szczeg(cid:243)lnie w zakresie C++, ROS 2 (Robot Operating System) oraz programowania w
+–rodowisku Linux. Potra(cid:28) szybko przeanalizowa¢ istniej¡cy kod i znale„¢ rozwi¡zanie pro-
+blemu, nawet je»eli b“¡d wystƒpuje na styku kilku modu“(cid:243)w.
+Jego mocn¡ stron¡ jest samodzielno–¢. Po otrzymaniu jasno okre–lonego zadania zwykle
+nie wymaga szczeg(cid:243)“owego prowadzenia ani codziennego sprawdzania postƒp(cid:243)w. Przy-
+gotowane przez niego modu“y komunikacyjne i steruj¡ce dzia“a“y stabilnie, a zg“aszane
+poprawki by“y zazwyczaj niewielkie. Mariusz dobrze radzi sobie z diagnostyk¡, potra(cid:28)
+korzysta¢ z narzƒdzi systemowych i zna praktyczne problemy zwi¡zane z uruchamianiem
+oprogramowania na komputerach wbudowanych. W pracy u»ywa“ zar(cid:243)wno C++17, jak i
+okre–lenia CPP; w obu przypadkach chodzi“o o ten sam zestaw kompetencji.
+Warto zaznaczy¢, »e Mariusz nie jest osob¡ szczeg(cid:243)lnie aktywn¡ podczas spotka« zespo-
+“owych. Preferuje pracƒ zdaln¡ i komunikacjƒ asynchroniczn¡. Zdarza“o siƒ, »e na spo-
+tkaniu pojawia“ siƒ tylko na chwilƒ, a jako–¢ jego po“¡czenia utrudnia“a rozmowƒ. Nie
+traktowa“em tego jednak jako miary jego umiejƒtno–ci programistycznych. Zadania by“y
+realizowane, a najwa»niejsze ustalenia mo»na by“o znale„¢ w repozytorium lub systemie
+zg“osze«.
+Zdarza“o siƒ, »e Mariusz wprowadza“ poprawki bez wcze–niejszego om(cid:243)wienia ich na spo-
+tkaniu. Wymaga“o to czasem dodatkowego sprawdzenia zmian przez pozosta“ych progra-
+mist(cid:243)w, ale nie przypominam sobie sytuacji, w kt(cid:243)rej doprowadzi“oby to do powa»nej
+awarii. Jego kod bywa oszczƒdny w komentarzach, jednak zwykle jest czytelny dla osoby
+znaj¡cej projekt.
+W mojej ocenie Mariusz jest do–wiadczonym specjalist¡, kt(cid:243)remu mo»na powierzy¢ trudne
+zadania z zakresu programowania robota. Najlepiej sprawdzi siƒ w zespole, w kt(cid:243)rym
+zakres odpowiedzialno–ci jest jasno podzielony, a pracownicy maj¡ du»¡ samodzielno–¢.
+Polecam go na stanowisko Programisty system(cid:243)w robota, szczeg(cid:243)lnie tam, gdzie licz¡ siƒ
+praktyczne umiejƒtno–ci w C++, ROS 2 i integracji oprogramowania z urz¡dzeniami.
+........................................
+Rafa“ Kaczmarek
+1

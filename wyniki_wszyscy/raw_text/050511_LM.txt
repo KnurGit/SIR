@@ -1,0 +1,30 @@
+Agnieszka Wrońska
+Kraków, 2026-11-11
+Zespół budujący robota mobilnego, grupa 05 / zespół 05
+List motywacyjny – inżynier autonomii i percepcji
+Szanowni Państwo,
+chciałabym przedstawić swoją kandydaturę na stanowisko inżyniera autonomii, nawigacji i
+percepcji w zespole projektowym budującym robota mobilnego. Od trzech lat pracuję nad
+systemami, które mają sprawić, żeby robot sam odpowiedział na trzy pytania: gdzie jestem,
+dokąd jadę i co mi stoi na drodze. Ten właśnie zakres chcę rozwijać w Państwa projekcie.
+W obecnej firmie odpowiadam za lokalizację i nawigację robota dostawczego poruszającego się
+po chodnikach. Zbudowałam stos oparty na SLAM-ie, który łączy dane z lidara, kamery głębi
+oraz jednostki inercyjnej, a następnie zintegrowałam go z pakietem Nav2. Spędziłam wiele
+godzin na strojeniu map kosztów i planerów lokalnych, dzieki czemu wskaźnik przerwanych
+misji spadl o około jedną trzecią. Większość narzędzi pomocniczych piszę w Pytohn, a krytyczne
+fragmenty w C++, choć przyznaję, że w tym drugim języku nadal najlepiej czuję się przy pracy z
+gotowymi bibliotekami, a nie przy pisaniu własnych algorytmów od zera.
+W ostatnich latach brałam udział w kilkunastu dniach testów terenowych, w deszczu , w słońcu i
+na nierównym podłożu więc wiem jak bardzo rzeczywistość różni się od symulatora. Z tego
+powodu przywiązuję dużą wagę do rejestrowania danych w rosbagach, powtarzalnych
+scenariuszy testowych oraz do uczciwej analizy przypadków, w których robot zawiódł. Lubię też
+dzielić się wiedzą: prowadziłam wewnętrzne warsztaty o kalibracji czujników i pomagałam
+młodszym kolegom wdrożyć się w ROS 2.
+W zespole interesuje mnie przede wszystkim praca nad robustnością lokalizacji w trudnych
+warunkach oraz integracją percepcji z planowaniem trasy. Jestem gotowa pracować w trybie
+hybrydowym, wyjeżdżać na testy do kilku tygodni i na bieżąco współpracować z konstruktorami
+oraz elektronikami. Cenię jasną komunikację i konkretne zadania, a jeśli coś nie działa, wole
+powiedziec to wprost, niz ukrywac problem. Poprostu cenię otwartość.
+Dziękuję za poświęcony czas. Kontakt: agnieszka.wronska@example.org, tel. (48) 502-000-102.
+Z wyrazami szacunku,
+Agnieszka Wrońska

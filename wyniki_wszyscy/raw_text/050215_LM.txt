@@ -1,0 +1,34 @@
+Magdalena Wójcik
+691 248 775 · magdalenawojcik.hw@example.com · Gdańsk
+Projekt NAVIGATOR – zespół R&D pojazdu autonomicznego
+Dział rekrutacji
+30-10-2026
+LIST MOTYWACYJNY – Inżynier systemów wbudowanych
+Szanowni Członkowie Zespołu Rekrutacyjnego,
+Zwracam się z prośbą o rozważenie mojej kandydatury na stanowisko: Inżynier systemów
+wbudowanych w zespole projektowym pracującym nad platformą lądowego pojazdu
+autonomicznego. Specjalizuję się w sterownikach, które muszą działać niezawodnie w trudnych
+warunkach – najpierw na statkach, a od kilku lat w pojazdach elektrycznych. Chciałabym odpowiadać
+za elektronikę i oprogramowanie wbudowane Państwa pojazdu: od schematu, przez firmware, aż po
+okablowanie na pojeździe.
+Obecnie pracuję w BalticDrive Electronics sp. z o.o. na stanowisku: Senior Embedded Engineer.
+Odpowiadam tam przede wszystkim za projektowanie oprogramowania sterowników ECU w
+AUTOSAR Classic oraz projektowanie schematów i płytek PCB w Altium Designer. Wcześniej, w
+Marine Control Systems sp. z o.o., odpowiadałam za programowanie sterowników dla automatyki
+okrętowej. W BalticDrive zaprojektowałam sterownik ECU dla autonomicznego wózka AGV – od
+schematu i płytki, przez oprogramowanie w AUTOSAR, po testy EMC. Sterownik komunikuje się z
+komputerem nadrzędnym przez CAN-FD i spełnia wymagania poziomu ASIL A.
+Programuję w C zgodnie z MISRA oraz w C++, pracuję z systemami FreeRTOS i Zephyr RTOS.
+Płytki projektuję w programie Altium. Posiadam aktualne świadectwa kwalifikacyjne SEP w zakresie
+eksploatacji i dozoru do 1 kV, więc mogę nadzorować prace przy instalacji elektrycznej pojazdu.
+Zależy mi na tym, aby rozwiązania, nad którymi pracuję, były dobrze udokumentowane i zrozumiałe
+dla całego zespołu, a nie tylko dla autora.
+Mogę pracować zdalnie lub hybrydowo, a na prace przy pojeździe przyjeżdżać na kilka dni w
+miesiącu. Rozważam przeprowadzkę.
+Lubię pracę, w której efekt widać w realnym świecie – na torze, a nie tylko w symulacji. Jednocześnie
+wiem, jak ważne są testy w symulacji i dyscyplina w zarządzaniu wersjami, zanim cokolwiek trafi na
+pojazd.
+Będę wdzięczna za możliwość rozmowy, podczas której chętnie opowiem szerzej o swoich
+projektach. Dziękuję za poświęcony czas.
+Łączę pozdrowienia
+Magdalena Wójcik

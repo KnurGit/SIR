@@ -1,0 +1,38 @@
+Aleksandra Kozłowska
+Junior ROS Developer
+0048 881 402 657 • aleksandra.kozlowska@example.pl • Rzeszów
+Podsumowanie
+Absolwentka informatyki i studentka studiów II stopnia. Od trzech lat zajmuję się autonomiczną
+nawigacją robotów w ROS 2, najpierw w kole naukowym, a obecnie zawodowo.
+Historia zatrudnienia
+04.2025 – obecnie | Junior ROS Developer
+RoboSoft Rzeszów sp. z o.o., Rzeszów
+• konfigurowanie stosu nawigacji Nav2 dla robotów inspekcyjnych
+• przygotowywanie symulacji w Gazebo i Ignition
+• pisanie węzłów w Pythonie do obsługi misji
+03.2022 – 06.2025 | Członkini sekcji autonomii
+SKN KosmoRover PRz, Rzeszów
+• rozwijanie autonomicznej nawigacji łazika na zawody ERC
+• integrowanie kamer ZED i LiDAR-u Ouster
+Projekty inżynierskie
+European Rover Challenge 2024 — nawigacja autonomiczna łazika, 4. miejsce w konkurencji
+Praca inżynierska — Nav2 + slam_toolbox w terenie, porównanie trzech metod SLAM
+Dron do inwentaryzacji — projekt zaliczeniowy, PX4 + ROS 2
+Wykształcenie
+2025-03 – w trakcie | Politechnika Rzeszowska, Wydział Elektrotechniki i Informatyki
+Informatyka (studia II stopnia) (w trakcie)
+2021-10 – 2025-02 | Politechnika Rzeszowska, Wydział Elektrotechniki i Informatyki
+Informatyka (inż.)
+Praca dyplomowa: Autonomiczna nawigacja łazika w ROS 2 z wykorzystaniem Nav2
+Kompetencje techniczne
+Robotyka ROS 2 (Humble) · Nav2 · SLAM – zaawansowany · Gazebo / Ignition
+Programowanie Python · C++ (podstawy) · Bash
+Inne Git · Docker (podstawy) · Linux Ubutnu
+Języki
+angielski – B2 · hiszpański – A2
+Certyfikaty
+– Prawo jazdy kat. B (od 2021)
+Zainteresowania
+astronomia, wspinaczka
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z
+Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).

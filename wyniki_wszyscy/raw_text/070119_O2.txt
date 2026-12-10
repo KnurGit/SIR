@@ -1,0 +1,23 @@
+Outlook
+RE: Opinia – T. Wierzbicki
+Od: Łukasz Mroczek <lukasz.mroczek@movella-robotics.pl>
+Wysłano: czw. 29.10.2026 08:12
+Do: rekrutacja.amr@rnd-amr.pl
+Dzień dobry,
+zostałem poproszony o opinię o Tomku Wierzbickim. Współpracujemy od czterech lat, więc postaram się być
+konkretny.
+Tomek ma bardzo szeroką wiedzę o architekturze i ROS 2, natomiast w ostatnich latach praktycznie odszedł
+od programowania. Jego kod w C++ to dziś głównie prototypy i przykłady w dokumentach – te, które trafiały
+do produkcji, często wymagały przepisania, bo były przekombinowane (szablony na szablonach, trudne do
+debugowania). Mówienie o „poziomie eksperckim” w C++ jest moim zdaniem przesadą, poziom jest dobry, ale
+nie wybitny.
+Drugim problemem jest skłonność do nadmiernego projektowania. Kilka razy zespół czekał tygodniami na
+„docelową” architekturę, zamiast dostać prostsze rozwiązanie, które dało się iterować. Tomek niechętnie
+zmienia zdanie, gdy decyzja jest już zapisana w ADR, nawet jeśli dane z testów pokazują, że trzeba ją
+zrewidować.
+Warto też wiedzieć, że zespół architektury, o którym pisze, to w praktyce 4-5 osób, a nie kilkanaście. Na
+wdrożenia u klientów jeździ bardzo rzadko i zwykle oddelegowuje to innym.
+Pozdrawiam,
+Łukasz Mroczek
+Senior Navigation Engineer
+Movella Robotics

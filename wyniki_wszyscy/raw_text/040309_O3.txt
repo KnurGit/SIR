@@ -1,0 +1,16 @@
+Pixel Analytics sp. z o.o.
+ul. Grzybowska 87, 00-844 Warszawa
+O P I N I A O P R A C O W N I K U
+2026.10.31
+Pan Bartosz Zieliński był zatrudniony w Pixel Analytics sp. z o.o. na stanowisku Junior ML Engineer od
+lutego 2021 r. do maja 2022 r., początkowo w niepełnym wymiarze czasu pracy (w trakcie studiów), od
+października 2021 r. w pełnym wymiarze.
+Pan Zieliński zajmował się przygotowaniem modeli klasyfikacji i segmentacji obrazów dla klientów z branży
+przemysłowej, głównie w TensorFlow, oraz przygotowaniem usług inferencji w kontenerach Docker.
+Zadania wykonywał poprawnie i terminowo, chętnie poszerzał wiedzę. Projekty, w których brał udział,
+zostały przekazane klientom zgodnie z harmonogramem.
+Pan Zieliński odszedł z firmy z własnej inicjatywy, aby rozwijać się w obszarze pojazdów autonomicznych.
+W naszej firmie nie pracował z danymi 3D ani z systemami robotycznymi, dlatego nie możemy ocenić jego
+kompetencji w tym zakresie. Opinia wystawiona na prośbę zainteresowanego.
+Dominik Wrona
+CTO

@@ -1,0 +1,21 @@
+MOVELLA ROBOTICS
+Movella Robotics Sp. z o.o.
+ul. Wołczyńska 18, 60-003 Poznań
+KRS 0000781234
+Poznań, 28.10.2026
+LIST REFERENCYJNY
+Pan Tomasz Wierzbicki pracuje w Movella Robotics od marca 2021 roku jako architekt oprogramowania
+robotów AMR. W tym czasie zaprojektował architekturę naszej floty w oparciu o ROS2, która obsługuje
+obecnie około 45 robotów u klientów w Polsce i Niemczech. Był głównym autorem decyzji dotyczących
+konfiguracji QoS w DDS oraz modelu wdrażania aktualizacji oprogramowania na roboty.
+Najbardziej cenię u Pana Tomasza umiejętność patrzenia na system jako całość. Potrafi przewidzieć, jak
+decyzja podjęta w firmware wpłynie na nawigację czy na interfejs operatora, i zawczasu wskazać ryzyka.
+Wprowadził w firmie praktykę zapisywania decyzji architektonicznych (ADR) oraz testy regresyjne w
+symulatorze, co znacząco poprawiło jakość wydań. Jest aktywny w społeczności ROS – występował na
+ROSCon, a jego projekt open-source jest wykorzystywany także poza naszą firmą.
+Pan Tomasz jest osobą spokojną, rzeczową i odporną na presję. W trudnych momentach wdrożeń nie
+szukał winnych, tylko przyczyn. Bez wahania polecam go na stanowisko architekta systemowego w zespole
+budującym nową platformę mobilną.
+dr inż. Ewa Szulc
+CTO, Movella Robotics
+ewa.szulc@movella-robotics.pl

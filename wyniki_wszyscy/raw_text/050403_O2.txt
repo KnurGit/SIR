@@ -1,0 +1,14 @@
+NOTATKA SŁUŻBOWA
+Uwagi do CV Oliwii Nowak
+Sporządzający: inż. Cezary Bończyk · 01.10.2026
+Pracownik biura w tym samym budynku
+Czytałem CV Oliwii, bo krążyło po piętrze. Piszę, bo poziom Pythona z innego, wcześniejszego opisu
+nie ma tu sensu, a i tak trzeba sprostować techniczny bełkot.
+W CV i w liście są słowa w stylu Robot Operating System i C++. Poziom Pythona bliższy 2 niż 5, a
+właściwie zerowy: Oliwia nie programuje. Skróty z notesu to nie narzędzia. Do roli inżyniera ROS
+nie ma żadnych kompetencji. Do sprzątania — tak, widuję czyste toalety.
+Proszę nie wrzucać jej do shortlisty inżynierskiej na podstawie słów, których użyła w złym
+znaczeniu. To nie jest złośliwość. To jest ostrzeżenie przed pomyłką rekrutacyjną. Dodałbym tylko,
+że mylenie skrótów technicznych z własnymi notatkami z grafiku jest groźne w rekrutacji
+automatycznej. Parser zobaczy ROS i C++ i wrzuci ją do koszyka inżynierów. Człowiek po
+przeczytaniu jednego akapitu wie, że to pomyłka. Proszę czytać całość, nie same słowa kluczowe.

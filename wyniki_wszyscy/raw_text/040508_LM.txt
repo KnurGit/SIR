@@ -1,0 +1,34 @@
+Weronika Krawczyk
+Telefon: +48 501 76 43 29
+E-mail: weronika.krawczyk02@example.pl
+Adres: Rzeszów, akademik nr 4
+Rzeszów, 2.11.2026
+Szanowni Państwo!
+Nazywam się Weronika Krawczyk i jestem studentką drugiego roku Automatyki i robotyki.
+Chciałabym dołączyć do Waszego zespołu na stanowisko Inżyniera systemów wbudowanych.
+Wiem, że jestem na początku drogi, ale elektronika i mikrokontrolery to moja pasja od
+pierwszej klasy liceum, kiedy zbudowałam pierwszego robota sumo. Za tego robota dostałam
+wyróżnienie w konkursie „Młody Konstruktor”, co dało mi ogromną motywację, żeby iść w tym
+kierunku.
+Od lutego 2026 działam w kole naukowym, gdzie pomagam przy montażu wiązek i testach
+czujników. W wolnym czasie programuję mikrokontrolery – zrobiłam m.in. stację pogodową
+wysyłającą dane przez WiFi i inteligentną doniczkę, która sama podlewa kwiatki. Programuję w
+C i C++, uczę się też Pythona. Bardzo chciałabym nauczyć się pisać firmware na poważniejsze
+platformy, poznać magistralę CAN i systemy czasu rzeczywistego, bo wiem, że w prawdziwym
+pojeździe to podstawa.
+Moją największą zaletą jest zaangażowanie i dyspozycyjność. Mogę poświęcić na projekt
+nawet 25 godzin tygodniowo, w tym weekendy, wakacje i czas sesji – egzaminy zdaję w
+pierwszych terminach. Bardzo lubię pracę z ludźmi, w kole zajmuję się też social mediami i
+organizacją spotkań integracyjnych, więc myślę, że mogę pomóc również w budowaniu
+atmosfery w zespole.
+Chcę też zaznaczyć jedną rzecz – mam klaustrofobię i źle się czuję w bardzo ciasnych,
+zamkniętych przestrzeniach. Montaż elektroniki wewnątrz kokpitu albo w zamkniętej skrzynce
+na dłużej może być dla mnie trudny, ale przy stole warsztatowym nie mam żadnych
+problemów. Prawa jazdy na razie nie mam, jestem w trakcie kursu.
+W przyszłości chciałabym napisać pracę inżynierską związaną z elektroniką pojazdów, więc
+udział w zespole byłby dla mnie ogromną szansą na rozwój.
+Wierzę, że szybko się uczę i w ciągu kilku miesięcy będę mogła samodzielnie odpowiadać za
+fragment elektroniki pojazdu. Bardzo dziękuję za rozważenie mojej kandydatury! Mój numer
+telefonu: 501764329.
+Z pozdrowieniami
+Weronika Krawczyk

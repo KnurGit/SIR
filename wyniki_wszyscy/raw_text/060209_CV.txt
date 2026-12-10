@@ -1,0 +1,57 @@
+BARTOSZ LIS
+Senior Robotics Software Engineer · ROS 2 · C++17 ·
+nawigacja autonomiczna
+Profil Inżynier robotyki z 7-letnim doświadczeniem w oprogramowaniu
+autonomicznych robotów mobilnych. Specjalizacja: nawigacja, DDS, integracja
+systemu. Szukam zdalnych, krótkich zleceń eksperckich.
+Doświadczenie
+07.2023 – obecnie · Senior Robotics Software
+Engineer (B2B, zdalnie), Nordic Autonomy AB,
+Sztokholm (Szwecja). Autonomiczne roboty mobilne
+dla logistyki: ROS 2 Humble, C++17, Nav2, tuning DDS
+(Cyclone DDS), CI/CD, architektura systemu
+nawigacji.
+listopad 2019 – 06.2023 · Robotics Software
+Engineer, od 2021 Senior, Poznan Robotics Sp. z o.o.,
+Poznań. AGV magazynowe, ROS 1 i ROS2, SLAM
+(Cartographer), lokalizacja AMCL. Tech Lead
+zespołu 6 osób. Mentoring juniorów, code review.
+09.2018 · European Rover Challenge 2018 – 5.
+miejsce (programista nawigacji, zespół
+politechniki).
+03.2018 – 09.2019 · Politechnika Poznańska, Wydział
+Automatyki, Robotyki i Elektrotechniki. Studia II
+stopnia, Automatyka i Robotyka (mgr inż.).
+10.2014 – 02.2018 · Politechnika Poznańska, studia I
+stopnia (inż.), Automatyka i Robotyka.
+Umiejętności
+C++17 (CPP) – expert
+ROS 2 (ROS, Humble) –
+expert
+Python – zaawansowany
+Linux, bash – bardzo
+dobrze
+Nav2, SLAM
+(Simultaneous
+Localization and
+Mapping): Cartographer,
+slam_toolbox
+DDS (Cyclone DDS, Fast
+DDS), Docker, GitHub
+Actions
+Gazebo – dobrze
+Mikrokontrolery – średnio,
+PCB – podstawy
+Języki angielski C1,
+niemiecki A2
+Portfolio
+github.com/bartoszlis-robotics: pluginy do Nav2 (open
+source)
+Warunki współpracy B2B, stawka 120 zł/h netto, ok. 10 godz. tygodniowo, wyłącznie zdalnie, bez
+wyjazdów. Prawo jazdy kat. B.
+tel. +48 601 222 444 ·
+bartosz.lis@example.com · Poznań ·
+praca zdalna
+Zapraszam
+do kontaktu!
+kontakt 601-222-444

@@ -1,0 +1,30 @@
+OPINIA / REFERENCJE ZAWODOWE
+Ocena współpracy przy wdrożeniu
+Osoba oceniana: Norbert Wiśniewski
+Autor opinii: Renata Ostrowska, przełożona / przełożony projektu (fikcyjnie)
+Znam Norbert Wiśniewski z pracy przy projekcie „Porównanie tras w symulatorze” w firmie EastRoute
+R&D, gdzie byłam osobą odpowiedzialną za ocenę rezultatów zespołu. Mieliśmy styczność przede
+wszystkim z tematami dotyczącymi Python, pandas, Gazebo, podstawy lokalizacji, analiza logów oraz
+testy scenariuszy Nav2. W szczególności mogę potwierdzić, że sumiennie dokumentuje przypadki
+testowe i umożliwia innym odtworzenie błędu. W trakcie wspólnych przeglądów zwracał uwagę na
+możliwość odtworzenia wyniku testu, a pytania o niejasności zapisywał jako osobne zadania. Takie
+postępowanie pomagało uniknąć nieporozumień pomiędzy osobami mającymi inne obowiązki
+techniczne.
+Ważnym przykładem jest zadanie polegające na tym, aby porządkowanie wyników przejazdów i opis
+odchyleń trajektorii dla kilku zestawów parametrów. Dzięki zaangażowaniu kandydata lub kandydatki
+stworzył skrypt porównujący długość trasy i liczbę interwencji operatora. Z mojej perspektywy był to
+rezultat cierpliwej pracy, a nie pojedynczego efektownego pomysłu. Doceniam zdolność do powracania
+do wcześniejszych założeń po pojawieniu się nowych danych i gotowość wyjaśnienia zespołowi, skąd
+wynikała konkretna zmiana. Takie zachowanie jest szczególnie pomocne w robotyce, w której
+mechanika, software i eksploatacja spotykają się przy jednym urządzeniu.
+Oceniam tę kandydaturę pozytywnie w zakresie czynności, które mogłem lub mogłam bezpośrednio
+obserwować. Nie oznacza to automatycznie potwierdzenia wszystkich twierdzeń z dokumentów
+aplikacyjnych; szczegółowy zakres odpowiedzialności warto standardowo zweryfikować w rozmowie i
+w repozytorium projektu. Gdybym ponownie kompletowała zespół do podobnych zadań, chętnie
+rozważyłabym współpracę z Norbert Wiśniewski. Za szczególnie przydatne uważam doświadczenie
+związane z „Raport z utraty lokalizacji”, gdzie również ważne były testy, dokumentacja i współpraca z
+pozostałymi specjalizacjami.
+Renata Ostrowska, przełożona / przełożony projektu (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

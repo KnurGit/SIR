@@ -1,0 +1,32 @@
+Patrycja Wieczorek
++48 690 218 333 · patrycja.wieczorek@example.com
+Warszawa, 02.11.2026
+Zespół Projektowy – rekrutacja
+Inżynier DevOps i infrastruktury danych – zgłoszenie
+Szanowni Państwo,
+zgłaszam swoją kandydaturę na stanowisko Inżyniera DevOps i infrastruktury danych.
+Od 2023 roku prowadzę dział infrastruktury w studenckim zespole pojazdów
+autonomicznych „WarsAuto”. Moim zadaniem jest sprawić, żeby programiści autonomii
+mogli skupić się na algorytmach, a nie na tym, że „u mnie działa, a na pojeździe nie”.
+W zespole przygotowałam obrazy Docker dla całego stosu autonomii – od środowiska
+deweloperskiego, przez obraz do symulacji, po obraz uruchamiany na komputerze
+pokładowym z CUDA. Zbudowałam pipeline CI/CD w GitHub Actions, który przy każdym
+pull requeście kompiluje pakiety ROS 2, uruchamia testy jednostkowe i testy
+symulacyjne. Najbardziej jestem dumna z pipeline'u danych: nagrania rosbag2 z
+każdego przejazdu automatycznie trafiają na serwer, są konwertowane, archiwizowane
+w MinIO i indeksowane w bazie, dzięki czemu każdy w zespole może w kilka sekund
+znaleźć przejazd z konkretnym błędem.
+Na stażu w firmie Cloudwise pracowałam z Kubernetesem, Terraformem i
+monitoringiem opartym na Prometheusie i Grafanie. Część tych rozwiązań przeniosłam
+do zespołu studenckiego, np. dashboard ze statystykami przejazdów testowych. Mam
+certyfikat CKAD.
+Wiem, że w zespole robotycznym DevOps to także praca „przy pojeździe” –
+konfiguracja komputera pokładowego, sieci, synchronizacji czasu i nagrywania danych
+na torze. Lubię to i na zawodach zwykle to ja odpowiadam za to, żeby serwery i
+nagrywanie działały. Moją słabszą stroną jest wiedza o samych algorytmach autonomii
+– znam je na poziomie użytkownika, ale nie projektuję ich.
+Mogę poświęcić projektowi ok. 15 godzin tygodniowo w trybie hybrydowym, także w
+weekendy i w sesji. Chętnie jeżdżę na zawody.
+Dziękuję za rozważenie mojej kandydatury. Kontakt: 690-218-333.
+Z wyrazami szacunku
+Patrycja Wieczorek

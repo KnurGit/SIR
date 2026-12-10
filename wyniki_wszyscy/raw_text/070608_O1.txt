@@ -1,0 +1,14 @@
+Opinia O1 — Mentor Enthusiastic
+Opinia o kandydacie: Tomasz Kaczmarek
+Stanowisko: Inżynier ROS
+Opinia pozytywna — przełożony / mentor.
+Kandydat Tomasz Kaczmarek przez cały okres współpracy wykazywał się dużą rzetelnością i
+zaangażowaniem w projekty z obszaru programowaniem robotów w ROS/ROS2, komunikacją między
+węzłami i uruchamianiem systemów na platformach mobilnych.
+W codziennej pracy przygotowywał analizy techniczne, brał udział w przeglądach projektowych i
+terminowo dowoził uzgodnione rezultaty.
+Szczególnie dobrze oceniam kompetencje w C++17 — napisałem node do fuzji IMU i odometrii. To
+osoba, na której można polegać. Polecam do zadań wymagających samodzielności.
+Kandydat wniesie do zespołu zarówno kompetencje techniczne, jak i dojrzałe podejście.
+Widać wyraźną chęć rozwoju i gotowość do podejmowania trudnych zadań.
+Współpraca przebiegała sprawnie, bez konieczności częstej korekty.

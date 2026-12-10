@@ -1,0 +1,68 @@
+CV | Kamil Wiśniewski
+Stanowisko: Gameplay Programmer (GP) | Obecny status: Student | ID kandydata: 050103
+E-mail: kamil.wisniewski.code@proton.me
+Kontakt tel.: 789.111.223 / +48789111223 | Miasto: Gdańsk, Polska
+Portfolio online: https://portfolio.gamedev.pl/03 | Wiek: 23 lat
+1. Profil psychometryczny i praca w zespole
+Wielka Piątka (1-5): Otwartość: 5 z 5 | Ugodowość: 3 z 5 |
+Sumienność: 3 z 5 | Ekstrawersja: 2 z 5 | Neurotyczność: 4 z 5 |
+Odporność na stres: 2 z 5
+Podejście do krytyki: Defensywne
+Języki: PL, EN.
+2. TWARDE KOMPETENCJE TECHNICZNE
+Główny silnik / narzędzie: Unreal Engine 5 (w projektach także: UE5,
+Unrela 5, silnik Unreal)
+Grafika – narzędzia: Brak
+Matematyka 3D: 5 z 5
+Shadery: 2 z 5
+CI/CD: 2 z 5
+Architektura: 3 z 5
+Styl komunikacji: Analityczny
+Preferowany zespół: Mały Indie
+Języki / technologie programistyczne: C++20, Pytom, Blueprinty
+Fizyka:
+Optymalizacja:
+Wersjonowanie:
+AI w grach:
+5 z 5
+3 z 5
+3 z 5
+4 z 5
+3. Warunki współpracy, finanse i zdrowie
+Rodzaj umowy: Kontrakt
+Relokacja: Nie
+Okres wypowiedzenia: 0 mies.
+Oczekiwania finansowe: 8500.00 PLN netto/mies.
+Wzrok: Astygmatyzm
+Ryzyko cieśni nadgarstka: 5 z 5
+Schorzenia przewlekłe (skala): 3 z 5
+Zobowiązania NDA: Brak
+4. Profil zawodowy i dorobek
+Model pracy: Zdalnie (CET)
+Tolerancja crunchu: 1 z 5
+Dostępność projektowa: 6 mies.
+Posiadany własny sprzęt: Nie (brak_mocnego_hardware = True)
+Dolegliwości kręgosłupa: 4 z 5
+Fobie: Ciasne Pomieszczenia
+Fotosensywność przy testach: Nie
+Wymagania stanowiskowe: Mysz pionowa, podkładki żelowe, przerwy
+co godzinę ze względu na nadgarstki.
+Wydane 2 komercyjne tytuły FPS na Steam oraz biegła znajomość systemu kontroli wersji Perforce i Git (5/5).
+Gatunek dominujący: FPS
+Wydane gry komercyjne: 0
+Maks. wielkość zespołu: 6 osób
+Tytuły z Top 100: Nie
+Historia zatrudnienia: [2025/01 - 2026/02] obecne/ostatnie studio,
+[lipiec 24 - grudzien 24] poprzedni projekt
+Doświadczenie w branży: 1.2 lat
+Gry Indie: 6
+Metacritic (średnia): 6.5/10
+Nagrody branżowe: Nie
+5. Wykształcenie i certyfikaty
+Edukacja: Licencjat
+Uczelnia branżowa GameDev: Tak
+Certyfikat graficzny: Brak
+Kursy: bezpieczeństwo i accessibility gracza: Nie
+Kierunek: Matematyka i Algorytmika
+Certyfikacja silnika lub metodyki: Brak
+Kursy VR / AR: Nie

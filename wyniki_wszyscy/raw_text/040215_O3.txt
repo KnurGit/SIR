@@ -1,0 +1,26 @@
+Rzeszów, 10 listopada 2026 r.
+Informacja o zakresie prac
+Olga Kania / opinia
+Autor: Jan Malik
+Potwierdzenie zakresu współpracy z osobą: Olga Kania. Uczestniczyłem z Olgą w
+sześciu dniach prób. Prowadziła odprawę, rejestr konfiguracji i podsumowanie
+usterek. Decyzje o zmianach algorytmu podejmował właściciel oprogramowania.
+Moja perspektywa obejmuje tylko zadania, w których uczestniczyły obie strony; nie
+jest to całościowa rekomendacja zawodowa.
+Kandydat opisuje projekt następująco: „W kampanii Trasa-12 ustaliłam kolejność
+prób na nawierzchni utwardzonej i luźnej. Każdy przejazd miał identyfikator wersji,
+konfiguracji i operatora. Po zmianie opon powtórzyliśmy część scenariuszy, aby nie
+porównywać wyników z różnych warunków bez wyraźnego oznaczenia.”. Materiały
+omawialiśmy w zespole, a końcowe ustalenia zapisywano w dokumentacji etapu. Nie
+wszystkie elementy były wykonywane samodzielnie przez jedną osobę i z tego
+powodu rozdzielam udział w projekcie od odpowiedzialności za cały rezultat.
+W dokumentach roboczych pojawiały się określenia rosbag oraz rejestracja
+tematów ROS 2. Przy porównywaniu zapisów należy ustalić, czy odnoszą się do tej
+samej umiejętności i tej samej wersji narzędzia. Sama nazwa nie określa poziomu
+samodzielności. Nie weryfikuję w tej opinii certyfikatów, wszystkich wcześniejszych
+stanowisk ani pełnej listy umiejętności z CV. W obszarach, których nie obserwowano,
+nie przypisuję ani oceny pozytywnej, ani negatywnej.
+Jan Malik
+koordynator odbiorów
+040215 | Materiał syntetyczny do ćwiczenia SIR
+1

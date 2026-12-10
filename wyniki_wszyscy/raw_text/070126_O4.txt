@@ -1,0 +1,20 @@
+Fastmail
+printed 2026-10-31
+Re: reference for Piotr Lewandowski (ROS 2)
+Od: Anna Kowalska-Moore <akmoore@ros-maintainers.example.org>
+Wysłano: Fri, 30 Oct 2026 22:40 +0100
+Do: rekrutacja.amr@rnd-amr.pl
+Dzień dobry,
+Piotr poprosił mnie o kilka słów jako o jedną z osób utrzymujących rclcpp. Z przyjemnością, choć z jednym
+doprecyzowaniem.
+Piotr nie jest maintainerem rclcpp – jest aktywnym i cenionym kontrybutorem. Ma na koncie kilkadziesiąt przyjętych
+PR, z czego większość dotyczy dokumentacji, przykładów i testów, a kilka – poprawek wydajności w executorach.
+Jego benchmark transportów zero-copy był przydatny w dyskusjach o kierunku rozwoju i dobrze świadczy o jego
+warsztacie.
+Na review jest rzeczowy i szybki, choć zdarza mu się forsować własne rozwiązania dość stanowczo, także wtedy, gdy
+inni maintainerzy mają odmienne zdanie. Dokumentacja, którą przygotował dla nowych kontrybutorów, jest natomiast
+bardzo przydatna i często do niej odsyłamy. Nie znam jego pracy w firmie ani na robotach, więc nie mogę ocenić jego
+doświadczenia przemysłowego. Opinię ograniczam do współpracy w ramach open-source.
+Pozdrawiam, Anna
+Anna Kowalska-Moore
+maintainer rclcpp (wolontariusz)

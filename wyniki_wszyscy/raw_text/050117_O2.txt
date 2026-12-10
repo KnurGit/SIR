@@ -1,0 +1,19 @@
+FORMULARZ OCENY KANDYDATA: OPINIA O2 – KANDYDAT 050117
+Kandydat: Paweł Piotrowski | Kod: 050117 | Rola: Project Manager | Status weryfikacji: [X] ZAKOŃCZONO
+OPINIA KRYTYCZNA / NEGATYWNA (Współpracownik z zespołu produkcyjnego)
+Dotyczy kandydata: Paweł Piotrowski (Rola w projekcie: Project Manager)
+Weryfikacja za okres: wrzesien 2019 - kwiecien 2022
+Niniejsza opinia ma na celu rzetelne ostrzeżenie przyszłego pracodawcy przed rozbieżnościami
+pomiędzy tym, co Paweł Piotrowski wpisuje w swoim oficjalnym CV, a realiami codziennej pracy w
+zespole GameDev. W CV Paweł deklaruje pełną gotowość do pracy w nadgodzinach przed premierą
+(tolerancja na crunch 5/5) oraz chęć relokacji. W rzeczywistości ma żelazną zasadę wyłączania
+służbowego telefonu punktualnie o godzinie 16:00, nawet gdy dzień przed wysłaniem buildu do
+wydawcy paliło się całe środowisko produkcyjne, a na propozycję przyjazdu do biura na dwa dni
+warsztatów zareagował odmową. Ponadto współpraca na linii zespołowej bywała mocno utrudniona –
+styl komunikacji (Analityczny) często przeradzał się w niepotrzebne tarcia, a reakcja na uwagi
+podczas przeglądów jakościowych pokazała poważne braki w samokrytyce. Należy również wziąć
+pod uwagę ograniczenia stanowiskowe i zdrowotne kandydata (problem z kręgosłupem na poziomie
+2/5, ryzyko cieśni nadgarstka 1/5, fobie: Wysokości, flaga ograniczeń wzrokowych przy testach:
+False), które bezpośrednio wpływały na tempo dowożenia zadań w fazie polishingu i crunchu.
+Podpisano elektronicznie: Komisja Oceniająca
+Sygnatura pliku: 050117_O2.pdf | Szablon graficzny: Academic LaTeX Serif | Liczba znaków: 1314

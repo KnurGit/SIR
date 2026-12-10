@@ -1,0 +1,14 @@
+Od: Robert Sosnowski, kolega z zespołu w RoboLab
+Do: rekrutacja@zespol-projektowy.example.com
+Data: listopad 2026
+Temat: Opinia o Rafał Duszkiewicz
+Dzień dobry,
+w odpowiedzi na prośbę o opinię przekazuję swoje uwagi dotyczące osoby: Rafał Duszkiewicz.
+Rafał pracował w naszym zespole trzy lata. Mam do niego zastrzeżenia dotyczące komunikacji:
+bardzo często zmieniał ustalone rozwiązania bez informowania innych, a o awariach
+dowiadywaliśmy się dopiero na demonstracji. Jego dokumentacja bywała niekompletna, a
+interfejsy węzłów zmieniały się bez ostrzeżenia, co blokowało pracę reszty osób. Technicznie
+jest sprawny, ale w sytuacjach spornych potrafi być uparty. Gdyby zespół miał wielu członków
+pracujących równolegle na tych samych modułach, jego styl mógłby powodować napięcia.
+Pozdrawiam,
+Robert Sosnowski, kolega z zespołu w RoboLab

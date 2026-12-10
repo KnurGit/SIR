@@ -1,0 +1,42 @@
+Miejscowość: Wrocław, Polska | Data złożenia: 2022/11
+LIST MOTYWACYJNY – ZUZANNA LEWANDOWSKA (050114)
+Zwracam się z uprzejmą prośbą o rozpatrzenie mojej aplikacji na stanowisko Game
+Designer (GD) w Państwa zespole projektowym realizującym nowe produkcje z segmentu
+gier wideo. Nazywam się Zuzanna Lewandowska, mam 27 lat i na co dzień mieszkam w
+lokalizacji Wrocław, Polska (kontakt telefoniczny: 519-876-543 lub alternatywnie
++48519876543, e-mail: z.lewandowska.gd@yahoo.com). Jako specjalista posiadający 4.0
+lat udokumentowanego doświadczenia komercyjnego w branży GameDev (aktualny status
+zawodowy: Zatrudniony), z ogromnym entuzjazmem śledzę rozwój Państwa studia i
+chciałbym wnieść do zespołu zarówno moje twarde kompetencje inżynieryjno-projektowe,
+jak i praktyczną wiedzę zdobytą przy tworzeniu 3 tytułów komercyjnych oraz 5
+mniejszych projektów niezależnych i game jamowych.
+Moje wykształcenie (Inżynier, kierunek: Matematyka Stosowana, uczelnia profilowana
+pod GameDev: Nie) pozwoliło mi zbudować solidny fundament teoretyczny, w tym
+znajomość matematyki 3D na poziomie 4/5 oraz fizyki symulacyjnej na poziomie 3/5. W
+codziennej pracy moim głównym środowiskiem jest Unity (w dokumentacji projektowej
+często określany przeze mnie zamiennie jako Unity, Untiy 3D, silnik Unity). Biegle
+wykorzystuję technologie takie jak C#arp, Pytom oraz narzędzia wspierające (Brak).
+Szczególną wagę przywiązuję do architektury systemów (ocena własna 3/5),
+optymalizacji wydajności (2/5), kontroli wersji Git/Perforcee (3/5) oraz procesów
+CI/CD (2/5). Ponadto w swoim CV szczegółowo opisuję mój kluczowy atut: Główna
+scenarzystka i reżyserka przerywników filmowych (cutscenek) oraz animacji 3D w
+programie Maya.
+Moj dominujacy gatunek gier to Strategiczna, a najwiekszy zespol, w ktorym mialem
+okazje pracowac, liczyl 35 osob (srednia ocen naszych gier na portalu Metacritic
+wyniosla 8.0/10). W pracy zespolowej preferuje styl komunikacji okreslany jako
+analityczny, a moje podejscie do krytyki i feedbacku jest zawsze konstruktywne.
+Najlepiej odnajduje sie w strukturze typu Sredni AA. Pod wzgledem psychometrycznym
+moja otwartosc na nowe doswiadczenia oceniam na 4/5, sumiennosc procesowa na 4/5,
+ugodowosc na 4/5, natomiast tolerancje na stres i presje czasu na 4/5.
+Odnosząc się do kwestii organizacyjnych, higieny pracy oraz warunków zatrudnienia:
+interesuje mnie współpraca w oparciu o formę UoP w trybie hybrydowo (moja strefa
+czasowa to CET, gotowość do relokacji: Nie). Moje oczekiwania finansowe kształtują
+się na poziomie 12500.00 PLN netto miesięcznie, okres wypowiedzenia wynosi 1 mies., a
+deklarowana dostępność projektowa to minimum 18 miesięcy. Moja akceptacja nadgodzin
+(tzw. crunchu) w okresach przedpremierowych wynosi 3/5. Informuję również o moich
+uwarunkowaniach ergonomicznych i zdrowotnych: wada wzroku – Krótkowzroczność,
+dolegliwości kręgosłupa – 2/5, ryzyko cieśni nadgarstka – 2/5, fobie specyficzne –
+Wysokości, wymagania stanowiskowe: Dwa monitory do pracy z dużymi arkuszami
+kalkulacyjnymi. Jestem przekonany, że moje zaangażowanie pozwoli na terminowe
+dowiezienie najwyższej jakości gry. Z poważaniem, Zuzanna Lewandowska.
+Sygnatura pliku: 050114_LM.pdf | Szablon graficzny: Cyber Terminal Mono | Liczba znaków: 3047

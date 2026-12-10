@@ -1,0 +1,63 @@
+Europass Damian Wójcik
+Curriculum Vitae
+INFORMACJE
+OSOBISTE
+Adres Dęblin, woj. lubelskie
+Telefon kom. +48 505 66 77 08
+E-mail damian.wojcik.ugv@poczta.example
+Data urodzenia 1990-01-17
+Stanowisko Inżynier testów i integracji systemów bezzałogowych
+Podsumowanie Były oficer łączności z 10-letnim stażem służby, od 4 lat inżynier testów
+platform bezzałogowych (UGV, UAV). 6 lat doświadczenia z testami HIL/SIL,
+organizacja testów poligonowych, integracja systemów łączności i sensorów.
+Brak ograniczeń zdrowotnych, pełna dyspozycyjność, doświadczenie w pracy w
+trudnych warunkach terenowych i atmosferycznych.
+DOŚWIADCZENIE
+ZAWODOWE
+11/2022 – obecnie Inżynier testów i integracji UGV
+DefTech Robotics sp. z o.o., Lublin
+▪ planowanie i kierowanie testami poligonowymi bezzałogowych platform
+lądowych
+▪ integracja radiomodemów, kamer termowizyjnych i GNSS RTK na platformie
+▪ przygotowanie raportów z testów dla zamawiającego, procedury
+bezpieczeństwa strzelnic
+▪ testy HIL sterownika napędu, scenariusze SIL w symulatorze
+09/2012 – 10/2022 Oficer łączności (ostatni stopień: kapitan)
+Siły Zbrojne RP – jednostka łączności
+▪ dowodzenie plutonem łączności (24 żołnierzy)
+▪ planowanie łączności na ćwiczeniach poligonowych
+▪ obsługa i serwis radiostacji, sieci taktycznych i systemów dowodzenia
+WYKSZTAŁCENIE I
+SZKOLENIA
+2008 – 2012 Elektronika i telekomunikacja, inż.
+Wojskowa Akademia Techniczna, Warszawa
+specjalność: systemy łączności
+2019 – 2021 Mechatronika, mgr inż.
+studia II stopnia (niestacjonarne), Politechnika Lubelska
+praca: System telemetrii dla bezzałogowej platformy lądowej
+UMIEJĘTNOŚCI
+OSOBISTE
+Języki angielski – B2 (STANAG 6001: 3332)
+ukraiński – B1
+Testy HIL / SIL (6 lat), testy poligonowe, testy środowiskowe (MIL-STD-810)
+Łączność radiomodemy, sieci MESH, GNSS RTK, Ethernet przemysłowy
+Narzędzia Matlab/Simulink, dSPACE, Python (zaawansowany), Wireshark, QGround
+Control, ROS (podstawy)
+PROJEKTY
+UGV „Borsuk-T” testy kwalifikacyjne platformy transportowej (520 km w terenie)
+Mobilne centrum testowe kontener z serwerem logów, łącznością i stacją pogodową
+ODZNACZENIA
+Brązowy Medal „Za Zasługi dla Obronności Kraju” (2020)
+INFORMACJE
+DODATKOWE
+Certyfikaty Uprawnienia SEP E do 1 kV
+Kurs ratownika pola walki (2018)
+Operator BSP – świadectwo kwalifikacji
+Inne prawo jazdy kat. B, C
+pozwolenie na broń do celów sportowych
+poświadczenie bezpieczeństwa – „poufne”
+Zainteresowania strzelectwo sportowe, survival, motocykle enduro
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji
+procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia
+27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych
+(RODO).

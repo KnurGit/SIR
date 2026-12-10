@@ -1,0 +1,52 @@
+Tomasz Wrona
+Kierownik techniczny / Inżynier systemowy (automatyka przemysłowa i robotyka mobilna)
+t.wrona@example.net · 0048 502 000 101 · Kraków
+PROFIL
+Czternaście lat w projektach maszyn i robotuw, z czego sześć w roli kierownika technicznego. Prowadzę ze-
+społy 8–15 osób (mechanika, elektronika, software), odpowiadam za architekturę systemu, wymagania, har-
+monogram i ryzyka. Proces certyfikacji maszyn (Dyrektywa Maszynowa, ISO 13849) znam od strony zarzą-
+dzania projektem.
+DOŚWIADCZENIE
+Kierownik techniczny 01.2020 – obecnie
+Polfield Robotics Sp. z o.o., Kraków
+• Kierowanie zespołem 12 osób przy platformie autonomicznego robota do zadań polowych: od koncepcji do
+serii pilotażowej 5 sztuk.
+• Architektura systemu w SysML (Cameo): podzial na podsystemy, interfejsy CAN i Ethernet, budzet masy
+i mocy.
+• Rejestr ryzyk i wymagań w JIRA i Confluense, przeglądy projektu co 6 tygodni, budżet 4,2 mln zł utrzymany
+z odchyleniem poniżej 5%.
+• Współpraca z jednostką notyfikowaną przy analizie zgodności z EN ISO 13849 i Dyrektywą Maszynową.
+Inżynier systemowy marzec 2015 – grudzień 2019
+Kraft Automation S.A., Tarnów
+• Specyfikacja i integracja linii automatycznych dla przemyslu spozywczego (PLC Siemens, roboty ABB).
+• Odbiory FAT/SAT u klientuw w Polsce i Niemczech, do 40 dni w roku poza siedzibą.
+Inżynier automatyk 08.2012 – 02.2015
+Kraft Automation S.A., Tarnów
+• Programowanie PLC w TIA Portal , uruchomienia stanowisk zgrzewania.
+WYKSZTAŁCENIE
+AGH w Krakowie
+Automatyka i robotyka, studia II stopnia (mgr inż.)
+AGH w Krakowie
+Studia podyplomowe: Zarządzanie projektami
+10.2007 – 06.2012
+październik 2016 – czerwiec 2017
+PROJEKTY
+Robot polowy RP-5: Kierownik techniczny od koncepcji do serii pilotażowej 5 maszyn: przeglądy etapów bu-
+dżet, współpraca z jednostką notyfikowaną. (SysML, ISO 13849, CAN)
+Linia zgrzewania dla przemysłu spożywczego: Specyfikacja, integracja i odbiór FAT/SAT linii z 6 robotami
+ABB u klienta w Niemczech. (PLC Siemens, TIA Portal, ABB)
+UMIEJĘTNOŚCI
+Zarządzanie: zarządzanie projektami (PMI), Scrum / SAFe, budżetowanie, zarządzanie ryzykiem, Jira, Con-
+fluense
+Inżynieria systemów: SysML, Cameo Systems Modeler, ISO 13849, Dyrektywa Maszynowa 2006/42/WE, FMEA
+Technika: PLC Siemens (TIA Portal), CAN, Ethernet przemysłowy, ROS 2 (podstawy), Pyhton 3 (skrypty)
+CERTYFIKATY I UPRAWNIENIA
+• PMP (PMI), 2018
+• Uprawnienia SEP do 1 kV, grupa E i D
+• Szkolenie TÜV: Functional Safety Overview, 2021
+JĘZYKI
+Angielski: C1, Niemiecki: B1
+ZAINTERESOWANIA
+Żeglarstwo, fotografia, wolontariat w fundacji robotycznej dla młodzieży.
+Wyrażam zgodę na przetwarzanie moich danych osobowych zawartych w ofercie pracy dla potrzeb niezbędnych do realizacji procesu rekrutacji (zgodnie
+z rozporządzeniem (UE) 2016/679).

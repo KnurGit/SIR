@@ -1,0 +1,16 @@
+16 września 2026
+Rekomendacja Magdaleny Kamińskiej
+Prowadzę zespół, w którym Magdalena Kamińska pracuje od kilku lat. Polecam ją do
+roli przy ISO 26262, przy safety case i przy rozmowie z asesorem.
+Magda umie odróżnić cel bezpieczeństwa od opisu sytuacji. Na przeglądzie
+hamowania nie puszcza zdania „percepcja da radę”, dopóki nie ma kryterium
+degradacji. Z asesorem mówi spokojnie, po angielsku, bez uciekania w żargon, którego
+druga strona nie zna. Młodszych uczy śladu dowodu: skąd założenie, gdzie dowód, co
+jest otwarte. To jest rzadsze niż sam certyfikat.
+Jest wymagająca i czasem spowalnia sprint, gdy dowód jest dziurawy. W programie
+safety to zaleta, nie wada. Nie oddałabym jej roli od kodu ROS. Oddałabym jej rolę od
+tego, co ten kod wolno obiecać.
+Do zespołu platformy autonomicznej, jeśli safety ma być w architekturze, a nie w
+załączniku, Magdalena jest wyborem, który bym powtórzyła.
+dr inż. Regina Holc
+Kierowniczka safety, SafeMotion

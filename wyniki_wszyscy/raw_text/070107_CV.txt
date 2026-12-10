@@ -1,0 +1,32 @@
+GABRIELA MAJ
+ARCHITEKTURA SYSTEMÓW AMR
+Inżynierka architektury systemowej | ROS 2 / C++
+Gdańsk | +48 000 001 007 | gabriela.maj@example.com
+Specjalistka w obszarze: architekturę systemów AMR. Doświadczenie łączy prace przy projekcie „Monitor stanu
+floty” oraz zadania związane z „Migracja interfejsu czujników”. W praktyce koncentruje się na obserwowalnych
+wynikach, przekazywaniu informacji między zespołami i weryfikacji decyzji na rzeczywistych stanowiskach.
+Współpracownicy wskazują, że czytelnie dokumentuje kompromisy i potrafi przyjąć uwagę po pokazaniu
+wyników testu.
+DOŚWIADCZENIE ZAWODOWE
+02/2022–2025.11 | Architektka komponentów ROS • BlueHarbor Autonomous (firma fikcyjna)
+Odpowiedzialność za monitor stanu floty: wydzielenie kontraktów komunikatów diagnostycznych oraz reguł ponownego
+nawiązywania połączenia. W swoim opisie zakresu prac podaję: sama przygotowałam kompletną strategię wersjonowania.
+Wynik: ustabilizowała komunikację po restartach i ograniczyła liczbę regresji integracyjnych (wewnętrzny pomiar
+projektowy).
+2019–2021 | Programistka C++ • Baltic Code Works (podmiot fikcyjny)
+Udział w zadaniach związanych z migracja interfejsu czujników: ułożenie adapterów pomiędzy dwiema wersjami sterownika
+LiDAR i zestawem symulacyjnych testów. Dokumentowanie przypadków testowych i kontakt z innymi specjalizacjami.
+PROJEKTY
+Monitor stanu floty | wydzielenie kontraktów komunikatów diagnostycznych oraz reguł ponownego nawiązywania
+połączenia
+Migracja interfejsu czujników | ułożenie adapterów pomiędzy dwiema wersjami sterownika LiDAR i zestawem symulacyjnych
+testów
+NARZĘDZIA I KOMPETENCJE
+• ROS 2, C++20, diagramy komponentów, testy kontraktowe i cykl życia węzłów; R0S2 (zapis w notatkach kandydata)
+• Robot Operating System 2 / ROS 2; analiza działań i raportowanie
+• Kompetencje obszarowe: interfejs, komponent, kontrakt; praca w zespole projektowym
+• Język angielski B2; komunikacja projektowa; gotowość do współpracy przy integracji
+WYKSZTAŁCENIE I CERTYFIKATY
+Politechnika Gdańska, mgr inż. informatyka (2019); szkolenia wewnętrzne z integracji ROS.
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

@@ -1,0 +1,20 @@
+opinia - Michał W.
+Od:
+Do:
+Data:
+Temat:
+Krystian Bielecki (członek działu Control, Koło „Torus”)
+rekrutacja-zespol@example.com
+2026-10-30 22:41
+opinia - Michał W.
+Dzień dobry,
+zostałem poproszony o opinię o Michale, z którym współpracuję w kole od dwóch sezonów. Michał ma dobre
+pomysły algorytmiczne, ale współpraca z nim bywa trudna. Planer trajektorii pisał głównie sam i rzadko
+konsultował interfejsy z naszym działem sterowania, przez co kilka razy przed testami musieliśmy przerabiać
+format wiadomości w ostatniej chwili.
+Mam też zastrzeżenia do jakości kodu. Michał pisze w Pythonie bardzo sprawnie, ale jego kod w C plus plus
+pokazuje braki w podstawach języka – w węźle planera mieliśmy wycieki pamięci przez ręczne new/delete,
+brak RAII i kopiowanie dużych struktur przez wartość. Code review od kolegów przyjmuje niechętnie i często
+odkłada poprawki „na później”.
+Nie twierdzę że to zły kandydat, ale do roli, gdzie kod ma działać w czasie rzeczywistym na pojeździe,
+potrzebowałby wsparcia kogoś mocnego w CPP i nauki pracy zespołowej.

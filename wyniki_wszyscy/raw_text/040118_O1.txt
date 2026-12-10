@@ -1,0 +1,23 @@
+MetroLogic Sp. z o.o.
+ul. Mełgiewska 74, 20-234 Lublin
+Opinia o współpracy z Sylwią Rutkowską
+Lublin, 5 listopada 2026
+Jestem inżynierem systemów wbudowanyh w MetroLogic. Razem z kolegą zbudowałem
+stanowisko, na którym działają nocne testy sterownika opryskiwacza: sterownik, symulator
+sygnałów z czujników, interfejs CAN i biblioteka w Pythonie, przez którą testy wysyłają komendy
+i czytają odpowiedzi. Sylwia pisze testy oparte na tej bibliotece, więc współpracujemy od 2024
+roku.
+Testy w pytets pisze sprawnie ale wszystko poniżej biblioteki jest dla niej czarną skrzynką. Gdy
+test pada przez opóźnienia na magistrali CAN albo zły stan symulatora, nie umie odróżnić tego
+od błędu w sterowniku. Nie czyta surowych ramek CAN i nie konfiguruje sama symulatora, więc
+przy każdej zmianie scenariusza, na przykład innej prędkości jazdy albo szerokości belki,
+przychodzi do nas. Na początku było to zrozumiałe, po ponad dwóch latach już mniej.
+W tym roku zaczelismy projekt sterownika dla robota opartego na RROS2. Zaproponowalem
+Sylwii, zeby przejela analize nagran z prob w rosbagach i napisala do nich testy. Po dwoch
+tygodniach poprosila, zeby ktos eksportowal jej dane do plikow CSV, bo z narzedziami ROS 2
+sobie nie radzila. Zadanie wrocilo do mnie. Sylwia pracuje dokladnie i milo sie z nia
+wspolpracuje. Do testow Hardware-in-the-Loop, pracy z CAN i Robot Operating System 2 nie
+jest jednak jeszcze przygotowana i bedzie potrzebowala dluzszego wdrozenia oraz kogos, kto ja
+poprowadzi.
+Damian Żukowski
+Inżynier systemów wbudowanych

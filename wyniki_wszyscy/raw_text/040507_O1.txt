@@ -1,0 +1,20 @@
+KATEDRA AUTOMATYKI I ROBOTYKI
+Rzeszów, 28.10.2026
+Opinia o studencie Piotrze Sowie
+Pana Piotra Sowę znam od 2022 roku. Od początku działalności w kole
+wyróżniał się bardzo dobrym przygotowaniem praktycznym z elektroniki i
+programowania mikrokontrolerów, a od września 2023 r. z powodzeniem
+prowadzi dział systemów wbudowanych.
+Pod jego kierunkiem zaprojektowano nową architekturę magistrali CAN
+bolidu, która w sezonie 2025 pracowała bez ani jednej awarii komunikacji
+podczas zawodów. Sterownik układu skrętu, którego oprogramowanie napisał,
+jest przykładem bardzo dojrzałego podejścia do bezpieczeństwa – zawiera
+obsługę stanów awaryjnych, diagnostykę i rozbudowane testy.
+Pan Piotr jest osobą samodzielną, rzetelną i bardzo pracowitą. Na zawodach
+potrafi pracować pod presją, zachowując spokój i metodyczne podejście do
+diagnozowania usterek. Z pełnym przekonaniem rekomenduję go do zespołu
+na stanowisko związane z systemami wbudowanymi.
+W razie potrzeby udzielę dodatkowych informacji.
+dr inż. Henryk Zawada
+opiekun naukowy Koła „Torus”
+Katedra Automatyki i Robotyki

@@ -1,0 +1,124 @@
+Telefon: 567-234-567
+Lokalizacja: Rzesz(cid:243)w
+JANUSZ BA(cid:139)KA
+G“(cid:243)wny Architekt System(cid:243)w Inteligentnych
+Ekspert C++ / Python / Java / Robotyka / AI
+E-mail: janusz.banka@protonmail.com
+Data urodzenia: 14.06.1998
+Pro(cid:28)l zawodowy
+Jestem wszechstronnym specjalist¡ z wieloletnim do–wiadczeniem w projektowaniu, implementacji oraz optymaliza-
+cji zaawansowanych system(cid:243)w informatycznych i robotycznych. Moje kompetencje obejmuj¡ praktycznie wszystkie
+najwa»niejsze obszary wsp(cid:243)“czesnej informatyki.
+Programujƒ w C++, Pythonie, Javie, JavaScript, C, C#, Rust oraz Assembly. W ka»dym z tych jƒzyk(cid:243)w posia-
+dam poziom ekspercki. Szczeg(cid:243)lnie dobrze odnajdujƒ siƒ w projektowaniu system(cid:243)w wielow¡tkowych, architektur
+rozproszonych oraz algorytm(cid:243)w sztucznej inteligencji.
+Posiadam r(cid:243)wnie» szerok¡ wiedzƒ z zakresu elektroniki, mechaniki, automatyki, sieci neuronowych oraz system(cid:243)w
+autonomicznej nawigacji. Potra(cid:28)ƒ samodzielnie zaprojektowa¢ robota od poziomu pojedynczego tranzystora a» do
+warstwy aplikacyjnej.
+Moim autorskim podej–ciem jest kwantowa orkiestracja obiektowa (QOO), kt(cid:243)ra pozwala na hiperadaptacyjn¡
+translacjƒ sygna“(cid:243)w pomiƒdzy warstwami logicznymi systemu.
+Wykszta“cenie
+Politechnika Rzeszowska
+Informatyka, studia magisterskie
+2017 (cid:21) 2022
+Specjalizacja: Systemy inteligentne i in»ynieria oprogramowania.
+Dodatkowo uko«czy“em liczne szkolenia z zakresu architektury system(cid:243)w rozproszonych, kwantowej analizy danych
+oraz zaawansowanej synchronizacji neuronowej.
+Do–wiadczenie zawodowe
+Senior Software Engineer / Architekt System(cid:243)w AI
+TechRobotics Solutions
+03/2023 (cid:21) obecnie
+(cid:136)
+Projektowanie architektury oprogramowania dla autonomicznych robot(cid:243)w mobilnych.
+(cid:136)
+Implementacja algorytm(cid:243)w w C++17, CPP oraz C plus plus.
+(cid:136)
+Tworzenie system(cid:243)w analizy danych z wykorzystaniem Python, Pythom oraz bibliotek TensorFlow i PyTorch.
+(cid:136)
+Projektowanie wielowarstwowych system(cid:243)w neuronowej synchronizacji proces(cid:243)w.
+(cid:136)
+Integracja modu“(cid:243)w komunikacyjnych RROS2 z autorsk¡ architektur¡ sterowania.
+(cid:136)
+Optymalizacja kodu pod k¡tem maksymalnej wydajno–ci procesor(cid:243)w wielordzeniowych.
+Programista system(cid:243)w embedded
+Future Automation
+(cid:136)
+Programowanie mikrokontroler(cid:243)w STM32 oraz Arduino.
+(cid:136)
+Tworzenie oprogramowania w C, C++ i Java.
+(cid:136)
+Integracja czujnik(cid:243)w oraz uk“ad(cid:243)w wykonawczych.
+(cid:136)
+Projektowanie system(cid:243)w komunikacji szeregowej.
+(cid:136)
+Implementacja w“asnego protoko“u hipertransmisji danych.
+2021-09 (cid:21) 02.2023
+Freelancer (cid:21) Informatyka i automatyka
+Dzia“alno–¢ w“asna
+2019 (cid:21) 2021
+Realizacja projekt(cid:243)w informatycznych, administracja serwerami, projektowanie stron internetowych, kon(cid:28)guracja
+sieci oraz tworzenie aplikacji bazodanowych.
+Kompetencje techniczne
+Jƒzyki programowania
+(cid:136)
+C++ / CPP / C plus plus (cid:21) ekspert
+(cid:136)
+Python / Pythom (cid:21) ekspert
+(cid:136)
+Java (cid:21) ekspert
+(cid:136)
+C, C#, JavaScript, Rust, Assembly (cid:21) ekspert
+Robotyka i systemy autonomiczne
+(cid:136)
+ROS2 (Robot Operating System) / RROS2
+(cid:136)
+Nawigacja autonomiczna i SLAM
+(cid:136)
+Integracja LiDAR, IMU i kamer
+(cid:136)
+Systemy sterowania PID i MPC
+(cid:136)
+Symulacja robot(cid:243)w w Gazebo
+Informatyka i infrastruktura
+(cid:136)
+Linuxx, Ubuntu, Windows Server
+(cid:136)
+Docker, Kubernetes, Git
+(cid:136)
+SQL, NoSQL, PostgreSQL
+(cid:136)
+TensorFlow, PyTorch, OpenCV
+(cid:136)
+Architektura mikroserwisowa
+Kompetencje dodatkowe
+Projektowanie PCB, lutowanie SMD, diagnostyka elektroniki, modelowanie 3D, druk 3D, analiza sygna“(cid:243)w, sieci
+komputerowe, bezpiecze«stwo system(cid:243)w oraz optymalizacja sprzƒtowa.
+Wybrane projekty
+Autonomiczny robot wielozadaniowy
+Samodzielne zaprojektowanie architektury robota wykorzystuj¡cego ROS2, LiDAR oraz systemy nawigacji SLAM.
+Odpowiedzialno–¢ za oprogramowanie steruj¡ce, analizƒ danych oraz integracjƒ podzespo“(cid:243)w elektronicznych.
+System predykcyjnej analizy zachowa«
+Opracowanie modelu sztucznej inteligencji wykorzystuj¡cego sieci neuronowe do przewidywania zachowa« obiekt(cid:243)w.
+W projekcie wykorzystano Python, PyTorch oraz w“asny mechanizm kwantowej synchronizacji tensor(cid:243)w.
+Uniwersalny system sterowania urz¡dzeniami
+Projekt obejmowa“ stworzenie wieloplatformowego systemu sterowania z wykorzystaniem C++, Javy oraz mikro-
+kontroler(cid:243)w. System umo»liwia“ komunikacjƒ z wieloma urz¡dzeniami jednocze–nie.
+Umiejƒtno–ci miƒkkie
+(cid:136)
+Zdolno–ci przyw(cid:243)dcze i zarz¡dzanie zespo“em.
+(cid:136)
+Samodzielno–¢ w rozwi¡zywaniu problem(cid:243)w.
+(cid:136)
+Bardzo dobra komunikacja techniczna.
+(cid:136)
+Szybkie przyswajanie nowych technologii.
+(cid:136)
+Umiejƒtno–¢ pracy pod presj¡ czasu.
+Jƒzyki obce
+(cid:136)
+Angielski (cid:21) C2
+(cid:136)
+Niemiecki (cid:21) B2
+(cid:136)
+Rosyjski (cid:21) B1
+Wyra»am zgodƒ na przetwarzanie moich danych osobowych na potrzeby procesu rekrutacyjnego.

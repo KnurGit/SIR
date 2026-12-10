@@ -1,0 +1,33 @@
+Wiktor Grabowski
+Wrocław
+530-662-017
+wiktor.grabowski@hmi-studio.pl
+Projekt R&D – Platforma AMR
+Rekrutacja – HRI/UX
+Wrocław, 04/11/2026
+Projektant Interakcji Człowiek-Robot – list motywacyjny
+Szanowni Państwo,
+zgłaszam swoją kandydaturę na stanowisko Projektanta Interakcji Człowiek-Robot. Od siedmiu lat
+tworzę interfejsy dla przemysłu, a od czterech zajmuję się wyłącznie robotyką – projektuję i implementuję
+panele operatorskie cobotów i robotów mobilnych oraz dashboardy do zarządzania flotą. W odróżnieniu od
+wielu projektantów nie kończę pracy na makiecie: sam piszę interfejs w Qt/QML lub React i sam integruję
+go z Robot Operating System 2.
+W Odra Cobots stworzyłem od podstaw design system HMI, w którym kolory statusów są zgodne z
+normą IEC 60073, a każdy komponent ma wersję dzienną i nocną. Zaprojektowałem i zaimplementowałem
+dashboard floty, który pracuje u naszych klientów z około dwudziestoma robotami. Jestem też autorem
+open-source’owego zestawu komponentów QML, które pozwalają w kilka minut zbudować wizualizację
+stanu robota na podstawie tematów ROS.
+Zawsze stawiam użytkownika w centrum procesu projektowego. Przeprowadziłem dziesiątki badań
+użyteczności z operatorami i serwisantami, a ich wyniki bezpośrednio przekładały się na kolejne wersje
+interfejsu. Wierzę, że dobry interfejs robota powinien być zrozumiały bez instrukcji, a operator nie
+powinien musieć się do niego dostosowywać – to interfejs ma dostosować się do operatora. Empatia wobec
+użytkowników to dla mnie podstawa pracy projektanta.
+W Państwa projekcie interesuje mnie przede wszystkim możliwość zaprojektowania całego języka
+interakcji robota od zera: panelu, sygnalizacji świetlnej, aplikacji mobilnej i komunikatów głosowych.
+Dzięki temu, że programuję w Pythonie i C++, mogę szybko budować prototypy na prawdziwym robocie i
+sprawdzać je z użytkownikami, zamiast czekać na zespół software.
+Preferuję pracę hybrydową – trzy dni w tygodniu w biurze lub laboratorium. Okres wypowiedzenia
+wynosi jeden miesiąc. Chętnie zaprezentuję swoje projekty podczas rozmowy.
+Z wyrazami szacunku,
+Wiktor Grabowski
++48530662017

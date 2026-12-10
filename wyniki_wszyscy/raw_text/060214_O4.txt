@@ -1,0 +1,13 @@
+Opinia kierownika projektu — VisionDrive Autonomy Sp. z o.o.
+Autor: mgr inż. Grzegorz Dąbrowski (Engineering Manager)
+NOTATKA SŁUŻBOWA Z OKRESU WSPÓŁPRACY
+Pan inż. Daniel Przybylski współpracuje z naszą firmą przy zadaniach związanych z przygotowywaniem zbiorów
+danych wizyjnych, trenowaniem standardowych detektorów obiektów oraz testowaniem algorytmów
+przetwarzania obrazu w środowisku laboratoryjnym. Powierzone prace realizuje w trybie hybrydowym, regularnie
+uczestnicząc w spotkaniach zespołowych i raportując postępy prac w uzgodnionym wymiarze godzin.
+Pan Daniel poprawnie radzi sobie z prototypowaniem standardowych rozwiązań w języku Python z
+wykorzystaniem popularnych bibliotek open-source, natomiast przy bardziej złożonych zagadnieniach badawczych
+i optymalizacyjnych współpracuje pod kierunkiem bardziej doświadczonych architektów systemu. W trakcie
+dotychczasowej współpracy nie odnotowano zastrzeżeń natury dyscyplinarnej ani formalnej.
+mgr inż. Grzegorz Dąbrowski
+Kierownik Działu R&D

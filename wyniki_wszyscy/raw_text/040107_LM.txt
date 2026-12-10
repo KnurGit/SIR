@@ -1,0 +1,41 @@
+Aplikacja na stanowisko inżyniera sterowania i dynamiki
+pojazdu
+Kandydat
+Marcin Dąbrowski
+Gdańsk
+Kontakt Adresat
+marcin.dabrowski@example.com Zespół projektowy robota
++48508000107 rolniczego
+Dział rekrutacji R&D
+12 listopada 2026
+Szanowni Państwo,
+Odbiornik GNSS na ciągniku, którym jeździmy w Nordlab R&D, latem 2024 roku gubił poprawki
+RTK zawsze w tym samym miejscu pola testowego, przy pasie wysokich topoli. Maszyna mimo to
+trzymała ścieżkę, bo rozszerzony filtr Kalmana, który łączy u nas RTK GNSS, IMU i odometrię kół,
+odrzucał skoki pozycji zanim dotarły do regulatora. Na polach, po których ma jeździć robot rolniczy,
+takich miejsc będzie więcej, dlatego aplikuję na stanowisko inżyniera sterowania i dynamiki
+pojazdu w Państwa zespole. Sterowaniem predykcyjnym i estymacją stanu pojazdów kołowych
+zajmuję się od doktoratu na Politechnice Gdańskiej, a od sześciu lat w przemyśle.
+W Nordlab odpowiadam za prowadzenie ciągnika wzdłuż zadanej ścieżki. Napisałem regulator
+MPC w CPP17 z biblioteką acados; przy 8 km/h błąd poprzeczny nie przekracza 6 cm. Regulator
+przewiduje ruch na podstawie modelu rowerowego z oponą Pacejki, którego parametry
+zidentyfikowałem z przejazdów testowych, więc to od jakości tego modelu zależy, jak ciągnik
+zachowa się na nawrocie. Każdą zmianę stroję najpierw w Simulinku i Gazbeo, dopiero potem na
+maszynie, i za mną jedenaście kampanii pomiarowych w polu.
+Wcześniej, w Wisła Mechatronika w Gdyni, projektowałem regulatory napędów hydraulicznych dla
+maszyn roboczych i generowałem z nich kod na sterownik ECU w Simulink Coder. Regulator
+oddawało się tam dopiero po próbach z zakłóceniami i z zużytymi elementami wykonawczymi, i
+tak samo sprawdzam regulatory teraz.
+Robot rolniczy jedzie po gruncie, którego nośność zmienia się z przejazdu na przejazd, ślizga się
+na mokrej glebie, a obciążenie zmienia mu się w trakcie pracy. Poślizgiem zajmowałem się poza
+bieżącą pracą: we współpracy z Politechniką Gdańską zbudowałem estymator, który szacuje
+poślizg i nośność podłoża z IMU i prąduw silników, i przedstawiliśmy go na konferencji IFAC. W
+Państwa zespole chciałbym odpowiadać za warstwę sterowania i estymacji, od modelu pojazdu,
+przez regulator, po metryki, którymi da się ocenić postęp. Wymagania w rodzaju „robot ma jechać
+prosto” wolę od początku zamieniać na liczby: dopuszczalny błąd śledzenia, czas ustalania,
+maksymalny poślizg.
+Gdybym dołączył do zespołu, zacząłbym od zidentyfikowania modelu dynamiki robota z
+pierwszych przejazdów testowych, jeszcze przed strojeniem regulatora. W terenie mogę spędzać
+do 30% czasu pracy.
+Z poważaniem,
+Marcin Dąbrowski

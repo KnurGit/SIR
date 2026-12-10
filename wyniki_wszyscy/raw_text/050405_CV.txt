@@ -1,0 +1,40 @@
+Katarzyna Lewandowska
+Konstruktor Mechanik / CAD
+MES podwozia, punkty twarde, osłona podłogi
+Łódź · k.lewandowska@liniapodwozi.pl · +48 695 441 220
+Profil
+Liczę podwozia i rysuję je tak, żeby spaw i punkt twardy dały się obronić liczbą, nie opinią. Z zespołem
+ROS, formalnie Robot Operating System, ustalam tylko masę sensora i ślad mocowania. Kodu w C++17 nie
+piszę. Jak w protokole pada CPP albo C plus plus, przekładam to na siłę i na otwór, nie na funkcję.
+Paszport ważny do 11.2028.
+Realizacje
+Rama mule, sezon 2024
+2024–2025
+• Przeliczenie punktów twardych po zmianie masy baterii.
+• Spaw, który na pierwszym prototypie pękał przy progach, po zmianie przekroju przestał.
+Osłona podłogi
+2023
+• Płyta aluminiowa, kompromis masy i przebicia. Raport z próby na torze żwirowym.
+Doświadczenie
+Konstruktorka obliczeniowa, Linia Podwozi
+2018-10-15 – obecnie · Łódź
+• MES ramy i punktów twardych zawieszenia, modele w SolidWorkz i w Catiaa V5.
+• Osłona podłogi z aluminium, masa przeciwko przebiciu na poligonie.
+• Gotowość do delegacji: 80% czasu. Wyjazdy do spawalni i na pomiary.
+Konstruktorka, Biuro konstrukcyjne przy Politechnice Łódzkiej
+15.10.2018 – etat od października 2018 · Łódź
+• Pierwsze modele ramy, zanim przeszłam na pełny etat w Linii Podwozi. Daty etatu i biura stykają się
+w październiku 2018.
+Wykształcenie
+Magister, mechanika i budowa maszyn
+Politechnika Łódzka. Uczelnia techniczna.
+2013–2018
+Kompetencje
+MES przede wszystkim, SolidWorks i CATIA obok, angielski B2, prawo jazdy kategorii B.
+Dyspozycyjność i warunki
+• Status: zatrudniona. Wypowiedzenie: 30 dni. Oczekiwania: 16–19 tys. zł brutto.
+• Relokacja: ograniczona. Model: hybryda. Umowa: UoP, pełny etat.
+• Poligon: tak, przy pomiarze, nie jako kierowca. SEP: nie. ISO 26262: nie. Scrum: nie.
+1
+• Dojazd do 45 minut. Weekendowe dyżury: nie.
+2

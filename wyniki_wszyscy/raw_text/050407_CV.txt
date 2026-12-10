@@ -1,0 +1,41 @@
+Curriculum vitae
+Magdalena Kamińska
+Inżynier Safety / ISO 26262
+HARA, safety case, odbiór z asesorem
+Warszawa · magdalena.kaminska@safemotion.pl · +48 601 772 340
+1. Wykształcenie i stopień
+Doktor, bezpieczeństwo funkcjonalne pojazdów
+Politechnika Warszawska. Uczelnia techniczna.
+2016–2021, obrona 2021
+Magister, mechatronika
+Politechnika Warszawska
+2009–2014
+2. Profil
+Prowadzę bezpieczeństwo funkcjonalne w programach automotive. Z zespołem ROS, w dokumentach
+Robot Operating System, ustalam degradację percepcji, nie ich kod. C++17 czytam na przeglądzie. W
+tickecie ten język zapisują jako CPP, a w notatce dla asesora rozwijam skrót do C plus plus, żeby nie było
+dwóch nazw jednej rzeczy. Osobiście zamknęłam analizę HARA dla funkcji ASIL D.
+3. Przebieg
+Inżynierka bezpieczeństwa funkcjonalnego, SafeMotion
+2015-04-01 – obecnie · Warszawa
+– Safety case funkcji hamowania i rozdziału ASIL między dostawców.
+– HARA, cele bezpieczeństwa, odbiór z asesorem. Narzędzie: Polarjon, obok ślad w AUTOSARR.
+– Przeglądy założeń percepcji, gdy ROS oddaje „nie wiem” zamiast fałszywej pewności.
+– Środowisko analiz stoi na Linuxx, bo tak przyszedł obraz od klienta.
+4. Analizy
+Safety case hamowania
+2022–2026
+– Rozpisanie celów, dowodów i otwartych punktów przed audytem.
+– Osobny rozdział o degradacji, gdy percepcja traci krawędź pasa.
+HARA funkcji skrętu
+04.2015 – 2019
+– Pierwsza większa analiza w SafeMotion, jeszcze przy funkcji o niższym ASIL.
+5. Umiejętności
+ISO 26262 z certyfikatem, HARA, safety case, angielski C1, niemiecki B2, Scrum.
+6. Dyspozycyjność i warunki
+– Status: zatrudniona. Wypowiedzenie: 90 dni. Oczekiwania: 32–38 tys. zł brutto.
+– Relokacja: nie. Delegacje: do 20%. Paszport ważny. Poligon: sporadycznie, nie jako kierowca.
+Magdalena Kamińska · 1
+– Umowa: UoP, pełny etat, hybryda. Dojazd do 50 minut. Prawo jazdy kat. B: tak. SEP: nie.
+– Lata w automotive: 11. Publikacje: 2. Prelekcje: tak.
+Magdalena Kamińska · 2

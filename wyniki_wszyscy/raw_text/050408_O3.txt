@@ -1,0 +1,15 @@
+NOTATKA SŁUŻBOWA
+Opinia ze śladu wymagań
+Sporządzający: inż. Żaneta Kurek · 2026-07-14
+Inżynierka wymagań, BremSys
+Prowadzę ślad wymagań, który Jakub Dąbrowski przegląda przed bramką. Widzę go przy DOORS
+i przy listach, nie przy kodzie. Nie potwierdzam jego opisu Scruma, bo nie siedzę na jego
+certyfikacie.
+Listy, które od niego wracają, mają właściciela i datę. Czasem wracają późno, bo czeka na
+doprecyzowanie od dostawcy, i wtedy mój rozdział też stoi. Jak doprecyzowanie przyjdzie, jego
+uwagi są konkretne: brak miary, brak stanu bezpiecznego, dwa różne ASIL na jednej funkcji. To da
+się poprawić. Nie da się z tego zrobić miękkiej recenzji.
+Nie wiem, czy w nowym zespole będzie tak samo twardy, czy twardość wynika z naszego procesu.
+Zostawiam opinię pośrodku. Do jakości uwag na wymaganiach nie mam zastrzeżenia. Do pytania,
+czy da się z nim jechać w dwutygodniowym rytmie, nie mam pełnej odpowiedzi i nie będę jej
+zgadywał.

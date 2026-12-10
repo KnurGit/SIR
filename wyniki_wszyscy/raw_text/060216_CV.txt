@@ -1,0 +1,81 @@
+CURRICULUM VITAE
+Rafał Michalski
+Senior Test, Validation & Functional Safety Engineer (QA / V&V)
+Inżynier zapewnienia jakości (Quality Assurance) oraz bezpieczeństwa funkcjonalnego z 5-letnim
+doświadczeniem w przemyśle motoryzacyjnym według normy ISO 26262. Specjalizuję się w testach
+środowiskowych (komory klimatyczne, wibracje), walidacji Hardware-in-the-Loop (HIL) oraz analizie
+przyczyn źródłowych awarii.
+1. DOŚWIADCZENIE ZAWODOWE
+Okres
+Firma i stanowisko
+2023-07-01 – obecnie Senior QA & Safety Engineer
+(ponad 2 lata) AutoDrive Components S.A.
+(Gliwice)
+2021-05-01 – Q2 2023 Test & Validation Engineer
+Silesia Mobility Systems Sp. z
+o.o.
+Kluczowe obowiązki i osiągnięcia
+Releasowałem test plany dla sterowników radarowych
+zgodnych z normą bezpieczeństwa funkcjonalnego
+ISO26262 (ASIL-D). Nadzór nad komorami klimatycznymi
+oraz walidacja odporności na hałas i wibracje (ocena 5/5).
+Pisanie test case'ów pod stanowiska HIL (Hardware-in-the-
+Loop), automatyzacja regresji w Pythonie oraz
+reviewowanie raportów z badań środowiskowych i integracji
+wiązek czujników.
+2. MACIERZ KOMPETENCJI JAKOŚCIOWYCH I INŻYNIERYJNYCH
+Obszar kompetencji
+Testowanie i analiza awarii
+Testy środowiskowe
+Symulacja i integracja
+Programowanie i systemy
+Mechanika i zasilanie
+Cechy organizacyjne
+Narzędzia, normy i zakres praktyki
+Poziom
+ISO 26262, FMEA, FTA, analiza logów, debugowanie na Zaawansowany
+stanowisku HIL-owym, testy regresji
+Komory termiczno-klimatyczne, stoły wibracyjne, testy
+szczelności IP, weryfikacja EMC
+Hardware-in-the-Loop (dSPACE, Vector CANoe),
+integracja podsystemów i czujników
+Zaawansowany
+Samodzielny
+Linux (Ubuntu/Embedded); Python 3 (pytest,
+automatyzacja); C/Cpp; ROS2
+Dobór materiałów pod kątem trwałości, weryfikacja
+układów zasilania 12V–48V
+Skrupulatność i dbałość o detale, zarządzanie czasem,
+rozwiązywanie problemów
+Linux: 4/5 | Cpp: 3/5
+Samodzielny
+Wysoki
+3. WYBRANE PROJEKTY WALIDACYJNE (PORTFOLIO QA)
+Nazwa projektu
+HIL-Radar-Validation-Suite
+Thermal-Vibration-Reliability
+Rola
+Lead Test Engineer
+Inżynier Testów
+Środowiskowych
+Zakres prac inżynieryjnych
+Zautomatyzowana platforma testów w pętli sprzętowej
+HIL dla modułów bezpiecznego hamowania awaryjnego.
+Cykl 1200-godzinnych badań w komorze klimatycznej i
+na wytrząsarce dla elektroniki pokładowej klasy
+automotive.
+Rafał Michalski | Corporate QA & Functional Safety Profile
+Page 1 of 2
+4. WYKSZTAŁCENIE, UPRAWNIENIA I WARUNKI WSPÓŁPRACY
+Wykształcenie: Politechnika Śląska — Magister inżynier, Automatyka i Robotyka.
+Uprawnienia i szkolenia: Uprawnienia elektryczne SEP G1 do 1 kV (ważne do 2028-04-30), aktualne szkolenie
+BHP (ważne do 15.06.2027), ukończony kurs pierwszej pomocy. Szkolenie z norm kosmicznych ECSS:
+nieukończone.
+Dyspozycyjność i warunki terenowe: Pełna dyspozycyjność 30 godz./tyg. (B2B, 110 PLN netto/h, praca
+stacjonarna/hybrydowa — 4 dni w laboratorium). Prawo jazdy kat. B. Pełna dyspozycyjność i brak jakichkolwiek
+ograniczeń w pracy w terenie oraz w trudnych warunkach klimatycznych.
+DANE KONTAKTOWE I FORMALNE (STOPKA REKRUTACYJNA):
+Rafał Michalski (ID: 060216) | Tel.: +48 512 904 731 | E-mail: rafal.michalski.qa@outlook.com | Kraj: Polska (PL) | Status
+zatrudnienia: pełne prawo do pracy | Tryby: stacjonarna, hybrydowa | Złożono: 2026-11-22
+Rafał Michalski | Corporate QA & Functional Safety Profile
+Page 2 of 2

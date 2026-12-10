@@ -1,0 +1,24 @@
+Od:
+Anna Rudnicka (kierowniczka laboratorium, PG)
+Do:
+Zespół rekrutacyjny – robot mobilny
+Data:
+15.07.2022
+Temat: Opinia o kandydacie: Karolina Szymańska
+Dzień dobry,
+Karolina odbywała staż w naszym Laboratorium Systemów Wbudowanych od lutego 2021 do lipca
+2022. W tym czasie pracowała nad oprogramowaniem węzłów pomiarowych na ESP32 oraz
+testowała płytki prototypowe. Jej praca była w większości poprawna, choć tempo realizacji zadań
+bywało nierówne: okresy wysokiej produktywności przeplatały się z tygodniami, w których postępy
+były niewielkie.
+W kontaktach z zespołem była uprzejma, ale dość zamknięta. Nie zgłaszała problemów na
+bieżąco, co czasami powodowało, że dowiadywaliśmy się o nich dopiero na spotkaniu
+podsumowującym. Pod względem technicznym jej wiedza z zakresu mikrokontrolerów i magistral
+była dobra, natomiast w obszarze projektowania zasilania impulsowego wymagała jeszcze dużo
+wsparcia.
+Nie obserwowałam jej przy pracach z wyższym napięciem, więc nie jestem w stanie ocenić jej
+kompetencji w tym zakresie. Moim zdaniem Karolina ma potencjał, ale jej rozwój zależy od
+dobrego mentora i klarownie określonych oczekiwań. Nie mam zastrzeżeń co do uczciwości i
+rzetelności, jednak nie nazwałabym jej osobą, która szybko przejmuje inicjatywę.
+Pozdrawiam,
+Anna Rudnicka

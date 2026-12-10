@@ -1,0 +1,35 @@
+Natalia Dudek
++48 (533) 207 914
+natalia.dudek@example.com
+data urodzenia: 1 marca 2001
+Dębica, 4 XI 2026
+Zespół Pojazdu Autonomicznego
+List motywacyjny
+Szanowni Państwo,
+zgłaszam swoją kandydaturę na stanowisko Inżyniera sterowania. Jestem absolwentką
+Mechaniki i Budowy Maszyn na Politechnice Rzeszowskiej, gdzie ukończyłam studia
+inżynierskie ze średnią 3,9, specjalizując się w pojazdach samochodowych. Przez ostatni rok
+odbywałam staż w dziale walidacji systemów ADAS w firmie Motovia Systems, gdzie
+testowałam funkcje asystenta pasa ruchu i adaptacyjnego tempomatu na stanowiskach
+Hardware-in-the-Loop.
+Podczas stażu zobaczyłam, jak wiele zależy od dobrego modelu dynamiki pojazdu i od
+dobrze dobranego regulatora. To zainspirowało mnie do samodzielnego projektu regulatora
+predykcyjnego MPC toru jazdy w Simulinku, a także do pracy inżynierskiej, w której
+zbudowałam model 14 DOF do testów HIL. Chcę teraz sprawdzić swoje umiejętności na
+prawdziwym pojeździe autonomicznym, a nie tylko w symulacji.
+Mocną stroną, którą wniosę do zespołu, jest komunikacja i organizacja. Przez dwa lata byłam
+przewodniczącą samorządu wydziałowego, a na stażu na co dzień współpracowałam z
+inżynierami w Niemczech. Potrafię prowadzić spotkania, pilnować terminów i godzić interesy
+różnych osób. Znam też magistralę CAN i narzędzia Vector, co może pomóc przy integracji
+regulatora ze sterownikami pojazdu.
+Muszę uczciwie powiedzieć, że ROS2 znam bardzo słabo i w C++ nie programowałam
+większych projektów – chcę to nadrobić. Ze względów zdrowotnych nie mogę dźwigać
+ciężkich elementów, więc przy montażu mechanicznym potrzebowałabym pomocy. Mieszkam
+w Dębicy, około 50 km od Rzeszowa, mam samochód. W weekendy pracuję dorywczo, więc
+mogę poświęcić projektowi ok. 10 h tygodniowo w trybie hybrydowym, w dni robocze.
+Zależy mi szczególnie na tym, żeby zobaczyć cały łańcuch – od percepcji, przez planowanie,
+po sterowanie – w jednym pojeździe. Na stażu widziałam tylko wycinek tego procesu, a w
+zespole studenckim mogłabym brać udział w każdym etapie, w tym w testach na torze.
+Będę wdzięczna za zaproszenie na rozmowę. Telefon: 533207914.
+Z poważaniem
+inż. Natalia Dudek

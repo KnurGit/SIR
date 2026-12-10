@@ -1,0 +1,28 @@
+OPINIA / REFERENCJE ZAWODOWE
+Neutralna opinia operacyjna
+Osoba oceniana: Szymon Michalski
+Autor opinii: Paweł Knop, przedstawiciel działu wsparcia (fikcyjnie)
+W okresie współpracy z Szymon Michalski reprezentowałem lub reprezentowałam dział
+współpracujący z zespołem projektowym, a nie jego komórkę techniczną. Kontakt dotyczył przede
+wszystkim terminów, przekazywania dokumentów i weryfikowania potrzeb związanych z „Dashboard
+gotowości zakładu”. W takim zakresie mogę powiedzieć, że prowadził czytelną ewidencję działań, choć
+czasem mylił zakończenie testu z formalnym odbiorem. Nie zajmowałem się jednak analizą algorytmów,
+projektowaniem elektroniki ani przeglądami kodu źródłowego. Dlatego moja ocena dotyczy organizacji
+współpracy, a nie poziomu specjalistycznej wiedzy.
+Pamiętam kilka sytuacji wymagających szybkiej wymiany informacji o postępie. W większości
+przypadków zespół otrzymywał odpowiedź, choć zdarzały się dodatkowe pytania o szczegóły, np.
+kilkakrotnie odwołał wizytę na obiekcie z krótkim wyprzedzeniem z powodów organizacyjnych. Po ich
+wyjaśnieniu dokumentacja pozwalała kontynuować pracę innym osobom. To zachowanie nie powinno
+być automatycznie oceniane ani jako sukces techniczny, ani jako poważne uchybienie. W projektach
+AMR przepływ informacji obejmuje często kilka działów o różnych wymaganiach i ograniczeniach
+czasowych.
+Podsumowując, nie widzę podstaw, by bez dalszych danych wystawiać ocenę skrajnie pozytywną lub
+negatywną. Warto byłoby zestawić moje obserwacje z opinią bezpośredniego przełożonego i wynikami
+rozmowy technicznej. Pomocne może być również przeanalizowanie rzeczywistych protokołów
+odbioru, historii zmian w projekcie „Plan testów weekendowych” i sposobu rozwiązywania sporów
+dotyczących odpowiedzialności. Takie materiały pozwoliłyby oddzielić ocenę współpracy operacyjnej
+od oceny kompetencji dla docelowej roli.
+Paweł Knop, przedstawiciel działu wsparcia (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

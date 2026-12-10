@@ -1,0 +1,35 @@
+Paulina Lis
+paulina.lis@example.org
++48509000108
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Gliwice, 14 listopada 2026
+Aplikacja na stanowisko inżyniera sterowania i dynamiki pojazdu (poziom junior)
+Szanowni Państwo,
+Chciałabym dołączyć do zespołu, który buduje autonomicznego robota rolniczego, na stanowisku
+inżyniera sterowania i dynamiki pojazdu. Od marca 2023 roku pracuję w SkyLoop Dynamics w
+Gliwicach przy sterowaniu dronami. Teraz chcę przenieść to, czego się tam nauczyłam, na pojazdy
+naziemne.
+W SkyLoop pracuję przy multirotorze o masie 25 kg. Stroiłam dla niego regulatory PID i kaskadowe
+i udało się skrócić czas ustalania wysokości o 30% w porównaniu z ustawieniami początkowymi.
+Najwięcej nauczyłam się przy porównywaniu modelu z rzeczywistością. Zbudowałam model w
+Matlab/Simulink i zestawiałam go z logami z lotów z PX4, żeby widzieć, gdzie model się myli.
+Raz okazalo sie, ze zanizal opoznienie silnikow i dopiero po poprawieniu tej stalej czasowej
+symulacja zaczela zgadzac sie z lotem. Logi analizuje w Pythonie, przygotowuje tez scenariusze
+lotow testowych i biore udzial w samych testach. Mam uprawnienia UAVO VLOS w kategorii
+otwartej A1/A3.
+Podstawy wyniosłam ze studiów na automatyce i robotyce na Politechnice Śląskiej. W pracy
+dyplomowej zrobiłam regulator LQR dla odwróconego wahadła i porównałam go z regulator PID na
+stanowisku laboratoryjnym. Na praktykach w Laboratorium Sterowania napisałam prototyp
+regulatora położenia silnika BLDC na STM23 , więc praca blisko sprzętu też nie jest mi obca.
+Wiem, że robot polowy to inna dynamika niż dron: poślizg kół nierówny grunt, duża bezwładność.
+Właśnie dlatego chcę się tym zająć. Interesuje mnie sterowanie ruchem po ścieżce i estymacja
+stanu.
+W zespole, który buduje robota od podstaw, mogłabym uczyć się od osób z większym
+doświadczeniem i jednocześnie dać coś od siebie: dobrze przygotowane testy, dokładną analizę
+danych i nawyk sprawdzania modelu na prawdziwych pomiarach.
+Lubię pracę w terenie. Na testach w locie spędziłam około czterdziestu dni i jestem przyzwyczajona
+do pracy według procedur, bo przy dronie tej masy każdy lot wymaga planu i odprawy. Mogę
+wyjeżdżać na kilka dni, jeśli tżeba. Dołączam CV i chętnie opowiem więcej na rozmowie.
+Z poważaniem,
+Paulina Lis

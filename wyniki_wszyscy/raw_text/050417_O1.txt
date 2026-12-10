@@ -1,0 +1,20 @@
+Dorota Semen
+Creative lead, Switchlab
+6 września 2026
+Zespół projektowy platformy autonomicznej
+Opinia o Aleksandrze Wróbel
+Prowadzę creative, w którym Ola robi grafiki. Polecam ją do designu, nie
+do embedded.
+Ola oddaje szablony, które da się użyć drugi raz. Do roli juniorskiej
+przy grafice rekomenduję ją. Do roli jedynego eksperta sieci pojazdu —
+nie, i sama powinna to usłyszeć na rozmowie. Szablony Oli są spójne i da
+się je oddać juniorowi. W designie to zaleta. W firmware to za mało, żeby
+otwierać rozmowę o CAN-FD. Dopisuję jeszcze zdanie porządkujące: oceniam
+tylko to, co widziałem w codziennej współpracy, i nie wyciągam wniosków
+poza ten zakres. Dopisuję jeszcze zdanie porządkujące: oceniam tylko to,
+co widziałem w codziennej współpracy, i nie wyciągam wniosków poza ten
+zakres. Dopisuję jeszcze zdanie porządkujące: oceniam tylko to, co
+widziałem w codziennej współpracy, i nie wyciągam wniosków poza ten
+zakres. Dopisuję jeszcze zdanie porządkujące: oceniam tylko to, co
+widziałem w codziennej współpracy, i nie wyciągam wniosków poza ten
+zakres.

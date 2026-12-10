@@ -1,0 +1,30 @@
+OPINIA / REFERENCJE ZAWODOWE
+Opinia techniczna przełożonej
+Osoba oceniana: Gabriela Maj
+Autor opinii: Katarzyna Piotrowska, przełożona / przełożony projektu (fikcyjnie)
+Znam Gabriela Maj z pracy przy projekcie „Monitor stanu floty” w firmie BlueHarbor Autonomous,
+gdzie byłam osobą odpowiedzialną za ocenę rezultatów zespołu. Mieliśmy styczność przede wszystkim
+z tematami dotyczącymi ROS 2, C++20, diagramy komponentów, testy kontraktowe i cykl życia
+węzłów. W szczególności mogę potwierdzić, że czytelnie dokumentuje kompromisy i potrafi przyjąć
+uwagę po pokazaniu wyników testu. W trakcie wspólnych przeglądów zwracała uwagę na możliwość
+odtworzenia wyniku testu, a pytania o niejasności zapisywała jako osobne zadania. Takie postępowanie
+pomagało uniknąć nieporozumień pomiędzy osobami mającymi inne obowiązki techniczne.
+Ważnym przykładem jest zadanie polegające na tym, aby wydzielenie kontraktów komunikatów
+diagnostycznych oraz reguł ponownego nawiązywania połączenia. Dzięki zaangażowaniu kandydata lub
+kandydatki ustabilizowała komunikację po restartach i ograniczyła liczbę regresji integracyjnych. Z
+mojej perspektywy był to rezultat cierpliwej pracy, a nie pojedynczego efektownego pomysłu.
+Doceniam zdolność do powracania do wcześniejszych założeń po pojawieniu się nowych danych i
+gotowość wyjaśnienia zespołowi, skąd wynikała konkretna zmiana. Takie zachowanie jest szczególnie
+pomocne w robotyce, w której mechanika, software i eksploatacja spotykają się przy jednym
+urządzeniu.
+Oceniam tę kandydaturę pozytywnie w zakresie czynności, które mogłem lub mogłam bezpośrednio
+obserwować. Nie oznacza to automatycznie potwierdzenia wszystkich twierdzeń z dokumentów
+aplikacyjnych; szczegółowy zakres odpowiedzialności warto standardowo zweryfikować w rozmowie i
+w repozytorium projektu. Gdybym ponownie kompletowała zespół do podobnych zadań, chętnie
+rozważyłabym współpracę z Gabriela Maj. Za szczególnie przydatne uważam doświadczenie związane z
+„Migracja interfejsu czujników”, gdzie również ważne były testy, dokumentacja i współpraca z
+pozostałymi specjalizacjami.
+Katarzyna Piotrowska, przełożona / przełożony projektu (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

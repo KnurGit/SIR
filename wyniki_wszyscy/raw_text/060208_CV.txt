@@ -1,0 +1,65 @@
+N P
+natalia.pawlak@example.com · tel. 608 555 121 · Gliwice
+EDUKACJA
+Politechnika Śląska,
+Wydział Automatyki,
+Elektroniki i Informatyki,
+Informatyka, studia I
+stopnia, 10.2024 – teraz (III
+rok), planowany koniec
+02.2028
+II Liceum Ogólnokształcące
+w Gliwicach, klasa
+matematyczno-
+informatyczna, matura
+2024
+SZKOLENIA
+Szkolenie BHP (uczelniane):
+7.10.2025, ważne do
+10.2027
+Kurs pierwszej pomocy:
+PCK, czerwiec 2023
+Certyfikaty lutowania,
+spawania i uprawnienia
+SEP: brak
+Języki angielski B2, niemiecki
+A1
+N A T A L I A
+P A W L A K
+P y t h o n D e v e l o p e r · R O S 2 · D a n e z r o b o t ó w
+O mnie Studentka informatyki i dziewczyna od danych. Lubię sprawiać, żeby surowe
+logi z robotów opowiadały historie. Po godzinach: bieganie i gry planszowe.
+DOŚWIADCZENIE
+Junior Python Developer / analityk danych (umowa zlecenie) –
+RoboLogix Sp. z o.o., Gliwice, od listopada 2025. Analiza nagrań
+rosbag z robotów magazynowych, skrypty w Pytom, dashboardy
+telemetrii, automatyzacja testów, węzły ROS2 w C++ i Pythonie.
+Projekt zespołowy (uczelnia) – nawigacja TurtleBot3 w ROS 2
+(Nav2), rok akademicki 2025/26. Napisałam w C++ moduł
+kontrolera ruchu.
+PROJEKTY
+Detekcja anomalii w nagraniach rosbag (praca inżynierska, w
+toku)
+Dashboard telemetrii AGV (Plotly Dash, Python)
+Moduł kontrolera ruchu dla TurtleBot3 (C++, ROS 2)
+kilka mniejszych projektów na kursach online
+UMIEJĘTNOŚCI
+Linux (Ubuntu,
+bash) – bardzo
+dobrze
+ROS 2 (Humble)
+– dobrze
+OpenCV –
+podstawy, SLAM –
+podstawy
+Git, Docker –
+podstawy
+Python (python3) –
+ekspert
+C++ – poziom
+zaawansowany
+pandas, NumPy,
+scikit-learn
+Warunki współpracy ok. 15 godz. tygodniowo, zdalnie lub hybrydowo, 2 dni
+w tygodniu w laboratorium. Umowa zlecenie, 50 zł/h brutto. Prawo jazdy
+kat. B.

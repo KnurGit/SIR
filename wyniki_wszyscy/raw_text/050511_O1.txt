@@ -1,0 +1,23 @@
+Od:
+dr hab. inż. Robert Kozioł (kierownik Laboratorium Robotyki AGH)
+Do:
+Zespół rekrutacyjny – robot mobilny
+Data:
+10.06.2022
+Temat: Opinia o kandydacie: Agnieszka Wrońska
+Dzień dobry,
+Pani Agnieszka Wrońska odbywała w moim laboratorium staż badawczy w latach 2020–2022.
+Zajmowała się głównie przygotowywaniem danych i benchmarków dla algorytmów SLAM oraz
+kalibracją czujników. Jej praca była na ogół rzetelna, a zbiory danych, które przygotowała,
+wykorzystujemy do dziś. Warto jednak zaznaczyć, że miała tendencję do pracy w pojedynkę i
+niechętnie włączała się w dyskusje grupowe, co czasem spowalniało wymianę wiedzy w zespole.
+W stosunku do innych stażystów była wyraźnie lepsza technicznie w obszarze lokalizacji i
+percepcji, natomiast w zakresie programowania w C++ wymagała wsparcia przy bardziej
+zaawansowanych zadaniach. Nie jestem w stanie ocenić, jak sprawdza się na stanowisku z
+odpowiedzialnością za innych, ponieważ w moim laboratorium nie pełniła takich funkcji.
+Jej wyniki były dobre, lecz nie wybitne; wyróżniała się dociekliwością i nie zostawiała problemów
+bez analizy. Z uwagi na ograniczony zakres moich obserwacji proszę traktować tę opinię jako
+wycinek, a nie pełny obraz. Z mojego punktu widzenia jest to kandydatka o solidnych podstawach,
+której rozwój będzie zależał od środowiska pracy i jasno określonych oczekiwań.
+Pozdrawiam,
+dr hab. inż. Robert Kozioł

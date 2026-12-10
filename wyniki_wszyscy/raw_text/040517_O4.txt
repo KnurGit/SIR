@@ -1,0 +1,18 @@
+Kilka słów o Tomku
+30-10-2026
+Tomka znam od czasów studiów, później spotykaliśmy się regularnie na meetupach
+lokalnej grupy użytkowników Linuksa. Kilka razy prowadził u nas warsztaty z Dockera i
+Terraforma – były konkretne i bardzo praktyczne, choć tempo było wysokie i
+początkujący mieli problem, żeby nadążyć.
+Tomek jest typem eksperta, który najlepiej czuje się, rozwiązując trudne problemy
+techniczne. Mniej chętnie zajmuje się tłumaczeniem podstaw czy rozmowami
+organizacyjnymi. Wiem, że od dawna mówi o robotyce i majsterkuje w domu z
+Raspberry Pi, ale z prawdziwym oprogramowaniem robotów chyba nie miał do
+czynienia.
+Nie pracowaliśmy razem zawodowo, więc trudno mi ocenić go jako współpracownika na
+co dzień. Jako specjalista od infrastruktury jest moim zdaniem jednym z lepszych, jakich
+znam w regionie.
+Myślę, że w projekcie studenckim mógłby bardzo pomóc, jeśli ktoś z zespołu weźmie na
+siebie kontakt z nim i przekazywanie jego uwag dalej.
+Sebastian Kluz
+znajomy, prowadzący lokalną grupę Linux Users Group

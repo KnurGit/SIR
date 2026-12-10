@@ -1,0 +1,50 @@
+Natalia Kowalczyk
+Functional Safety & Cybersecurity Engineer (ISO 26262 / ISO 21434)
++48 (22) 450-77-31
+n.kowalczyk.safety@poczta.example
+Kraków
+in/natalia-kowalczyk-fusa
+summary
+experience
+highlights
+skills
+certs
+education
+languages
+other
+after hours
+Inżynierka bezpieczeństwa z 6-letnim doświadczeniem w automotive. Łączę bezpieczeństwo
+funkcjonalne (ISO 26262) z cyberbezpieczeństwem (ISO/SAE 21434). Certyfikowany inżynier ISO
+26262 (TÜV SÜD, 2024). Prowadzę analizy HARA, TARA, FMEA i FTA, przygotowuję wymagania
+bezpieczeństwa i wspieram zespoły software w ich implementacji.
+Functional Safety Engineer, DriveLogic Engineering Center, Kraków
+· analizy HARA i FTA dla systemów ADAS (ASIL B–D)
+· TARA i koncepcja cyberbezpieczeństwa wg ISO 21434 dla bramki komunikacyjnej
+· definiowanie wymagań FuSa i CySec w Polarionie, śledzenie do testów
+· wsparcie zespołów software w AUTOSAR (mechanizmy E2E, monitorowanie)
+Mar 2022 – teraz
+Junior Systems Engineer, AutoNet Systems, Wrocław
+· wymagania systemowe, analizy FMEA
+· testy na stanowisku HIL
+Sep 2020 – Feb 2022
+Safety concept systemu awaryjnego hamowania (AEB). współautorka koncepcji bezpieczeństwa
+funkcjonalnego, przegląd przez klienta OEM.
+TARA dla bramki OTA. analiza zagrożeń i oceny ryzyka, 140 scenariuszy ataku, cele
+cyberbezpieczeństwa.
+Normy: ISO26262, ISO/SAE 21434, ISO 21448 (SOTIF), UNECE R155, ASPICE
+Analizy: HARA, TARA, FMEA, FTA, DFA, STPA (podstawy)
+Narzędzia: Polarion, Medini Analyze, Ytemize (FMEA), Enterprise Architect, Vector CANoe
+Programowanie: C, Python, podstawy AUTOSAR Classic
+· TÜV SÜD Functional Safety Engineer ISO 26262 (2024)
+· CompTIA Security+ (2023)
+2018 – 2020 AGH w Krakowie — Automatyka i Robotyka, mgr inż.
+spec. Systemy wbudowane i bezpieczeństwo
+2014 – 2018 AGH w Krakowie — Elektronika, inż.
+· angielski – C1
+· francuski – B2
+· prawo jazdy kat. B
+· gotowość do wyjazdów do 20% czasu
+· nie mam przeciwskazań do pracy w terenie
+wspinaczka, CTF (capture the flag), podróże rowerowe
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady
+(UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych (RODO).

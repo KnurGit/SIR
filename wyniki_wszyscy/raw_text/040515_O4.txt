@@ -1,0 +1,21 @@
+KATEDRA ELEKTRONIKI I TELEKOMUNIKACJI
+Rzeszów, 03.11.2026
+Opinia o studencie
+Pan Szymon Baran uczestniczył w prowadzonych przeze mnie zajęciach z
+przedmiotu Systemy nawigacji w semestrze zimowym 2025/2026 (studia
+niestacjonarne). Niestety muszę ocenić jego przygotowanie teoretyczne jako
+niewystarczające. Egzamin z przedmiotu zaliczył dopiero w drugim terminie,
+na ocenę dostateczną.
+Student miał wyraźne trudności z matematycznymi podstawami estymacji –
+modelem przestrzeni stanów, propagacją kowariancji i linearyzacją w
+rozszerzonym filtrze Kalmana. Jego projekt zaliczeniowy z fuzji danych
+GNSS/INS został oddany po terminie i zawierał błędy w modelu pomiarowym,
+które poprawił dopiero po kilku konsultacjach.
+Doceniam praktyczne doświadczenie Pana Szymona z dronami, ale jego
+deklarację dobrej znajomości fuzji sensorów metodą EKF uważam za mocno
+przesadzoną. Wymaga on jeszcze dużo pracy nad podstawami.
+dr inż. Joanna Mikos
+prowadząca przedmiot Systemy
+nawigacji
+Katedra Elektroniki i
+Telekomunikacji

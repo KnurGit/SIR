@@ -1,0 +1,26 @@
+Informacja o zakresie prac
+Celina Rataj
+Wrocław, 10 listopada 2026 r.
+Sporządza: Joanna Lisek
+Potwierdzenie zakresu współpracy z osobą: Celina Rataj. Współpracowaliśmy przy migracji
+dwóch sterowników. Celina była właścicielką dokumentu interfejsu, natomiast testy
+prądowe prowadził elektronik. Zachowała historię decyzji i przekazała listę otwartych
+zagadnień. Moja perspektywa obejmuje tylko zadania, w których uczestniczyły obie strony;
+nie jest to całościowa rekomendacja zawodowa.
+Kandydat opisuje projekt następująco: „W ramach platformy TerenLink przygotowałam
+nadzór nad stanem węzłów oraz kontrolowane ponowne uruchomienie części aplikacji.
+Opisałam kolejność przejścia z trybu jazdy do trybu serwisowego. Testy obejmowały
+opóźnione wiadomości i restart komputera operatora, przy odłączonym napędzie podczas
+prób laboratoryjnych.”. Materiały omawialiśmy w zespole, a końcowe ustalenia zapisywano
+w dokumentacji etapu. Nie wszystkie elementy były wykonywane samodzielnie przez jedną
+osobę i z tego powodu rozdzielam udział w projekcie od odpowiedzialności za cały rezultat.
+W dokumentach roboczych pojawiały się określenia Linux oraz GNU/Linux. Przy
+porównywaniu zapisów należy ustalić, czy odnoszą się do tej samej umiejętności i tej samej
+wersji narzędzia. Sama nazwa nie określa poziomu samodzielności. Nie weryfikuję w tej
+opinii certyfikatów, wszystkich wcześniejszych stanowisk ani pełnej listy umiejętności z CV.
+W obszarach, których nie obserwowano, nie przypisuję ani oceny pozytywnej, ani
+negatywnej.
+Joanna Lisek
+koordynatorka odbiorów
+040203 | Materiał syntetyczny do ćwiczenia SIR
+1

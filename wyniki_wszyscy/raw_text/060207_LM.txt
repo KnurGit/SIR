@@ -1,0 +1,29 @@
+Szanowni Państwo,
+chciałbym dołączyć do zespołu projektowego autonomicznego łazika marsjańskiego
+na stanowisko Inżyniera Oprogramowania Pokładowego / ROS. Jestem studentem
+trzeciego roku informatyki na Politechnice Rzeszowskiej i od półtora roku pracuję
+jako programista C++, a od listopada 2025 w zespole robotyki w firmie AeroSoft,
+gdzie na co dzień piszę węzły w RROS2 i testuję je w symulatorze Gazeebo.
+Robotyka jest dla mnie najciekawszą częścią informatyki, bo kod zostaje tam
+sprawdzony przez fizykę i trzeba go uruchomić na prawdziwym sprzęcie w
+prawdziwym terenie.
+Od października 2024 roku jestem członkiem Koła Naukowego Robotyki Mobilnej
+Orbita PRz, a w European Rover Challenge 2025 nasz łazik Orbita-1 zajął 8.
+miejsce, co dało nam wynik w pierwszej dziesiątce. Byłem tam ROS Developerem i
+architektem całego systemu oprogramowania łazika: zaprojektowałem podział na
+pakiety, interfejsy między węzłami i sposób komunikacji, napisałem węzły sterowania
+napędami, zintegrowałem nawigację w Nav2 i fuzję czujników w filtrze EKF. Pracuję
+w C++17 i w Pythonie, a środowiskiem pracy jest dla mnie Linuxx, ponieważ od kilku
+lat używam Ubuntu zarówno na uczelni, jak i w domu.
+Wiem, że mam swoje słabsze strony. Zdarza mi się odkładać dokumentację na
+koniec i robić merge'a po nocach, żeby zdążyć przed testami, a to potem utrudnia
+życie innym. Pracuję nad tym: wprowadziłem w zespole szablon opisu pull
+requestów i staram się pisać krótkie README do każdego pakietu. Nie mam jeszcze
+dużego doświadczenia w SLAM, ale chętnie uczyłbym się go od osób z
+doświadczeniem w nawigacji, a w zamian mogę zająć się integracją i symulacją, bo
+to lubię najbardziej.
+Mogę poświęcić około 20 godzin tygodniowo, w trybie hybrydowym, trzy dni w
+tygodniu w laboratorium. Mam prawo jazdy kategorii B i jestem gotowy do wyjazdów
+na zawody, także zagranicznych. Chętnie przyjdę na rozmowę i pokażę swój kod na
+GitHubie.
+Z poważaniem Szymon Kaczmarek tel. +48 531 222 333

@@ -1,0 +1,53 @@
+Kontakt
+ewelina.borkowska@example.com
++48523000120
+Poznań
+Umiejętności techniczne
+Dane i ML
+Python 3, sql, Spark, Airflow,
+MLflow, DVC, pandas
+DevOps
+Dokcer, GitLab CI/CD,
+Kubernetes (podstawy), Linux
+Symulacja
+Gazebo Sim (początkujący),
+RROS2 (podstawy)
+Języki obce
+• Angielski: C1
+• Niemiecki: A2
+Certyfikaty i uprawnienia
+• Google Professional Data
+Engineer, 2022
+Zainteresowania
+Joga, podróże rowerowe.
+Ewelina Borkowska
+Inżynier danych i MLOps (potoki danych, symulacje)
+Podsumowanie zawodowe
+Buduję potoki danych i trenowania modeli, od ETL i hurtowni danych po
+MLOps dla systemów wizyjnych. Automatyzuję oceny i wdrorzenia modeli na
+urządzenia brzegowe. Symulacją robotów zajmuję się dopiero od kilku miesię‐
+cy i chcę ją rozwijać.
+Doświadczenie zawodowe
+Inżynier MLOps od 05.2024 do chwili obecnej
+Orion Vision Sp. z o.o., Poznań
+• Potok trenowania i oceny modeli segmentacji (Airflow, MLflow, DVC), auto‐
+matyczne raporty jakości po karzdym treningu.
+• Wdrazanie modeli na urzadzenia brzegowe w kontenerach, wersjonowanie i
+wycofywanie.
+• Pierwsze scenariusze symulacyjne w Gazeebo do testowania wykrywania
+przeszkód.
+Inżynier danych lip 2021 – kwi 2024
+CloudKern Sp. z o.o., Poznań
+• Potoki ETL w Pythonie i Spark, hurtownia danyh w PostgreSQL.
+• Pulpity i raporty dla produkcji (sql Grafana).
+Wykształcenie i szkolenia
+Uniwersytet im. Adama Mickiewicza w Poznaniu od 10.2019 do 06.2021
+Informatyka, studia II stopnia (mgr)
+Uniwersytet im. Adama Mickiewicza w Poznaniu paź 2016 – cze 2019
+Informatyka, studia I stopnia
+Wybrane realizacje
+Potok danych z kamer polowych
+Pobieranie, deduplikacja i etykietowanie 2 mln zdjec z 40 maszyn, wersjono‐
+wanie zbiorow w DVC.
+Airflow, DVC, Python
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji (RODO).

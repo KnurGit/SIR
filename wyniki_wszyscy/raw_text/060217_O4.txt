@@ -1,0 +1,17 @@
+Laboratorium Robotyki i Systemów Autonomicznych | Opinia organizacyjna
+Data: 18.11.2026
+NOTATKA SŁUŻBOWA OPIEKUNA LABORATORIUM ROBOTYKI
+MOBILNEJ
+Pani mgr inż. Anna Górska korzystała z infrastruktury naszego laboratorium przez ponad dwa lata w
+ramach prac dyplomowych oraz przygotowań do zawodów robotycznych, a następnie przy realizacji
+wspólnego projektu badawczego. Z perspektywy obsługi laboratorium mogę potwierdzić, że zawsze
+przestrzegała regulaminu BHP, dbała o porządek na stanowiskach integracyjnych oraz pilnowała, aby
+członkowie jej grupy posiadali aktualne szkolenia stanowiskowe przed uruchomieniem zasilania
+wysokoprądowego.
+W laboratorium pojawiała się regularnie trzy razy w tygodniu, koncentrując się głównie na integracji
+podsystemów, testach komunikacji telemetrycznej oraz weryfikacji procedur przed wyjazdami
+terenowymi. Nie zajmowała się bezpośrednio pisaniem niskopoziomowego kodu sterowników ani
+obróbką skrawaniem, pełniąc raczej rolę koordynatora testów i dokumentacji. Jej obecność
+porządkowała harmonogram rezerwacji stanowisk badawczych.
+mgr inż. Tomasz Wójcik
+Kierownik Techniczny Laboratorium

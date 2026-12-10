@@ -1,0 +1,58 @@
+Paulina Dąbrowska
+Embedded Software & Hardware Engineer
+Gdańsk-Wrzeszcz +48 512 903 774 p.dabrowska.embedded@gmail.com github.com/pdabrowska-hw
+Inżynier systemów wbudowanych z 4-letnim doświadczeniem komercyjnym. Projektuję elektronikę i piszę firmware dla
+mikrokontrolerów STM23 / ESP-32. Specjalizacja: sterowniki silników BLDC, magistrale CAN, systemy czasu rzeczywistego
+(FreeRTSO). Lubię prace na styku hardware i software.
+Doświadczenie
+2022.03 – obecnie
+Embedded Software Engineer, Baltic Embedded Systems
+Sp. z o.o., Gdynia
+Firmware sterowników silników BLDC dla pojazdów
+elektrycznych (STM32G4, FOC).
+Komunikacja CAN / CANopen, UART, SPI, IIC.
+Projektowanie PCB wielowarstwowych (4–6 warstw) w
+KiCAD.
+Testy HIL, bootloader, aktualizacje OTA.
+III 2020 – II 2022
+Młodszy elektronik (½ etatu), Marine Electronics Gdańsk
+Uruchamianie i naprawa płytek, lutowanie SMD do
+0402.
+Pomiary oscyloskopem i analizatorem stanów
+logicznych.
+07/2019 – 09/2019
+Praktyka, Marine Electronics – testy modułów zasilania
+Wykształcenie
+2020 – 2022
+mgr inż. Elektronika i Telekomunikacja, Politechnika
+Gdańska, spec. Systemy mikroprocesorowe
+10/2016 – 02/2020
+inż. Elektronika i Telekomunikacja, PG
+Wyrażam zgodę na przetwarzanie danych osobowych na potrzeby rekrutacji.
+Kompetencje
+ANSI C / C99 (Embedded C) ●●●●●
+„C z klasami” (CPP embedded) ●●●●○
+STM32 HAL / LL, CubeMX ●●●●●
+ESP32 / ESP-IDF ●●●●○
+FreeRTSO / Zephyr RTOS ●●●●○
+CAN, UART, I²C, SPI ●●●●●
+Projektowanie PCB (Kicad, Altium) ●●●●●
+LTspice, symulacje analogowe ●●●○○
+mikro-ROS (Robot OS) ●●○○○
+Yocto / embedded Linux ●●●○○
+Uprawnienia
+Świadectwo kwalifikacyjne SEP E do 1 kV
+Prawo jazdy kat. B
+IPC-A-610 (kurs, 2021)
+Projekty
+Sterownik napędu robota mobilnego – 2× BLDC, CAN,
+enkodery, ESP-32 + STM32 (praca mgr).
+BMS 4S Li-Ion – płytka 4-warstwowa, pomiar ogniw,
+balansowanie.
+Koło naukowe SKALP PG – elektronika łazika
+marsjańskiego (2018–2020).
+Języki
+polski (ojczysty), angielski B2+
+Dostępność
+Od 01.02.2027, pełny etat, hybrydowo (Trójmiasto) lub
+zdalnie + zjazdy.

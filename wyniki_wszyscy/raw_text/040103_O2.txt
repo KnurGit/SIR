@@ -1,0 +1,24 @@
+Delta Prototyping S.A.
+ul. Składowa 7, 61-897 Poznań
+Poznań, 24 października 2026
+Opinia o Jakubie Ostrowskim
+Z Kubą siedzieliśmy przy sąsiednich biurkach w Delta Prototyping przez po‐
+nad trzy lata, od jesieni 2018 do stycznia 2022. Robiliśmy oprogramowanie robotuw
+magazynowych, które woziły palety między regałami u klientów. Ja zajmowałem
+się głównie sterowaniem napędami i komunikacją z systemem magazynowym,
+Kuba lokalizacją i czujnikami.
+Kiedy przyszedl, caly stos byl w ROS 1 Melodic i C++ 14. Kuba wzial integra‐
+cje LiADR-ow 2D, IMU i enkoderow. Przepisal kalibracje odometrii, ktora wczesniej
+byla robiona recznie dla kazdego robota, na skrypt puszczany po montazu. W 2020
+roku dostal migracje lokalizacji i obslugi czujnikow do RROS2 Foxy i przez kilka
+miesiecy oba systemy chodzily rownolegle przez ros1_bridge.
+Pracuje samodzielnie: bierze zadanie, znika na kilka dni i wraca z czymś, co
+ma testy. O pomoc prosi rzadko. Na spotkaniach mówi krótko najczęściej wtedy,
+gdy się z czymś nie zgadza. W przeglądach kodu pisał bez owijania w bawełnę, w
+stylu „to się wysypie przy pustej chmurze, popraw”. Część zespołu brała to do sie‐
+bie, część uważała za normalne.
+W 2022 roku przeszedł do TerraMotion , bo chciał robić roboty polowe. Wi‐
+dujemy się czasem na meetupach ROS w Poznaniu. Opisałem to, co pamiętam z na‐
+szej wspólnej pracy.
+Piotr Antczak
+Starszy inżynier oprogramowania

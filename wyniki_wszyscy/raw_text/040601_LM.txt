@@ -1,0 +1,31 @@
+Michał Zieliński
+Gliwice · michal.zielinski@example.com
+LIST MOTYWACYJNY
+Gliwice, 3 listopada 2026 r.
+Szanowni Państwo,
+z dużym zainteresowaniem przeczytałem ogłoszenie dotyczące stanowiska inżyniera ds.
+oprogramowania i walidacji robotów mobilnych w zespole projektowym AURA. Od kilku lat zajmuję
+się dokładnie tym obszarem, który opisują Państwo w ofercie – połączeniem oprogramowania
+niskopoziomowego z warstwą robotyczną – i jestem przekonany, że moje doświadczenie pozwoli mi
+szybko wnieść realną wartość do zespołu.
+Obecnie pracuję w firmie Silvatech Automation, gdzie tworzę firmware sterowników napędów w CPP
+oraz integruję je z systemem Robot Operating System za pomocą micro-ROS. Odpowiadam także za
+testy typu hardware-in-the-loop, co nauczyło mnie, że dobrze zaprojektowany scenariusz testowy
+często oszczędza tygodnie szukania błędów na hali. Wcześniej odbyłem półroczny staż w Mobiq
+Systems, podczas którego pisałem narzędzia testowe w Pythonie i poznałem realia pracy w dziale
+badawczo-rozwojowym.
+Moim najważniejszym projektem był robot MOBI, zbudowany w ramach pracy magisterskiej.
+Samodzielnie zaprojektowałem elektronikę zasilania, oprogramowanie sterownika oraz stos
+nawigacyjny oparty na Nav2. Robot poruszał się autonomicznie po korytarzach wydziału, omijając
+przeszkody dynamiczne. To doświadczenie pokazało mi, jak ważna jest współpraca specjalistów od
+mechaniki, elektroniki i oprogramowania – i właśnie taką pracę zespołową chciałbym kontynuować u
+Państwa.
+Cenię sobie spokojną, metodyczną pracę i dokładność. Nie lubię zostawiać niedokończonych
+tematów, a gdy coś nie działa, wolę dojść do przyczyny źródłowej, niż stosować obejścia.
+Jednocześnie potrafię jasno komunikować problemy i nie boję się prosić o pomoc, gdy wymaga tego
+dobro projektu.
+Jestem zainteresowany pracą w trybie hybrydowym w pełnym wymiarze godzin. Moje oczekiwania
+finansowe to około 16 000 zł brutto miesięcznie, przy czym jestem otwarty na rozmowę o całym
+pakiecie. Będę wdzięczny za możliwość spotkania i szerszego przedstawienia mojej kandydatury.
+Z wyrazami szacunku
+Michał Zieliński

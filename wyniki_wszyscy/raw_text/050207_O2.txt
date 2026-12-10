@@ -1,0 +1,27 @@
+AeroControl Labs sp. z o.o.
+OPINIA WSPÓŁPRACOWNIKA
+Dotyczy
+Wystawiający
+Relacja
+Okres współpracy
+Data
+Natalia Woźniak
+Bartłomiej Kurek, Senior Robotics Engineer
+starszy inżynier w zespole
+02/2022 – 12/2025
+2026-09-24
+Nie jest mi łatwo pisać krytycznie o osobie, z którą spędziłem wiele godzin przy jednym projekcie, ale
+wolę przedstawić pełny obraz niż laurkę. Opinia dotyczy: Natalia Woźniak; moja rola we współpracy:
+starszy inżynier w zespole.
+Natalia jest bardzo mocna teoretycznie, ale jej opis doświadczenia wdrożeniowego jest przesadzony.
+Regulator MPC, o którym pisze, działał w symulacji i na modelu w skali 1:10 – na pełnowymiarowym
+wózku elektrycznym nigdy nie został uruchomiony, bo projekt zakończono przed etapem testów. Kod
+planera był poprawny algorytmicznie, ale pisany jak skrypt badawczy: bez testów, z globalnymi
+zmiennymi, i wymagał ode mnie dwóch tygodni porządkowania przed integracją. Natalia trudno
+przyjmowała uwagi dotyczące jakości kodu, uznając je za mniej istotne niż matematyka.
+Podsumowując: Pani Natalia ma potencjał, ale na stanowisku wymagającym samodzielności i
+odpowiedzialności za bezpieczeństwo pojazdu rekomendowałbym ostrożność i dokładne sprawdzenie
+deklarowanych umiejętności podczas rozmowy technicznej.
+Bartłomiej Kurek
+Senior Robotics Engineer
+AeroControl Labs sp. z o.o. | dokument wygenerowany na potrzeby procesu rekrutacyjnego

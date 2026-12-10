@@ -1,0 +1,53 @@
+Hubert Sowa
+Inżynier Elektronik / Systemów Wbudowanych
+Katowice | ur. 1989 | kandydat08@example.com | tel. 000 040 208
+Języki: polski: ojczysty; angielski: C1; niemiecki: B2
+01. Platformy i narzędzia
+Embedded 5/5
+C plus plus 4/5
+Python 3/5
+ROS 2 3/5
+Linux 4/5
+sterowanie 4/5
+fuzja 3/5
+wizja i SLAM po 2/5. Altium Designer, analiza CAN. Narzędzia używane w projektach: FreeRTOOS. CAD:
+Inventor, poziom 2/5
+PCB: Altium Designer. Metody safety: FMEA, FMEDA, FTA.
+02. Studium realizacji
+Dla modułu Brama-CAN zbudowałem buforowanie komunikatów i pomiar obciążenia magistrali. Testy
+obejmowały opóźnione odpowiedzi oraz odłączanie wybranych urządzeń. Wprowadziłem rozdzielenie
+danych pomiarowych od komunikatów diagnostycznych, co uprościło analizę logów z pojazdu.
+03. Stanowiska i odpowiedzialność
+01/2014 - teraz | Sterownik Delta | senior. Rozwijam oprogramowanie mikrokontrolerów i nadzoruję
+uruchamianie PCB. W poprzednim zespole integrowałem czujniki przemysłowe z urządzeniami
+komunikującymi się po CAN.
+2013.03 - 12/2013 | Obwód Mobilny | poprzedni etap praktyki zawodowej. Zadania pomocnicze przy
+dokumentacji i uruchomieniach. Łączny staż obejmuje także wcześniejsze stanowiska: 12 lat, w tym 4
+w robotyce.
+04. Droga edukacyjna
+Politechnika Śląska | magister inżynier, elektronika | 2008-2013. Studia ukończone; średnia 4.1. Praca
+magisterska: sterowanie rozproszonym układem pomiarowym. Późniejsze szkolenia dotyczyły
+przeglądów schematów i analizy uszkodzeń elementów.
+05. Zakres kompetencji
+Najbardziej interesuje mnie granica między elektroniką a oprogramowaniem robota. Chcę
+przygotować moduły, których zachowanie przy błędzie komunikacji jest opisane i sprawdzane razem z
+zespołem integracji. FreeRTOS: pełna samodzielność, poziom 5/5.
+06. Formalne kwalifikacje
+ISO 26262: szkolenie wewnętrzne; ISTQB Foundation; IPC-A-610: tak. Prawo jazdy: B; SEP: E i D do 1
+kV; UAV: brak; aktualny kurs pierwszej pomocy: tak.
+07. Dostępność projektowa
+Preferowana współpraca: umowa o pracę; oczekiwania 21000 PLN brutto miesięcznie. Wymiar 1/1;
+model hybrydowy. Dostępność od 01.12.2026, okres wypowiedzenia 2 tygodnie. Wyjazdy krajowe: do
+6 dni w miesiącu. Relokacja: nie. Własny samochód: tak; ważny paszport: tak. Praca zmianowa: nie;
+dyżury weekendowe: nie; nadgodziny: okazjonalnie.
+08. Rezultaty pracy
+Wdrożenia produkcyjne: 6; publikacje: 1; patenty: 0; open source: brak. Największy zespół: 10 osób.
+Domeny: automotive, robotyka przemysłowa. Doświadczenie poligonowe: tak. Portfolio:
+https://example.com/portfolio/040208.
+09. Ograniczenia środowiskowe
+Deklaracja warunków pracy: aktualne badania medycyny pracy; praca w terenie możliwa.
+Ograniczenia ruchowe: brak; prawidłowe rozróżnianie barw: tak. Choroba lokomocyjna: brak.
+Maksymalny dźwigany ciężar: 15 kg. Lęk wysokości: nie; klaustrofobia: nie; nadwrażliwość na hałas:
+nie. Dopuszczenie do pracy na wysokości: nie; alergie środowiskowe: brak deklarowanych.
+ID 040208 | CV | dane syntetyczne do ćwiczenia
+1

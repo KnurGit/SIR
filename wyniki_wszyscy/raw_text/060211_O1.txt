@@ -1,0 +1,15 @@
+Pani Karolina Jankowska jest studentką trzeciego roku Automatyki i Robotyki i
+uczestniczy w moim seminarium z autonomii robotów mobilnych. W bieżącym
+semestrze przygotowała porównanie trzech algorytmów SLAM (slam_toolbox,
+Cartographer i gmapping) w środowisku symulacyjnym Gazebo na platformie
+TurtleBot3, wraz z analizą dokładności map i czasu przetwarzania. Raport był
+czytelny, dobrze udokumentowany, a wnioski logiczne i poparte danymi. Pani
+Karolina wyróżnia się wyjątkową otwartością na naukę: regularnie zadaje pytania,
+czyta artykuły naukowe wykraczające poza program zajęć i szybko wdraża uwagi.
+Jest sumienna, punktualna i życzliwa wobec innych członków grupy. Choć jej
+doświadczenie jest jeszcze na wstępnym etapie, widzę u niej potencjał, który szybko
+się rozwija, i jestem przekonana, że w zespole z mentorami osiągnie wysoki poziom
+kompetencji w nawigacji autonomicznej. Polecam ją do zespołu projektowego łazika
+jako osobę bardzo zaangażowaną i chętną do nauki.
+Dr inż. Agnieszka Krawczyk, Wydział Inżynierii Elektrycznej i Komputerowej PK,
+2026-11-05

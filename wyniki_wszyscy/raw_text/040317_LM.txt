@@ -1,0 +1,32 @@
+Robert Jankowski
+Warszawa
++48 600 900 311
+Warszawa, 31 października 2026 r.
+List motywacyjny – Inżynier systemowy / architekt
+Szanowni Państwo,
+w odpowiedzi na ogłoszenie o naborze do zespołu budującego autonomiczny pojazd terenowy zgłaszam
+swoją kandydaturę na stanowisko inżyniera systemowego i architekta odpowiedzialnego za
+koordynację techniczną projektu. Od siedemnastu lat zajmuję się inżynierią systemową pojazdów – od
+pojazdów specjalnych, przez systemy wspomagania kierowcy w samochodach osobowych, aż po
+bezzałogowe pojazdy lądowe – i uważam, że właśnie to doświadczenie jest kluczowe przy budowie
+złożonego pojazdu autonomicznego przez interdyscyplinarny zespół.
+Przez ostatnie lata pełniłem funkcję głównego architekta systemowego w firmie UGV Defence Systems,
+gdzie odpowiadałem za architekturę bezzałogowego pojazdu lądowego o masie czterech ton.
+Kierowałem zespołem 25 inżynierów różnych specjalności, prowadziłem przeglądy projektowe na
+kolejnych etapach programu, a także zarządzałem wymaganiami klienta i podwykonawców w systemie
+DOORS. Wcześniej, jako Lead Systems Engineer, projektowałem architekturę systemu utrzymania pasa
+ruchu, który trafił do produkcji seryjnej u dwóch producentów samochodów.
+W Państwa projekcie widzę swoją rolę jako osoby, która od początku zadba o spójną architekturę
+systemu, czytelny podział odpowiedzialności między podsystemy i jasne interfejsy. Z doświadczenia
+wiem, że w projektach R&D najwięcej problemów pojawia się na styku dyscyplin: mechaniki,
+elektroniki, oprogramowania i bezpieczeństwa. Dobrze zdefiniowane wymagania i regularne przeglądy
+integracyjne pozwalają uniknąć sytuacji, w której pojazd jest gotowy „w częściach”, ale nie jako całość.
+Jestem certyfikowanym inżynierem systemowym INCOSE CSEP. Swobodnie posługuje sie jezykiem
+angielskim i niemieckim, co ułatwia współpracę z partnerami zagranicznymi i dostawcami. Zalezy mi
+na roli w której bede mógł łączyć odpowiedzialność techniczną z budowaniem zespołu i mentoringiem
+młodszych inżynierów.
+Preferuję współpracę w formie B2B, w trybie hybrydowym, z regularną obecnością w Rzeszowie i na
+poligonie. Moje oczekiwania finansowe wynoszą 38 000 zł netto miesięcznie. Mogę rozpocząć
+współpracę od 1 marca 2027 r. Pozostaję do dyspozycji pod numerem 600-900-311.
+Z poważaniem
+Robert Jankowski

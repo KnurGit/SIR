@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+dr inż. Michał Kaczmarek <m.kaczmarek@uczelnia.example>
+rekrutacja@autonotech.example
+14 października 2026
+Rekomendacja - Zofia Baran
+Szanowni Państwo,
+z przyjemnością rekomenduję Panią mgr inż. Zofię Baran, którą znam od 2020 roku jako członkinię
+studenckiego koła naukowego, a następnie jako swoją dyplomantkę.
+Pani Zofia jest niezwykle zaangażowaną i pracowitą konstruktorką. W kole naukowym odpowiadała
+za kluczowe elementy podwozia łazika, a jej pomysły na uproszczenie konstrukcji wahaczy pozwoliły
+zmniejszyć masę pojazdu i skrócić czas montażu przed zawodami.
+Jej praca magisterska dotycząca zawieszenia z regulacją prześwitu została oceniona celująco.
+Samodzielnie zaprojektowała, wydrukowała i przetestowała prototyp na stanowisku badawczym.
+Cechuje ją pozytywne nastawienie, umiejętność pracy w zespole i odporność na stres w trudnych
+sytuacjach, np. podczas awarii łazika w trakcie zawodów.
+Jestem przekonany, że szybko rozwinie się w profesjonalnym środowisku i będzie wartościowym
+członkiem zespołu konstrukcyjnego. Polecam ją bez zastrzeżeń.
+Dodam, że Pani Zofia była również aktywna w popularyzacji nauki – prowadziła warsztaty z druku 3D
+dla uczniów szkół średnich w ramach dni otwartych uczelni.
+--
+dr inż. Michał Kaczmarek
+opiekun koła naukowego, promotor pracy magisterskiej
+Instytut Mechatroniki

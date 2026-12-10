@@ -1,0 +1,39 @@
+# Paweł Dąbrowski
+> technik mechatronik // druk 3D // maker
+Rzeszów | pawel.dabrowski@example.com
+ur.: 30.03.2004 | wzrost: 178 cm | waga: 72 kg
+## about
+Technik mechatronik, student III roku mechatroniki (studia niestacjonarne, Politechnika
+Rzeszowska). Zrobiłem ponad 3000 wydruków 3D – od prototypów po części końcowe. Buduję
+roboty po godzinach.
+## doświadczenie
+[2023 – teraz] Technik druku 3D @ PrintLab, Rzeszów
+Obsługa farmy 12 drukarek FDM i 2 SLA, przygotowanie modeli, postprocessing, kontakt z
+klientem.
+[2022 (4 tyg.)] Praktyki zawodowe @ ElektroMax Serwis, Rzeszów
+Montaż i naprawa elektroniki, lutowanie.
+## edukacja
+[2023 – teraz] Mechatronika, studia niestacjonarne I stopnia (III rok) @ Politechnika
+Rzeszowska
+[2019 – 2024] Technikum Mechatroniczne @ Zespół Szkół Technicznych, Rzeszów
+Tytuł: technik mechatronik.
+## skills
+Druk 3D (FDM/SLA) [#####]
+Fusion 360 [####.]
+Blender [###..]
+Lutowanie [####.]
+Arduino (C++) [###..]
+Python [##...]
+Git [##...]
+ROS2 [#....]
+## kursy / uprawnienia
+- SEP E1
+- Prusa Academy – druk 3D dla zaawansowanych
+- Fusion 360 od podstaw (online)
+## projekty
+- Ramię robota 5DOF – drukowane części, serwa, sterowanie Arduino + ROS2 (skończone)
+- Drukarka CoreXY – rama aluminiowa, Klipper (w trakcie)
+## inne
+Pełny etat stacjonarnie (studia w weekendy). Dojazd skuterem do 25 km. Mogę się
+przeprowadzić – także za granicę. Oczekiwania: 7000 zł brutto.
+// zgoda na przetwarzanie danych osobowych w celu rekrutacji (RODO)

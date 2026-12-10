@@ -1,0 +1,22 @@
+SafeLoop Consulting Sp. z o.o.
+ul. Kolejowa 45 lok. 12, 01-210 Warszawa
+Opinia o Adamie Sobczaku
+Warszawa, 5 listopada 2026
+Pracuję z Adamem Sobczakiem w SafeLoop Consulting od 2022 roku. Byliśmy razem w dwóch
+projektach: przy autonomicznym ciągniku robiłam z nim FMEDA układu hamulcowego, a przy
+opryskiwaczu prowadziłam w Polarionie bazę wymagań, do której on wpisywał wyniki analiz.
+Adam zaczyna od analizy zagrożeń i zwykle ma rozpisane scenariusze, zanim reszta zespołu
+dostanie pierwsze dokumenty od klienta. FMEDA robiliśmy w Excelu, a wyniki przenosił do
+SISTEAM i sprawdzał, czy wartości PFHd zgadzają się z założeniami arhitektury.
+Przy każdej liczbie podawał źródło: katalog producenta normę albo przyjęte założenie z
+uzasadnieniem. Dokumenty od innych przeglądał dokładnie i często oddawał je z dużą liczbą
+komentarzy.
+Testy walidacyjne funkcji bezpieczeństwa w obu projektach wykonywały zespoły klientów.
+Adam przygotowywał dla nich przypadki testowe i kryteria zaliczenia, a potem przeglądał
+protokoły. Na próbach polowych był w tym czasie kilka razy, łącznie około dwóch tygodni,
+głównie przy odbiorze funkcji zatrzymania awaryjnego. Stanowisk testowych sam nie
+konfigurował.
+Na spotkaniach raczej słucha i analizuje, niż zabiera głos pierwszy. Z klientem rozmawia
+konkretnie i zwykle odzywa się pod koniec dyskusji.
+Agnieszka Lorenc
+Inżynier safety

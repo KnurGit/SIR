@@ -1,0 +1,40 @@
+Monika Michalska
+Szczecin
+monika.michalska@example.pl
+Szczecin, 10 listopada 2026
+Kestrel Dynamics Sp. z o.o.
+Dział Rekrutacji
+ul. Logistyczna 7, 40-100 Katowice
+Dotyczy: aplikacji na stanowisko Inżynier ds. oprogramowania i walidacji
+robotów mobilnych
+Szanowni Państwo,
+z zainteresowaniem zapoznałam się z ogłoszeniem o pracy w zespole
+projektowym AURA. Chciałabym zaproponować swoją kandydaturę na
+stanowisko inżyniera ds. oprogramowania i walidacji robotów mobilnych,
+wnosząc do zespołu doświadczenie łączące teorię sterowania, analizę danych i
+praktyczną pracę z flotą robotów.
+Po kilku latach pracy naukowej na Zachodniopomorskim Uniwersytecie
+Technologicznym przeszłam do przemysłu. Od 2021 roku pracuję w Pomerania
+Robotics jako Control Engineer. Projektuję i stroję regulatory napędów, a także
+algorytmy sterowania trajektorią wózków AGV. Każdy nowy algorytm najpierw
+weryfikuję w modelu Simulink, potem w symulacji z wykorzystaniem ROS, a na
+końcu na stanowisku z prawdziwym robotem. Taki wieloetapowy proces walidacji
+pozwolił nam wyeliminować wiele problemów, zanim trafiły do klientów.
+Jednym z projektów, z których jestem najbardziej dumna, są modele predykcyjne
+zużycia baterii. Na podstawie danych telemetrycznych z floty przewidujemy,
+kiedy robot powinien zjechać do ładowania, aby nie zakłócić realizacji zleceń.
+Wdrożenie modeli zwiększyło dostępność floty o kilka punktów procentowych.
+Pracuję w Pythonie i R, a fragmenty krytyczne czasowo implementuję w C++.
+Jestem osobą spokojną, systematyczną i dobrze zorganizowaną. Stres traktuję
+jako sygnał do lepszego zaplanowania pracy. W zespole cenię jasny podział
+odpowiedzialności i otwartą wymianę uwag, a sama chętnie wspieram młodszych
+inżynierów – w Pomerania Robotics opiekuję się praktykantami i prowadzę
+wewnętrzne warsztaty z teorii sterowania. Przez lata prowadzenia zajęć i
+wystąpień konferencyjnych nauczyłam się jasno przekazywać złożone
+zagadnienia – zarówno inżynierom, jak i osobom nietechnicznym.
+Jestem gotowa podjąć pracę na pełen etat, pięć dni w tygodniu, w modelu
+hybrydowym. Chciałabym jedynie zaznaczyć, że ze względów zdrowotnych nie
+mogę dźwigać ciężkich elementów. Moje oczekiwania finansowe wynoszą 18 000
+zł brutto. Będę wdzięczna za zaproszenie na rozmowę.
+Z wyrazami szacunku
+Monika Michalska

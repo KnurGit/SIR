@@ -1,0 +1,31 @@
+Na Politechnice Warszawskiej
+OPINIA
+25-10-26
+Niniejszym wystawiam opinię o osobie: Dawid Sobczak. Współpracowałam z nim od listopada
+2019 do 10.2021 na Politechnice Warszawskiej, pełniąc funkcję: opiekun praktyk studenckich,
+dzięki czemu miałam możliwość bezposredniej obserwacji jego pracy w roli: Inżynier integracji i
+testów.
+Pod wzgledem technicznym Dawid wyroznia sie znajomoscia takich obszarow jak testy
+integracyjne, testy poligonowe, Linxu co przelozylo sie na realne wyniki w projekcie „Procedura
+odbioru robota”, w ktorym wykonano: ustalenie kryteriow akceptacji i protokolu odbioru dla
+klienta . Szczegolnie cenie to, ze Dawid szybko adaptuje sie do zmian priorytetow i nowych
+narzedzi. Rownie wazne jest to ze potrafi pracowac samodzielnie i nie wymaga stalego nadzoru.
+Protokoły z testów prowadzone przez niego były na tyle precyzyjne że można było z nich
+odtworzyć każdą sesję. Takie sytuacje pokazują, że można na nim polegać, gdy stawka jest
+wysoka, a czas ograniczony
+Zakres zadan realizowanych w projekcie „Stanowisko HIL do testow sterownika” obejmowal:
+budowa stanowiska z symulacja czujnikow i automatycznym wykonywaniem scenariuszy.
+Wszystko zostalo oddane w terminie i bez istotnych uwag. W trakcie wspolpracy zauwazylam
+rowniez, ze Dawid spokojnie i systematycznie podchodzi do awarii i szybko znajduje przyczyne
+co dobrze wplywa na atmosfere w zespole
+Gdybym miala wskazac obszar do rozwoju, byloby nim to ze Dawid ma problem z szacowaniem
+czasu i zadania regularnie przesuwaly sie o kilka dni, choc w ostatnim czasie widac wyrazna
+poprawe. Nie wplynelo to jednak na ogolna, bardzo wysoka ocene jego pracy, a doswiadczenie
+szacuje na okolo 6 lat.
+Z pelnym przekonaniem polecam go na stanowisko: Inzynier integracji i testow w zespole
+projektowym zajmujacym sie autonomicznymi robotami mobilnymi. Jestem przekonana ze on
+szybko stanie sie wartosciowym czlonkiem kazdego zespolu. W razie pytan pozostaje do
+dyspozycji, tel. tel. 682 555 316
+mgr inż. Justyna Orłowska
+opiekun praktyk studenckich
+tel. tel. 682 555 316

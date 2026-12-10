@@ -1,0 +1,33 @@
+Alex Sadowski
+Kielce · alex.sadowski@example.com
+LIST MOTYWACYJNY
+Kielce, 6 listopada 2026 r.
+Szanowni Państwo,
+w odpowiedzi na ogłoszenie dotyczące stanowiska inżyniera ds. oprogramowania i walidacji
+robotów mobilnych przesyłam swoją aplikację. Zajmuję się symulacją robotów i wierzę, że
+dobrze zbudowane środowisko symulacyjne jest jednym z najskuteczniejszych narzędzi
+walidacji – pozwala sprawdzić tysiące sytuacji, których nie da się bezpiecznie i tanio
+odtworzyć w prawdziwym magazynie.
+Moja droga do robotyki prowadzi przez branżę gier. W studiu GameForge zajmowałam się
+fizyką pojazdów i zachowaniem postaci sterowanych przez AI. To tam nauczyłam się, że
+realizm symulacji zależy od setek szczegółów: tarcia, opóźnień czujników, oświetlenia. Od
+2024 roku pracuję zdalnie w Mobiq Systems jako Robotics Simulation Engineer. Buduję
+wirtualne magazyny, w których testowana jest flota robotów AMR, a autorski most między
+Unity a Robot Operating System pozwala uruchamiać prawdziwy stos nawigacyjny w
+realistycznym, fotorealistycznym otoczeniu.
+W codziennej pracy projektuję scenariusze testowe w symulacji: zatłoczone alejki, ludzi
+wchodzących robotom w drogę, odbicia od folii stretch na paletach. Wyniki zbieram
+automatycznie i porównuję między wersjami oprogramowania. Narzędzia pomocnicze piszę
+w Pythonie i coraz częściej w Rust, a kod wydajnościowy w CSharp i C++.
+Lubię pracę w zespole, w którym liczy się kreatywność i dokładność jednocześnie. Najlepiej
+odnajduję się w pracy wymagającej skupienia; jestem raczej osobą spokojną i refleksyjną.
+Chętnie dzielę się wiedzą – prowadzę wewnętrzne warsztaty z budowy środowisk
+symulacyjnych dla nowych osób w zespole. Uważam, że dobra symulacja jest warta tyle, ile
+zaufania mają do niej inżynierowie, dlatego zawsze porównuję wyniki z danymi z
+prawdziwych przejazdów.
+Interesuje mnie praca zdalna w pełnym wymiarze godzin. Jestem gotowe/gotowa rozważyć
+relokację za granicę, nie planuję natomiast przeprowadzki w obrębie kraju. Moje
+oczekiwania finansowe to 18 000 zł brutto miesięcznie. Będzie mi miło porozmawiać o tym,
+jak mogę wesprzeć zespół AURA.
+Z poważaniem
+Alex Sadowski

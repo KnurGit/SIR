@@ -1,0 +1,119 @@
+KONTAKT
+Telefon
++48 601-472-388
+E-mail
+marta.dabrowska.lis@poczta-
+mail.pl
+Lokalizacja
+Wrocław (Krzyki)
+GitHub
+github.com/mdlis-embedded
+LinkedIn
+linkedin.com/in/marta-
+dabrowska-lis
+PREFERENCJE
+Model pracy
+hybrydowy, 3–4 dni w
+laboratorium
+Dostępność
+1 mies. okresu wypowiedzenia
+Stawka
+160–170 zł/h netto (B2B)
+UMIEJĘTNOŚCI
+Systemy wbudowane
+STM32 / ARM Cortex-M ●●●●●
+FreeRTOS / RTOS ●●●●●
+C (MISRA C) ●●●●●
+C++17 ●●●●●
+Magistrale i komunikacja
+CAN / CANopen ●●●●●
+EtherCAT ●●●●●
+Modbus RTU, UART, SPI, I2C ●●●●●
+Robotyka i oprogramowanie
+ROS2 (Humble) ●●●●●
+Python ●●●●●
+Linux / Yocto ●●●●●
+Git, GitLab CI ●●●●●
+Elektronika i narzędzia
+PCB – KiCad / Altium ●●●●●
+Oscyloskop, analizator ●●●●●
+CAN
+SolidWorks ●●●●●
+JĘZYKI
+polski – ojczysty
+angielski – B2
+niemiecki – B1
+CERTYFIKATY I UPRAWNIENIA
+• Uprawnienia SEP E do 1 kV
+(2022)
+• Szkolenie „Functional Safety w
+praktyce – ISO 13849” (2024)
+• Prawo jazdy kat. B
+ZAINTERESOWANIA
+Elektronika DIY, wspinaczka
+skałkowa, kolarstwo szosowe.
+Marta Dąbrowska-Lis
+Senior Embedded Software Engineer | robotyka mobilna AMR
+Profil zawodowy
+Inżynier systemów wbudowanych z ponad 5-letnim doświadczeniem
+w robotyce mobilnej i elektronice napędowej. Specjalizuję się w
+oprogramowaniu mikrokontrolerów STM32 (ARM Cortex-M) pod kontrolą
+FreeRTOS, komunikacji po magistralach CAN / CANopen i EtherCAT
+oraz integracji sterowników silników z warstwą ROS2. Brałam udział we
+wdrożeniu ponad 20 robotów AMR u klientów z branży logistycznej.
+Programuję w C, C++17 (poziom ekspercki) i Pyhton. Szukam roli, w której
+będę odpowiadać za całą elektronikę pokładową platformy.
+Doświadczenie zawodowe
+Embedded Software Engineer maj 2023 – obecnie
+LogiBot Systems S.A., Wrocław
+• Rozwój firmware sterowników napędów i modułu zarządzania baterią
+(BMS) dla robotów AMR klasy 600 kg – STM32F4/H7, FreeRTSO, C/CPP.
+• Projekt i diagnostyka sieci CAN bus (CANopen, 500 kbit/s) oraz
+integracja modułów I/O po EhterCAT z komputerem nadrzędnym.
+• Integracja obwodów bezpieczeństwa: E-STOP, skanery bezpieczeństwa,
+sterownik Safety PLC (we współpracy z działem Safety).
+• Węzły Robot Operating System 2 (bridge CAN – ROS 2) do telemetrii
+napędów i diagnostyki baterii.
+• Uruchomienia i serwis u klientów – wdrożenie ponad 20 robotów w 3
+centrach dystrybucyjnych (PL, CZ).
+Programista systemów wbudowanych 10/2019 – 03/2023
+Termasys Sp. z o.o., Wrocław
+• Oprogramowanie sterowników pomp ciepła i central wentylacyjnych
+na mikrokontrolery STM23 i NXP Kinetis.
+• Implementacja protokołów Modbus RTU oraz magistrali CAN w
+urządzeniach serii TX.
+• Testy EMC i przygotowanie dokumentacji do deklaracji zgodności CE.
+• Do 2021 r. praca w niepełnym wymiarze godzin (równolegle ze studiami
+magisterskimi).
+Stażystka / młodszy elektronik 07.2018 – 09.2019
+ElektroMot Sp. z o.o., Oława
+• Sterowniki silników BLDC do rowerów elektrycznych – pomiary, testy na
+hamowni, poprawki firmware.
+• Projekty płytek PCB w KiKad (2- i 4-warstwowe), przygotowanie
+dokumentacji produkcyjnej.
+Wykształcenie
+Magister inżynier – Elektronika, spec. Systemy wbudowane 2019 – 2020
+Politechnika Wrocławska, Wydział Elektroniki, Fotoniki i Mikrosystemów
+Praca dyplomowa: „Rozproszony sterownik napędu BLDC z interfejsem CANopen
+dla mobilnej platformy transportowej” – promotor dr inż. Andrzej Wolański, ocena:
+bardzo dobry.
+Inżynier – Elektronika i telekomunikacja 2015 – 02.2019
+Politechnika Wrocławska
+Praca inżynierska: izolowany galwanicznie system pomiaru prądu fazowego silnika.
+Projekty inżynierskie
+canopen-ros2-bridge (open-source) 2024
+Lekka biblioteka w C plus plus mapująca ramki CANopen na wiadomości ROS2;
+ok. 40 gwiazdek na GitHubie, 2 zewnętrznych kontrybutorów.
+Moduł BMS 48 V – prototyp w domowym laboratorium 2022–2023
+Własny projekt PCB, pomiar 13 ogniw, balansowanie pasywne, komunikacja CAN;
+montaż SMD na stanowisku z lutownicą na gorące powietrze i mikroskopem.
+Automatyczny tester wiązek kablowych robota 2024
+Tester ciągłości i zwarć 64 przewodów sterowany z Raspberry Pi (Python, Linuxx);
+skrócił kontrolę wiązki z 25 do 4 minut.
+Publikacje
+M. Dąbrowska, A. Wolański, „Rozproszony sterownik BLDC z interfejsem CANopen”,
+Materiały Konferencji Młodych Naukowców Elektroniki, 2021.
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji
+procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia
+27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych
+(RODO).

@@ -1,0 +1,31 @@
+Warszawa, 7 listopada 2026
+List motywacyjny – Inżynier ds. oprogramowania i walidacji robotów
+mobilnych
+Szanowni Państwo,
+z dużym zainteresowaniem odpowiadam na ogłoszenie o pracy w zespole AURA na
+stanowisku inżyniera ds. oprogramowania i walidacji robotów mobilnych. Autonomiczne
+roboty magazynowe są tematem mojej pracy badawczej, dlatego oferta wydaje mi się wręcz
+idealnie dopasowana do tego, czym zajmuję się na co dzień.
+Od 2023 roku pracuję w Vistula Robotics Lab jako ML Research Engineer. Moim głównym
+osiągnięciem jest model wykrywający palety w chmurach punktów z czujników 3D. Model
+działa w czasie rzeczywistym na komputerze pokładowym robota i jest zintegrowany z
+systemem Robot Operating System. Prowadzę też eksperymenty z uczeniem ze
+wzmocnieniem w symulatorze Isaac Sim, sprawdzając, jak polityki nawigacji wytrenowane w
+symulacji przenoszą się na prawdziwy robot. Ten problem „sim-to-real” jest moim zdaniem
+jednym z kluczowych wyzwań walidacji oprogramowania robotów.
+W pracy cenię rzetelność. Wyniki eksperymentów zawsze analizuję statystycznie, a każdy
+model sprawdzam na zbiorach, których nie widział podczas treningu. Uważam, że takie
+podejście dobrze przekłada się na projektowanie testów walidacyjnych – trzeba szukać
+miejsc, w których system zawiedzie, a nie potwierdzać, że działa.
+Jestem osobą raczej spokojną i introwertyczną, najlepiej pracuje mi się w skupieniu.
+Doceniam jednak wymianę pomysłów w zespole i chętnie uczę się od bardziej
+doświadczonych inżynierów, zwłaszcza w zakresie C plus plus, który chcę rozwinąć.
+Szczególnie bliska jest mi idea testowania systemów autonomicznych w oparciu o metryki, a
+nie wrażenia. W laboratorium wprowadziłam standard, w którym każdy eksperyment ma z
+góry zdefiniowane kryteria sukcesu i porównanie z wynikiem bazowym. Chętnie
+przeniosłabym takie podejście do walidacji robotów w Państwa zespole.
+Jestem gotowa podjąć pracę w pełnym wymiarze godzin w trybie hybrydowym. Moje
+oczekiwania finansowe to 13 000 zł brutto. Z przyjemnością opowiem więcej o swoich
+projektach podczas rozmowy.
+Z wyrazami szacunku
+Natalia Krawczyk

@@ -1,0 +1,64 @@
+Robert Jankowski
+PRINCIPAL SYSTEMS ENGINEER / CHIEF ARCHITECT – AUTONOMOUS VEHICLES
+WARSZAWA
+Inżynier systemowy i architekt z 17-letnim doświadczeniem w projektach pojazdów
+specjalnych, automotive i bezzałogowych systemów naziemnych. Kierowałem zespołami do
+25 osób. Zarządzanie wymaganiami (DOORS, Polarion, Jama), MBSE w SysML (Cameo,
+Capella), architektura E/E. Doprowadziłem bezzałogowy pojazd UGV od koncepcji do
+wdrożenia produkcyjnego (TRL 9).
+WYKSZTAŁCENIE ADAS Lane Assist – architektura
+DOŚWIADCZENIE systemu dla 2 platform OEM,
+ZAWODOWE Mechanika i Budowa Maszyn, produkcja seryjna od 2017
+mgr inż.
+Certyfikat INCOSE CSEP – 2015
+Chief Systems Architect 1998 – 2003
+2019 – obecnie Wojskowa Akademia Techniczna
+CERTYFIKATY I
+UGV Defence Systems S.A., specjalność: Pojazdy mechaniczne
+Warszawa UPRAWNIENIA
+Executive MBA
+odpowiedzialność za INCOSE CSEP – Certified
+2016 – 2017
+architekturę systemową Systems Engineering
+Akademia Leona Koźmińskiego
+bezzałogowego pojazdu Professional
+lądowego (UGV)
+KOMPETENCJE PRINCE2 Practitioner
+kierowanie zespołem inżynierii
+KLUCZOWE Prawo jazdy kat. B, C
+systemowej (25 osób: system,
+Poświadczenie bezpieczeństwa
+software, HW, safety) Inżynieria systemowa: INCOSE
+– (nieaktualne)
+zarządzanie wymaganiami SE Handbook, V-model, ISO/IEC
+klienta (MON) i 15288, przeglądy SRR/PDR/CDR
+JĘZYKI OBCE
+podwykonawców w IBM
+Wymagania / MBSE: IBM
+DOORS angielski – C2
+DOORS, DOORS NG, Polarion,
+przeglądy SRR/PDR/CDR, Jama Connect, SysMl – Cameo, niemiecki – B2
+współpraca z partnerami z Capela rosyjski – B1
+Niemiec
+Domeny: architektura E/E,
+DODATKOWE
+Lead Systems Engineer ROS/ROS2 – znajomość
+INFORMACJE
+2013 – 2018 koncepcyjna, bezpieczeństwo
+Autoliv-Tech Polska sp. z o.o. funkcjonalne (ISO 26262, MIL- Forma współpracy: B2B
+architektura systemów ADAS, STD-882E)
+Oczekiwania: 38 000 zł
+dekompozycja wymagań do Zarządzanie: kierowanie netto/mies.
+poziomu komponentów zespołami interdyscyplinarnymi, Tryb: hybrydowy, Warszawa –
+MBSE w SysML (Cameo budżet projektu, ryzyko, PRINCE2 Rzeszów, gotowość do 6 dni
+Systems Modeller) delegacji/mies.
+kontakty z klientami OEM WYBRANE OSIĄGNIĘCIA
+KONTAKT
+Inżynier systemowy UGV "Gepard" – pojazd
+2007 – 2013 bezzałogowy 4 t – od koncepcji do Warszawa
+Wojskowe Zakłady Inżynieryjne – produkcji seryjnej (TRL 9), 2019– +48 600 900 311
+dział B+R 2025 robert.jankowski@sys-arch.pl
+wymagania i integracja ur. 08/05/1979
+systemów pojazdów specjalnych
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem
+Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO).

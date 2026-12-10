@@ -1,0 +1,21 @@
+Sanbridge Engineering
+ul. Postępu 18, 02-676 Warszawa
+Opinia o Panu Adamie Sobczaku
+Warszawa, 29 października 2026
+W latach 2014–2020 koordynowałem w Sanbridge Engineering projekty modernizacji linii
+zautomatyzowanych dla klientów z przemysłu spożywczego i drzewnego. Pan Adam Sobczak był
+w tym czasie inżynierem bezpieczeństwa maszyn i w większości moich projektów odpowiadał za
+ocenę ryzyka oraz walidację funkcji bezpieczeństwa.
+Oceny ryzyka Pan Sobczak prowadził według ISO 12100 zwykle w formie warsztatów z
+technologiem klienta i automatykiem. Dla każdej linii przygotowywał listę zagrożeń,
+proponował środki ochronne i wyznaczał wymagany poziom PL lub SIL. W tym okresie
+uczestniczył w około trzydziestu odbiorach maszyn i linii, w tym dwóch linii paletyzacji z
+robotami przemysłowymi.
+Przy odbiorach sprawdzał działanie kurtyn świetlnych, wyłączników bezpieczeństwa i
+zatrzymań awaryjnych według przygotowanej wcześniej listy i sporządzał protokoły. Zmiany w
+programah sterowników bezpieczeństwa wprowadzali automatycy, a Pan Sobczak opisywał
+wymagania i sprawdzał wynik. W 2019 roku uzyskał certyfikat TÜV, do którego przygotowywał
+się głównie poza godzinami pracy. Od jego odejścia z firmy na przełomie 2020 i 2021 roku nie
+współpracujemy.
+Marian Oleksy
+Koordynator projektów automatyki

@@ -1,0 +1,19 @@
+SensoTech Electronics sp. z o.o.
+ul. Elektronowa 9, 90-001 Łódź
+Łódź, 2026-10-16
+REKOMENDACJA
+Z przyjemnością rekomenduję Panią Agnieszkę Dudek, która od stycznia 2021 roku pracuje w
+naszym dziale rozwoju jako Senior Hardware Engineer. Agnieszka jest autorką kilku kluczowych
+produktów firmy, w tym modułu sensor hub z interfejsem CAN-FD, który stał się jednym z
+naszych najlepiej sprzedających się urządzeń.
+Agnieszka łączy wiedzę z zakresu projektowania sprzętu z umiejętnością pisania firmware'u, co
+jest rzadkie i bardzo cenne. Jej dokumentacja jest wzorcowa, a przeglądy schematów, które
+prowadzi, pomogły nam wyłapać wiele błędów przed produkcją. Jest cierpliwa w stosunku do
+młodszych kolegów i chętnie dzieli się wiedzą.
+Doceniam też jej podejście do jakości – nie wypuszcza projektu, dopóki nie jest pewna, że płytka
+działa we wszystkich warunkach. Czasem oznacza to dłuższy czas realizacji, ale klienci doceniają
+niezawodność naszych produktów.
+Polecam Agnieszkę bez zastrzeżeń jako doświadczonego i odpowiedzialnego inżyniera
+elektronika.
+Jacek Wawrzyniak
+CTO

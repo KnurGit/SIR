@@ -1,0 +1,19 @@
+Od: Rafał Jankowski (Lead Software Developer, LogiMove)
+Temat: opinia – A. Lewandowska
+Data: 07/11/2026
+Cześć,
+odpowiadam na Waszą prośbę. Pracuję z Agnieszką od 2023 r. – ja prowadzę zespół
+oprogramowania robotów, ona odpowiada za safety. Merytorycznie zna normy bardzo dobrze, tego
+jej nie odbieram. Ale w CV przeczytałem kilka rzeczy, z którymi się nie zgadzam.
+Po pierwsze komunikacja. Współpraca z naszym zespołem była bardzo trudna. Agnieszka przekazuje
+wymagania w formie długich dokumentów bez wcześniejszej rozmowy, a na spotkaniach potrafi
+publicznie zarzucić programistom „nieodpowiedzialność”. Dwie osoby z mojego zespołu poprosiły,
+żeby nie musiały z nią same rozmawiać. Trudno to nazwać komunikatywnością i nastawieniem na
+pracę zespołową.
+Po drugie – z tego co wiem, egzaminu TÜV FS Engineer nie zdała. Była na szkoleniu w 2023, firma za
+nie zapłaciła, ale egzamin miała powtarzać i do dziś certyfikatu nie przedstawiła. W CV jest jako
+„certyfikowany”.
+Po trzecie – o oprogramowaniu i działaniu robotów wie niewiele, przez co wymagania bywają
+nierealne do wdrożenia (np. żądanie, żeby nawigacja „gwarantowała” brak kolizji). Bardzo rzadko
+jeździ na wdrożenia – szkolenia operatorów prowadzi zwykle zdalnie.
+Rafał Jankowski

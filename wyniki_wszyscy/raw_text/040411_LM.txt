@@ -1,0 +1,25 @@
+Krzysztof Jankowski
+k.jankowski@example.com
+Gliwice, 12.11.26
+Zespół projektowy – rekrutacja
+Dotyczy: aplikacja na stanowisko Inżynier Elektronik / Embedded
+Szanowni Państwo, przesyłam aplikację na stanowisko Inżyniera Elektronika /
+Embedded w Państwa zespole projektowym. Od sześciu lat projektuję
+elektronikę dla układów napędowych i zasilania, a także piszę oprogramowanie
+dla mikrokontrolerów, więc mam doświadczenie zarówno po stronie sprzętu,
+jak i oprogramowania.
+W RoboPower projektuję płytki wielowarstwowe w Altium, dobieram elementy,
+a następnie uruchamiam prototypy i przechodzę z nimi testy kompatybilności
+elektromagnetycznej. Napisałem firmware dla sterownika silników
+bezszczotkowych, który trafił do produkcji seryjnej w liczbie pięciuset sztuk.
+Pracuję na mikrokontrolerach ST, w języku C, z magistralami CAN, SPI i I2C.
+Dobrze rozumiem potrzeby zespołu mechanicznego i programistów robotyki,
+ponieważ często projektuję elektronikę pod konkretną konstrukcję i protokół
+komunikacji. W swoich projektach zawsze zostawiam punkty pomiarowe i
+opisaną dokumentację, aby kolejne osoby mogły łatwo uruchamiać i naprawiać
+urządzenia.
+Interesuje mnie praca przy robocie autonomicznym, poniewaz laczy elektronike
+mocy, sterowanie i bezpieczenstwo. Jestem gotow do wyjazdow testowych i do
+pracy w laboratorium w razie potrzeby. Mogę rozpocząć pracę po okresie
+wypowiedzenia, od 1 lutego 2027. Dziękuję za rozpatrzenie mojej kandydatury.
+Z poważaniem, Krzysztof Jankowski, tel. 668215740

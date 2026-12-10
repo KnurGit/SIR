@@ -1,0 +1,24 @@
+Rekomendacja zawodowa
+Gabriela Lis
+Autor: Marta Urban
+Rzeszów, 10 listopada 2026 r.
+Osoba, której dotyczy rekomendacja: Gabriela Lis. Współpraca obejmowała prace zespołu
+Impuls Podwozia. Znam zakres obowiązków kandydatki z przeglądów i odbiorów, a poniższa
+opinia dotyczy zakończonego etapu projektu. Gabriela wykonała adapter do bezpiecznego
+testowania wejść bez podłączania docelowych obciążeń. Opisała każdy przewód i powiązała
+wyniki z numerem płytki. Ułatwiło to znalezienie problemu, który występował tylko w jednej
+partii montażowej.
+W opisie projektu kandydat podaje: „W module Prąd-24 wdrożyłam pomiar napięcia, prądu i
+temperatury pakietu. Dodałam rejestr przyczyn restartu oraz symulowanie zaniku czujnika.
+Podczas wspólnego testu z integratorem wykryliśmy odwrotnie opisaną gałąź wiązki, zanim
+moduł trafił do pojazdu.”. Zwracam uwagę na powiązanie wykonanej pracy z możliwością
+sprawdzenia jej przez kolejną osobę. W zespole budującym pojazd liczy się również to, czy
+rezultat można przekazać do integracji i opisać jego ograniczenia.
+Polecam tę osobę do rozmowy technicznej, szczególnie o zadaniach opisanych powyżej. W
+mojej ocenie największą wartością była gotowość do sprawdzania hipotez na danych zamiast
+szybkiego przypisywania winy innemu podsystemowi. Nie oznacza to potwierdzenia każdej
+pozycji w CV; moja rekomendacja wynika z konkretnego zakresu współpracy.
+Marta Urban
+kierowniczka prac
+040207 | Materiał syntetyczny do ćwiczenia SIR
+1

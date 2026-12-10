@@ -1,0 +1,36 @@
+Karolina Szymańska
+Zespół budujący robota mobilnego (grupa 05, zespół 05)
+Gdańsk, 10 listopada 2026
+Dotyczy: Aplikacja – inżynier elektronik
+Szanowni Państwo,
+z zainteresowaniem przeczytałam ogłoszenie o naborze do zespołu, który tworzy autonomicznego
+robota mobilnego, i chciałabym złożyć swoją kandydaturę na stanowisko inżyniera elektronika i
+systemów wbudowanych. Zajmuję się tym od ponad pięciu lat i w robotyce mobilnej widzę dla
+siebie najciekawsze miejsce, bo elektronika spotyka tam mechanike oraz oprogramowanie.
+W firmie ElektroNova projektuję płytki drukowane i oprogramowanie dla sterowników silników
+BLDC. Ostatnim większym zadaniem był sterownik napędów robota mobilnego: opracowałam
+schematy, zaprojektowałam dwie płytki w Alitum Designer, a następnie napisałam firmware na
+STM23, który komunikuje się z komputerem pokładowym przez magistralę CAN. Po wykonaniu
+prototypu sama uruchamiałam układ, diagnozowałam problemy z zasilaniem i szumami przy
+pomocy oscyloskopu oraz analizatora stanów logicznych. Mam duże doswiadczenie w lutowaniu
+elementow SMD, co pozwala mi szybko poprawiać prototypy bez czekania na zewnętrzny serwis.
+Posiadam też uprawnienia SEP do prac przy urządzeniach do 1 kV, więc mogę bezpiecznie
+pracować z zasilaniem baterii i ładowarek.
+Cenię w pracy porządek i dokumentację. Każdy projekt kończę opisem schematu, listą materiałów i
+krótką instrukcją uruchomienia, tak żeby ktoś inny mógł kontynuować prace. Wiem, jak ważne w
+robocie mobilnym jest zasilanie: zabezpieczenia przeciwprzepięciowe, ochrona przed odwrotną
+polaryzacją, wyłączniki awaryjne i logika E-stop. Chętnie omówię te elementy z osobą
+odpowiedzialną za bezpieczeństwo w zespole.
+Do nowego projektu wniosę umiejętność szybkiego prototypowania, znajomość magistral
+komunikacyjnych oraz gotowość do wspólnego debugowania z programistami ROS 2. Jestem
+otwarta na pracę hybrydową i wyjazdy na testy, jeśli będą wcześniej zaplanowane. Najlepiej pracuje
+mi się w zespołach, w których jest jasny podział odpowiedzialności, a granice między sprzętem i
+oprogramowaniem są ustalone razem.
+Dziękuję za rozważenie mojej kandydatury
+karolina.szymanska@example.org, tel. 504-000-104.
+i
+pozostaję
+do
+dyspozycji:
+Z wyrazami szacunku
+Karolina Szymańska

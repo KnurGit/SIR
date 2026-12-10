@@ -1,0 +1,35 @@
+Od:
+Ewelina Jabłońska <ewelina.jablonska@example.com>
+Do:
+Zespół projektowy robota mobilnego – grupa 05, zespół 05
+Data:
+Rzeszów, 10/11/2026
+Temat: Kandydatura na stanowisko inżyniera bezpieczeństwa (Safety)
+Szanowni Państwo,
+chcę zaproponować swoją pracę w roli inżyniera bezpieczeństwa w zespole budującym
+autonomicznego robota mobilnego. Wierze, że bezpieczenstwo nie jest dodatkiem na końcu
+projektu, tylko zestawem decyzji podejmowanych od pierwszego szkicu: wyboru napędów,
+sposobu zasilania, logiki zatrzymania awaryjnego, procedur testów i szkoleń operatorów. Taki
+sposób myślenia chciałabym wnieść do Państwa zespołu.
+Od trzech lat pracuję w firmie SafeLine, gdzie przeprowadzam oceny ryzyka dla robotów
+mobilnych i wózków AGV. Stosuję normy ISO 12100 oraz ISO 13849, a do analiz układów
+elektrycznych i programowych wykorzystuję metodę FMAE oraz drzewa błędów. Przygotowałam
+kilkanaście raportów z oceny ryzyka oraz instrukcji bezpiecznej obsługi, które wdrożyli nasi
+klienci. Przed tą pracą byłam specjalistką ds. BHP, więc znam realia pracy w produkcji i wiem, jak
+wygląda zderzenie teorii z codziennością hali.
+Dużą wagę przywiązuję do komunikacji. W obecnej firmie prowadzę szkolenia dla operatorów i
+uważam, że najlepsza procedura nic nie da, jeśli nikt jej nie rozumie. Dlatego opisuje zagrozenia
+prostym językiem i zawsze pokazuję, co może pójść nie tak. W razie awarii spokojnie zbieram
+fakty i przygotowuję raport. Jestem osobą dokładną i odpowiedzialną, a jeśli widzę problem,
+zgłaszam go od razu, nawet gdy jest niewygodny.
+W projekcie robota chciałabym zająć się analizą zagrożeń, wymaganiami bezpieczeństwa dla
+elektroniki i oprogramowania, projektem procedur awaryjnych oraz dokumentacją potrzebną do
+bezpiecznych testów w laboratorium i w terenie. Z chęcią będę współpracować z elektronikami
+nad logiką E-stop, z programistami nad stanami awaryjnymi oraz z konstruktorem nad osłonami i
+zabezpieczeniami mechanicznymi. Jestem dostępna około 25 godzin tygodniowo i mogę
+uczestniczyć w testach terenowych. Uważam, że rzetelna analiza ryzyka wymaga cierpliwości i
+dobrej znajomości szczegółów, dlatego nie boję się dopytywać o to, czego nie rozumiem.
+Dziękuję za rozważenie mojej kandydatury. Kontakt: ewelina.jablonska@example.com, +48
+506-000-106.
+Z wyrazami szacunku
+Ewelina Jabłońska

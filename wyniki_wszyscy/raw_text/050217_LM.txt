@@ -1,0 +1,35 @@
+Zuzanna Pawlak
++48 726 384 509 · zuzanna_pawlak.ai@example.pl · Rzeszów
+Projekt NAVIGATOR – zespół R&D pojazdu autonomicznego
+Dział rekrutacji
+27 października 2026 r.
+LIST MOTYWACYJNY – Inżynier percepcji (CV/ML)
+Szanowni Członkowie Zespołu Rekrutacyjnego,
+Zwracam się z prośbą o rozważenie mojej kandydatury na stanowisko: Inżynier percepcji
+(CV/ML) w zespole projektowym pracującym nad platformą lądowego pojazdu
+autonomicznego. Interesuje mnie percepcja w terenie, gdzie nie ma pasów ruchu ani znaków,
+a jedyną wskazówką dla pojazdu jest rodzaj podłoża. Właśnie tym zajmowałam się w pracy
+magisterskiej i obecnie w pracy przy robotach rolniczych. Chciałabym rozwijać segmentację
+terenu dla Państwa pojazdu i pomóc w zbieraniu danych, także z powietrza.
+Obecnie pracuję w Navi4Agri sp. z o.o. na stanowisku: Junior Computer Vision Engineer.
+Odpowiadam tam przede wszystkim za trenowanie modeli segmentacji semantycznej obrazów
+lotniczych oraz przygotowywanie danych z nalotów dronem. Wcześniej, w Studenckim Kole
+Naukowym Sztucznej Inteligencji PRz, odpowiadałam za organizowanie warsztatów z uczenia
+maszynowego. W pracy magisterskiej przygotowałam zbiór 8000 zdjęć z drona i
+wytrenowałam model U-Net do segmentacji rodzajów podłoża, osiągając mIoU na poziomie
+0,78. W Navi4Agri wdrożyłam podobny model w chmurze, gdzie przetwarza dane z nalotów
+dla rolników.
+Biegle posługuję się frameworkiem Torch oraz biblioteką OpenCV, a modele wdrażam w
+Google Cloud Platform. Mam uprawnienia operatora bezzałogowych statków powietrznych w
+kategoriach A1/A3 i A2, więc mogę samodzielnie wykonywać naloty dronem nad torem
+testowym. Zależy mi na tym, aby rozwiązania, nad którymi pracuję, były dobrze
+udokumentowane i zrozumiałe dla całego zespołu, a nie tylko dla autora.
+Mieszkam w Rzeszowie i mogę od razu pracować stacjonarnie. Nie mam prawa jazdy, ale
+dojazd komunikacją na miejsce nie stanowi problemu.
+Lubię pracę, w której efekt widać w realnym świecie – na torze, a nie tylko w symulacji.
+Jednocześnie wiem, jak ważne są testy w symulacji i dyscyplina w zarządzaniu wersjami,
+zanim cokolwiek trafi na pojazd.
+Będę wdzięczna za możliwość rozmowy, podczas której chętnie opowiem szerzej o swoich
+projektach. Dziękuję za poświęcony czas.
+Łączę pozdrowienia
+Zuzanna Pawlak

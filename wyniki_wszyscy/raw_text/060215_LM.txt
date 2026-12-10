@@ -1,0 +1,27 @@
+Łódź, 23.11.2026 r.
+Ewelina Kubiak | tel.: (0048) 692-118-405 | e-mail: ewelina.kubiak.qa@proton.me
+List motywacyjny — aplikacja na stanowisko Inżyniera Testów, Walidacji
+i Bezpieczeństwa
+Szanowni Państwo,
+zwracam się z uprzejmą prośbą o rozważenie mojej kandydatury na stanowisko Inżyniera Testów, Walidacji i
+Bezpieczeństwa w projekcie autonomicznego łazika marsjańskiego. Jestem inżynierem automatyki i robotyki
+po Politechnice Łódzkiej, gdzie obecnie kontynuuję naukę na pierwszym roku studiów magisterskich w trybie
+zaocznym, co pozwala mi na dyspozycyjność w wymiarze 32 godzin tygodniowo.
+Moje dotychczasowe doświadczenie koncentruje się na zapewnieniu jakości (Quality Assurance), diagnostyce
+awarii oraz prowadzeniu testów środowiskowych komponentów elektronicznych i mechatronicznych. W
+pracy laboratoryjnej przeprowadzilam dziesiątki cykli badawczych w komorach klimatycznych oraz na
+stanowiskach wibracyjnych, weryfikując odporność układów na ekstremalne temperatury i drgania. W swojej
+pracy stosuję metodykę FMEA (analiza przyczyn i skutków wad) oraz standardy zapewnienia jakości ESA
+opisane w normie ECSS-Q-ST-20C, z której ukończyłam dedykowane szkolenie.
+Posiadam aktualne uprawnienia elektryczne SEP do 1 kV, certyfikat lutowania IPC-A-610, ważne szkolenie
+BHP oraz ukończony kurs pierwszej pomocy PCK. Potrafię pisać skrypty automatyzujące analizę logów w
+języku Python, pracuję sprawnie w środowisku Linux oraz znam podstawy symulacji i testowania węzłów w
+ROS2. Uważam ze rygorystyczne przestrzeganie procedur bezpieczeństwa jest kluczowe przed każdym
+wyjazdem poligonowym.
+Nie posiadam prawa jazdy kategorii B, jednak jestem w pełni gotowa na wyjazdy terenowe, delegacje
+krajowe oraz zagraniczne zawody robotyczne, a w laboratorium mogę pracować stacjonarnie cztery dni w
+tygodniu. W przypadku wykrycia usterki w prototypie reaguję nie zwłocznie, dokumentując każdy krok
+reprodukcji błędu. Mam nadzieję ze moje przygotowanie merytoryczne okaże się wartościowe dla Państwa
+zespołu, o czym wogóle chętnie porozmawiam podczas rozmowy rekrutacyjnej.
+Z poważaniem,
+inż. Ewelina Kubiak

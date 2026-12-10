@@ -1,0 +1,30 @@
+Kacper Mazur
+789 012 345 | kacper.mazur.robo@gmail.com | Rzeszów
+Rzeszów 10.11.26
+Dzień dobry!
+Chciałbym bardzo dołączyć do Państwa zespołu budującego robota mobilnego jako inżynier integracji i
+testów, ewentualnie jako junior w zespole ROS 2. Roboty budowałem od kiedy miałem 14 lat – zaczynałem
+od line followera na Arduino a teraz w kole naukowym RoboRzeszów budujemy robota na zawody
+Robotour, który ma sam jeździć po parku według mapy. To jest dokładnie to co chce robić w życiu.
+W kole jestem odpowiedzialny za integracje całego robota – podłączam lidar, enkodery, imu, piszę launch
+file i sprawdzam czy wszystko gada ze sobą w ROS 2. Wiem jak to jest kiedy na testach w parku o 6 rano
+nic nie działa i trzeba szybko znaleźć czy to kabel, czy zasilanie, czy kod. Lubię takie sytuacje bo wtedy
+człowiek się najwięcej uczy. Na zawodach Robotic Arena wygraliśmy w kategorii line follower, a na
+Robotour byliśmy w finale.
+Mam też doświadczenie z praktyki w Podkarpackim Centrum Automatyki gdzie testowałem robota AGV i
+pisałem skrypty w Pythonie do analizy logów. Umiem lutować, drukuję w 3D, projektuję części w Fusion
+360, wiec mogę pomóc też przy mechanice i elektronice jak będzie trzeba. Myślę że jestem taką osobą
+„od wszystkiegoˮ która łączy różne części robota.
+Bardzo podoba mi się że Państwa projekt obejmuje cały proces – od projektu podwozia przez elektronikę
+aż po testy w terenie. W kole naukowym nauczyłem się że najwięcej problemów pojawia się właśnie na
+styku mechaniki, elektroniki i oprogramowania, dlatego chciałbym się zajmować testami integracyjnymi,
+przygotowaniem scenariuszy testowych, zbieraniem logów (rosbag) i raportowaniem wyników tak żeby
+każdy w zespole wiedział co trzeba poprawić.
+Wiem, że jestem jeszcze studentem i wielu rzeczy muszę się nauczyć, ale bardzo szybko się uczę i nie
+boję się ciężkiej pracy. Mogę pracować ok. 25 godzin tygodniowo w czasie semestru (głównie popołudnia,
+wieczory i weekendy), a w wakacje na pełny etat. Mogę jeździć na testy terenowe, mam prawo jazdy kat.
+B więc mogę też prowadzić auto z robotem.
+Będę bardzo wdzięczny za szansę i rozmowę. Mogę pokazać naszego robota na żywo albo na filmikach z
+zawodów!
+Pozdrawiam serdecznie
+Kacper Mazur

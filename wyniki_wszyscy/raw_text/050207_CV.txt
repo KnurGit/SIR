@@ -1,0 +1,48 @@
+Natalia Woźniak
+Control Engineer
+Gdańsk | tel. 503-714-290 | natalia.wozniak@example.com
+PROFIL ZAWODOWY
+Inżynierka automatyki i doktorantka zajmująca się sterowaniem predykcyjnym pojazdów. Łączę teorię sterowania z
+implementacją w C++ i Simulinku. Mam doświadczenie z wdrożeniem MPC na rzeczywistym pojeździe testowym.
+DOŚWIADCZENIE ZAWODOWE
+2/22 – teraz
+10/19 – 1/22
+Control Engineer
+AeroControl Labs sp. z o.o., Gdynia
+• projektowanie regulatorów MPC dla dronów i pojazdów naziemnych
+• tworzenie modeli dynamiki w Simulinku i generowanie kodu
+• implementowanie planera trajektorii w C++
+• przygotowywanie testów SIL
+Doktorantka – prowadząca zajęcia
+Politechnika Gdańska, Gdańsk
+• prowadzenie laboratoriów z podstaw automatyki
+• prowadzenie badań nad sterowaniem predykcyjnym
+WYKSZTAŁCENIE
+10.2019 – w trakcie
+03.2018 – 07.2019
+10.2014 – 02.2018
+Automatyka, elektronika, elektrotechnika i technologie kosmiczne (doktorantka)
+Politechnika Gdańska, Szkoła Doktorska
+• Praca dyplomowa: Sterowanie predykcyjne pojazdu przy ograniczonej przyczepności (w
+przygotowaniu)
+Automatyka i Robotyka (mgr inż.)
+Politechnika Gdańska, Wydział Elektrotechniki i Automatyki
+• Praca dyplomowa: Predykcyjne sterowanie ruchem pojazdu z uwzględnieniem poślizgu
+Automatyka i Robotyka (inż.)
+Politechnika Gdańska, Wydział Elektrotechniki i Automatyki
+PROJEKTY
+MPC z modelem poślizgu opony – regulator dla pojazdu w skali 1:10 i wózka elektrycznego
+Planer Hybrid A* – planowanie manewrów parkowania, C++
+Publikacje – 4 artykuły konferencyjne IEEE, 1 artykuł w czasopiśmie
+UMIEJĘTNOŚCI
+Sterowanie: MPC (liniowe i nieliniowe), LQR, PID, modele dynamiki pojazdu (bicycle model, Pacejka)
+Programowanie: MATLAB / Simulink (ekspert), C++14, Pyhon, CasADi, acados
+Inne: ROS 2 (podstawy), LaTeX
+JĘZYKI OBCE
+angielski – C1
+CERTYFIKATY I UPRAWNIENIA
+• Prawo jazdy kat. B
+ZAINTERESOWANIA
+żeglarstwo, astronomia
+Wyrażam zgodę na przetwarzanie danych osobowych zawartych w niniejszym dokumencie do realizacji procesu rekrutacji zgodnie z Rozporządzeniem (UE) 2016/679
+z 27.04.2016 r.

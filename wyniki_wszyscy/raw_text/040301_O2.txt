@@ -1,0 +1,20 @@
+Mobiq Robotics sp. z o.o.
+OP I N IA
+29 paź 2026
+Dzień dobry,
+zgodnie z prośbą przesyłam kilka słów o Michale. Pracujemy razem od trzech lat i muszę
+uczciwie napisać, że moja ocena jest bardziej zdystansowana niż ocena zarządu.
+Michał bardzo dobrze zna ekosystem ROS i Nav2, natomiast jego znajomość samego C++ jest w
+mojej opinii mocno przeszacowana. Wielokrotnie podczas code review musiałem zwracać
+uwagę na podstawowe błędy: zarządzanie pamięcią przez surowe wskaźniki zamiast smart
+pointerów, brak zrozumienia semantyki przenoszenia, kopiowanie dużych struktur w pętlach
+czasu rzeczywistego. Kilka wycieków pamięci w węzłach produkcyjnych szukaliśmy tygodniami.
+Nie nazwałbym tego poziomem eksperckim – raczej solidnym poziomem użytkownika bibliotek.
+Druga sprawa to dokumentacja. Michał projektuje szybko, ale rzadko opisuje decyzje
+architektoniczne, przez co inni członkowie zespołu długo wdrażają się w jego moduły. Bywał też
+niecierpliwy wobec uwag, zwłaszcza od młodszych kolegów.
+Nie chcę przekreślać kandydata – jest pracowity i zaangażowany – ale radziłbym zweryfikować
+jego C++ na rozmowie technicznej.
+Pozdrawiam, Krzysztof
+Krzysztof Pietras
+Lead C++ Developer

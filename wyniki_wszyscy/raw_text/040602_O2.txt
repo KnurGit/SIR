@@ -1,0 +1,27 @@
+Od:
+Do:
+Data:
+Temat:
+dr hab. inż. Piotr Lis <inz.piotr.lis@example.com>
+rekrutacja@kestrel-dynamics.example.com
+21.10.2026
+Re: Prośba o opinię – Anna Wiśniewska
+Szanowni Państwo,
+zostałem poproszony o opinię na temat Pani Anny Wisniewskiej, która w 2024 roku
+uczestniczyła w pracach naszego koła naukowego. Przyznam, że mam wątpliwości, czy
+jej kompetencje odpowiadają stanowisku związanemu z walidacją oprogramowania
+robotów.
+Pani Anna w kole zajmowała się wyłącznie przygotowaniem zbiorów danych i nigdy nie
+pracowała bezpośrednio z ROS ani z fizycznym robotem – część robotyczną projektu
+asystenta głosowego realizował, o ile pamiętam, kolega z zespołu. Gdy prosiliśmy o
+pomoc przy uruchomieniu stanowiska z manipulatorem, unikała tych zadań, tłumacząc
+się brakiem czasu. Jej podejście do testów było dość powierzchowne: wystarczało jej, że
+coś „zadziałało raz na demo”.
+Podkreślam, że jest to osoba sympatyczna i bardzo dobrze prezentuje wyniki, natomiast
+sama prezentacja nie zastąpi rzetelnej pracy inżynierskiej. Dodam, że absolwentką jest
+od 2023 roku, więc miała czas na nadrobienie braków.
+Z poważaniem,
+P. Lis
+--
+dr hab. inż. Piotr Lis
+opiekun koła naukowego Robotyki, Politechnika Wrocławska

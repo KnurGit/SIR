@@ -1,0 +1,36 @@
+CURRICULUM VITAE
+Krzysztof Mazur
+Starszy inżynier integracji systemów robotycznych
+k.mazur@example.com
+509-000-109
+Katowice
+O MNIE
+Starszy inżynier z 12-letnim doświadczeniem w integracji i testowaniu robotów mobilnych. Zajmuję
+się integracją sprzętu z oprogramowaniem, nawigacją opartą na SLAM i prowadzeniem kampanii
+testowych w terenie. Do pracy w terenie jestem gotowy w każdych warunkach, bez żadnych
+ograniczeń.
+1. DOŚWIADCZENIE ZAWODOWE
+09/2019 - obecnie Mobilne Systemy Autonomiczne S.A. — Starszy inżynier integracji
+- integracja HW/SW (integracja sprzętu z oprogramowaniem) robotów wielkości od 40 do 400 kg
+• konfiguracja stosu nawigacyjnego Nav2 i lokalizacji SLAM / simultaneous localization and
+mapping
+- kierowanie kampaniami testów terenowych, do 25 dni wyjazdowych w roku
+• mentoring młodszych inżynierów, review kodu w C++
+marzec 2017 – 2019.08 Zakład Automatyki Przemysłowej — Inżynier automatyk
+- uruchamianie linii z robotami, programowanie PLC
+• diagnostyka układów napędowych
+WYKSZTAŁCENIE
+2014 – 2019 Politechnika Śląska — Automatyka i Robotyka (jednolite studia magisterskie), mgr
+inż.
+3. KOMPETENCJE TECHNICZNE
+Robotyka - ROS 2 (Humble/Jazzy) – dobry (Robot Operating System 2); Nav2, SLAM, Gazbeo,
+rosbag2
+Programowanie - C++ / CPP / C plus plus – dobry, Python – dobry, Pyhton skrypty testowe
+Systemy - Linux – zaawansowany, Docker, Gitt, CI w GitLab
+Integracja - CAN, Ethernet, GNSS, lidar, IMU, zasilanie, okablowanie, testy akceptacyjne
+Doświadczenie - projekty robotów mobilnych: 7; projekty ROS: 5; zawody robotyczne: tak
+INNE
+• Prawo jazdy B, gotowość do dłuższych wyjazdów (do 3 tygodni)
+• Angielski C1
+• Doświadczenie 8 lat w pracy zespołowej i mentoringu
+• Preferowana praca hybrydowa

@@ -1,0 +1,31 @@
+Szanowni Państwo,
+z dużym zainteresowaniem zapoznałem się z ogłoszeniem dotyczącym zespołu
+projektowego autonomicznego łazika marsjańskiego i chciałbym ubiegać się o
+stanowisko Konstruktora Mechanika (Chassis & Manipulator). Jestem inżynierem
+mechanikiem z ponad 7-letnim doświadczeniem w projektowaniu lekkich konstrukcji,
+obecnie pracuję w Rzeszowie przy wyposażeniu lotniczym, wcześniej przy maszynach
+rolniczych w Kijowie. Szukam projektu, w którym moje doświadczenie w optymalizacji
+masy i wytrzymałości będzie służyć konstrukcji, która naprawdę musi działać w
+trudnych warunkach, a łazik marsjański jest dla mnie takim wyzwaniem.
+W swojej pracy codziennie zajmuję się dokładnie tym, czego potrzebuje podwozie
+łazika: stosunkiem sztywności do masy. Projektowałem wsporniki i ramy ze stopów
+aluminium 6061 i 7075 oraz z kompozytów węglowych, prowadziłem design review z
+klientem i brałem udział w kilku trade-off'ach dotyczących materiału, kosztu i lead
+time'u dostaw. Modeluję w SolidWorks i Siemens NX, a do analiz wytrzymałościowych
+używam Ansys (FEA / MES), potrafię zbudować model, przyjąć warunki brzegowe i
+zinterpretować wyniki zmęczeniowe. Dzięki temu jestem w stanie ocenić, czy rama
+łazika wytrzyma obciążenia dynamiczne na nierównym terenie, zanim powstanie
+pierwszy prototyp.
+Przyznaję, że nie projektowałem dotąd robotów mobilnych ani manipulatorów, nie
+startowałem w konkursach robotycznych i nie mam portfolio w sieci. To luka, którą
+chcę zamknąć. Rozumiem zasady budowy zawieszenia typu rocker-bogie i dobór
+napędów, a moje doświadczenie w lotnictwie nauczyło mnie dyscypliny w kwestii masy,
+tolerancji i weryfikacji. Chętnie uzupełnię wiedzę z zakresu robotyki, współpracując z
+osobami z ROS i elektroniką.
+Pracuję w formie B2B i mogę poświęcić projektowi około 20 godzin tygodniowo, w trybie
+hybrydowym, dwa dni w tygodniu w laboratorium. Moje oczekiwania finansowe to około
+15 tys. zł miesięcznie przy pełnym zaangażowaniu, przy mniejszym wymiarze
+proporcjonalnie. Aktualnie finalizuję formalności związane z zezwoleniem na pracę i
+mogę przedstawić dokumenty na rozmowie. Posiadam prawo jazdy kategorii B i jestem
+gotów do wyjazdów na zawody, także zagranicznych.
+Z poważaniem Oleksandr Kovalenko

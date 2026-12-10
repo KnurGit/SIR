@@ -1,0 +1,20 @@
+KRAKBOT
+Krakbot Sp. z o.o.
+ul. Kamieńskiego 47, 30-644 Kraków
+Kraków, 29.10.2026
+OPINIA PRZEŁOŻONEGO
+Pani Aleksandra Pawlak pracuje w moim zespole od października 2024 r. (najpierw
+jako stażystka, od maja 2025 jako junior). Jest osobą sympatyczną i pracowitą, ale jej
+opis kompetencji w CV jest znacząco zawyżony.
+Pani Aleksandra nie jest ekspertką w dziedzinie SLAM. W naszej firmie korzysta
+z gotowego slam_toolbox z domyślnymi parametrami i nie potrafiła samodzielnie
+zdiagnozować problemów z dryfem mapy na dużej hali – za każdym razem wymagała
+wsparcia. Jej znajomość teorii (filtry, optymalizacja grafów) jest na poziomie wykładu, a
+nie praktyki.
+Nie brała też udziału we wdrożeniach u klientów – nasz robot inspekcyjny nie został
+jeszcze wdrożony. Była obecna przy dwóch pokazach u potencjalnych klientów jako
+osoba pomagająca w obsłudze. Pod presją czasu łatwo się denerwuje i gubi priorytety, a
+w nowych, niejasnych sytuacjach potrzebuje dokładnych instrukcji. Na obecnym etapie
+mogę ją polecić wyłącznie na stanowisko juniorskie, pod stałą opieką mentora.
+Wojciech Majka
+Lead Navigation Engineer

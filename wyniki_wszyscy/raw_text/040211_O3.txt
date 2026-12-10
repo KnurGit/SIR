@@ -1,0 +1,25 @@
+Informacja o zakresie prac
+Karolina Wilk
+Gdańsk, 10 listopada 2026 r.
+Sporządza: Jan Witek
+Potwierdzenie zakresu współpracy z osobą: Karolina Wilk. Uczestniczyłem w zbieraniu
+danych do PortMap. Karolina ustalała trajektorie i sposób oznaczania sesji. Oprogramowanie
+sterujące platformą przygotował osobny zespół. Moja perspektywa obejmuje tylko zadania,
+w których uczestniczyły obie strony; nie jest to całościowa rekomendacja zawodowa.
+Kandydat opisuje projekt następująco: „W systemie PortMap przygotowałam procedurę
+kontroli kalibracji przed przejazdem. Analizowałam opóźnienia czasowe oraz odchylenia
+transformacji po wymianie mocowania. Raport rozdzielał wpływ błędu geometrycznego od
+przesunięcia czasowego, dzięki czemu zespół nie stroił algorytmu na uszkodzonych
+danych.”. Materiały omawialiśmy w zespole, a końcowe ustalenia zapisywano w
+dokumentacji etapu. Nie wszystkie elementy były wykonywane samodzielnie przez jedną
+osobę i z tego powodu rozdzielam udział w projekcie od odpowiedzialności za cały rezultat.
+W dokumentach roboczych pojawiały się określenia OpenCV oraz computer vision. Przy
+porównywaniu zapisów należy ustalić, czy odnoszą się do tej samej umiejętności i tej samej
+wersji narzędzia. Sama nazwa nie określa poziomu samodzielności. Nie weryfikuję w tej
+opinii certyfikatów, wszystkich wcześniejszych stanowisk ani pełnej listy umiejętności z CV.
+W obszarach, których nie obserwowano, nie przypisuję ani oceny pozytywnej, ani
+negatywnej.
+Jan Witek
+koordynator odbiorów
+040211 | Materiał syntetyczny do ćwiczenia SIR
+1

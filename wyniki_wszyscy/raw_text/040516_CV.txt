@@ -1,0 +1,53 @@
+Patrycja Wieczorek
+DevOps / MLOps dla robotyki · Docker · CI/CD · rosbag pipelines
+Warszawa / Rzeszów | +48 690 218 333 | patrycja.wieczorek@example.com | github.com/pwieczorek-ops
+Podsumowanie zawodowe
+Studentka II stopnia informatyki (systemy rozproszone). Od trzech lat buduję infrastrukturę dla zespołów
+robotycznych: obrazy Docker dla ROS 2, pipeline'y CI/CD, automatyczne przetwarzanie i archiwizację
+danych z przejazdów. Wierzę, że dobra infrastruktura to więcej czasu na algorytmy.
+Doświadczenie
+2023 – obecnie
+07/2024 – 12/2024
+Liderka działu Infrastructure · Studencki Zespół Pojazdów Autonomicznych
+„WarsAuto”
+• obrazy Docker dla całego stosu autonomii (ROS 2 Humble, CUDA)
+• CI/CD w GitHub Actions: build, testy, testy symulacyjne
+• pipeline danych: rosbag2 → konwersja → MinIO → indeks w PostgreSQL
+• serwer obliczeniowy zespołu (Ubuntu, NVIDIA, Ansible)
+Junior DevOps Engineer (staż) · Cloudwise Sp. z o.o.
+• Kubernetes, Terraform, monitoring Prometheus/Grafana
+Wykształcenie
+10.2025 – obecnie
+10.2021 – 02.2025
+Informatyka, II stopień, spec. Systemy rozproszone
+Politechnika Warszawska
+śr. 4,61
+Informatyka, I stopień (inż.)
+Politechnika Warszawska
+praca inż.: „Skalowalny system archiwizacji danych z robotów mobilnych”
+Projekty
+rosbag-indexer
+narzędzie do indeksowania i wyszukiwania nagrań rosbag2 po tematach i metadanych,
+open source
+Dashboard przejazdów
+Grafana + PostgreSQL – statystyki przejazdów testowych
+Szablon repozytorium ROS 2
+pre-commit, testy, Dockerfile, devcontainer – używany przez 3 zespoły studenckie
+Kompetencje
+Docker / docker-compose – 5/5
+GitHub Actions, GitLab CI – 5/5
+Linux (Ubuntu, Bash) – 5/5
+Python – 5/5
+ROS2 Humble – 4/5
+Kubernetes, K8s – 3/5
+Ansible, Terraform – 3/5
+PostgreSQL, MinIO – 4/5
+C++ – 3/5
+Języki, uprawnienia, dostępność
+(cid:127) angielski – C1
+(cid:127) Certified Kubernetes Application Developer (CKAD) – 2025
+(cid:127) Prawo jazdy kat. B
+(cid:127) 15 h tygodniowo, hybrydowo; weekendy i sesja – OK
+(cid:127) Chętnie na zawody (odpowiedzialna za serwery na miejscu)
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z
+Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).

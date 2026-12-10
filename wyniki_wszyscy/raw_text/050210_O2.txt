@@ -1,0 +1,28 @@
+FORMULARZ OPINII REFERENCYJNEJ
+Kandydat
+Osoba wystawiająca
+Stanowisko / funkcja
+Organizacja
+Relacja z kandydatem
+Okres współpracy
+Data wystawienia
+Marcin Jankowski
+Krystian Lach
+Perception Engineer
+AutoVision Systems S.A.
+członek zespołu prowadzonego przez kandydata
+III 2020 – VII 2022
+17/10/26
+Opis współpracy i obserwacje
+Nie jest mi łatwo pisać krytycznie o osobie, z którą spędziłem wiele godzin przy jednym projekcie, ale wolę
+przedstawić pełny obraz niż laurkę. Opinia dotyczy: Marcin Jankowski; moja rola we współpracy: członek
+zespołu prowadzonego przez kandydata.
+Pracowałem w zespole Marcina do lipca 2022 roku, kiedy to Marcin odszedł z AutoVision – dlatego zdziwiła
+mnie informacja z jego CV, że pracował tam do 2024 roku. Jako lider był technicznie bardzo mocny, ale
+rzadko delegował zadania: najciekawsze problemy rozwiązywał sam, a zespołowi zostawały testy i
+anotacja. Bywał też nieobecny na spotkaniach z zespołem klienta, przez co ustalenia docierały do nas z
+opóźnieniem. Jego kod CUDA był wydajny, ale niemal nieczytelny dla innych osób.
+Podsumowując: Pan Marcin ma potencjał, ale na stanowisku wymagającym samodzielności i
+odpowiedzialności za bezpieczeństwo pojazdu rekomendowałbym ostrożność i dokładne sprawdzenie
+deklarowanych umiejętności podczas rozmowy technicznej.
+Podpis osoby wystawiającej: Krystian Lach

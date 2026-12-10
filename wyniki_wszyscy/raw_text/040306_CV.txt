@@ -1,0 +1,55 @@
+TOMASZ GRABOWSKI
+Łódź | tel. 784 120 556 | tgrabowski.elektronik@outlook.com | ur. 1988
+Inżynier elektronik – projektowanie PCB i systemy wbudowane
+PODSUMOWANIE
+Inżynier elektronik z 10-letnim doświadczeniem w projektowaniu płytek drukowanych (do 10 warstw, sygnały
+szybkie, zasilanie do 800 V DC) oraz oprogramowaniu mikrokontrolerów ARM Cortex-M. Pracowałem przy
+elektronice dla pojazdów elektrycznych i dronów. Posiadam uprawnienia SEP oraz certyfikat IPC-A-610.
+DOŚWIADCZENIE
+VoltEra Mobility sp. z o.o., Łódź
+Senior Hardware Engineer
+projekt sterowników BMS i falowników trakcyjnych (Altium Designer)
+magistrale CAN-FD, Automotive Ethernet 100BASE-T1
+firmware na STM32 i Infineon Aurix (C, FreeRTOS)
+przeglądy DFM, współpraca z montażem SMT
+SkyElektronika s.c., Łódź
+Projektant elektroniki
+kontrolery lotu i moduły telemetrii dla BSP
+projekty w KiCad, prototypowanie, lutowanie BGA
+testy EMC w akredytowanym laboratorium
+TeleSerwis Łódź
+Elektronik – serwis
+naprawy urządzeń telekomunikacyjnych
+pomiary oscyloskopem i analizatorem widma
+IX 2020 – obecnie
+III 2016 – VIII 2020
+2014 – 2016
+WYKSZTAŁCENIE
+Politechnika Łódzka
+Elektronika i Telekomunikacja, mgr inż. – specjalność: Systemy mikroprocesorowe
+Politechnika Łódzka
+Elektronika i Telekomunikacja, inż.
+2012 – 2014
+2008 – 2012
+UMIEJĘTNOŚCI
+EDA: Altium Desinger (ekspert), KiCad 8, LT Spice
+Embedded: C, STM32 HAL/LL, Free RTOS, Infineon AURIX, ESP32
+Magistrale: CAN / CAN-FD, LIN, SPI, I2C, EtherCAT (podstawy), Automotive Ethernet
+Narzędzia: Vector CANoe, oscyloskopy Rigol/Keysight, Git
+PROJEKTY
+BMS 96S dla autobusu elektrycznego – projekt 8-warstwowej PCB, balansowanie, izolacja galwaniczna,
+homologacja
+Kontroler lotu dla drona inspekcyjnego – PCB 6-warstw, IMU redundantne, firmware w C
+UPRAWNIENIA I CERTYFIKATY
+SEP – E i D do 1 kV (ważne do 2028)
+IPC-A-610 CIS (2021)
+Prawo jazdy kat. B
+Szkolenie ISO 26262 – podstawy (wewn. 2022)
+JĘZYKI OBCE
+angielski – C1
+niemiecki – podstawy
+DODATKOWE INFORMACJE
+Gotowość do dyżurów i wyjazdów do 6 dni/mies.
+Hobby: krótkofalarstwo, renowacja starych radioodbiorników
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem
+Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO).

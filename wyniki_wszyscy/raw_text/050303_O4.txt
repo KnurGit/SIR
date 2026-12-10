@@ -1,0 +1,30 @@
+W Studenckim Kole Naukowym Robotyki na Akademii
+Górniczo-Hutniczej
+OPINIA
+19.10.2026
+Na prośbę rekrutera przedstawiam opinię o osobie: Marcin Zalewski .
+Pracowaliśmy razem w Studenckim Kole Naukowym Robotyki na Akademii
+Górniczo-Hutniczej od 4.2025 do 02.2026; moja rola: kolega z projektu. Nie mam
+powodów, by cokolwiek ukrywać, więc napiszę wprost, jak oceniam tę współpracę
+Jego kod trafiał do przeglądu bez testów, a te same uwagi musieliśmy powtarzać po
+kilka razy. To nie był jednorazowy przypadek, lecz powtarzający sie wzorzec który
+wpływał na pracę całego zespołu.
+Jeśli chodzi o cechy osobiste, Marcin często oczekuje szczegółowych instrukcji i
+zwleka z samodzielnymi decyzjami, a także z trudem znosi zmiany planu i
+potrzebuje czasu na przestawienie się . W codziennej pracy przekładało się to na
+konieczność dodatkowej kontroli i częstego tłumaczenia tych samych rzeczy. W
+projekcie „Refaktoryzacja architektury robota magazynowego” oczekiwany zakres
+(podział monolitycznego węzła na komponenty lifecycle, konfiguracja QoS i
+przeniesienie parametrów do plików YAML) został wykonany z opóźnieniem
+względem harmonogramu.
+Trzeba oddać, że Marcin planuje pracę z wyprzedzeniem i dotrzymuje terminów, i
+to jest wyraźny plus. Niestety, nie równoważy on problemów z organizacją pracy i
+jakością które opisałam powyżej.
+Podsumowując: nie poleciłabym tej osoby na stanowisko wymagające
+samodzielności, na przykład Inżynier ROS2 i oprogramowania, bez okresu
+próbnego i bliskiego nadzoru. Mogę natomiast sobie wyobrazić jej pracę w zespole,
+w którym ktoś doświadczony na bieżąco weryfikuje wyniki. W razie pytań – 710 51
+57 56
+mgr Agata Rutkowska
+kolega z projektu
+tel. 710 51 57 56

@@ -1,0 +1,28 @@
+Rahul Mehta
+Berlin · 0049-152-17734210 · rahul.mehta.robotics@gmail.com
+Berlin, 12th November 2026
+Dear Hiring Team,
+I am writing to apply for the position of Integration and Test Engineer in your mobile robot project team. I
+found the announcement through a robotics community group, and the description – building a complete
+autonomous mobile robot from the chassis to the field tests – matches exactly the type of work I enjoy
+most.
+For the last five years I have been working at UrbanDeliv in Berlin, where we develop autonomous
+sidewalk delivery robots. As a Test & Integration Engineer I am responsible for making sure that new
+hardware and software actually work together on the robot before it goes to the street. I designed our
+Hardware-in-the-Loop bench, which allows us to test motor controllers, CAN communication and sensor
+drivers without a full robot, and I automated our regression tests in CI using launch_testing and rosbag
+replay. I coordinated test campaigns with more than forty robots and wrote the test reports that our
+management used for go/no-go decisions.
+I am comfortable with ROS 2 and ROS 1, GNU/Linux, Python3 and CPP, and I like the “detective work”
+of analysing logs to find out whether a failure comes from hardware, firmware, or the navigation stack. I
+believe that in a young project the integration engineer is the person who connects the work of mechanics,
+electronics and software, and who makes sure that problems are found early and documented clearly.
+You may wonder why a person living in Berlin applies for a team in Poland. My partner is Polish and we
+have decided to move to Poland next year. I have been learning Polish for two years and I can
+communicate in simple situations, although for technical discussions I still prefer English. I hold a
+German Blue Card and as an EU long-term resident I am allowed to work in Poland. Until the relocation I
+can work remotely and travel for tests whenever needed – I am used to spending several days in the field.
+I would be happy to present my HIL bench and test automation approach during an interview. Thank you
+very much for considering my application.
+Kind regards,
+Rahul Mehta

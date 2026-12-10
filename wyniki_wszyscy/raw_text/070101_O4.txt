@@ -1,0 +1,24 @@
+OPINIA / REFERENCJE ZAWODOWE
+Informacja o współpracy wdrożeniowej
+Osoba oceniana: Alicja Nowak
+Autor opinii: Tomasz Gajda, koordynator wdrożeń
+Alicja uczestniczyła w naszych spotkaniach dotyczących przygotowania floty AMR do instalacji u
+klientów. Z mojej perspektywy potrafiła jasno opisać ograniczenia architektury i przekazać osobom
+wdrożeniowym informacje potrzebne do planowania prac. Najczęściej rozmawialiśmy o diagnostyce,
+restartach usług i harmonogramie aktualizacji. W sytuacjach, w których dochodziło do konfliktu
+pomiędzy wygodą operatora a ograniczeniami oprogramowania, starała się zbierać stanowiska obu
+stron zamiast natychmiast forsować własny pomysł.
+Nie mogę potwierdzić dokładnej liczby 14 robotów wymienionej w dokumentach Alicji, ponieważ w
+ewidencji mojego zespołu rozróżniano uruchomienia testowe i odbiory klienta. Widziałem ją przy kilku
+rzeczywistych instalacjach i przy przygotowaniu dokumentacji dla innych. W 2023 roku jej udział był już
+głównie zdalny, choć CV oraz inne materiały nie zawsze precyzyjnie pokazują zmianę zakresu zadań.
+Nie interpretuję tego jako problemu; uważam po prostu, że warto doprecyzować definicję wdrożenia
+przy dalszej ocenie.
+Współpraca z Alicją nie wymagała szczególnych eskalacji. Nie mam podstaw do zdecydowanie
+negatywnej ani bezwarunkowo entuzjastycznej rekomendacji. Osobom rozważającym zatrudnienie
+sugeruję dopytać o gotowość do wyjazdów i konkretne przykłady rozwiązywania awarii na obiekcie
+klienta, ponieważ tego elementu jej pracy nie obserwowałem regularnie.
+Tomasz Gajda, koordynator wdrożeń
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

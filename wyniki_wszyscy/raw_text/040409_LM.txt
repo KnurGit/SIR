@@ -1,0 +1,24 @@
+Łódź, 12/11/2026
+Paweł Dąbrowski
+pawel.dabrowski@example.com
+Zespół projektowy – rekrutacja
+Dotyczy: aplikacja na stanowisko Inżynier Percepcji / AI
+Szanowni Państwo, zgłaszam swoją kandydaturę na stanowisko Inżyniera Percepcji
+i AI w Państwa zespole projektowym. Od czterech lat zajmuję się wizją
+komputerową, a w ostatnich dwóch latach skupiam się na percepcji dla pojazdów
+autonomicznych. Praca nad takim projektem jest dla mnie naturalnym krokiem. Mam
+nadzieję, że będę mogła wnieść do zespołu nie tylko umiejętności techniczne, lecz
+także rzetelność i otwartość na uwagi innych.
+W AutoNav Systems odpowiadam za moduł detekcji obiektów i fuzji danych z
+kamery oraz lidara. Moje modele działają na platformie Jetson Orin z prędkością 30
+klatek na sekundę, osiągając mAP na poziomie 0,82 w naszych zbiorach testowych.
+Wdrożyłem też proces MLOps w kontenerach, co pozwala nam powtarzalnie
+trenować i wersjonować modele. Do pracy używam Py, LiDAR i bibliotek PyTorch
+oraz OpenCV, a w razie potrzeby piszę moduły w C++ dla wydajności. Staram się,
+aby każdy model miał opisane dane treningowe i parametry, dzięki czemu wyniki
+można odtworzyć także po kilku miesiącach od eksperymentu.
+Zalezy mi na pracy z prawdziwymi danymi z terenu, dlatego chetnie bede jezdzil na
+testy i zbieral nagrania. Interesuje mnie rowniez weryfikacja modeli pod katem
+bezpieczenstwa. Mogę rozpocząć pracę po miesięcznym okresie wypowiedzenia,
+najwcześniej od 1.12.2026. Dziękuję za rozważenie mojej aplikacji.
+Z poważaniem, Paweł Dąbrowski, tel. 721-664-003

@@ -1,0 +1,35 @@
+Rzeszów, 06.11.2026
+List motywacyjny – Inżynier ds. oprogramowania i walidacji
+robotów mobilnych
+Dzień dobry,
+chciałbym zgłosić się na stanowisko inżyniera ds. oprogramowania i walidacji
+robotów mobilnych. Wiem, że nie mam jeszcze tytułu inżyniera, ale mam za to
+dużo praktycznego doświatczenia i ogromną motywację, żeby rozwijać się w
+robotyce.
+Od dziecka coś składam i rozkręcam. W technikum mechatronicznym
+zbudowałem swoje pierwsze ramię robota z drukowanych części – teraz ma już
+pięć stopni swobody i sterowanie z Arduino, które programuję w CPP. Pracuję w
+PrintLab w Rzeszowie, gdzie obsługuję farmę drukarek 3D. Zrobiłem tam ponad
+300 wydruków dla klientów z różnych branż, w tym kilka uchwytów i obudów dla
+firm robotycznych, więc wiem, jakie wymagania mają części, które muszą
+pracować na robotach.
+Niestey nie miałem jeszcze okazji pracować w dużym zespole programistycznym,
+ale dobrze dogaduję się z ludźmi i szybko się ucze. Na studiach zaocznych
+zaczynam przedmioty z programowania robotów i poznaję Robot Operating
+System, a w domu ćwiczę na symulacji. Wiem, że walidacja oprogramowania to
+dla mnie nowa dziedzina, ale moje doświadczenie praktyczne pomoże mi
+rozumieć, co robot robi naprawdę, a nie tylko na ekranie.
+Jestem kreatywny, mam dużo pomysłów i lubię je od razu testować. Czasem za
+bardzo się rozpędzam i zapominam o terminach, ale pracuję nad tym – używam
+teraz tablicy kanban do planowania swoich zadań.
+Myślę też, że przyda się Państwu moja umiejętność szybkiego robienia
+prototypów. Jeśli trzeba będzie wydrukować uchwyt na czujnik, osłonę na kable
+albo przyrząd do testów, mogę to zrobić w jeden dzień, a nie czekać tydzień na
+zewnętrznego dostawcę. W PrintLab często robiłem takie rzeczy dla klientów na
+ostatnią chwilę.
+Jestem dostępny od poniedziałku do piątku na pełen etat w biurze, bo studiuję w
+weekendy. Moje oczekiwania to około 7 tys. zł na rękę. Mogę się przeprowadzić,
+jeśli będzie taka potrzeba, nawet do innego kraju. Bardzo chętnie przyjdę na
+rozmowę i przyniosę swoje ramię robota, żeby pokazać jak działa.
+Pozdrawiam serdecznie
+Paweł Dąbrowski

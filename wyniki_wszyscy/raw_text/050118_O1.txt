@@ -1,0 +1,19 @@
+WIADOMOŚĆ E-MAIL (WYDRUK Z SYSTEMU REKRUTACYJNEGO GAMEDEV)
+Od: komisja-rekrutacyjna@gamedev-studio.pl | Do: hr@zespol-0501.pl
+Temat: OPINIA O1 – KANDYDAT 050118 | Załącznik: O1_050118.pdf
+OPINIA POZYTYWNA (Przełożony / Lead Projektu)
+Kandydat: Robert Zając (ID referencyjne: 050118) | Rola: Project Manager (PM)
+Okres współpracy: 2021/01 - 2025/06 | Kontakt weryfikacyjny: +48 604 555 999
+Mam ogromną przyjemność wystawić bardzo pozytywną rekomendację dla specjalisty Robert Zając,
+z którym współpracowałem przy produkcji wymagających tytułów z gatunku Horror w zespole
+liczącym do 30 osób. Kandydat wykazał się świetnym przygotowaniem kierunkowym (Licencjat –
+Marketing i Zarządzanie) oraz biegłością w obsłudze głównego narzędzia, jakim był Jira (oraz Jirra).
+Jego umiejętności w obszarze technologii Brak oraz znajomość architektury (1/5) i wersjonowania
+(1/5) wielokrotnie ratowały harmonogram sprintów. W codziennej komunikacji prezentuje styl
+bezpośredni, wyróżnia się wysoką kulturą osobistą i dostarcza zadania zgodnie z założeniami
+jakościowymi, co przełożyło się na wysokie oceny naszych gier (średnia 5.8/10 na Metacritic). Z
+pełnym przekonaniem polecam zatrudnienie tej osoby na stanowisku Project Manager.
+ZATWIERDZONO FORMALNIE
+Dział Audytu i HR GameDev
+Nr rej.: 0501/18/2026
+Sygnatura pliku: 050118_O1.pdf | Szablon graficzny: Academic LaTeX Serif | Liczba znaków: 1031

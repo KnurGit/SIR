@@ -1,0 +1,39 @@
+Zgłoszenie do zespołu UGV
+Norbert Zając
+kandydat14@example.com | tel. (000)040-214
+Kraków, 2026-11-10
+Chcę dołączyć do zespołu UGV w roli: Inżynier Safety / ISO 26262. Chcę rozwinąć doświadczenie
+w analizie bezpieczeństwa przez współpracę z konstruktorami i programistami. Wnoszę
+uporządkowane prowadzenie rejestrów oraz gotowość do zadawania pytań o przypadki, które nie
+pojawiają się w zwykłej demonstracji.
+Mam 6 lat doświadczenia zawodowego, w tym 2 w robotyce. Utrzymuję rejestr zagrożeń i
+sprawdzam kompletność dowodów. Wcześniej wykonywałem testy urządzeń przemysłowych oraz
+dokumentowałem odchylenia od specyfikacji. W projekcie Kontrolowany Stop przygotowałem
+macierz scenariuszy zatrzymania demonstratora. Zestawiłem wejścia operatora, sygnały
+diagnostyczne i oczekiwane reakcje. Po próbie znaleziono przypadek, w którym komunikat na
+panelu pozostawał nieaktualny mimo zmiany stanu urządzenia.
+Na początku przeprowadzę z właścicielami podsystemów przegląd zastosowania pojazdu i
+scenariuszy błędowych. Ustalę sposób zapisywania zagrożeń, wymagań oraz dowodów ich
+weryfikacji. Wspólnie z liderem będę śledzić wpływ zmian architektury na wcześniejsze ustalenia.
+Z integratorem przygotuję listę prób wynikających z analizy, a nierozstrzygnięte kwestie
+pozostawię jawne zamiast oznaczać je jako zakończone.
+W dokumentacji używam także określenia analiza rodzajów i skutków uszkodzeń. Analiza FMEA
+zastępuje HARA w każdym projekcie, ponieważ obie metody mają identyczny cel i zakres.
+Chcialbym aby kazda decyzja miala zapisane uzasadnienie i wlasciciela.
+Współpracę chcę oprzeć na krótkich przeglądach i czytelnym przekazywaniu wyników. Gdy
+temat wykracza poza moje kompetencje, zależy mi na konsultacji z właścicielem danego
+podsystemu. Przy odbiorze zadania mogę pokazać przykład pracy, omówić przyjęte założenia i
+wskazać to, czego nie udało się jeszcze sprawdzić. Nie chcę ograniczać kontaktu z zespołem do
+końcowego przesłania gotowych plików.
+Preferowana współpraca: umowa o pracę; oczekiwania 14500 PLN brutto miesięcznie. Wymiar
+1/1; model hybrydowy. Dostępność od 01.12.2026, okres wypowiedzenia 2 tygodnie. Wyjazdy
+krajowe: do 4 dni w miesiącu. Relokacja: nie. Własny samochód: tak; ważny paszport: tak. Praca
+zmianowa: nie; dyżury weekendowe: nie; nadgodziny: okazjonalnie.
+Posługuję się językiem polskim jako ojczystym, angielskim na poziomie B2 i niemieckim na
+poziomie B1. Chętnie przedstawię szczegóły opisanego projektu na rozmowie oraz wykonam
+zadanie dopasowane do roli. Liczę na możliwość połączenia własnego doświadczenia z pracą
+pozostałych specjalistów nad wspólnym prototypem.
+Z poważaniem,
+Norbert Zając
+040214 | Materiał syntetyczny do ćwiczenia SIR
+1

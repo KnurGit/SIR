@@ -1,0 +1,34 @@
+Piotr Sowa
+tel. 724 330 918 · piotr.sowa.emb@example.com
+Rzeszów, 03.11.2026
+Zespół Pojazdu Autonomicznego
+Aplikacja: Inżynier systemów wbudowanych
+Szanowni Państwo,
+chciałbym aplikować na stanowisko Inżyniera systemów wbudowanych. Od trzech lat
+zajmuję się w kole naukowym elektroniką i oprogramowaniem niskopoziomowym
+bolidu, a od września 2023 r. prowadzę dział Embedded. Mój zespół odpowiada za całą
+sieć Controller Area Network w pojeździe – od projektu topologii i doboru prędkości
+transmisji, przez płytki węzłów, po firmware i narzędzia diagnostyczne. To, że pojazd w
+ogóle może być sterowany przez komputer autonomii, w dużej mierze zależy od tego,
+czy nasze sterowniki działają niezawodnie.
+Najbardziej jestem dumny z firmware'u sterownika układu skrętu. Napisałem go w C na
+STM32 pod kontrolą FreeRTOS, z pętlą regulacji położenia 1 kHz, watchdogiem i
+obsługą stanów awaryjnych – jeśli sterownik straci komunikację z komputerem
+nadrzędnym, pojazd bezpiecznie się zatrzymuje. Dużo uwagi poświęcam testowaniu:
+każdą wersję firmware'u sprawdzam najpierw na stanowisku z symulowanym
+obciążeniem, a dopiero potem na pojeździe.
+Programuję przede wszystkim w C, znam rejestry STM32 i nie boję się czytać reference
+manuala. Python wykorzystuję do narzędzi pomocniczych, np. napisałem dekoder
+plików DBC, z którego korzysta cały zespół. Z ROS 2 miałem kontakt przy integracji
+naszego mostka CAN–ROS, ale nie jest to moja główna specjalizacja.
+Chcę też uczciwie powiedzieć o jednym ograniczeniu: mam zaburzenie widzenia barw
+(daltonizm czerwono-zielony). W praktyce oznacza to, że nie rozróżniam niektórych
+kolorów przewodów i diod, dlatego każde połączenie sprawdzam multimetrem i
+korzystam z oznaczeń opisowych na wiązkach. Do tej pory nie sprawiało to problemów,
+ale wolę, żeby zespół o tym wiedział.
+Mogę poświęcić na projekt ok. 18 godzin tygodniowo, także w weekendy i w sesji. Mam
+prawo jazdy kat. B i chętnie jeżdżę na zawody. Posiadam uprawnienia SEP do 1 kV, co
+pozwala mi pracować przy instalacji niskonapięciowej pojazdu.
+Będę wdzięczny za kontakt – telefonicznie (+48 724-330-918) lub mailowo.
+Z poważaniem,
+Piotr Sowa

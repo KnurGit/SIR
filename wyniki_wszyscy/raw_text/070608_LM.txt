@@ -1,0 +1,43 @@
+List motywacyjny – Tomasz Kaczmarek
+Siema,
+aplikuję na Inżynier ROS. Robię w tym od 4 lat, w RoboLab konkretnie.
+Ogarniam programowaniem robotów w ROS/ROS2, komunikacją między
+węzłami i uruchamianiem systemów na platformach mobilnych. napisałem
+node do fuzji IMU i odometrii — zrobione. postawiłem stack Nav2 na 2
+robotach — też.
+Stack: C+17 (mój główny tool), C++17 / CPP / C plus plus, ROS / Robot
+Operating System (używam zamiennie, bez spiny), Python, C++17, Git,
+Docker, Linux. Ogarniam, nie tylko z tutoriala.
+Szkoła: AGH, inż..
+Nie piszę elaboratów — jak chcecie pogadać, dzwońcie: 605-606-607 albo
++48 605 606 607. Mail: tomasz.kaczmarek@protonmail.com.
+Pozdro,
+Tomasz
+W kontaktach z interesariuszami staram sie być rzeczowy i konkretny,
+unikając zbędnego żargonu.
+Uważam, że odpowiedzialność za końcowy produkt spoczywa na całym
+zespole, nie na pojedynczej osobie.
+W dokumentacji stosuję zamiennie oznaczenia: C++17 / CPP / C plus plus,
+ROS / Robot Operating System.
+W projektach inżynierskich zwracam uwagę nie tylko na wynik, ale i na
+proces, który do niego prowadzi.
+Jestem gotów zaangażować się w długofalowy rozwój firmy, nie tylko w
+pojedyncze projekty.
+Moje podejście opiera się na rzetelności, transparentności i konsekwencji w
+dążeniu do celu.
+Wierzę, że dobre rozwiązania powstają wtedy, gdy wymagania są jasne, a
+decyzje techniczne weryfikowane eksperymentalnie.
+Znam wagę dokumentacji technicznej i prowadzę ją na bieżąco, aby kolejne
+osoby mogły kontynuować pracę.
+Pracę w zespole traktuję jako okazję do wymiany wiedzy i wspólnego
+rozwiązywania problemów.
+Dobra inżynieria wymaga cierpliwości, pokory wobec złożoności i gotowości
+do iteracji.
+Gotów jestem podjąć dodatkowe wyzwania i rozwijać się w obszarach
+wymagających uzupełnienia kompetencji.
+Cenię jasną komunikację i czytelne rozdzielenie odpowiedzialności między
+członkami projektu.
+Uważam, że każdy projekt to okazja do nauki — zarówno z sukcesów, jak i z
+porażek.
+Kontakt dodatkowy: 605-606-607 / +48 605 606 607. Daty: 03.2021, marzec
+2021, 2021-03.

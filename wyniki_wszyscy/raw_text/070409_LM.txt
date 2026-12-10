@@ -1,0 +1,41 @@
+Natalia Kowalczyk
+ul. Wadowicka 12/5, 30-415 Kraków
+tel. 22 450 77 31 / kom. 692-110-845
+n.kowalczyk.safety@poczta.example
+AutonoTech Robotics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 12
+30-701 Kraków
+Kraków, 29 października 2026
+Dotyczy: Inżynier Safety / ISO 26262 – TERRA-X
+Szanowni Państwo,
+chciałabym zgłosić swoją kandydaturę na stanowisko Inżyniera Safety w projekcie TERRA-X. Od
+sześciu lat pracuję w branży motoryzacyjnej, a od czterech zajmuję się bezpieczeństwem
+funkcjonalnym i cyberbezpieczeństwem systemów wspomagania kierowcy. Autonomiczna
+platforma terenowa to dla mnie naturalny kierunek rozwoju – połączenie wymagań ISO 26262,
+SOTIF i bezpieczeństwa komunikacji.
+W DriveLogic Engineering Center prowadzę analizy HARA i FTA dla systemów ADAS
+sklasyfikowanych na poziomach od ASIL B do ASIL D. Byłam współautorką koncepcji
+bezpieczeństwa funkcjonalnego systemu awaryjnego hamowania, która przeszła przegląd przez
+klienta OEM bez istotnych uwag. Jednocześnie odpowiadam za analizy TARA zgodne z ISO/SAE
+21434, w tym dla bramki aktualizacji oprogramowania przez sieć, gdzie zdefiniowaliśmy ponad
+140 scenariuszy ataku.
+Uważam, że w pojazdach autonomicznych bezpieczeństwo funkcjonalne i cyberbezpieczeństwo
+nie mogą być rozpatrywane osobno. Zdalne przejęcie kontroli nad platformą terenową może mieć
+takie same skutki jak awaria sprzętowa hamulca. Chciałabym wnieść do zespołu TERRA-X właśnie
+tę zintegrowaną perspektywę oraz doświadczenie w przekładaniu wymagań bezpieczeństwa na
+konkretne mechanizmy w oprogramowaniu.
+Mam techniczne wykształcenie z obszaru systemów wbudowanych i dobrze rozumiem pracę
+programistów. Potrafię rozmawiać z zespołem software o mechanizmach E2E, monitorowaniu
+czasu wykonania czy partycjonowaniu pamięci, a z zespołem elektroniki o metrykach
+sprzętowych. Dzięki temu wymagania, które piszę, są konkretne i weryfikowalne.
+Jestem osobą dokładną i dobrze zorganizowaną. W wolnym czasie biorę udział w zawodach CTF,
+co pozwala mi patrzeć na systemy oczami atakującego. Od niedawna uczę się też metody STPA,
+która wydaje się szczególnie przydatna w analizie systemów autonomicznych.
+Jestem gotowa do wyjazdów na poligon i do dostawców w wymiarze do 20% czasu pracy. Mój
+okres wypowiedzenia wynosi miesiąc.
+Dziękuję za rozważenie mojej kandydatury i liczę na możliwość rozmowy o tym, jak mogę
+wesprzeć projekt TERRA-X w drodze do bezpiecznego i odpornego na ataki pojazdu
+autonomicznego.
+Z wyrazami szacunku
+Natalia Kowalczyk

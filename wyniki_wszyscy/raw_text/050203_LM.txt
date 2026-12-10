@@ -1,0 +1,36 @@
+Michał Zieliński
+mzielinski.konstruktor@example.pl
+733-620-418
+Do: Projekt NAVIGATOR – zespół R&D pojazdu autonomicznego
+Temat: Aplikacja – Konstruktor mechanik
+Data: 20-10-2026
+Dzień dobry,
+Piszę, ponieważ projekt pojazdu autonomicznego z czujnikami LiDAR, kamerami i
+sterownikiem bezpieczeństwa to dokładnie ten rodzaj pracy, w którym widzę swoje miejsce.
+Aplikuję na stanowisko: Konstruktor mechanik. Pojazd autonomiczny kojarzy się głównie z
+oprogramowaniem, ale z doświadczenia w Formule Student wiem, że drgania ramy potrafią
+zepsuć kalibrację najlepszego czujnika. Chciałbym odpowiadać za mechanikę platformy:
+ramę, zawieszenie i mocowania czujników, tak żeby zespół oprogramowania mógł ufać
+danym.
+Obecnie pracuję w Mechanika Precyzyjna Ostrowski sp.k. na stanowisku: Konstruktor.
+Odpowiadam tam przede wszystkim za projektowanie ram i konstrukcji spawanych dla
+pojazdów specjalnych oraz przygotowywanie dokumentacji 2D zgodnej z normami ISO.
+Wcześniej, w AeroParts Podkarpacie sp. z o.o., odpowiadałem za modelowanie
+oprzyrządowania montażowego w CATIA V5. Najbliższy Państwa projektowi był mój projekt
+ramy dla robota rolniczego. Rama aluminiowa przenosi 250 kg ładunku, a analiza modalna
+pozwoliła odsunąć częstotliwości własne od zakresu pracy silników. Sam przygotowałem
+model obliczeniowy i siatkę, a wyniki zweryfikowaliśmy testem obciążeniowym na prototypie.
+Projektuję w SolidWorksie i Catii, a obliczenia MES (FEM) wykonuję w ANSYS-ie, zarówno
+analizy statyczne, jak i modalne. Znam zasady GD&T i przygotowuję dokumentację gotową
+do produkcji, łącznie z listą materiałową.
+Mieszkam w Rzeszowie, więc dojazd na tor testowy w okolicy nie będzie problemem. Mam
+własny samochód z hakiem i prawo jazdy kat. BE, co może się przydać przy transporcie
+platformy na przyczepie.
+Cenię pracę w interdyscyplinarnym zespole, w którym mechanik, elektronik i programista
+rozumieją wzajemne ograniczenia. W projekcie pojazdu autonomicznego decyzje dotyczące
+jednego podzespołu szybko wpływają na pozostałe, dlatego zależy mi na jasnych
+interfejsach i regularnej komunikacji.
+Chętnie spotkam się na rozmowie technicznej lub wykonam zadanie rekrutacyjne. Dziękuję
+za uwagę i pozostaję do dyspozycji.
+Z poważaniem
+Michał Zieliński

@@ -1,0 +1,18 @@
+Techmot Automotive
+OP I N IA
+02.11.2026 16:05
+Szanowni Państwo,
+jestem odpowiedzialna w naszej firmie za weryfikację obliczeń wytrzymałościowych i od kilku lat
+sprawdzam analizy przygotowywane przez zespół pana Nowickiego. Uważam, że powinnam
+podzielić się swoją perspektywą.
+Pan Krzysztof jest bardzo dobrym konstruktorem, ale nie specjalistą od MES – a z tego co wiem,
+w CV określa się jako ekspert w tej dziedzinie. Jego analizy są zwykle wykonywane na zbyt
+grubej siatce, bez sprawdzenia zbieżności, a warunki brzegowe bywają uproszczone w sposób
+zawyżający wyniki. W 2022 roku wspornik zaprojektowany na podstawie takiej analizy pękł na
+stanowisku zmęczeniowym po 40% założonej liczby cykli i konieczne było przeprojektowanie.
+Pan Krzysztof niechętnie przyjmuje uwagi w tym zakresie i kilkakrotnie próbował przekazywać
+projekty do klienta bez mojej akceptacji, tłumacząc się terminami. Moim zdaniem świetnie
+sprawdzi się przy konstrukcji, ale obliczenia powinien weryfikować ktoś inny.
+Z poważaniem, Monika Sałek
+dr inż. Monika Sałek
+Specjalista ds. obliczeń CAE (współpracowniczka)

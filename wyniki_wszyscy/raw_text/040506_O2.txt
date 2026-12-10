@@ -1,0 +1,20 @@
+opinia N. Dudek
+Od:
+Do:
+Data:
+Temat:
+Piotr Głowacki (inżynier testów, kolega ze stażu)
+rekrutacja-zespol@example.com
+2026-10-29 19:03
+opinia N. Dudek
+Dzień dobry,
+pracowałem z Natalią na stanowisku HIL przez prawie rok. Muszę napisać szczerze: Natalia świetnie
+komunikuje się z ludźmi, ale jej wiedza o sterowaniu jest głównie teoretyczna i symulacyjna. Nigdy nie stroiła
+regulatora na prawdziwym pojeździe – na stażu tylko uruchamiała gotowe scenariusze testowe, a regulatory
+LKA i ACC dostarczał zespół w Niemczech. Kiedy trzeba było dobrać nastawy PID dla prostego stanowiska z
+silnikiem, miała problem z podstawami i opierała się na metodzie prób i błędów.
+Drugą kwestią jest dostępność. Natalia w CV deklaruje dostępność w weekendy, ale u nas nigdy nie było jej
+na weekendowych testach na torze, zawsze tłumaczyła się innymi obowiązkami. Jej skrypty w Pythonie
+często wymagały poprawek.
+Lubię Natalię jako osobę, ale do roli inżyniera sterowania w pojeździe autonomicznym brakuje jej praktyki.
+Piotr

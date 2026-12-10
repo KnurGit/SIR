@@ -1,0 +1,33 @@
+K R Z Y S Z T O F J A N K O W S K I
+I N Ż Y N I E R E L E KT R O N I K / E M B E D D E D
+k.jankowski@example.com • +48 668 215 740 • Gliwice
+PROFIL
+Inżynier elektronik z 6-letnim doświadczeniem w projektowaniu płytek PCB i oprogramowaniu
+mikrokontrolerów STM32. Specjalizacja: sterowniki silników i zasilanie.
+DOŚWIADCZENIE
+2018 – 2021
+Inżynier elektronik, MotorTech Gliwice
+Projekt sterowników silników BLDC
+Firmware w C na STM32
+2021 – obecnie
+Starszy inżynier embedded, RoboPower
+Projekt PCB 6-warstwowych w Altium
+Magistrale CAN i SPI, protokoły komunikacji
+Uruchamianie prototypów i EMC
+WYKSZTAŁCENIE
+2013–2018
+Politechnika Śląska, Elektronika, mgr inż.
+DODATKOWO
+Angielski: B2
+Uprawnienia SEP
+UMIEJĘTNOŚCI
+STM32, C – poziom ekspercki
+Altuim Designer – dobry
+CAN, SPI, I2C
+FreeRTOSS
+Oscyloskop, analizator widma
+PROJEKTY
+Sterownik BLDC 48 V / 30 A
+Sprawność 97%, produkcja seryjna 500 szt.
+Moduł zasilania robota
+Zasilacz impulsowy 24 V / 10 A.

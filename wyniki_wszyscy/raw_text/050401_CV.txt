@@ -1,0 +1,59 @@
+CV
+Anna Kowalska
+Inżynier ROS / Systemów Percepcji i Nawigacji
+Lokalizacja, SLAM i nawigacja na pojeździe terenowym
+Wrocław · anna.kowalska@proton.me · +48 501 334 221
+PROFIL
+Inżynierka percepcji. Od 2019-03-01 robię lokalizację i nawigację tam, gdzie GPS na chwilę znika. Kod
+produkcyjny piszę w C++17. W review ten sam język nazywamy CPP, a w notatce dla osób spoza zespołu
+dopisuję C plus plus, żeby nikt nie zgadywał skrótu. Stos, na którym pracuję, to ROS, formalnie Robot
+Operating System, z DDS pod spodem.
+PRZEBIEG PRACY
+Starsza inżynierka percepcji, Helios Mobility
+03.2019 – obecnie · Wrocław
+• Węzły RROS2: sterownik LiDAR, filtr chmury punktów i lokalizacja Cartografer.
+• Narzędzia diagnostyczne do dryfu i resztek chmury piszę w Pytom i odpalam na Linuxx.
+• Poziom C++17: 5/5, kod produkcyjny bez wsparcia seniora.
+• Nav2 na platformie terenowej, w tym powrót na korytarz po celowym wyłączeniu GPS.
+Stażystka, potem inżynierka, LabRobot, Politechnika Wrocławska
+01.10.2017 – 28.02.2019 · Wrocław
+• Mostek między Gazebo a ROS i proste regulatory na łaziku uczelnianym.
+• Pierwsze rosbagi, odtwarzanie usterek z korytarza laboratorium.
+WYBRANE PROJEKTY
+Tor-4, lokalizacja bez GPS
+2024–2026
+• Dwa skanery i kamera, spójność TF przy gubionej synchronizacji na wyboju.
+• Kryterium zaliczenia: pojazd wraca na narysowany korytarz po wyłączeniu GPS.
+Pakiet filtracji chmury
+2023
+• Węzeł do odrzucania pyłu i deszczu, używany na dwóch platformach Helios.
+UMIEJĘTNOŚCI
+ROS 2 i DDS
+C++17
+Algorytmy SLAM i nawigacja
+5/5
+5/5
+5/5
+1
+Python 3
+Symulacja Gazebo
+Język angielski
+Język niemiecki
+WYKSZTAŁCENIE
+Magister, robotyka i automatyka
+Politechnika Wrocławska, wydział mechaniczny. Uczelnia techniczna.
+2018–2019, dyplom maj 2019
+Inżynier, robotyka i automatyka
+Politechnika Wrocławska
+2014–2018
+WARUNKI WSPÓŁPRACY
+• Status: zatrudniona. Okres wypowiedzenia: 30 dni.
+• Oczekiwania: 20 000–22 000 zł brutto. Umowa UoP, pełny etat.
+• Relokacja: tak. Paszport ważny. Poligon: do 30% czasu.
+• Prawo jazdy kat. B. Certyfikatu ISO 26262 nie mam. SEP: nie.
+• Model pracy: stacjonarna albo hybryda. Dojazd do 40 minut.
+2
+4/5
+4/5
+C1
+A2

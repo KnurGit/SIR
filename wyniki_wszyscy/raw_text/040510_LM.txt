@@ -1,0 +1,34 @@
+Zofia Michalak
+tel: 791 004 563 · zofia.michalak@example.com
+Lublin, 2 listopada 2026 r.
+Kandydatura: Inżynier symulacji
+Dzień dobry,
+chciałabym dołączyć do zespołu jako Inżynier symulacji. Studiuję informatykę na
+Politechnice Lubelskiej i od stycznia 2024 r. działam w dziale symulacji studenckiego
+koła pojazdów autonomicznych. Symulacja zawsze była dla mnie najciekawszym
+miejscem styku grafiki komputerowej, fizyki i robotyki – a w pojeździe autonomicznym
+jest po prostu niezbędna, bo pozwala przetestować tysiące sytuacji, których nie da się
+bezpiecznie odtworzyć na torze.
+W kole zbudowałam mapę toru i zestaw scenariuszy w CARLA, a także model bolidu w
+Gazebo z symulowanym LiDAR-em i kamerą. Najbardziej jestem dumna z systemu
+ciągłej integracji: każdy pull request do repozytorium autonomii uruchamia w
+kontenerach Dockera dwanaście scenariuszy w symulatorze i automatycznie zgłasza,
+czy pojazd nie wyjechał poza tor. Dzięki temu w poprzednim sezonie wyłapaliśmy kilka
+regresji, zanim trafiły na prawdziwy pojazd. Napisałam też generator torów, który z
+prostego pliku YAML tworzy świat symulacyjny – jest publiczny i korzysta z niego kilka
+innych zespołów.
+Doświadczenie z Unity, zdobyte na stażu w studiu gier, nauczyło mnie dbałości o
+wydajność i realizm wizualny. Uważam, że to cenne przy symulacji kamer i testowaniu
+algorytmów wizyjnych w różnych warunkach pogodowych i oświetleniowych.
+Wiem, że moją słabszą stroną jest fizyka symulacji – parametry tarcia, bezwładności czy
+modelu opon dobieram dotąd głównie eksperymentalnie i chciałabym nauczyć się tego
+od osób z działu dynamiki. Mogę poświęcić projektowi około 14 godzin w tygodniu, w
+trybie hybrydowym. Jestem dostępna w weekendy i chętnie pojadę na zawody.
+W zespole chciałabym zbudować podobny system testów symulacyjnych od początku
+sezonu, tak aby każda zmiana w planerze czy regulatorze była sprawdzana
+automatycznie. Mam też pomysł na bibliotekę scenariuszy brzegowych – np. zasłonięte
+stożki, oślepiające słońce czy nagłe pojawienie się przeszkody – które trudno odtworzyć
+w realnym świecie.
+Dziękuję za uwagę i zapraszam do kontaktu: +48791004563.
+Pozdrawiam serdecznie
+Zofia Michalak

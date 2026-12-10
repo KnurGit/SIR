@@ -1,0 +1,30 @@
+OPINIA / REFERENCJE ZAWODOWE
+Opinia po przeglądzie problemów projektu
+Osoba oceniana: Szymon Michalski
+Autor opinii: Kacper Stanisławski, współpracownik techniczny (fikcyjnie)
+Współpracowałem z Szymon Michalski przy projekcie „Dashboard gotowości zakładu”. W
+dokumentach aplikacyjnych pojawia się twierdzenie: „byłem dostępny na każde wdrożenie terenowe”.
+Muszę wyraźnie zgłosić zastrzeżenie: Nie był dostępny na każde wdrożenie. Z zapisów projektu, które
+pamiętam, wynika, że nie przyjechał na dwa zaplanowane weekendowe odbiory, a obecność zapewniał
+inny koordynator. Nie jest to wyłącznie nieistotna różnica stylistyczna. Kandydat przypisuje sobie przez
+ten opis odpowiedzialność, która powinna zostać rozdzielona między kilka osób. W rekrutacji na
+stanowisko związane z wdrożenia przemysłowe i Product Ownership warto znać faktyczny podział
+obowiązków.
+Mam również inne zastrzeżenia do sposobu prowadzenia pracy: ma ograniczoną dyspozycyjność do
+nagłych wyjazdów i unika części weekendowych dyżurów. Konkretnym przykładem sytuacji, w której to
+odczuliśmy, było to, że kilkakrotnie odwołał wizytę na obiekcie z krótkim wyprzedzeniem z powodów
+organizacyjnych. W rezultacie trzeba było doprecyzować część dokumentacji albo powtórzyć fragment
+procesu testowego. Moje uwagi nie wynikają z niechęci osobistej. Dotyczą tego, jak przedstawiany jest
+rzeczywisty wkład w decyzje techniczne i jakie skutki może to mieć dla kolejnego zespołu. Nie
+podważam wszystkich umiejętności wymienionych w CV, ale uważam, że nie należy traktować ich jako
+niezależnie potwierdzonych.
+Rekomenduję przeprowadzenie rozmowy o faktycznym autorstwie artefaktów, wersjach dokumentacji i
+odpowiedzialności za odbiór. Dobrym zadaniem byłoby poproszenie o przedstawienie konkretnego
+przypadku z „Plan testów weekendowych” oraz opisanie, co wykonano osobiście, a co wymagało
+pomocy współpracowników. Gdyby kandydat potrafił rzetelnie rozdzielić te elementy, moja ocena
+mogłaby być mniej krytyczna. Na obecnym etapie nie wystawiłbym bezwarunkowej rekomendacji na
+stanowisko wymagające samodzielnego podejmowania decyzji o wysokim znaczeniu dla produktu.
+Kacper Stanisławski, współpracownik techniczny (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

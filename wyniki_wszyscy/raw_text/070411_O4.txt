@@ -1,0 +1,28 @@
+Od:
+Karol Duda <karol.duda@nordwave.example>
+Do:
+rekrutacja@autonotech.example
+Data:
+22.10.2026 08:15
+Temat: piotrek - kilka slow
+Hej,
+Piotr poprosil mnie o kilka slow, wiec pisze. Testuje jego firmware od dwoch lat.
+Wydania od niego sa zazwyczaj stabilne, a jak zglosze blad, to szybko reaguje i
+dokladnie dopytuje o warunki.
+Czasem wypuszcza zmiany na ostatnia chwile przed release i wtedy mamy malo
+czasu na testy regresji. Rozmawialismy o tym i jest lepiej niz na poczatku.
+Pracuje glownie zdalnie, do biura przyjezdza raz, dwa razy w tygodniu. Na testy
+terenowe trackerow (jazdy samochodem z urzadzeniami) jezdzi rzadko, zwykle
+jedzie ktos z nas.
+Nie mam wiedzy o jego pracy przy PCB, bo to nie moj obszar.
+Generalnie spoko kolega, dobrze sie z nim wspolpracuje. Jakby co, moge pogadac
+na telefonie.
+Ze swojej strony dodam, ze Piotr pomogl nam zautomatyzowac czesc testow na
+stanowisku z PPK2, wiec testy poboru pradu robimy teraz w nocy automatycznie. To
+duza oszczednosc czasu dla calego zespolu QA. Jesli chodzi o komunikacje, Piotr
+czasem odpisuje na wiadomosci dopiero wieczorem, bo pracuje w trybie skupienia i
+wycisza komunikator. Pozdro, Karol.
+--
+Karol Duda
+QA / Test Engineer
+NordWave IoT

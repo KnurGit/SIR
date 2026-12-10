@@ -1,0 +1,25 @@
+Od:
+Do:
+Data:
+Temat:
+Igor Stępień <igor.stepien@example.com>
+rekrutacja@kestrel-dynamics.example.com
+29.10.2026 r.
+Re: Prośba o opinię – Dawid Pawlak
+Dzień dobry,
+byłem w tej samej drużynie co Dawid Pawlak w kole naukowym. Poproszono mnie o
+opinię, więc chciałbym sprostować kilka kwestii.
+Dawid nie był kapitanem drużyny – tę funkcję pełniła Magda Wrona, która zajmowała się
+też organizacją wyjazdów i finansów. Dawid odpowiadał za mechanikę „Grzmota” i
+rzeczywiście zrobił to bardzo dobrze. Natomiast całe oprogramowanie robota, łącznie z
+algorytmem wykrywania przeciwnika, napisałem ja. Dawid wgrywał gotowy kod i
+zmieniał parametry. Nie przypominam sobie, żeby pisał coś poważniejszego w C plus
+plus.
+Mam też zastrzeżenia do pracy zespołowej. Przy porażkach Dawid potrafił się
+zdenerwować i obwiniać innych, a kilka razy opuścił testy przed zawodami. Jest zdolnym
+konstruktorem, ale na stanowisko programistyczne bym go nie rekomendował. Wiem, że
+mieszka teraz w Cieszynie, więc dojazd może być dla niego problemem.
+Igor
+--
+Igor Stępień
+członek drużyny koła naukowego robotyki ATH

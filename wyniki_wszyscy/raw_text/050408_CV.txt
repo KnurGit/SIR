@@ -1,0 +1,45 @@
+CV
+Jakub Dąbrowski
+Inżynier Safety / ISO 26262
+Safety manager, hamulec, audyt dostawcy
+Bielsko-Biała · jakub.dabrowski@bremsys.pl · +48 603 900 214
+STANOWISKA
+Safety manager, BremSys
+2008-09-01 – obecnie · Bielsko-Biała
+• Safety case funkcji hamowania, odbiór z asesorem, podział ASIL na dostawcę.
+• Audyty procesu u dostawcy, ślad w Polarjon i w DOORSS.
+• Prowadzenie safety case „zwinne” od 2020, obok klasycznego podpisu na kamieniu milowym.
+ZAKRES
+ISO 26262
+Safety case
+Audyt dostawcy
+Angielski
+Niemiecki
+FMEA
+PROJEKTY INŻYNIERSKIE
+Hamulec, safety case
+2016–2026
+• Dwa audyty zaliczone, lista otwartych punktów zamykana przed bramką, nie po niej.
+Dekompozycja ASIL na dostawcę
+09.2008 – 2014
+• Pierwszy duży podział, jeszcze przy funkcji, którą dziś nazwalibyśmy skromniejszą.
+certyfikat, tak
+5/5
+5/5
+C1
+C1
+5/5
+WYKSZTAŁCENIE
+Magister, automatyka i robotyka
+Politechnika Śląska. Uczelnia techniczna.
+1998–2003
+PROFIL
+Jestem od safety case i od dostawcy, nie od slajdu o kulturze. Z ROS, zapisanym w umowie jako Robot
+Operating System, stykam się przy funkcji, która ma stan bezpieczny. Kodu w C++17 nie piszę. Czytam
+interfejs. W protokole CPP i C plus plus traktuję jako jedną rzecz i wymagam jednego właściciela.
+Certyfikat Scrum odnowiony i ważny.
+WARUNKI
+• Status: zatrudniony. Wypowiedzenie: 120 dni. Oczekiwania: 35–40 tys. zł brutto.
+• Relokacja: nie. Model: stacjonarny. Umowa: UoP, pełny etat. Dojazd: 25 minut.
+• Delegacje: do 30%. Paszport ważny. Poligon: nie jako kierowca. Prawo jazdy kat. B: tak.
+• Lata w automotive: 18. SEP: nie.

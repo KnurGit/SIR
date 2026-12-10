@@ -1,0 +1,30 @@
+OPINIA / REFERENCJE ZAWODOWE
+Zastrzeżenia dotyczące zakresu zadań
+Osoba oceniana: Ewa Kaczmarek
+Autor opinii: Robert Słota, współpracownik techniczny (fikcyjnie)
+Współpracowałem z Ewa Kaczmarek przy projekcie „Operator Console 2.0”. W dokumentach
+aplikacyjnych pojawia się twierdzenie: „samodzielnie przeprowadziłam wszystkie wywiady
+operatorskie”. Muszę wyraźnie zgłosić zastrzeżenie: Nie prowadziła wszystkich wywiadów. Z zapisów
+projektu, które pamiętam, wynika, że część rozmów realizowała osobna badaczka, a Ewa analizowała
+nagrania i wyniki ankiet. Nie jest to wyłącznie nieistotna różnica stylistyczna. Kandydatka przypisuje
+sobie przez ten opis odpowiedzialność, która powinna zostać rozdzielona między kilka osób. W
+rekrutacji na stanowisko związane z interakcję człowiek–robot warto znać faktyczny podział
+obowiązków.
+Mam również inne zastrzeżenia do sposobu prowadzenia pracy: niewystarczająco wcześnie
+konsultowała ograniczenia transmisji danych z zespołem embedded. Konkretnym przykładem sytuacji,
+w której to odczuliśmy, było to, że na etapie pierwszego wydania nie przewidziała czytelnego
+komunikatu przy braku łączności z robotem. W rezultacie trzeba było doprecyzować część
+dokumentacji albo powtórzyć fragment procesu testowego. Moje uwagi nie wynikają z niechęci
+osobistej. Dotyczą tego, jak przedstawiany jest rzeczywisty wkład w decyzje techniczne i jakie skutki
+może to mieć dla kolejnego zespołu. Nie podważam wszystkich umiejętności wymienionych w CV, ale
+uważam, że nie należy traktować ich jako niezależnie potwierdzonych.
+Rekomenduję przeprowadzenie rozmowy o faktycznym autorstwie artefaktów, wersjach dokumentacji i
+odpowiedzialności za odbiór. Dobrym zadaniem byłoby poproszenie o przedstawienie konkretnego
+przypadku z „Tryb serwisowy tabletu” oraz opisanie, co wykonano osobiście, a co wymagało pomocy
+współpracowników. Gdyby kandydatka potrafiła rzetelnie rozdzielić te elementy, moja ocena mogłaby
+być mniej krytyczna. Na obecnym etapie nie wystawiłbym bezwarunkowej rekomendacji na stanowisko
+wymagające samodzielnego podejmowania decyzji o wysokim znaczeniu dla produktu.
+Robert Słota, współpracownik techniczny (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

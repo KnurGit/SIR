@@ -1,0 +1,33 @@
+Katarzyna Lewandowska
+Konstruktor Mechanik / CAD
+Łódź · k.lewandowska@liniapodwozi.pl · +48 695 441 220
+Łódź, 20 października 2026
+Zespół projektowy
+platformy autonomicznej
+Aplikacja — konstruktorka mechanik / CAD, MES podwozia
+Szanowni Państwo,
+ubiegam się o rolę konstruktora mechanika / CAD, konkretnie od strony podwozia i liczenia, nie od strony
+obudowy elektroniki. W Linii Podwozi od 2018-10-15 robię MES ramy, punktów twardych i osłon. Chcę
+przejść tam, gdzie rama jest częścią pojazdu autonomicznego, a nie osobnym rysunkiem dokładanym do
+gotowej elektroniki.
+Z ludźmi od ROS rozmawiam o masie i o śladzie mocowania. W ich umowie stos nazywa się Robot
+Operating System. Ja nie piszę w C++17. Jak w mailu pojawi się CPP albo C plus plus, oddaję im geometrię
+i zostawiam kod. Mój model idzie w SolidWorkz, a starsze złożenia ramy trzymam jeszcze w Catiaa V5, bo
+tak dostałam archiwum od poprzedniego biura. Nie mieszam tych dwóch światów w jednym pliku bez
+zapisu, co jest źródłem.
+Projekt, który chcę pokazać, to rama mule z sezonu 2024. Po zmianie masy baterii punkty twarde
+przestały się zgadzać z tym, co było w pierwszym raporcie. Przeliczyłam je jeszcze raz, zmieniłam
+przekrój w miejscu, w którym spaw pękał na progach, i drugi prototyp tego pęknięcia już nie powtórzył.
+Osłona podłogi z aluminium była osobną decyzją: masa przeciwko przebiciu na żwirze. Nie lubię, gdy taki
+wynik jest zastępowany zdaniem „wygląda sztywno”.
+W CV mam gotowość do delegacji na 80% czasu i paszport ważny do 11.2028. Wyjazd do spawalni albo na
+pomiar jest u mnie normalną częścią liczenia, bo liczba bez pomiaru jest tylko liczbą. Angielski B2,
+niemiecki A2, prawo jazdy kategorii B. Nie mam SEP ani certyfikatu ISO 26262. Szukam UoP, pełny etat,
+hybryda, 16–19 tys. zł brutto, wypowiedzenie miesiąc. Łódź może zostać bazą, relokacja tylko jeśli pomiar
+naprawdę tego wymaga.
+Narazie nie chcę roli handlowej. To było wyjontkowo jasne już przy osłonie: albo jest raport, albo nie ma
+decyzji. Chcę, żeby moja analiza wytrzymalosciowa i obciazenia były czytane razem z modelem, a
+rozwiazanie dało się powtórzyć na drugim egzemplarzu. Numer bez spacji, gdyby ktoś wpisywał do
+centrali: 48695441220.
+Z poważaniem
+Katarzyna Lewandowska

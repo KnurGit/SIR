@@ -1,0 +1,80 @@
+Karolina Wilk
+Inżynier Percepcji i Wizji Maszynowej
+Gdańsk | ur. 1991 | kandydat11@example.com | tel. 000 040 211
+Obszar zainteresowań
+W UGV chcę odpowiadać za spójność danych
+wejściowych i monitorowanie jakości lokalizacji. Mam
+doświadczenie w rozmowach z konstruktorami o
+sztywności mocowań oraz z integratorami o
+synchronizacji czasu. Fuzja sensoryczna: poziom
+ekspercki 5/5.
+Przykład pracy badawczej
+W systemie PortMap przygotowałam procedurę
+kontroli kalibracji przed przejazdem. Analizowałam
+opóźnienia czasowe oraz odchylenia transformacji po
+wymianie mocowania. Raport rozdzielał wpływ błędu
+geometrycznego od przesunięcia czasowego, dzięki
+czemu zespół nie stroił algorytmu na uszkodzonych
+danych.
+Kariera
+01/2016 - teraz | Fuzja Portowa | senior. Prowadzę
+kalibrację i ocenę zgodności pomiarów z kamer, IMU
+i lidaru. Wcześniej rozwijałam lokalizację dla platform
+poruszających się przy dużych konstrukcjach
+metalowych.
+2015.03 - 12/2015 | Mapa Sensor | poprzedni etap
+praktyki zawodowej. Zadania pomocnicze przy
+dokumentacji i uruchomieniach. Łączny staż
+obejmuje także wcześniejsze stanowiska: 10 lat, w
+tym 7 w robotyce.
+Edukacja akademicka
+Politechnika Gdańska | doktor, automatyka i robotyka
+| 2010-2015; doktorat 2020. Studia ukończone;
+średnia 4.4. Doktorat dotyczył estymacji położenia
+przy okresowej utracie obserwacji. Badania
+obejmowały porównanie metod na nagraniach z kilku
+sesji pomiarowych.
+Języki robocze
+polski: ojczysty; angielski: C1; niemiecki: B1
+Kompetencje algorytmiczne
+Wizja maszynowa 5/5
+Python 4/5
+fuzja sensoryczna 5/5
+SLAM 4/5
+C++ 4/5
+ROS 2 4/5
+Linux 4/5
+sterowanie 3/5
+embedded 2/5. Narzędzia używane w projektach:
+OpenVC. CAD: SolidWorks, poziom 2/5
+PCB: brak. Metody safety: FMEA, STPA.
+Szkolenia i uprawnienia
+ISO 26262: szkolenie wewnętrzne; ISTQB: brak;
+IPC-A-610: nie. Prawo jazdy: B; SEP: brak; UAV: A2;
+aktualny kurs pierwszej pomocy: tak.
+Dorobek naukowo-techniczny
+Wdrożenia produkcyjne: 4; publikacje: 6; patenty: 1;
+open source: regularny. Największy zespół: 11 osób.
+Domeny: logistyka / AMR, rolnictwo precyzyjne.
+Doświadczenie poligonowe: tak. Portfolio:
+https://example.com/portfolio/040211.
+Warunki współpracy
+Preferowana współpraca: umowa o pracę;
+oczekiwania 23000 PLN brutto miesięcznie. Wymiar
+1/1; model hybrydowy. Dostępność od 01.12.2026,
+okres wypowiedzenia 2 tygodnie. Wyjazdy krajowe:
+do 7 dni w miesiącu. Relokacja: nie. Własny
+samochód: tak; ważny paszport: tak. Praca zmianowa:
+nie; dyżury weekendowe: nie; nadgodziny:
+okazjonalnie.
+Praca z aparaturą
+Deklaracja warunków pracy: aktualne badania
+medycyny pracy; praca w terenie możliwa.
+Ograniczenia ruchowe: brak; prawidłowe
+rozróżnianie barw: tak. Choroba lokomocyjna: brak.
+Maksymalny dźwigany ciężar: 15 kg. Lęk wysokości:
+nie; klaustrofobia: nie; nadwrażliwość na hałas: nie.
+Dopuszczenie do pracy na wysokości: nie; alergie
+środowiskowe: brak deklarowanych.
+ID 040211 | CV | dane syntetyczne do ćwiczenia
+1

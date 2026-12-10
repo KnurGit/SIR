@@ -1,0 +1,20 @@
+Szymon B. - opinia
+Od:
+Do:
+Data:
+Temat:
+Konrad Słowik (kapitan drużyny zawodniczej, Koło BSP „Jastrząb”)
+rekrutacja-zespol@example.com
+2026-10-31 13:37
+Szymon B. - opinia
+Dzień dobry,
+chcę sprostować kilka informacji, które Szymon podaje o swoich osiągnięciach w zawodach. Szymon
+pojechał z nami na zawody tylko raz, w 2024 roku, i nasza drużyna zajęła wtedy 9. miejsce w klasyfikacji
+ogólnej. Żadnego 2. miejsca w konkurencji nawigacyjnej nie było – w tamtej konkurencji byliśmy szóści. Na
+dwa pozostałe wyjazdy Szymon się zapisał, ale ostatecznie nie pojechał.
+Jeśli chodzi o EKF2, Szymon zmieniał parametry w PX4 głównie według poradników z forum i często nie
+potrafił wyjaśnić, dlaczego dana zmiana coś poprawiła. Podczas jednego z lotów testowych źle ustawione
+parametry fuzji GPS spowodowały utratę drona, a analizę logów musiał zrobić ktoś inny.
+Szymon jest miłym kolegą, ale pod presją się gubi i zdarza mu się przesadzać w opisie własnych dokonań.
+Do odpowiedzialnej roli w lokalizacji pojazdu autonomicznego w mojej opinii nie jest gotowy.
+Pozdrawiam, Konrad

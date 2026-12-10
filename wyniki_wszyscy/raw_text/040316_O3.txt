@@ -1,0 +1,20 @@
+Od: Sylwia Nowek <s.nowek@autoelectronics.pl>
+Do: rekrutacja@roverdynamics.pl
+Data: 3 listopada 2026
+Temat: opinia o D. Kołodzieju
+Dzień dobry,
+pracuję z Damianem przy stanowisku HIL od ponad roku. Przesyłam swoją opinię.
+Damian jest sympatycznym i pracowitym kolegą, ale jego kompetencje w obszarze HIL i SIL są na razie bardzo
+podstawowe. Wykonuje gotowe sekwencje testowe, natomiast nie potrafi samodzielnie przygotować przypadku
+testowego na podstawie wymagań ani zmodyfikować modelu na stanowisku. Testów SIL w naszej firmie w ogóle
+nie prowadzimy, więc nie wiem, skąd to w jego CV. Kilka razy pomylił wersje oprogramowania flashowanego na
+sterownik, przez co cała sesja testów była do powtórzenia.
+Zauważyłam też, że w sytuacjach stresowych, np. gdy test kończy się błędem tuż przed wydaniem, Damian się
+blokuje i czeka, aż ktoś inny przejmie problem. Unika również wyjazdów do klienta na testy w pojeździe – w ciągu
+roku nie pojechał ani razu, choć była taka możliwość.
+Myślę, że może być dobrym testerem stanowiskowym, ale do pracy na poligonie w pojeździe testowym mam
+wątpliwości.
+Sylwia Nowek
+--
+Sylwia Nowek
+Starszy inżynier HIL, AutoElectronics Kielce

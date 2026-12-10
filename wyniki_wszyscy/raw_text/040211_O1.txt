@@ -1,0 +1,32 @@
+UGV
+Autor
+Marta Sarna
+kierowniczka prac
+Gdańsk, 10
+listopada 2026 r.
+Rekomendacja zawodowa
+Karolina Wilk
+Osoba, której dotyczy rekomendacja: Karolina Wilk. Współpraca obejmowała
+prace zespołu Fuzja Portowa. Znam zakres obowiązków kandydatki z
+przeglądów i odbiorów, a poniższa opinia dotyczy zakończonego etapu
+projektu. Karolina zauważyła, że błąd mapy zależy od przyspieszenia
+platformy. Nie uznała go od razu za problem modelu; sprawdziła czas i
+mechanikę sensora. Przygotowała eksperyment pozwalający rozdzielić obie
+hipotezy.
+W opisie projektu kandydat podaje: „W systemie PortMap przygotowałam
+procedurę kontroli kalibracji przed przejazdem. Analizowałam opóźnienia
+czasowe oraz odchylenia transformacji po wymianie mocowania. Raport
+rozdzielał wpływ błędu geometrycznego od przesunięcia czasowego, dzięki
+czemu zespół nie stroił algorytmu na uszkodzonych danych.”. Zwracam
+uwagę na powiązanie wykonanej pracy z możliwością sprawdzenia jej przez
+kolejną osobę. W zespole budującym pojazd liczy się również to, czy rezultat
+można przekazać do integracji i opisać jego ograniczenia.
+Moja rekomendacja dotyczy przede wszystkim rzetelnego przekazywania
+wyników i umiejętności współpracy przy zmianie projektu. Osoba
+otrzymująca zadanie powinna znać kontekst oraz kryterium zakończenia. W
+obserwowanym przeze mnie etapie kandydat pomagał właśnie w takim
+doprecyzowaniu, co uważam za przydatne w zespole UGV.
+Marta Sarna
+kierowniczka prac
+040211 | Materiał syntetyczny do ćwiczenia SIR
+1

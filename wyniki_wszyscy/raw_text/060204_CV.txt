@@ -1,0 +1,63 @@
+ALEKSANDRA
+NOWICKA
+Inżynier elektronik · PCB ·
+systemy zasilania
+KONTAKT
+a.nowicka@example.com · +48 698 765 432 · Warszawa
+PROFIL
+WYKSZTAŁCENIE
+DOŚWIADCZENIE
+ZAWODOWE
+PROJEKTY
+Inżynier elektronik, studentka I roku studiów magisterskich. Projektuję płytki drukowane
+(PCB) w Altium Designer i Kikad, buduję systemy zasilania i sterowania dla robotów
+mobilnych. Projektuję płytki drukowane (PCB) w Altium Designer i Kikad, buduję systemy
+zasilania i sterowania dla robotów mobilnych. 1,8 roku doświadczenia zawodowego,
+członek sekcji elektroniki w ERC 2025
+Politechnika Warszawska, Wydział Elektroniki i Technik
+Informacyjnych – studia II stopnia, Elektronika, 02.2026 –
+obecnie (planowane ukończenie 09.2027)
+Politechnika Warszawska – studia I stopnia (inżynier),
+Elektronika, 10.2022 – 02.2026. Praca inżynierska:
+„Przetwornica obniżająca 48 V/12 V dla robota mobilnego”,
+ocena 5,0
+Junior inżynier elektronik (umowa zlecenie, ok. 15 h/tydz.) –
+VoltEdge Sp. z o.o., Warszawa, od 02.2025. Projektowanie
+PCB (2–4 warstwy), prototypowanie, uruchamianie płytek,
+lutowanie SMD (hot air), testy w laboratorium (oscyloskop,
+zasilacz laboratoryjny).
+Praktykantka – Mikrotech Sp. z o.o., Warszawa, 07.2024 –
+wrzesień 2024. Montaż i testy płytek, dokumentacja
+produkcyjna (Gerber, BOM).
+Sekcja elektroniki, Koło Naukowe Robotyki Mobilnej „Polaris
+PW”, 10.2023 – obecnie. Łazik Polaris-2, ERC 2025 (13.
+miejsce).
+→
+rnoduł zasilania łazika (24 V 12 V / 5 V, zabezpieczenia,
+pomiar prądu): odpowiedzialna za cały zasilacz łazika, od
+schematu po uruchomienie.
+Sterownik silników BLDC: płytka 4-warstwowa, Altium, STM-
+32 + CAN.
+Płytka rozdzielcza zasilania (PDB) łazika.
+→
+Przetwornica buck 48 V 12 V (praca inżynierska),
+sprawność 94%.
+UMIEJĘTNOŚCI
+CERTYFIKATY I
+SZKOLENIA
+Altium Designer – zaawansowany
+Kikad – dobrze
+LTspice – dobrze
+STM-32, C (embedded) – bardzo dobrze
+ESP32, Arduino; I2C, SPI, CAN, UART
+Python – podstawy, ROS – podstawy
+Lutowanie SMD, laminat FR4, uruchamianie płytek
+IPC J-STD-001 / IPC-A-610, certyfikat lutowania, 05.2025,
+ważny do 2027-05
+Świadectwo kwalifikacyjne SEP, grupa E1 (eksploatacja, do 1
+kV), 15.11.2024, ważne do 11.2029
+Szkolenie BHP, 6 października 2025, ważne do 10.2028
+Kurs pierwszej pomocy, PCK, 2023
+Języki angielski B2+, polski – ojczysty
+Dyspozycyjność i warunki ok. 20 godz. tygodniowo, tryb hybrydowy, 3 dni w tygodniu w laboratorium. Oczekiwania: 45
+zł/h brutto, umowa zlecenie. Prawo jazdy kat. B.

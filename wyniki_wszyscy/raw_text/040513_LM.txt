@@ -1,0 +1,31 @@
+Jakub Malinowski
++48 666 902 115 · jakub.malinowski@example.com · ur. 22.01.2002
+Rzeszów, 4.11.2026
+Aplikacja na stanowisko: Inżynier lokalizacji i mapowania
+Szanowni Państwo,
+chciałbym zgłosić swoją kandydaturę na stanowisko Inżyniera lokalizacji i mapowania.
+Problem „gdzie jestem i co jest wokół mnie” to dla mnie najciekawsze zagadnienie w
+całej robotyce mobilnej – bez dobrej lokalizacji nawet najlepszy planer i regulator są
+bezużyteczne. Od 2023 roku rozwijam moduł lokalizacji w kole „Autonomia Racing”, a
+od 2025 roku jestem kapitanem całego zespołu.
+Najważniejszym moim osiągnięciem jest EKF-SLAM działający na mapie stożków, który
+stał się tematem mojej pracy inżynierskiej. Algorytm łączy detekcje stożków z LiDAR-u i
+kamery z danymi z IMU, GNSS RTK i odometrii kół. Na torze o długości 400 m osiągamy
+błąd lokalizacji poniżej 15 cm przy częstotliwości 30 Hz. Dzięki temu w sezonie 2025
+zajęliśmy 2. miejsce w konkurencji trackdrive. Wyniki porównania kilku metod SLAM
+opublikowałem na konferencji studenckiej.
+Na stażu w firmie Geomatix Robotics zajmowałem się kalibracją zewnętrzną LiDAR–IMU
+oraz testowałem gotowe rozwiązania takie jak Cartographer i KISS-ICP. Nauczyłem się
+tam, jak ważna jest dokładna kalibracja i synchronizacja czasowa czujników – często to
+one, a nie sam algorytm, decydują o jakości mapy. Napisałem też narzędzie do
+kalibracji LiDAR–kamera, które udostępniłem jako open source.
+Na co dzień programuję w C++ i Pythonie, pracuję w ROS 2 i na Linuksie. Jako kapitan
+nauczyłem się też organizować pracę zespołu, ustalać priorytety i rozmawiać z
+partnerami. Wiem jednak, że rola kapitana zabierała mi czas na rozwój techniczny,
+dlatego teraz chciałbym w pełni skupić się na lokalizacji.
+Mogę poświęcić projektowi ok. 16 godzin tygodniowo, jestem dostępny w weekendy i
+chętnie jeżdżę na zawody – mam prawo jazdy i własny samochód. W czasie sesji moja
+dostępność będzie mniejsza.
+Będę wdzięczny za zaproszenie na rozmowę. Kontakt: 666902115.
+Z poważaniem,
+Jakub Malinowski

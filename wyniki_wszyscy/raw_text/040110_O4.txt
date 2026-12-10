@@ -1,0 +1,23 @@
+Opinia o pracy Aleksandry Pawlak
+Lublin, 5 listopada 2026
+Od marca 2025 roku jestem w MetroLogic opiekunką Aleksandry Pawlak.
+Przydzielam jej zadania przy modułach pomiarowyh na ESP32, przeglądam jej kod i
+odpowiadam na pytania, więc mam dobry obraz tego, jak pracuje.
+Kod, który Aleksandra oddaje, w dużej części składa się z przykładów do ESP-IDF
+udostępnianyh przez Espressif. To samo w sobie nie byłoby problemem, gdyby
+rozumiała, co w tych przykładach się dzieje. Przy pierwszym module zrobiła trzy
+zadania FreRTOS o identycznym priorytecie, a dane przekazywała między nimi przez
+zmienne globalne, bez kolejki i bez żadnej ochrony. Moduł co kilka godzin resetował
+się na watchdogu. Zapytana, dlaczego zadanie wysyłające przez MQTT ma ten sam
+priorytet co odczyt czujnika, odpowiedziała, że tak było w przykładzie.
+Podobnie z przerwaniami: w obsludze przerwania od czujnika wywolala funkcje
+blokujaca, przeniesiona z przykladu dla zwyklego zadania. Wyjasnilam jej roznice
+miedzy funkcjami z koncowka FromISR a zwyklymi i omowilysmy kolejki, semafory i
+priorytety. Kilka tygodni pozniej w kolejnym module pojawil sie ten sam schemat.
+Obecnie kazda jej zmiane dotyczaca zadan i synchronizacji sprawdzam przed
+wlaczeniem do glownej galezi. Aleksandra szybko sklada dzialajacy prototyp, ale do
+samodzielnego pisania oprogramowania pod RTOS jest jej jeszcze daleko.
+Kamila Jaworska
+Starsza programistka systemów wbudowanych
+MetroLogic Sp. z o.o.
+ul. Diamentowa 7, 20-447 Lublin

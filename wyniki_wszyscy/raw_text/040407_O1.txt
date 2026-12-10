@@ -1,0 +1,12 @@
+OPINIA O KANDYDACIE
+Dotyczy: Tomasz Zieliński
+Data: 2026-11-12
+Tomasz jest naszym najbardziej doświadczonym inżynierem testów terenowych. Potrafi
+zorganizować wyjazd w taki sposób, że nic nie zostaje zapomniane, a dane są kompletne i dobrze
+opisane. Jego raporty z testów są wzorem dla reszty zespołu. W trudnych sytuacjach zachowuje
+spokój i szybko podejmuje decyzje. Dobrze dogaduje się z programistami i konstruktorami,
+których potrafi zmotywować do poprawek. Jest odporny na stres i zmęczenie, a w terenie nigdy
+nie narzekał. Rekomenduję go z pełnym przekonaniem do pracy na stanowisku integratora i
+testera poligonowego.
+Z poważaniem,
+mgr inż. Hubert Sowa, kierownik testów w DroneField

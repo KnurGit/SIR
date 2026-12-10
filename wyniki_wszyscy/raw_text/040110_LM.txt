@@ -1,0 +1,47 @@
+Aleksandra Pawlak
+aleksandra.pawlak@example.net
+0048 511 000 110
+Lublin
+12 listopada 2026
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Aplikacja na stanowisko młodszego inżyniera embedded /
+firmware
+Dzień dobry,
+Chciałabym aplikować na stanowisko młodszego inżyniera embedded
+w zespole, który buduje autonomicznego robota rolniczego.
+Elektroniką bawię się od liceum, a od marca 2025 roku pracuję
+zawodowo jako młodsza programistka w MetroLogic w Lublinie.
+Robot , który sam jeździ po polu, to dokładnie taki projekt, przy
+którym chciałabym się dalej rozwijać.
+W MetroLogic programuje moduly pomiarowe na ESP32 w C++ i
+ESP-IDF. Kazdy modul dziala na FreeRTOS: osobne zadania
+zbieraja dane z czujnikow, przetwarzaja je i wysylaja przez MQTT na
+serwer. Napisalam sterowniki do kilku czujnikow na I2C i SPI, a
+moduly testuje na plytce prototypowej. Zeby szybciej sprawdzac, co
+sie dzieje na urzadzeniu, zrobilam tez pare prostych narzedzi
+diagnostycznych w Pythonie, z ktorych korzystaja teraz rowniez
+koledzy z zespolu.
+Bardzo dużo nauczyłam się na własnych projektah. Zbudowałam
+stację pogodową na swojej płytce z ESP32 i czujnikiem BME280,
+która wysyła dane przez MQTT do Grafany i działa u mnie na
+balkonie od dwóch lat. Z kolegami ze studiów zrobiliśmy robota sumo
+na STM32 z czujnikami odległości i regulatorem regulator PID, z
+którym zajęliśmy drugie miejsce w zawodach regionalnych. Płytki
+projektuję w KiCadzie, na razie proste, ale wszystkie zlutowałam
+sama. Kod moich projektów jest na GitHubie.
+Wiem, że robot rolniczy to dużo większa skala niż to, co robiłam do
+tej pory. Teraz uczę się STM 32 i dokładniej FreeRTSO, a CAN znam
+na razie z teorii, więc chętnie nadrobię to w praktyce. Studiuję
+zaocznie informatykę na Politechnice Lubelskiej, więc mogę
+pracować na pełen etat.
+Najbardziej ciekawi mnie, jak wygląda oprogramowanie
+sterowników, które muszą działać w polu, w kurzu i deszczu, a nie
+na biurku przy laptopie. Dużo jeżdżę rowerem po wsiach pod
+Lublinem i widzę, ile tam jest pracy w polu, więc maszyna która
+przejmie jej część, ma dla mnie sens.
+W załączniku przesyłam CV. Bardzo hętnie przyjdę na rozmowę,
+mogę też przynieść stację pogodową i robota sumo i pokazać je na
+żywo.
+Pozdrawiam serdecznie,
+Aleksandra Pawlak

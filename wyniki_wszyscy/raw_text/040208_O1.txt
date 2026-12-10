@@ -1,0 +1,26 @@
+Katowice, 10 listopada 2026 r.
+Rekomendacja zawodowa
+Hubert Sowa
+Marta Górka / kierowniczka prac
+Osoba, której dotyczy rekomendacja: Hubert Sowa. Współpraca obejmowała prace
+zespołu Sterownik Delta. Znam zakres obowiązków kandydata z przeglądów i odbiorów,
+a poniższa opinia dotyczy zakończonego etapu projektu. Hubert nie ograniczył analizy
+do ostatniej zmiany kodu. Zestawił logi, pomiary oscyloskopu i historię zasilania, a
+następnie odtworzył warunek restartu. Raport zawierał także hipotezy odrzucone
+podczas pomiarów.
+W opisie projektu kandydat podaje: „Dla modułu Brama-CAN zbudowałem
+buforowanie komunikatów i pomiar obciążenia magistrali. Testy obejmowały opóźnione
+odpowiedzi oraz odłączanie wybranych urządzeń. Wprowadziłem rozdzielenie danych
+pomiarowych od komunikatów diagnostycznych, co uprościło analizę logów z pojazdu.”.
+Zwracam uwagę na powiązanie wykonanej pracy z możliwością sprawdzenia jej przez
+kolejną osobę. W zespole budującym pojazd liczy się również to, czy rezultat można
+przekazać do integracji i opisać jego ograniczenia.
+Moja rekomendacja dotyczy przede wszystkim rzetelnego przekazywania wyników i
+umiejętności współpracy przy zmianie projektu. Osoba otrzymująca zadanie powinna
+znać kontekst oraz kryterium zakończenia. W obserwowanym przeze mnie etapie
+kandydat pomagał właśnie w takim doprecyzowaniu, co uważam za przydatne w zespole
+UGV.
+Marta Górka
+kierowniczka prac
+040208 | Materiał syntetyczny do ćwiczenia SIR
+1

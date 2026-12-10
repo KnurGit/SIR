@@ -1,0 +1,33 @@
+NOTATKA SŁUŻBOWA
+Dotyczy: opinia o pracowniku/kandydacie Agnieszka Kowalczyk
+Od: Mariusz Cieślak
+Data: 3 listopada 2026
+Opinia dotyczy osoby: Agnieszka Kowalczyk, ktora w okresie od 2025-07 do teraz
+pracowala w firmie Mielec Robotics. Moja rola w tamtym czasie: koordynator testow.
+Mam wyrobione zdanie o pracy tej osoby, choc nie wszystkie obszary obserwowalem w
+rownym stopniu, dlatego prosze traktowac ja jako opinie czastkowa.
+Zadania powierzone jej w projekcie „Pipeline CI dla pakietow ROS 2 Humble”
+(budowanie w Docker, testy gtest i pyetst oraz automatyczne raporty pokrycia kodu)
+byly wykonywane na poziomie zgodnym z oczekiwaniami. Nie byly to jednak zadania
+wymagajace rozwiazan wykraczajacych poza przyjete standardy, wiec trudno mi ocenic,
+jak ona poradzilaby sobie z problemem nietypowym
+W dokumentach aplikacyjnych Agnieszka wskazuje ze kierowala projektem „Wezly
+sterujace platforma AMR”. W mojej ocenie byla to rola wykonawcy wybranych zadan, a
+decyzje organizacyjne podejmowal kierownik projektu. Moglo tu dojsc do
+nieporozumienia w nazewnictwie rol, ale chcialem to wyraznie zaznaczyc
+Do mocnych stron zaliczyłbym to że Agnieszka dobrze reaguje na informację zwrotną i
+wprowadza poprawki od razu. Z drugiej strony często oczekuje szczegółowych
+instrukcji i zwleka z samodzielnymi decyzjami. W okresie największego obciążenia
+zespołu Agnieszka wywiązała się z powierzonych zadań, jednak nie zgłaszała się na
+ochotnika do dodatkowych prac.
+Łączny staż zawodowy tej osoby oceniam na 5 lat, choć w dokumentach może to
+wyglądać nieco inaczej. Wydaje mi się też że Agnieszka sprawdza się lepiej w
+obszarze: Inżynier danych i symulacji niż w roli: Inżynier ROS-2 i oprogramowania,
+co warto wziąć pod uwagę.
+Nie mam podstaw, by jednoznacznie polecic lub odradzic te osobe. Wiele zalezy od
+zespolu i zakresu obowiazkow: przy jasno okreslonych zadaniach Agnieszka sprawdzi
+sie dobrze, przy wiekszej autonomii potrzebny bedzie nadzor. Opinie wystawiam 3
+listopada 2026 na prosbe zainteresowanej. Kontakt: 0048596269322.
+Mariusz Cieślak
+koordynator testów
+tel. 0048596269322

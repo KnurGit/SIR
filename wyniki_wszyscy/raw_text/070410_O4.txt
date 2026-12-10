@@ -1,0 +1,28 @@
+Od:
+Do:
+Data:
+Temat:
+Aleksandra Tomaszewska <a.tomaszewska@deftech.example>
+rekrutacja@autonotech.example
+22 X 2026
+Re: Re: referencje
+Dzień dobry,
+w nawiązaniu do prośby przekazuję informacje z perspektywy działu jakości. Pan Damian
+przygotowuje raporty z testów, które przechodzą przez nasz dział przed wysłaniem do
+zamawiającego.
+Raporty są kompletne pod względem formalnym, natomiast analiza danych bywa ograniczona
+do zestawienia wyników bez głębszej interpretacji – tę zwykle uzupełniają inżynierowie
+sterowania. Skrypty do przetwarzania danych są wspólne dla całego zespołu.
+Terminy przekazywania raportów są dotrzymywane. Pan Damian reaguje na uwagi i poprawia
+dokumenty bez zbędnej zwłoki.
+Nie mamy uwag dotyczących przestrzegania procedur jakościowych w trakcie testów.
+Pozdrawiam serdecznie i pozostaję do dyspozycji w razie pytań.
+Chciałabym dodać, że Pan Damian jest osobą uprzejmą i konkretną w kontaktach z działem
+jakości. Nie zawsze jednak zgadza się z naszymi uwagami dotyczącymi formy raportów i
+potrzebuje wtedy dodatkowych wyjaśnień, z czego wynikają wymagania zamawiającego. W
+2025 roku uczestniczył w szkoleniu z zarządzania niezgodnościami, organizowanym przez nasz
+dział.
+--
+Aleksandra Tomaszewska
+Specjalista ds. jakości
+DefTech Robotics

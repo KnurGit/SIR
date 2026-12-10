@@ -1,0 +1,14 @@
+Pisze to jako ktoś, kto razem z Kasią siedział w kole przez dwa sezony. Zacznę od
+plusów, bo jest ich sporo: zna się na CAD-zie, ogarnia SolidWorksa lepiej niż reszta z
+nas i potrafi zrobić model tak, że warsztat nie ma pytań.
+Ale jest też druga strona. Kasia ma tendencję do perfekcjonizmu, który realnie blokuje
+zespół. Potrafiła trzy tygodnie poprawiać mocowanie silnika, którego nikt poza nią by
+nie zauważył, a w tym czasie elektronicy czekali na gotową obudowę. Przy ERC 2026
+zamówienie części do manipulatora wyszło dopiero na dwa tygodnie przed zawodami,
+bo zmieniała wymiary jeszcze po zatwierdzeniu projektu. Musieliśmy płacić za
+ekspresową dostawę i nocami składać wszystko na ostatnią chwilę.
+Do tego komunikacja bywa słaba. Jak coś zmieniła w modelu, to często
+dowiadywaliśmy się o tym dopiero przy montażu. Nie jest to zła wola, raczej brak
+nawyku informowania. Przy pracy w większym zespole musi to poprawić, bo inaczej
+ktoś znowu będzie wiercił dodatkowe otwory w ostatniej chwili.
+Kamil Nowak, kolega z koła (sekcja elektroniki), 03.11.2026

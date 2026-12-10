@@ -1,0 +1,22 @@
+MetroLogic Sp. z o.o.
+Lublin, 9 listopada 2026
+Opinia o Aleksandrze Pawlak
+Jestem kierownikiem projektu w MetroLogic, prowadze wdrozenia modulow po‐
+miarowych u klientow, glownie w zakladach przemyslowych i w jednej oczyszczalni
+sciekow. Ola pracuje przy moich projektach od poltora roku, wiec to zwykle ja sprzatam
+po jej pospiechu.
+Ola pracuje szybko, czasem za szybko. Typowa sytuacja: zadanie zrobione w je‐
+den dzień, wrzucone do repozytorium, a potem wychodzi, że nikt tego nie uruchomił na
+płytce. W marcu tego roku do klienta pojechała partia modułów z błędnym współczyn‐
+nikiem kalibracji czujnika ciśnienia, bo poprawkę wpisała w jednym pliku konfigura‐
+cyjnym, a w drugim już nie. Musieliśmy jehać na miejsce i przeprogramować dwana‐
+ście urządzeń. Innym razem przez źle wpisany adres I2C moduł przez tydzień wysyłał
+same zera, a w opisie zmiany stało, że wszystko przetestowane.
+Drugi temat to angielski. Noty katalogowe czujników są po angielsku i przy
+dłurzszych tekstach Ola ma z nimi wyraźny kłopot. Parę razy ustawiła rejestr czujnika
+niezgodnie z notą, bo źle zrozumiała opis trybu pracy. Na spotkaniach z dostawcą z Nie‐
+miec woli się nie odzywać.
+Żeby było jasne, to nie jest zła wola. Jak się jej coś wytknie od razu poprawia,
+tylko następnym razem znowu się spieszy.
+Bartosz Filipek
+Kierownik projektu

@@ -1,0 +1,21 @@
+Od: Szymon Bury <szymon.bury.dev@gmail.com>
+Do: rekrutacja@roverdynamics.pl
+Data: 5 listopada 2026
+Temat: Re: Oliwia Kaczmarek – opinia
+Dzień dobry,
+robiłem z Oliwią dwa projekty zespołowe na studiach, w tym projekt rozpoznawania emocji z twarzy.
+Postaram się być rzeczowy.
+Oliwia świetnie organizuje pracę i pilnuje dokumentacji, ale w części technicznej nie zawsze była
+samodzielna. W projekcie rozpoznawania emocji model w Keras napisał w większości kolega z zespołu,
+Oliwia odpowiadała za raport i prezentację. Gdy prowadzący zapytał o dobór funkcji straty i przyczyny
+przeuczenia, nie potrafiła tego wyjaśnić.
+Miałem też wrażenie, że w stresujących sytuacjach – np. tuż przed oddaniem projektu, gdy coś nie działało
+– bardzo się denerwowała i wycofywała z pracy, zostawiając problem innym. W kodzie często kopiowała
+gotowe rozwiązania z internetu bez zrozumienia, co później utrudniało debugowanie.
+Piszę to nie po to, żeby jej zaszkodzić – jest sympatyczną osobą i mogła się od tamtego czasu dużo
+nauczyć. Ale stwierdzenie, że zna deep learning na poziomie zaawansowanym, uważam za mocno
+przesadzone.
+Pozdrawiam, Szymon Bury
+--
+Szymon Bury
+członek zespołu projektowego na studiach, Politechnika Rzeszowska (absolwent)

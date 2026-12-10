@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+Rafał Nowicki <rafal.nowicki@example.com>
+rekrutacja@kestrel-dynamics.example.com
+29.10.2026 r.
+Re: Prośba o opinię – Tomasz Kaczmarek
+Dzień dobry,
+zgodnie z prośbą przesyłam kilka słów o Tomku Kaczmarczyku. Tomek dołączył do nas z
+uczelni i od początku było widać ogromną wiedzę teoretyczną. Niestety, w realiach
+projektu komercyjnego nie zawsze się to przekładało na wyniki.
+Muszę sprostować jedną rzecz, która często pojawia się w jego materiałach: Tomek nigdy
+nie kierował zespołem w naszej firmie. Pracował jako specjalista indywidualny, a
+zespołem symulacji zarządzam ja. Zdarzało mu się koordynować pracę jednego stażysty,
+ale to wszystko.
+Druga kwestia to praca pod presją. Przy zbliżających się terminach Tomek wyraźnie się
+denerwuje, przestaje odpowiadać na wiadomości, a kilka razy w przeddzień demo dla
+klienta zgłaszał, że „nic nie jest gotowe”, co wywoływało niepotrzebną panikę w zespole.
+Ma też tendencję do nadmiernego dopracowywania scenariuszy zamiast dostarczania
+wersji wystarczająco dobrej.
+Pozdrawiam,
+Rafał Nowicki
+--
+Rafał Nowicki
+Engineering Manager, Mobiq Systems (bezpośredni przełożony)

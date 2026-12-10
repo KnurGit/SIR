@@ -1,0 +1,20 @@
+OPINIA #4 • KRYTYCZNA
+Ocena Zespołu Mechanicznego i Integracji Sprzętowej
+Autor opinii: Piotr Mazur — Główny Konstruktor Mechanik i Integrator Podsystemów
+Kandydat: Maja Zielińska | Charakter opinii: KRYTYCZNA (Styk Software–Hardware)
+Data wystawienia: 21.11.2026
+Z perspektywy zespolu mechanicznego i integracji sprzetowej wspolpraca z Maja bywala trudna. Maja
+podchodzi do lazika wylacznie jak do wirtualnego obiektu z symulatora, czesto ignorujac fizyczne
+ograniczenia ukladu jezdnego i manipulatora. Podczas testow autonomicznej nawigacji kilkukrotnie
+wymuszala zbyt agresywne przyspieszenia i skrety w miejscu na kamienistym podlozu, co skonczylo sie
+uszkodzeniem przekladni w jednym z kol oraz zerwaniem wiazki przewodow od czujnika.
+Ponadto Maja unika jakichkolwiek prac warsztatowych przy samym robocie. Nie posiada uprawnien
+elektrycznych ani certyfikatu lutowania, a gdy trzeba bylo przepiac czujnik w ciasnej komorze elektroniki,
+odmowila pracy w ograniczonej przestrzeni, tlumaczac sie klaustrofobia i brakiem doswiadczenia
+manualnego. Przez to przy kazdej drobnej usterce kabla musielismy odrywac mechanikow albo elektronika
+od ich wlasnych zadan.
+Uwazam, ze Maja powinna pracowac wylacznie w scislej parze z doswiadczonym inzynierem integracji, ktory
+bedzie pilnowal bezpieczenstwa mechanicznego lazika podczas jej eksperymentow z nawigacja.
+Piotr Mazur
+Główny Konstruktor Mechanik — Sekcja Chassis & Manipulator
+OPINIA #4 • KRYTYCZNA | Kandydat • Strona 1

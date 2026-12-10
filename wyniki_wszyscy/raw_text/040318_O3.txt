@@ -1,0 +1,18 @@
+MotoTech Engineering Services
+O P I N I A
+1 lis 2026
+Dzień dobry,
+pracowałem z Magdą w MotoTech przez prawie trzy lata. Uważam ją za bardzo dobrą organizatorkę i świetną
+osobę do kontaktów z klientem, ale mam pewne zastrzeżenia co do jej przygotowania technicznego.
+Magda bardzo dobrze pisze i porządkuje wymagania, natomiast ma trudności z oceną ich technicznej
+wykonalności. Kilkukrotnie zaakceptowała w rozmowie z klientem wymagania dotyczące czasów reakcji
+magistrali czy poboru prądu, które okazały się niemożliwe do spełnienia, i potem zespoły musiały renegocjować
+zakres. Wymagania pisała poprawnie formalnie, ale bez głębszej analizy architektury.
+Koordynacja testów integracyjnych z dostawcami, o której wspomina, była prowadzona głównie przeze mnie –
+Magda zajmowała się harmonogramem i protokołami ze spotkań. W sytuacjach konfliktowych zdarzało się jej
+unikać trudnych decyzji i przekazywać je wyżej.
+Myślę, że w roli inżyniera wymagań będzie bardzo wartościowa, ale do samodzielnej roli architekta systemu w
+projekcie pojazdu autonomicznego brakuje jej jeszcze doświadczenia.
+Jacek
+Jacek Ożóg
+Lead Integration Engineer (współpracownik)

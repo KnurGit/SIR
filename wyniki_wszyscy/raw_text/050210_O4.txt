@@ -1,0 +1,20 @@
+Od: Łucja Bednarek <lucja.bednarek@farmsense.example>
+Do: rekrutacja@navigator-projekt.example
+Data: 2026-10-23
+Temat: Opinia – Marcin Jankowski
+Dzień dobry,
+Na prośbę kandydata przekazuję informacje o przebiegu współpracy. Marcin Jankowski
+uczestniczył w pracach zespołu na stanowisku: Konsultant percepcji (B2B). Poniżej opisuję
+obserwacje z tego okresu w sposób możliwie obiektywny.
+Marcin współpracował z nami jako zewnętrzny konsultant przy wyborze czujników dla robota
+sadowniczego. Przygotował porównanie trzech modeli LiDAR-ów i dwóch kamer oraz prototyp
+detekcji pni drzew. Rozliczenia odbywały się na podstawie faktur za przepracowane godziny,
+średnio około 40 godzin miesięcznie. Prace zostały odebrane zgodnie z umową. Prototyp
+wymagał dalszego rozwoju po stronie naszego zespołu. W okresie współpracy nie odnotowano
+naruszeń zasad bezpieczeństwa informacji ani procedur obowiązujących w organizacji.
+Nie mam zastrzeżeń formalnych do przebiegu współpracy. Ocenę przydatności na konkretnym
+stanowisku pozostawiam zespołowi rekrutacyjnemu.
+Pozdrawiam,
+Łucja Bednarek
+CEO | FarmSense sp. z o.o.
+Okres współpracy: 2024-09 – 2025-12

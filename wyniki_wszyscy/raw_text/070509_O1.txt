@@ -1,0 +1,19 @@
+Rzeszo´w, 15-02-2021
+OPINIA POZYTYWNA
+Dotyczy kandydata: Magdalena Zielin´ska
+Pani inz˙. Magdalena Zielin´ska pracowa(cid:32)la w firmie CircuitLab na stanowisku m(cid:32)lodszego
+inz˙yniera elektronika. Z duz˙a satysfakcja wystawiam opinie pozytywna podsumowujaca
+jej dotychczasowe osiagniecia i postawe zawodowa.
+Pani Magdalena wykaza(cid:32)la sie bardzo wysoka precyzja w projektowaniu p(cid:32)lyt drukowanych
+PCB oraz montaz˙u prototypowych uk(cid:32)lad´ow sterowania. Da(cid:32)la sie pozna´c jako osoba
+skrupulatna, o duz˙ej wiedzy z zakresu mikrokontrolero´w z rodziny STM32 oraz programowania
+uk(cid:32)ladowego w C++. Doskonale radzi(cid:32)la sobie z uruchamianiem obwod´ow pod kontrola
+systemu Linuxx oraz integracja czujnik´ow analogowych. Jej podej´scie do obowiazk´ow
+cechowa(cid:32)la terminowo´s´c, dba(cid:32)lo´s´c o czysto´s´c stanowiska pracy oraz wysoka kultura osobista.
+W mojej ocenie Pani Magdalena Zielin´ska posiada znakomity potencja(cid:32)l inz˙ynierski i
+bedzie bardzo warto´sciowym cz(cid:32)lonkiem zespo(cid:32)lu odpowiedzialnego za elektronike i uk(cid:32)lady
+zasilania w robocie autonomicznym.
+inz˙. Robert Lis
+Lead Hardware Engineer
+CircuitLab Rzesz´ow
+1

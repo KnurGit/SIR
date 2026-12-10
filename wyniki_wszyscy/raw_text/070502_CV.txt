@@ -1,0 +1,125 @@
+ZBIGNIEW BRZ(cid:134)CZYSZYKIEWICZ
+CURRICULUM VITAE
+ZBIGNIEW
+BRZ(cid:134)CZYSZYKIEWICZ
+In»ynier elektroniki i uk“ad(cid:243)w sterowania
+Elektronika | Automatyka | Systemy embedded
+DANE KONTAKTOWE
++48 512 640 381
+zbigniew.brzeczykiewicz@mail.pl
+linkedin.com/in/zbigniew-b
+INFORMACJE
+Wiek: 25 lat
+Lokalizacja: Krak(cid:243)w
+Prawo jazdy: kat. B
+Pro(cid:28)l zawodowy
+M“ody in»ynier elektroniki i uk“ad(cid:243)w sterowania, specjalizuj¡cy siƒ w projektowaniu uk“ad(cid:243)w elektronicznych,
+integracji czujnik(cid:243)w oraz systemach embedded.
+Posiadam do–wiadczenie w pracy z mikrokontrolerami STM32, projektowaniu PCB oraz uruchamianiu uk“ad(cid:243)w
+sterowania. Szczeg(cid:243)ln¡ uwagƒ przywi¡zujƒ do poprawno–ci dokumentacji, powtarzalno–ci pomiar(cid:243)w i starannego
+testowania urz¡dze«.
+Preferujƒ pracƒ opart¡ na jasno okre–lonych wymaganiach, harmonogramach oraz dokumentacji technicznej.
+Kompetencje techniczne
+Elektronika
+Projektowanie PCB
+t(cid:243)w
+skopowe
+SMD/THT
+4/5
+Analiza schema-
+5/5
+Pomiary oscylo-
+4/5
+Lutowanie
+4/5
+Programowanie i sterowanie
+C / C++ 4/5
+Python 3/5
+STM32 HAL4/5
+Regulatory PID
+4/5
+Czujniki
+Mikrokontroler
+Uk“ad sterowania
+Element wykonawczy
+Typowy przep“yw sygna“u w projektowanych uk“adach
+Narzƒdzia i technologie
+Mikrokontrolery
+Projektowanie
+PCB
+(cid:145)rodowiska IDE
+Komunikacja
+Pomiary
+Oprogramowanie
+Systemy
+STM32, ESP32, Arduino
+KiCad, Altium Designer
+STM32CubeIDE, VS Code
+UART, SPI, I2C, CAN-BUS
+Oscyloskop, multimetr, analizator logiczny
+C, C++, Python, MATLAB
+Linux, Git, FreeRTOS
+Do–wiadczenie zawodowe
+M“odszy in»ynier elektroniki
+ElectroControl Systems, Krak(cid:243)w
+(cid:136)
+Projektowanie i mody(cid:28)kacja schemat(cid:243)w elektronicznych.
+Pro(cid:28)l in»ynierski
+07.2025 (cid:21) obecnie
+1
+ZBIGNIEW BRZ(cid:134)CZYSZYKIEWICZ
+CURRICULUM VITAE
+(cid:136)
+Przygotowywanie projekt(cid:243)w p“ytek PCB.
+(cid:136)
+Uruchamianie prototyp(cid:243)w oraz wykonywanie pomiar(cid:243)w.
+(cid:136)
+Testowanie komunikacji pomiƒdzy mikrokontrolerami i urz¡dzeniami peryferyjnymi.
+(cid:136)
+Prowadzenie dokumentacji technicznej i raport(cid:243)w testowych.
+Praktykant (cid:21) dzia“ automatyki
+Automatix Sp. z o.o., Krak(cid:243)w
+(cid:136)
+Pomoc przy monta»u i uruchamianiu szaf sterowniczych.
+(cid:136)
+Wery(cid:28)kacja po“¡cze« elektrycznych.
+(cid:136)
+Testowanie czujnik(cid:243)w i element(cid:243)w wykonawczych.
+(cid:136)
+Aktualizacja dokumentacji po wykonanych zmianach.
+07.2024 (cid:21) 09.2024
+Wykszta“cenie
+Politechnika Krakowska
+In»ynieria elektroniczna i komputerowa
+Studia in»ynierskie, 2021(cid:21)2025
+Praca dyplomowa: Projekt i wykonanie modu“u sterowania silnikiem BLDC z wykorzystaniem mikrokontrolera
+STM32.
+Wybrane projekty in»ynierskie
+1. Modu“ sterowania silnikiem BLDC
+Opracowanie uk“adu sterowania silnikiem BLDC. Projekt obejmowa“ dob(cid:243)r element(cid:243)w elektronicznych, przy-
+gotowanie schematu, wykonanie PCB oraz testy z wykorzystaniem mikrokontrolera STM32.
+2. System pomiaru temperatury i wilgotno–ci
+Wykonanie modu“u pomiarowego z komunikacj¡ UART i prezentacj¡ wynik(cid:243)w na wy–wietlaczu LCD. Przygo-
+towanie dokumentacji po“¡cze« oraz procedury testowej.
+3. Sterownik o–wietlenia LED
+Projekt uk“adu sterowania jasno–ci¡ o–wietlenia z wykorzystaniem PWM. Dob(cid:243)r tranzystor(cid:243)w, testy obci¡»e-
+niowe i pomiary temperatury element(cid:243)w.
+Organizacja pracy
+(cid:136)
+Dok“adno–¢ i systematyczno–¢.
+(cid:136)
+Dba“o–¢ o dokumentacjƒ techniczn¡.
+(cid:136)
+Planowanie zada« i kontrola termin(cid:243)w.
+(cid:136)
+Umiejƒtno–¢ pracy w zespole.
+(cid:136)
+Analityczne podej–cie do rozwi¡zywania problem(cid:243)w.
+Jƒzyki obce
+Angielski
+Niemiecki
+B2 (cid:21) techniczny
+A2
+Wyra»am zgodƒ na przetwarzanie moich danych osobowych w celu przeprowadzenia procesu rekrutacji.
+Pro(cid:28)l in»ynierski
+2

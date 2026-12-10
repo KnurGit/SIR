@@ -1,0 +1,22 @@
+PixelForge Games
+Dotyczy:
+Wystawił(a):
+Funkcja:
+OPINIA ZE STAŻU
+Zofia Michalak
+Joanna Lipiec
+Lead Developer, opiekunka stażu
+Warszawa, 15.10.2025
+Pani Zofia Michalak odbyła w naszym studiu trzymiesięczny staż (lipiec–wrzesień 2025) na
+stanowisku Unity Developer w zespole narzędzi. Jej głównym zadaniem było przygotowanie
+rozszerzeń edytora Unity oraz systemu dynamicznej pogody w grze wyścigowej.
+Stażystka wykonała powierzone zadania w terminie. Kod był czytelny, choć wymagał kilku
+iteracji poprawek wydajnościowych. Dobrze radziła sobie z narzędziami graficznymi i
+shaderami, gorzej z fizyką pojazdów, którą zajmował się inny zespół. W zespole była raczej
+cicha, rzadko zabierała głos na spotkaniach.
+Ocena stażu: dobra. Nie przedstawiliśmy propozycji zatrudnienia ze względu na brak
+wakatów w dziale narzędzi. Opinia wydana na prośbę stażystki.
+Stażystka przestrzegała zasad poufności i regulaminu pracy. W trakcie stażu ukończyła
+wewnętrzne szkolenie z optymalizacji wydajności w silniku Unity.
+......................................................
+Joanna Lipiec

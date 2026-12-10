@@ -1,0 +1,22 @@
+Rzeszo´w, 2024.06.15
+OPINIA NEUTRALNA
+Dotyczy kandydata: Rus(cid:32)lan Nurkul(cid:32)ow
+Pan Rus(cid:32)lan Nurku(cid:32)low realizowa(cid:32)l w naszej firmie AutoTech-Test Sp. z o.o. zadania na
+stanowisku Inz˙yniera Test´ow i Walidacji w okresie od marca 2023 roku. Do jego g(cid:32)l´ownych
+obowiazko´w nalez˙a(cid:32)lo przygotowywanie stanowisk testowych, weryfikacja modu(cid:32)lo´w nawigacji
+w ´srodowisku ROS (Robot Operating System) oraz uruchamianie testo´w automatycznych
+w PyTest i Robot Framework.
+Od strony etyki pracy i nastawienia Pan Nurku(cid:32)low jest pracownikiem bez zarzutu –
+punktualnym, niezwykle uprzejmym i mocno zaangaz˙owanym w przydzielone mu obowiazki.
+Posiada solidne podwaliny wiedzy z zakresu inz˙ynierii testo´w oraz procedur ISTQB.
+G(cid:32)lo´wnym wyzwaniem w codziennej wspo´(cid:32)lpracy z Panem Rus(cid:32)lanem by(cid:32)la jednak bariera
+jezykowa. Ze wzgledu na niedostateczna znajomo´s´c jezyka polskiego, Pan Rus(cid:32)lan potrzebowa(cid:32)l
+znacznego wyd(cid:32)luz˙enia czasu na zapoznanie sie ze specyfikacja wymagan´ oraz przygotowanie
+raporto´w kon´cowych. Niekiedy wymaga(cid:32)l precyzowania polecen´ w jezyku angielskim
+lub podwo´jnego weryfikowania jego ustalen´. Podsumowujac: jest to poprawny inz˙ynier
+testo´w o dobrym nastawieniu, lecz ograniczenia jezykowe wp(cid:32)lywaja na jego tempo pracy
+i wymagaja pewnej cierpliwo´sci ze strony zespo(cid:32)lu.
+mgr inz˙. Dariusz Kowalczuk
+QA Manager
+AutoTech-Test Sp. z o.o.
+1

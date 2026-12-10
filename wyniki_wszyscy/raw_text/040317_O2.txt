@@ -1,0 +1,22 @@
+Od: mgr inż. Patrycja Zaręba <p.zareba@ugvds.pl>
+Do: rekrutacja@roverdynamics.pl
+Data: 2 lis 2026, 22:10
+Temat: Re: prośba o opinię – R. Jankowski
+Dzień dobry,
+kierowałam zespołem oprogramowania w programie UGV pod nadzorem Roberta przez trzy lata.
+Chciałabym przekazać kilka faktów, które moim zdaniem są ważne.
+Po pierwsze, pojazd „Gepard” nie trafił do produkcji seryjnej. Program zakończył się na etapie
+demonstratora technologii – w 2025 roku przeprowadziliśmy próby w warunkach zbliżonych do
+rzeczywistych (mniej więcej TRL 6), po czym klient nie podpisał umowy na produkcję i projekt został
+zawieszony. Opis „od koncepcji do produkcji seryjnej (TRL 9)” jest nieprawdziwy.
+Po drugie, styl zarządzania Roberta był bardzo trudny. Mikrozarządzanie, zmiany decyzji
+architektonicznych bez konsultacji, spotkania trwające po kilka godzin. W ciągu dwóch lat z zespołu
+odeszło sześć osób, część z nich wprost wskazywała na sposób kierowania. Robert ma też
+ograniczoną wiedzę o współczesnym oprogramowaniu robotów – ROS2 traktował jako „zabawkę
+akademicką” i forsował własne, przestarzałe rozwiązania.
+Doceniam jego doświadczenie w rozmowach z klientem, ale do zespołu R&D nie poleciłabym go jako
+lidera.
+Patrycja Zaręba
+--
+mgr inż. Patrycja Zaręba
+Software Lead (członkini zespołu), UGV Defence Systems S.A.

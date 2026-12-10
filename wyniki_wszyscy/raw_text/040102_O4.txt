@@ -1,0 +1,21 @@
+Opinia o współpracy przy wdrożeniu systemu MES
+Trzebnica, 27 października 2026
+Pani Magdalena Szewczyk byla kierownikiem projektu po stronie dostawcy przy wdrozeniu
+systemu MES w naszym zakladzie. Projekt trwal od wrzesnia 2023 do maja 2024 roku i
+objal trzy linie: pakowanie mleka, jogurtow i twarogow. Ze strony zakladu bylam osoba do
+kontaktu w sprawach produkcji, wiec przez dziewiec miesiecy rozmawialysmy kilka razy w
+tygodniu.
+Co dwa tygodnie dostawaliśmy od niej raport z postępu prac i listą spraw otwartych. Na
+początku ustaliła z nami plan uruchamiania linii po kolei w weekendy, tak żeby nie
+zatrzymywać produkcji. Plan został wykonany, choć uruchomienie linii twarogowej
+przesunęło się o dwa tygodnie, bo czekaliśmy na nasze własne zmiany w instalacji.
+Nasze prośby o zmiany przyjmowała, wyceniała razem z zespołem i przedstawiała do
+decyzji. Część weszła do projektu, część przesunięto do kolejnego etapu umowy. Przy
+pytaniach technicznych, na przykład o komunikację systemu ze sterownikami linii czy o
+wagi kontrolne, kierowała nas do programistów i architekta dostawcy. Spotkania
+prowadziła według agendy wysłanej dzień wcześniej, a ustalenia rozsyłała po spotkaniu. W
+czasie uruhomień była w zakładzie, także w soboty, kiedy przełączaliśmy kolejne linie.
+Ewa Cichoń
+Kierownik produkcji
+Spółdzielnia Mleczarska „Odrzanka”
+ul. Polna 8, 55-100 Trzebnica

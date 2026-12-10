@@ -1,0 +1,30 @@
+Bielsko-Biała, 04.11.2026
+List motywacyjny – Inżynier ds. oprogramowania i walidacji robotów mobilnych
+Szanowni Państwo,
+zgłaszam swoją kandydaturę na stanowisko inżyniera ds. oprogramowania i walidacji robotów
+mobilnych w zespole AURA. Robotami zajmuję się od czasów technikum, a od kilku lat buduję je i
+programuję zarówno zawodowo, jak i po godzinach. Praca przy autonomicznych robotach
+magazynowych to dla mnie naturalny kolejny krok.
+Najwięcej nauczyłem się w kole naukowym robotyki na ATH, gdzie byłem kapitanem drużyny.
+Zaprojektowałem i zbudowałem robota minisumo „Grzmot”, który zajął 1. miejsce na ogólnopolskich
+zawodach robotów w 2024 roku. Odpowiadałem za konstrukcję mechaniczną, elektronikę i
+oprogramowanie w C++ – w tym algorytm wykrywania przeciwnika na podstawie czujników
+odległości. Na zawodach liczy się każda milisekunda i każdy błąd jest od razu widoczny, co nauczyło
+mnie testowania robota w setkach powtórzeń, a nie tylko „raz na pokaz”.
+Obecnie pracuję w Beskid Automation jako Junior Mechatronics Engineer. Projektuję chwytaki i
+przyrządy w SolidWorks, drukuję prototypy i uruchamiam stanowiska testowe. Piszę też proste
+programy testowe w Pythonie. Po godzinach buduję robota balansującego, którego sterowanie
+przenoszę właśnie na Robot Operating System 2, żeby nauczyć się pracy z prawdziwym stosem
+robotycznym.
+Jestem osobą spokojną i cierpliwą, dobrze odnajduję się w pracy zespołowej. W drużynie
+zawodniczej to ja dbałem o atmosferę i rozdzielałem zadania, a kiedy coś szło nie tak przed startem,
+starałem się zachować zimną głowę. Mam dużo pomysłów i lubię szybko sprawdzać je w praktyce.
+W zespole AURA chciałbym połączyć swoje doświadczenie konstrukcyjne z rozwojem w obszarze
+oprogramowania. Wiem, że walidacja robota to nie tylko kod – to także uchwyty czujników,
+przyrządy testowe i stanowiska, które trzeba szybko zbudować i zmodyfikować. Tu mogę pomóc od
+pierwszego dnia, a jednocześnie uczyć się od doświadczonych programistów.
+Interesuje mnie praca stacjonarna w pełnym wymiarze godzin. Jestem gotowy na przeprowadzkę w
+obrębie Polski, a także za granicę w Europie. Moje oczekiwania finansowe to 9000 zł brutto. Z chęcią
+przywiozę „Grzmota” na rozmowę kwalifikacyjną.
+Z wyrazami szacunku
+Dawid Pawlak

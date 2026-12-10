@@ -1,0 +1,18 @@
+Wojciech Kalinowski
+Head of Robotics Software, Baltic Mobility Labs
+29.10.2026 r.
+Opinia o współpracy
+Z przyjemnością polecam Panią Julię Mazur, z którą współpracuję w Baltic Mobility
+Labs od 2019 roku. Julia jest dziś filarem naszego procesu jakości.
+To ona zaproponowała i zbudowała framework regresyjny, dzięki któremu możemy
+wydawać oprogramowanie robotów co dwa tygodnie zamiast raz na kwartał. Jej
+scenariusze testowe są przemyślane, dobrze opisane i odporne na zmiany w kodzie.
+Gdy na produkcji pojawia się nietypowy incydent, Julia potrafi w ciągu jednego dnia
+odtworzyć go w symulacji ROS 2 i dopisać test, który zabezpiecza nas przed
+regresją.
+Bardzo cenię jej spokój. W trudnych tygodniach przed wdrożeniami to ona
+porządkuje priorytety i rozładowuje napięcie w zespole. Jest też doskonałą mentorką
+– trzech testerów, którymi się opiekowała, awansowało. Jej odejście byłoby dla nas
+dużą stratą, ale rozumiem jej ambicje i życzę jej powodzenia w dalszej karierze.
+Z poważaniem
+Wojciech Kalinowski

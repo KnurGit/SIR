@@ -1,0 +1,20 @@
+From: Ewa Szczepańska <e.szczepanska@bester-mech.pl>
+Sent: czwartek, 5 listopada 2026 08:12
+Subject: Opinia - M. Zielinski (poufne)
+Dzień dobry,
+jako technolog produkcji współpracuję z p. Markiem od ok. 6 lat i chciałabym przekazać kilka uwag, bo
+widziałam w CV kandydata sformułowania które nie zgadzają się z moim doświadczeniem.
+Dokumentacja Marka niestety często wymaga poprawek. Rysunki wykonawcze mają brakujące wymiary,
+nieaktualne tolerancje, a zestawienia materiałowe nie zgadzają się z modelem 3D. W 2025 r. przez błąd w
+rysunku płyty montażowej (zamienione otwory) zezłomowaliśmy całą serię 40 sztuk. Nie jest to więc
+„dokumentacja zgodna z normami” – sporo rzeczy robi „na oko”, wierząc że warsztat sobie poradzi, bo sam
+kiedyś był tokarzem.
+Marek bardzo niechętnie przyjmuje zmiany. Nowe moduły SolidWorks (np. PDM, symulacje) odrzucał,
+mówiąc że „zawsze robiło się inaczej”. Nie korzysta z analiz MES, wszystko liczy z doświadczenia. Bywa
+nerwowy, gdy ktoś zwraca uwagę na błędy.
+Co do „AGV” – była to tylko wstępna koncepcja do oferty, kilka szkiców, nic nie zostało zbudowane. Nie
+nazwałabym tego doświadczeniem z robotami mobilnymi.
+Nie chcę mu zaszkodzić, jest koleżeński i pracowity, ale uważam że przy projekcie wymagającym precyzji i
+nowoczesnych narzędzi będzie potrzebował wsparcia.
+Ewa Szczepańska
+Technolog Produkcji

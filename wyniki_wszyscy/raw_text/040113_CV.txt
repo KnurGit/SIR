@@ -1,0 +1,45 @@
+Łukasz Michalski
+Konstruktor mechanik (ramy, zawieszenia, napędy)
+lukasz.michalski@example.org 516-000-113 Lublin
+O MNIE
+Konstruuję maszyny rolnicze i podwozia terenowe od 2015 roku. Odpowiadam za ramy spawane, zawieszenia,
+napędy i osprzęt, od koncepcji po dokumentację wykonawczą i próby. Znam produkcję, więc projektuję tak, żeby
+dało się to zespawać i zmontować.
+DOŚWIADCZENIE ZAWODOWE
+Główny konstruktor 3/2019 - teraz
+Terra Maszyny Sp. z o.o., Lublin
+• Konstrukcja podwozia robota polowego 1,8 t: rama spawana ze stali S355, zawieszenie wahaczowe, napęd
+elektryczny na 4 koła.
+• Analizy MES w Anysis: ugięcia i napręrzenia ramy, zmęczenie połączeń spawanych, modalna zawieszenia.
+• Dokumentacja wykonawcza w SolidWorks (PDM), prowadzenie zmian konstrukcyjnych, nadzor nad prototy-
+pownia.
+• Próby wytrzymałościowe w terenie: przeciążenia do 4 g pomiary tensometryczne.
+Konstruktor od 07.2015 do 02.2019
+Agrotech Konstrukcje Sp. z o.o., Lublin
+• Konstrukcje maszyn do zbioru warzyw: układy napędowe, pżekładnie, osłony.
+• Dokumentacja w Solidworks i Inventor.
+EDUKACJA
+Politechnika Lubelska
+Mechanika i budowa maszyn, studia II stopnia (mgr inż.)
+Politechnika Lubelska
+Mechanika i budowa maszyn, studia I stopnia (inż.)
+od 10.2013 do 06.2015
+od 10.2009 do 06.2013
+WYBRANE PROJEKTY
+Kombajn do marchwi KM-2 — Układ napędowy i taśmy wyorujące w Agrotech Konstrukcje; maszyna weszła do
+produkcji seryjnej (ok. 40 sztuk rocznie). [SolidWorks / Inventor]
+Zawieszenie wahaczowe z regulacją prześwitu — Wahacz z siłownikiem do zmiany prześwitu 300–450 mm w ro-
+bocie polowym , prototyp po 400 h prób. [SoildWorks / Ansys]
+KOMPETENCJE
+CAD i analizy SolidWorks (CSWP), SOLIDWORKS PDM, Autodesk Inventor, Ansys Mechanical, tolerancje GD&T
+Konstrukcja ramy spawane, zawieszenia terenowe, napędy elektryczne i hydrauliczne, przekładnie
+Wytwarzanie spawanie (PN-EN 1090), obróbka skrawaniem, DFM
+Pomiary tensometria, analiza drgań
+SZKOLENIA I UPRAWNIENIA
+• CSWP (SOLIDWORKS), 2018
+• Szkolenie: konstrukcje spawane wg PN-EN 1090, 2020
+ZNAJOMOŚĆ JĘZYKÓW
+Angielski: B2
+POZA PRACĄ
+Renowacja motocykli, wędkarstwo.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji (RODO).

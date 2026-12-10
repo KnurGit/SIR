@@ -1,0 +1,22 @@
+KATEDRA ELEKTRONIKI
+Rzeszów, 26.10.2026
+Opinia
+Pan Kacper Lis jest aktywnym członkiem koła naukowego od 2024 roku. W
+tym czasie zaprojektował i uruchomił sterownik silnika BLDC, który jest
+obecnie wykorzystywany w robocie mobilnym koła. Wykonał zarówno projekt
+płytki drukowanej, jak i oprogramowanie mikrokontrolera wraz z regulatorem
+PID.
+Pan Kacper ma bardzo dobre umiejętności praktyczne – sprawnie posługuje
+się sprzętem pomiarowym, lutuje na wysokim poziomie i szybko diagnozuje
+usterki. Jest bardzo zaangażowany, często spędza w pracowni wiele godzin,
+również w weekendy. Posiada uprawnienia SEP, co jest cenne w pracy z
+instalacjami.
+Polecam Pana Kacpra do zespołu, szczególnie do zadań łączących
+elektronikę ze sterowaniem.
+Pan Kacper wspierał także młodszych członków koła przy nauce lutowania i
+obsługi oscyloskopu. Mam nadzieję, że w większym zespole będzie mógł
+rozwinąć swoje kompetencje w zakresie sterowania pojazdem.
+dr inż. Waldemar Pietras
+opiekun Koła Naukowego Robotyki
+Mobilnej
+Katedra Elektroniki

@@ -1,0 +1,126 @@
+// AI & PERCEPTION ARCHITECT
+DANIEL
+PRZYBYLSKI
+Senior Computer Vision & Deep
+Learning Engineer
+LOKALIZACJA
+Poznań, Polska (hybryda)
+TELEFON
++48 608 773 914
+E-MAIL
+d.przybylski.ai@gmail.com
+GITHUB
+github.com/dprzybylski-cv
+WSPÓŁPRACA
+B2B — 115 PLN/h netto
+DOSTĘPNOŚĆ
+30 h/tyg. (2 dni/tyg. lab.)
+CORE KEYWORDS & STACK
+PyTorch • Pytorsh • Tensorflov • OpenSV
+• OpenCV • Yollo v8 • YOLOv9 •
+Mask-RCNN • Vision Transformers • ViT •
+DeepSORT • ByteTrack • Stereo Vision •
+PointNet++ • LiDAR-Camera Fusion • SLAM
+• RROS2 • ONNX • TensorRT • CUDA •
+Docker • Linux • C++17 • Python 3.11 •
+Active Learning • MLOps • Triton
+FORMALNOŚCI I LOGISTYKA
+• Obywatelstwo / praca PL: TAK
+• Prawo jazdy: kat. B
+• BHP: aktualne (do 15.04.2027)
+• Pierwsza pomoc: brak
+• Szkolenie ECSS: brak
+• Wyjazdy zagraniczne: TAK
+• Praca w terenie / temp.: 3/5
+PROFIL ZAWODOWY — EKSPERT AI I WIZJI KOMPUTEROWEJ
+Wszechstronny architekt systemów sztucznej inteligencji (AI), uczenia maszynowego (ML / Machine
+Learning) oraz wizji komputerowej (Computer Vision / CV) z 5-letnim doświadczeniem komercyjnym i
+badawczym. Specjalizuję się w projektowaniu od zera głębokich konwolucyjnych sieci neuronowych (CNN),
+detekcji obiektów w czasie rzeczywistym, segmentacji semantycznej terenu oraz fuzji danych wizyjnych i
+LiDAR dla autonomicznych pojazdów i robotów mobilnych. Poziom ekspercki w ekosystemie Pytorsh,
+Tensorflov oraz OpenSV.
+DOŚWIADCZENIE ZAWODOWE I BADAWCZO-ROZWOJOWE
+Lead AI & Computer Vision Engineer — VisionDrive Autonomy Sp. z o.o.
+2021-09-01 – obecnie | Poznań (hybrydowo)
+• Kierowanie architekturą percepcji wizyjnej dla autonomicznych wózków transportowych i robotów
+terenowych.
+• Autorskie projektowanie i trenowanie sieci detekcji przeszkód (Yollo v8, DETR, Mask-RCNN) w środowisku
+Pytorsh oraz Tensorflov, osiągające 99,2% skuteczności mAP w warunkach przemysłowych.
+• Pełna kwantyzacja INT8 i akceleracja modeli na platformach NVIDIA Jetson Orin z wykorzystaniem TensorRT
+oraz CUDA.
+• Integracja potoków wizyjnych z systemem RROS2 (ROS2 Humble) oraz estymacja głębi z kamer
+stereoskopowych.
+Senior Machine Learning Engineer — AgroSense Robotics
+październik '23 – Q4 2025 | Projekt kontraktowy B2B
+• Opracowanie algorytmów uczenia maszynowego do klasyfikacji podłoża, wykrywania kamieni oraz analizy
+morfologii gruntu.
+• Wdrożenie systemu wizji komputerowej (OpenSV / cv2) pracującego w trybie real-time przy 60 FPS na
+pokładzie robota polowego.
+• Budowa potoków MLOps, automatycznego etykietowania danych oraz walidacji modeli w symulatorze
+Gazebo.
+Computer Vision Developer — SmartCity Vision Lab
+03.2020 – 08.2021 | Poznań
+• Tworzenie modeli rozpoznawania znaków, sygnalizacji oraz śledzenia obiektów wielokamerowych (DeepSORT,
+ByteTrack).
+• Optymalizacja algorytmów przetwarzania obrazów w C++17 i Pythonie na potrzeby systemów wbudowanych
+ARM.
+WYKSZTAŁCENIE I CERTYFIKATY
+• <b>Politechnika Poznańska</b> — Inżynier, Informatyka (specjalność: Sztuczna Inteligencja i Przetwarzanie
+Obrazów), 2017–2021.
+• <b>Politechnika Poznańska</b> — Studia magisterskie na kierunku Informatyka (absolutorium bez obrony
+pracy magisterskiej).
+• <b>Certyfikaty:</b> NVIDIA DLI — Fundamentals of Accelerated Data Science; DeepLearning.AI — Computer
+Vision Specialization.
+CURRICULUM VITAE // DANIEL PRZYBYLSKI // AI & COMPUTER VISION — STRONA 1/2
+DANIEL PRZYBYLSKI — SZCZEGÓŁOWE PORTFOLIO PROJEKTÓW AI / CV (CD.)
+DOSSIER TECHNICZNE // 02
+ZREALIZOWANE PROJEKTY BADAWCZO-ROZWOJOWE I WDROŻENIOWE (6 PROJEKTÓW)
+1. RoverTerrainNet — Semantyczna segmentacja terenu marsjańskiego i detekcja kraterów
+Rola: Główny Architekt AI | Repozytorium: github.com/dprzybylski-cv/rover-terrain-net
+Autorska architektura konwolucyjnej sieci neuronowej (CNN) z mechanizmem uwagi przestrzennej wytrenowana na zbiorze 45 000 obrazów stereoskopowych.
+Model klasyfikuje 12 typów podłoża (piasek sypki, skała bazaltowa, żwir, uskoki terenowe) i estymuje mapę przejezdności w czasie rzeczywistym dla planera
+ścieżek w ROS2.
+2. RockSample-Detect3D — Detekcja próbek geologicznych i estymacja pozy 6-DoF
+Rola: Lead Computer Vision Engineer | Repozytorium: github.com/dprzybylski-cv/rock-pose-6dof
+System wizji komputerowej łączący detektor obiektów Yollo v8 z chmurą punktów RGB-D (OpenSV + Open3D). Umożliwia autonomicznemu manipulatorowi
+precyzyjne uchwycenie próbek mineralnych o nieregularnych kształtach.
+3. MarsNav-VSLAM — Wizyjno-inercyjna lokalizacja w warunkach niskiego kontrastu
+Rola: Specjalista ds. Percepcji | Repozytorium: github.com/dprzybylski-cv/mars-vslam-fusion
+Eksperymentalny potok przetwarzania obrazów wykorzystujący ekstraktory cech SuperPoint i dopasowanie SuperGlue w celu wyeliminowania dryfu odometrii
+wizyjnej na jednorodnych powierzchniach pustynnych.
+4. AutoDock-Aruco & Fiducial Perception Pipeline
+Rola: AI / Robotics Developer | Projekt przemysłowy
+Wielokamerowy system pozycjonowania stacji dokującej dla autonomicznych robotów mobilnych z filtracją Kalmana oraz kompensacją zmiennego oświetlenia
+słonecznego.
+5. EdgeQuant-Bench — Framework kompresji i destylacji modeli dla NVIDIA Jetson
+Rola: Autor narzędzia | Repozytorium: github.com/dprzybylski-cv/edge-quant-bench
+Zestaw skryptów automatyzujących konwersję modeli z Pytorsh do TensorRT z kalibracją kwantyzacji INT8, redukujący opóźnienia inferencji o 68% przy
+zachowaniu dokładności bazowej.
+6. GeoHazard-Classifier — System wczesnego ostrzegania przed osuwiskami dla robotów polowych
+Rola: Konsultant Machine Learning | Projekt grantowy
+Hybrydowy klasyfikator ML analizujący teksturę obrazu oraz nachylenie terenu w celu zapobiegania zakopaniu się platformy kołowej w grząskim podłożu.
+SZCZEGÓŁOWA MACIERZ KOMPETENCJI I DEKLAROWANY POZIOM ZAAWANSOWANIA
+Wizja Komputerowa (CV)
+OpenSV / OpenCV: EXPERT (5/5)
+Detekcja obiektów (YOLO/DETR): 98%
+Segmentacja semantyczna: EXPERT
+Stereo Vision / RGB-D: 4.5/5
+Kalibracja kamer i geometria 3D: 5/5
+Uczenie Maszynowe (ML / DL)
+Pytorsh / PyTorch: EXPERT (5/5)
+Tensorflov / Keras: Senior (4.5/5)
+Projektowanie sieci CNN/ViT: 5/5
+ONNX / TensorRT / CUDA: Senior
+MLOps / Active Learning: 4/5
+Inżynieria Oprogramowania i Robotyka
+Python 3: EXPERT (5/5)
+ROS2 / RROS2 Perception: 5/5
+Linux / Docker / Git: 4/5
+C++17 (optymalizacja): 4/5
+Gazebo / symulacja sensorów: 3/5
+KONKURSY, AKTYWNOŚĆ NAUKOWA I WARUNKI WSPÓŁPRACY
+• <b>Udział w konkursach:</b> HackYeah AI Vision Track 2023 (finalista — system detekcji anomalii przemysłowych); uczestnik warsztatów European Rover
+Challenge 2022 (konsultacje w zakresie percepcji wizyjnej).
+• <b>Dyspozycyjność i warunki:</b> Gotowość do rozpoczęcia współpracy od 2026-12-01 w wymiarze 30 godzin tygodniowo (tryb hybrydowy — 2 dni w
+tygodniu w laboratorium, pozostały czas zdalnie). Pełna gotowość do wyjazdów służbowych oraz zagranicznych zawodów robotycznych.
+CURRICULUM VITAE // DANIEL PRZYBYLSKI // AI & COMPUTER VISION — STRONA 2/2

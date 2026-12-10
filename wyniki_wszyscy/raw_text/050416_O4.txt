@@ -1,0 +1,13 @@
+19 września 2026
+Sprostowanie liczby płytek w serii
+Odbieram płytki, zanim pójdą do serii. Przy CV Roberta Jankowskiego muszę skorygować liczbę, bo
+rozjeżdża się z rejestrem poprawek.
+Żadna płytka nie weszła do serii bez cudzego respinu. EMC oblewał. Poprawki ścieżek i masy robił ktoś z
+mojego zespołu, nie autor pierwszego schematu. W rejestrze nie ma dwunastu płytek „jego projektu” w
+produkcji. Są projekty, które po cudzych poprawkach doszły do serii, i są takie, które zostały na prototypie.
+Zdanie z CV jest za okrągłe, żeby na nim oprzeć shortlistę hardware.
+Jego firmware przy bramce jest osobną sprawą i nie mieszam jej z tą opinią. Do roli od schematu i od
+deklaracji „pięć na pięć w Altium, dwanaście płytek” nie mam podstawy go wystawić. Do roli od kodu na
+STM32 niech wypowie się ktoś, kto czyta repozytorium. Ja czytam laminat i na laminacie ta liczba nie stoi.
+mgr inż. Celina Wrzesień
+Kierowniczka hardware, BaltiCAN

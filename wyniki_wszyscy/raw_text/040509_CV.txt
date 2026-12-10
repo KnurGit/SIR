@@ -1,0 +1,50 @@
+mgr inż. Damian Pawlak
+Senior Embedded Software Engineer – automotive (AUTOSAR, ISO 26262)
+Katowice • +48 660-218-447 • damian.pawlak@example.com • ur. 2 VII 1997
+PROFIL
+Inżynier oprogramowania wbudowanego z pięcioletnim doświadczeniem w branży motoryzacyjnej.
+Specjalizuję się w oprogramowaniu sterowników ECU zgodnym z AUTOSAR Classic oraz w komunikacji
+CAN/CAN FD i LIN. Szukam projektu pozazawodowego, w którym mogę dzielić się doświadczeniem z
+młodszymi inżynierami.
+WYKSZTAŁCENIE
+Elektronika – studia II stopnia, spec. Systemy wbudowane
+Politechnika Śląska | 2020 – 2021
+mgr inż., wynik bardzo dobry
+Elektronika – studia I stopnia
+Politechnika Śląska | 2016 – 2020
+praca inż. o sterowniku silnika krokowego
+DOŚWIADCZENIE
+Embedded Software Engineer → Senior (od 2024), Vektron Automotive Polska Sp. z o.o. (2021-03 –
+obecnie)
+– oprogramowanie ECU układu kierowniczego (EPS) – AUTOSAR Classic, C99, MISRA-C
+– konfiguracja stosu komunikacyjnego CAN / CANFD / LIN w Vector DaVinci
+– testy jednostkowe i HIL, analiza zgodności z ISO 26262 (ASIL-D)
+Praktykant, Instytut Systemów Sterowania (07.2019 – 09.2019)
+– testy sterowników przemysłowych
+PROJEKTY
+Publikacja 1 – „Diagnostyka magistrali CAN FD w sterownikach EPS” – konferencja krajowa, 2023
+Publikacja 2 – współautor artykułu o testach HIL sterowników motoryzacyjnych, czasopismo branżowe,
+2024
+Bootloader CAN dla STM32 (projekt własny) – aktualizacja firmware przez magistralę CAN, open source
+UMIEJĘTNOŚCI
+(cid:127) C (C99, MISRA-C) – 5/5
+(cid:127) AUTOSAR Classic – 5/5
+(cid:127) CAN / CAN FD / LIN – 5/5
+(cid:127) C++14 – 4/5
+(cid:127) Python – 4/5
+(cid:127) Git, Jenkins – 5/5
+(cid:127) Linux – 4/5
+(cid:127) STM32 – 3/5
+(cid:127) ROS – 1/5
+(cid:127) Docker – 3/5
+JĘZYKI OBCE
+(cid:127) angielski – C1 (praca w międzynarodowym zespole)
+(cid:127) niemiecki – B1
+UPRAWNIENIA I CERTYFIKATY
+(cid:127) SEP E do 1 kV
+(cid:127) ISTQB Foundation Level (2022)
+(cid:127) Szkolenie ISO 26262 Functional Safety (2023)
+(cid:127) Prawo jazdy B
+INFORMACJE DODATKOWE
+(cid:127) Dostępność: ok. 6 h tygodniowo
+(cid:127) Praca hybrydowa możliwa – przyjazd raz w miesiącu

@@ -1,0 +1,29 @@
+Kraków, 2 października 2026
+Marek Zieliński
+Aplikacja — inżynier ROS / percepcja i nawigacja
+Szanowni Państwo,
+chcę dołączyć do roli inżyniera ROS / systemów percepcji i nawigacji. W Northline Automotive od
+2019-04-01 dowożę nawigację na pojazdach, które naprawdę opuszczają halę. Nie szukam kolejnego
+stanowiska „od slajdów o autonomii”. Szukam zespołu, w którym planer, lokalizacja i przycisk bezpieczeństwa
+spotykają się na jednej maszynie, zanim ktokolwiek nazwie to demo.
+Mój stos to ROS, w dokumentacji odbioru zapisywany jako Robot Operating System. Kod ścieżki i
+ograniczeń piszę w C++17. W Jirze zostawiamy skrót CPP, a do dostawcy LiDAR-u idzie zdanie z
+rozwinięciem C plus plus, bo inaczej wraca pytanie, o który kompilator chodzi. W CV jest wpis, że jestem
+kierownikiem zespołu nawigacji, 6 osób. Tak organizuję pracę DepotNav: przeglądy, podział paczek i odbiór
+jazdy na placu. Obok tego sam utrzymuję Nav22, kalibrację trzech skanerów i sceny w Gazeboo. Ostatnią
+integrację robiliśmy na dystrybucji Humbel, zanim przeszliśmy na nowszy obraz.
+Projekt, który chcę pokazać, to przejazd hala–plac. Pojazd wyjeżdża z magazynu, trzyma korytarz między
+wózkami i staje przed bramą tak, żeby operator mógł przejąć bez szarpnięcia. Najtrudniejsze nie było samo
+planowanie. Najtrudniejsze było to, że mokry beton zmieniał odbicia i ludzie wchodzili w korytarz bez
+kamizelki. Progów prędkości nie traktuję jako ozdoby. Jak człowiek jest w strefie, pojazd ma jechać wolniej,
+nawet jeśli planer „widzi” czystą ścieżkę.
+Z zespołem mechaniki i od magistrali dogaduję się przez konkret: przesunięcie sensora, nowy takt, nowa
+ramka. Nie lubię wspolpraca zapisywanej tylko w slajdzie. Wolę, żeby zespol miał jeden log i jedną osobę,
+która mówi, czy jutro jedziemy. Jezyk angielski mam na B2 i na tym poziomie zamykam odbiór z dostawcą.
+Niemiecki B1 wystarcza do czytania ich notatek, nie do negocjacji.
+Jestem zatrudniony, wypowiedzenie trwa 90 dni. Oczekuję 28–32 tys. zł brutto, UoP, pełny etat, hybryda.
+Krakowa nie zmieniam. Delegacje do 20% czasu są możliwe, paszport mam. Na poligon w błoto nie będę się
+zapisywał jako kierowca testowy. Napewno mogę wziąść na siebie nawigację i odbiór jazdy na placu
+podobnym do DepotNav. Drugi numer, gdyby służbowy nie działał: (48) 602 118 903.
+Z poważaniem
+Marek Zieliński

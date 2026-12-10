@@ -1,0 +1,66 @@
+Tomasz Wierzbicki
+Lead / Principal Robotics Software Architect
+(+48) 698 120 455 · t.wierzbicki@robo-arch.dev · Poznań · github.com/twierzbicki
+Streszczenie
+Architekt oprogramowania robotów mobilnych z ponad 10-letnim doświadczeniem w projektowaniu
+systemów opartych o Robot Operating System (ROS 1 i ROS2). Projektowałem architekturę flot
+AMR od warstwy sterowania napędami, przez stos nawigacyjny Nav2, po integrację z systemami
+WMS klienta. Kierowałem zespołem architektury liczącym 12 inżynierów. Biegle programuję w C++
+(C++17/20, poziom ekspercki) i Pythonie, aktywnie rozwijam projekty open-source w ekosystemie
+ROS.
+Doświadczenie
+03.2021 – obecnie Lead Robotics Architect –
+Movella Robotics Sp. z o.o., Poznań
+– Architektura oprogramowania floty robotów AMR (ok. 45 wdrożonych
+jednostek) – podział na węzły ROS2, QoS DDS, lifecycle nodes.
+– Projekt warstwy fleet managera i integracji z WMS/MES (REST, MQTT, OPC
+UA).
+– Prowadzenie przeglądów architektonicznych i ADR, mentoring zespołu.
+– Wprowadzenie symulacji w Gazebo i Isaac Sim do potoku CI (testy regresyjne
+nawigacji).
+2017 – 02.2021 Senior Software Engineer – robotyka –
+AutoLift Systems, Poznań / Monachium
+– Migracja oprogramowania wózków AGV z ROS 1 Kinetic do ROS 2 Foxy.
+– Moduły lokalizacji i planowania ścieżki w CPP, integracja skanerów
+bezpieczeństwa SICK.
+– Udział w przygotowaniu dokumentacji technicznej do oceny zgodności CE.
+09/2014 – 12/2016 Programista C++ –
+Sygnis Software, Poznań
+– Oprogramowanie systemów wizyjnych kontroli jakości (OpenCV, Qt).
+Wykształcenie
+2012 – 2014 mgr inż. Automatyka i Robotyka
+Politechnika Poznańska
+Specjalność: robotyka; praca: „Planowanie ruchu robota mobilnego w środowisku
+dynamicznym”.
+2008 – 2012 inż. Automatyka i Robotyka
+Politechnika Poznańska
+Projekty
+2022–2025 ros2_fleet_bridge
+Open-source most między fleet managerem a robotami ROS 2 (DDS ↔ MQTT);
+ok. 300 gwiazdek, maintainer.
+2021–2024 Kontrybucje do Nav2
+Poprawki w behavior tree navigatorze i pluginie kontrolera; kilkanaście
+scalonych PR.
+2023 Referencyjna architektura AMR
+Dokument architektoniczny i szablon repozytorium (colcon, testy, CI) używany
+przez 3 zespoły produktowe.
+Kompetencje techniczne
+Robotyka ROS2 / ROS 1 (ekspert), Nav2, SLAM Toolbox (dobry), Gazebo, Isaac Sim
+(zaawansowany)
+Programowanie C++17/20 (ekspert), Pyhton 3 (zaawansowany), CMake, colcon (ekspert)
+Architektura DDS / QoS (ekspert), MQTT, OPC-UA (zaawansowany), Dokery, Kubernetes
+(dobry)
+Sprzęt CANopen, EtherCAT (dobry), STM32 (średniozaawansowany)
+Języki angielski – C1 (biegły); niemiecki – B1
+Uprawnienia TÜV Rheinland – Functional Safety (szkolenie, 2022); prawo jazdy kat. B
+Forma współpracy B2B, hybrydowo (min. 3 dni w biurze/lab.)
+Dostępność 3 miesiące wypowiedzenia
+Oczekiwania ok. 240 PLN/h netto
+Zainteresowania żeglarstwo, gry planszowe, architektura systemów rozproszonych
+Publikacje
+T. Wierzbicki i in., „Fleet-level QoS tuning for ROS 2 based AMRs”, ROSCon 2023 (talk).
+T. Wierzbicki, „Hierarchiczne planowanie ruchu robota mobilnego”, Pomiary Automatyka Robotyka,
+2015.
+Zgłoszenie patentowe PL 43xxxx – sposób koordynacji ruchu wózków AGV na skrzyżowaniach
+(2020).
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu rekrutacji zgodnie z art. 6 ust. 1 lit. a RODO.

@@ -1,0 +1,27 @@
+Od:
+Do:
+Data:
+Temat:
+Rafał Chmielewski <rafal@elecdesign.example>
+rekrutacja@autonotech.example
+17.10.2026
+Opinia – A. Dudek (ElecDesign)
+Dzień dobry,
+potwierdzam, że Pani Agnieszka Dudek pracowała w ElecDesign Studio od czerwca 2018 do
+grudnia 2020 jako projektant PCB. Wykonywała projekty dla klientów zewnętrznych, głównie
+płytki 2- i 4-warstwowe dla urządzeń IoT i sterowników oświetlenia LED.
+Projekty były wykonywane w terminach uzgodnionych z klientem. Część z nich wymagała
+jednej lub dwóch dodatkowych rewizji, co jest typowe w naszej branży. Pani Agnieszka
+korzystała z Altium Designer i KiCad, w zależności od wymagań klienta.
+Nie prowadziła u nas projektów płytek wielowarstwowych powyżej 4 warstw ani projektów z
+interfejsami szybkimi – takich zleceń w tamtym czasie nie realizowaliśmy. Firmware tworzyli
+inni członkowie zespołu.
+Współpraca zakończyła się w związku z przejściem Pani Agnieszki do większej firmy. Nie
+mieliśmy zastrzeżeń co do jej lojalności ani dyscypliny pracy.
+Na prośbę zainteresowanej mogę potwierdzić powyższe informacje telefonicznie. Nie
+przechowujemy już szczegółowej dokumentacji projektów z tamtego okresu, ponieważ zostały
+one przekazane klientom zgodnie z umowami.
+--
+Rafał Chmielewski
+właściciel
+ElecDesign Studio

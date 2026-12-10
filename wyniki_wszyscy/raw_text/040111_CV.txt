@@ -1,0 +1,49 @@
+Krzysztof Maciejewski
+Starszy inżynier elektronik (układy zasilania, BMS, wiązki IP67)
+krzysztof.maciejewski@example.net · +48512000111 · Bielsko-Biała
+Podsumowanie zawodowe
+Dwanaście lat projektowania elektroniki mocy i systemów zasilania do maszyn terenowych. Odpowiadam za pakie‐
+ty bateryjne 48 V i 400 V, układy Battery Management System, zgodność EMC oraz szczelne wiązki w klasie IP67.
+Na obiekt jadę z multimetrem, kamerą termowizyjną i dokumentacją.
+Doświadczenie zawodowe
+Starszy inżynier elektronik od 05.2019 do chwili obecnej
+BioPower Cells Sp. z o.o., Bielsko-Biała
+• Projekt pakietu litowo-jonowego 48 V / 10 kWh dla robota polowego: topologia 14S, układ równoważenia, zabez‐
+pieczenia i wyłącznik awaryjny.
+• Architektura BMS (układ AFE mikrokontroler, komunikacja CAN): szacowanie SoC z błędem poniżej 3%.
+• Wiązki i złącza w klasie IP67 / IP69K, dobór uszczelnień, testy zalewania i wibracji.
+• Wstępne pomiary EMC i współpraca z laboratorium akredytowanym.
+Inżynier elektronik
+Sanbridge Engineering, Katowice
+• Zasilacze i pżetwornice DC-DC 300 W – 3 kW do maszyn rolniczych (Altium Designer).
+• Prototypy i wdrożenie do produkcji serii 500 sztuk.
+03.2014 – 04.2019
+Wykształcenie i szkolenia
+Politechnika Śląska
+Elektrotechnika, studia II stopnia (mgr inż.), specjalność: energoelektronika
+Politechnika Śląska
+Elektrotechnika, studia I stopnia (inż.)
+03.2012 – 02.2014
+Oct 2008 – Feb 2012
+Wybrane realizacje
+Zasilacz DC-DC 3 kW do kombajnu buraczanego
+Przetwornica 400/24 V chlodzona ciecza, badania EMC w laboratorium akredytowanym, produkcja 500 sztuk.
+Altium Designer, LTspcie, EMC
+Umiejętności techniczne
+Elektronika mocy
+przetwornice DC-DC, falowniki (podstawy), BMS, ogniwa Li-ion i LiFePO4, zabezpieczenia i bezpieczniki
+Narzędzia
+Altium Designer, LTspice, oscyloskop, kamera termowizyjna, analizator mocy
+Normy
+EMC (EN 55011), IP67 / IP69K, EN ISO 13849 (podstawy)
+Protokoły
+CAN, UART
+Certyfikaty i uprawnienia
+• Uprawnienia SEP do 1 kV, grupa E i D (eksploatacja i dozór)
+• Szkolenie: praca z napięciem powyżej 60 V DC, 2022
+Języki obce
+• Angielski: B2
+• Niemiecki: A2
+Zainteresowania
+Majsterkowanie, wędkarstwo.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji (RODO).

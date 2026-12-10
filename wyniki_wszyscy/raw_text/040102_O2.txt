@@ -1,0 +1,26 @@
+Opinia o współpracy z Magdaleną Szewczyk
+Autor opinii
+Stanowisko
+Firma
+Miejsce i data
+Bartłomiej Cybulski
+Architekt oprogramowania
+Vistula Software House, ul. Rybacka 21, 53-656 Wrocław
+Wrocław, 7 listopada 2026
+Przy wdrożeniu MES w zakładzie mleczarskim, prowadzonym przez Magdalenę Szewczyk,
+odpowiadałem za architekturę i część specyfikacji technicznej. Jestem architektem oprogramowania
+w Vistula Software House i od 2022 roku pracowałem w dwuch jej projektach, w obu blisko wymagań
+klienta.
+Diagramy SysML do specyfikacji, czyli diagramy wymagań bloków i przypadków użycia w Enterprise
+Architect, przygotowywałem ja. Magdalena brała z nich zrzuty ekranu i wklejała je do ofert i
+dokumentów dla klienta. Sama w Enterprise Architect nie modelowała. Kiedy poprosiłem ją o
+dopisanie do modelu dwóch wymagań wydajnościowych od klienta, odesłała mi je mailem z prośbą,
+żebym je „wrzucił, bo ja się tam gubię”.
+Gorzej, ze mylily jej sie wymagania z zadaniami. W Jirze zakladala epiki „wymagania klienta”, a pod
+nimi zadania w rodzaju „zrobic ekran raportu zmianowego”. Gdy klient zapytal, ktore wymagania
+dotyczace czasu odpowiedzi systemu zostaly sprawdzone, nie umiala tego wskazac, bo w backlogu
+nie bylo zadnego wymagania z kryterium akceptacji, tylko lista zadan. Powiazania wymagan z
+testami odtworzylem sam, dwa tygodnie przed odbiorem. Model w Enterprise Architect dla obu
+projektow prowadze na swoim koncie i to ja odpowiadam klientom na pytania o diagramy, ktore trafily
+do ofert.
+Bartłomiej Cybulski

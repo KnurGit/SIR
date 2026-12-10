@@ -1,0 +1,19 @@
+Gmail
+Opinia – Ola Pawlak
+Od: dr inż. Piotr Gacek <gacek@agh-robotyka.edu.pl>
+Wysłano: pon., 26 paź 2026, 11:52
+Do: rekrutacja.amr@rnd-amr.pl
+Szanowni Państwo,
+z przyjemnością rekomenduję Olę Pawlak, którą znam od drugiego roku studiów jako członkinię koła
+naukowego i moją dyplomantkę. Ola była jedną z najbardziej zaangażowanych osób w zespole budującym łazik
+na University Rover Challenge – spędzała w laboratorium długie wieczory i weekendy.
+Jej praca inżynierska dotyczyła algorytmu SLAM dla robota łazikowego. Ola samodzielnie zaimplementowała
+prosty filtr cząsteczkowy i porównała go z rozwiązaniem slam_toolbox. Praca została oceniona bardzo dobrze,
+przede wszystkim za staranną część eksperymentalną. Ola świetnie radzi sobie z Pythonem i szybko uczy się
+nowych narzędzi.
+Jest osobą pracowitą, sumienną i bardzo chętną do nauki. Polecam ją na stanowisko juniorskie w zespole
+nawigacji, gdzie pod okiem doświadczonych inżynierów szybko się rozwinie.
+Z poważaniem,
+dr inż. Piotr Gacek
+opiekun Koła Naukowego „Integra”, promotor pracy inżynierskiej
+AGH Kraków

@@ -1,0 +1,69 @@
+CURRICULUM VITAE – Piotr Dąbrowski
+Rola: QA Tester (QA) — ID: 050105 — Status: Bezrobotny
+Tel: 609-887-654 / +48 609887654 | Email: p.dabrowski.tester@wp.pl
+Strona portfolio: https://portfolio.gamedev.pl/05 | Miejscowość:
+Poznań, Polska | Wiek: 25 lat
+Osobowość i styl współpracy
+Big Five (1-5): Otwartość: 3 / 5 |
+Ugodowość: 4 / 5 | Sumienność: 4 / 5 |
+Ekstrawersja: 3 / 5 | Neurotyczność: 2 /
+5 | Odporność na stres: 4 / 5
+Komunikacja w zespole: Bezpośredni
+Reakcja na krytykę: Konstruktywne
+Preferowany typ zespołu: Średni AA
+Znajomość języków: PL, EN.
+Umiejętności techniczne
+Podstawowy silnik / narzędzie: TestRail
+(w projektach także: Jira + TestRail,
+Jirra, narzędzia Atlassian QA)
+Języki programowania: Python 3, Pytom
+Narzędzia graficzne: Brak
+Umiejętności – samoocena (1-5):
+Matematyka 3D: 3 / 5, Fizyka: 3 / 5,
+Shadery: 1 / 5, Optymalizacja: 2 / 5,
+CI/CD: 3 / 5, Wersjonowanie: 3 / 5,
+Architektura: 2 / 5, AI w grach: 1 / 5.
+Doświadczenie i osiągnięcia
+Wszechstronny tester każdego gatunku
+gier (w tym brutalnych survival
+horrorów i dark fantasy) z perfekcyjną
+znajomością Gita.
+Dominujący gatunek: Strategiczna
+Lata w branży: 2.5 lat
+Gry komercyjne (wydane): 2
+Projekty indie: 4
+Największy zespół projektowy: 30 osób
+Średnia ocen na Metacritic: 7.5/10
+Gry w Top 100: Nie
+Wyróżnienia i nagrody: Nie
+Przebieg zatrudnienia: obecne/ostatnie
+studio: 2023.08 - 2025.11; poprzedni
+projekt: luty 2022 - lipiec 2023
+DYSPOZYCYJNOŚĆ, FINANSE I WARUNKI BHP
+Współpraca: UoP
+Tryb: Stacjonarnie (CET)
+Gotowość do relokacji: Tak
+Tolerancja na crunch: 3 / 5
+Wypowiedzenie (okres): 0 mies.
+Okres dostępności: 18 mies.
+Oczekiwane wynagrodzenie: 8 000 PLN netto
+miesięcznie
+Własny sprzęt: Tak
+Wada wzroku: Dalekowzroczność
+Problemy z kręgosłupem: 2 / 5
+Cieśń nadgarstka (ryzyko): 1 / 5
+Fobie specyficzne: Krew, Pająki
+Schorzenia: 1 / 5
+Fotosensywność (testy): Nie
+NDA: Brak
+Ergonomia stanowiska: Monitor z filtrem
+światła niebieskiego.
+WYKSZTAŁCENIE I CERTYFIKACJA
+Poziom wykształcenia: Inżynier –
+kierunek: Automatyka i Robotyka (Uczelnia
+branżowa GameDev: Nie)
+Certyfikat silnika / metodologii: ISTQB
+Certyfikat z grafiki: Brak
+Kursy VR/AR: Nie
+Kursy bezpieczeństwa i accessibility
+gracza: Tak

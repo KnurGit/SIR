@@ -1,0 +1,17 @@
+inż. Eliza Borucka
+Kierowniczka działu embedded, BaltiCAN
+27 czerwca 2026
+Zespół projektowy platformy autonomicznej
+Rekomendacja Roberta Jankowskiego
+Znam Roberta Jankowskiego od wejścia do BaltiCAN i polecam go do firmware na STM32 oraz do
+pracy przy magistrali. Na co dzień dowozi rozruch, watchdog i bramkę, która nie gubi się w
+błędzie ramki.
+Robert pisze tak, że druga osoba potrafi przejąć moduł. Komentarz jest krótki i przy rejestrze,
+nie przy filozofii. Na poligonie, kiedy wiązka nie wstaje, schodzi do pojazdu i nie kończy na
+zdaniu, że „u mnie na biurku było”. Angielski wystarcza do noty i do calla z dostawcą układu. SEP
+ma i używa go zgodnie z tym, do czego jest, nie jako ozdoby w CV.
+Jest bezpośredni. Nie każdy lubi tę bezpośredniość na przeglądzie schematu. Ja wolę uwagę przy
+ścieżce niż milczenie przed serią. Do roli embedded przy pojeździe widzę go bez bufora na
+„nauczymy go magistrali”. Magistralę już zna.
+Nie robię z niego autora safety case. Do kodu i do rozruchu oddałabym go na program, który ma
+jechać, nie tylko świecić na slajdzie.

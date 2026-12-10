@@ -1,0 +1,17 @@
+Grzegorz Pietrzak
+CTO, Orbis Embedded Sp. z o.o.
+05.11.2026
+List referencyjny
+Z pełnym przekonaniem rekomenduję Panią Katarzynę Lewandowską, która od 2021 roku
+pracuje w Orbis Embedded jako inżynierka hardware i embedded. W tym czasie stała się jedną
+z kluczowych osób w naszym dziale rozwoju.
+Pani Katarzyna odpowiadała za projekt modułu BMS dla robota AGV – od koncepcji, przez
+schemat i layout, po firmware i testy środowiskowe. Moduł przeszedł certyfikację bez poprawek,
+co w przypadku urządzeń zasilania bateryjnego zdarza się bardzo rzadko. Jej dokumentacja
+techniczna jest wzorcowa i często używamy jej jako szablonu przy nowych projektach.
+Cenię ją za samodzielność i ogromną pracowitość. Potrafi w jeden dzień zaprojektować
+prototyp, polutować go i uruchomić podstawowy kod w C plus plus. Jest wymagająca wobec
+siebie i innych, czasem bywa niecierpliwa, ale zawsze chodzi jej o dobro projektu. Bez wahania
+zatrudniłbym ją ponownie i jestem gotów udzielić dodatkowych informacji telefonicznie.
+Z poważaniem
+Grzegorz Pietrzak

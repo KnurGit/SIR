@@ -1,0 +1,16 @@
+Jako kapitan zespołu Orbita PRz podczas European Rover Challenge 2025
+pracowałem z Szymonem Kaczmarkiem przez cały sezon przygotowań, a także na
+samych zawodach we wrześniu 2025 roku. Szymon był jednym z kluczowych
+członków sekcji oprogramowania i odpowiadał za implementację węzłów sterowania
+napędami, integrację nawigacji oraz przygotowanie symulacji w Gazebo, na której
+testowaliśmy zachowanie łazika jeszcze przed zbudowaniem prototypu. W trakcie
+zawodów, kiedy na drugi dzień wysypał nam się węzeł odpowiedzialny za odczyt
+enkoderów, naprawił błąd w niecałą godzinę i dzięki temu nie straciliśmy punktów w
+zadaniu autonomicznym.
+Wyróżnia się spokojem w sytuacjach kryzysowych, ogromną wiedzą o ekosystemie
+ROS 2 i chęcią dzielenia się nią z młodszymi członkami koła. Przez cały sezon był
+dostępny dla zespołu, także wieczorami i w weekendy. Jeśli miałbym wskazać
+obszar do poprawy, byłaby to dokumentacja kodu, ale w obliczu jego wkładu
+uważam to za rzecz drugorzędną. Z pełnym przekonaniem polecam go na
+stanowisko inżyniera oprogramowania pokładowego w zespole łazika.
+Adrian Kowal, kapitan zespołu Orbita PRz, ERC 2025, 14.10.2025

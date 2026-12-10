@@ -1,0 +1,11 @@
+List motywacyjny – Piotr Nowak
+Chcialbym aplikować do zespołu realizującego projekty związane z automatyką przemysłową i integracją
+urządzeń. W ostatnich latach pracowałem przy konfiguracji sterowników PLC, uruchamianiu napędów
+oraz testowaniu linii produkcyjnych. Dzieki temu poznałem praktyczne problemy wdrażania układów
+sterowania i wiem, jak ważna jest współpraca automatyki, elektryki i mechaniki. Moje główne
+kompetencje obejmują pracę z PLC, środowiskiem Siemens TIA Portal oraz panelami HMI. Potrafię
+analizowac sygnały, sprawdzać sekwencje sterowania i przygotowywać dokumentację testów. Staram się
+metodycznie ustalać przyczyny problemów, zamiast wprowadzać przypadkowe zmiany. Chciałbym
+rozwijać umiejętności w projektach, w których istotne są niezawodność, bezpieczeństwo i integracja
+urządzeń. Jestem gotowy uczyć się nowych rozwiązań i korzystać ze standardów dokumentacji firmy.
+Uważam, że moje doświadczenie pozwoli mi szybko zaangażować sie w zadania zespołu.

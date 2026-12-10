@@ -1,0 +1,44 @@
+Od:
+Do:
+Data:
+Temat:
+Krzysztof Maciejewski (krzysztof.maciejewski@example.net)
+Zespół projektowy robota rolniczego, Dział rekrutacji R&D
+12 listopada 2026
+Aplikacja na stanowisko inżyniera elektronika (zasilanie, BMS, okablowanie)
+Szanowni Państwo,
+Do 2019 roku nie zaprojektowałem ani jednego pakietu bateryjnego. Pakiety, Battery
+Management System i szczelne wiązki doszły dopiero w BioPower Cells przy robocie polowym,
+który potrzebował dokładnie tego, co opisują Państwo w ogłoszeniu na stanowisko inżyniera
+elektronika: zasilania 48 V z pakietu, układu zarządzania baterią, okablowania i EMC. Zasilanie
+do maszyn pracujących w błocie i pod myjką ciśnieniową projektuję łącznie od dwunastu lat.
+W BioPower Cells w Bielsku-Białej zaprojektowałem pakiet litowo-jonowy 48 V o pojemności 10
+kWh dla robota polowego, w układzie 14S, z równoważeniem ogniw, zabezpieczeniami i
+wyłącznikiem awaryjnym. Odpowiadam też za architekturę BMS: dobór układu AFE,
+mikrokontroler i komunikację po magistrali CAN ze sterownikiem nadrzędnym robota.
+Szacowanie stanu naładowania trzyma błąd poniżej 3% w całym zakresie temperatur, w jakim
+pracuje maszyna. Komunikacja CAN była od początku częścią mojego projektu, bo bez niej
+pakiet jest dla robota czarną skrzynką: sterownik musi wiedzieć, ile energii zostało, zanim
+zacznie kolejny przejazd przez pole.
+Dużo czasu spędzam przy wiązkach. Dobieram złącza i uszczelnienia w klasie IP67 i IP69K, a
+każdą nową wiązkę przepuszczamy przez zalewanie i próby wibracyjne, zanim trafi na maszynę.
+W polu awarie zaczynają się zwykle od wilgoci w złączu albo przetartej izolacji, a nie od błędu na
+schemacie. Dlatego na obiekt jeżdżę z multimetrem i kamerą termowizyjną i sam sprawdzam,
+co się grzeje. Mam uprawnienia SEP do 1 kV w grupie E i D, więc mogę samodzielnie prowadzić
+prace przy instalacji i nadzorować innych.
+Wcześniej, przez pięć lat w Sanbridge Engineering w Katowicach, projektowałem zasilacze i
+pżetwornice DC-DC od 300 W do 3 kW do maszyn rolniczych. Największym projektem była
+przetwornica 400/24 V chłodzona cieczą do kombajnu buraczanego, którą prowadziłem od
+schematu w Altium Desginer do produkcji serii 500 sztuk. Na serii próbnej przy dokręcaniu
+płyty chłodzącej pękały podkładki izolacyjne pod tranzystorami; przeprojektowałem mocowanie
+i przez kilka dni chodziłem na halę patrzeć, jak monterzy składają nową wersję.
+Państwa projekt mnie interesuje, bo robot rolniczy łączy w jednej maszynie wszystko, czym się
+zajmuję: pakiet bateryjny, rozdział zasilania, napędy i szczelne okablowanie, które ma działać
+bez operatora w pobliżu. Mieszkam w Bielsku-Białej, poligon mam w zasięgu dojazdu, a
+wyjazdy na testy terenowe nie są dla mnie problemem, jeśli nie przekraczają około 30% czasu
+pracy. Czy próby zalewania i wibracji wiązek robicie Państwo na własnym stanowisku, czy
+wszystko idzie do laboratorium zewnętrznego?
+Z poważaniem,
+Krzysztof Maciejewski
+tel. +48512000111
+Bielsko-Biała

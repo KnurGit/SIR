@@ -1,0 +1,56 @@
+Grzegorz Pawlak
+Inżynier Integracji i Testów
+Poligonowych
+Szczecin
+grzegorz.pawlak@cdj.pl
++48 501 908 663
+Prawo jazdy kat. B i C
+Poligon: tak
+Angielski B1
+Wypowiedzenie: 30 dni
+UoP, pełny etat
+Weekendy: tak
+SŁUŻBA I ETATY
+Kierownik zmianowy prób, Centrum Jazd Długodystansowych
+02.2026 – nadal, etat od 2004 · Szczecin
+• Jazdy wielogodzinne, próby nocne, odbiór pojazdu przed wyjazdem na tor.
+• Prawo jazdy kat. B i C. Zgoda na poligon. Brak choroby lokomocyjnej.
+• Log magistrali w CANoee, obraz systemu na Linuxx, przy rozruchu czasem QNXx.
+• Orzeczenie: badania medycyny pracy wykonane 2026-02-14, w CV jako ważne
+dwa lata.
+KAMPANIE
+Próba 24 h
+2024–2026
+• Zmianowość, log co dwie godziny, kryterium: pojazd wraca o własnych kołach albo
+jest opis, dlaczego nie.
+Odbiór nocny świateł i sensorów
+2023
+• Lista przed wyjazdem: co świeci, co raportuje, kogo budzić, gdy odpadnie.
+WYKSZTAŁCENIE
+Inżynier, mechanika i budowa maszyn
+Wojskowa Akademia Techniczna. Uczelnia techniczna.
+1992–1997
+UMIEJĘTNOŚCI
+Testy długodystansowe
+Prawo jazdy kat. B i C
+Próby nocne
+Angielski
+Integracja na pojeździe
+##### 5/5
+tak
+##### 5/5
+B1
+####- 4/5
+PROFIL
+Od lat zamykam długie jazdy i próby nocne. ROS, w rozkazie dziennym zapisany jako
+Robot Operating System, jest dla mnie źródłem buildu, nie miejscem, w którym piszę.
+C++17 zostawiam autorom. W dzienniku skrót CPP rozwijam przy potrzebie do C plus
+plus, żeby zmiana warty nie zgadywała. Badania medycyny pracy wykonane
+2026-02-14.
+DYSPOZYCYJNOŚĆ I WARUNKI
+• Status: zatrudniony. Wypowiedzenie: 30 dni. Oczekiwania: 20–24 tys. zł brutto.
+• Poligon: tak. Weekendy: tak. Paszport ważny. Relokacja: nie, baza Szczecin.
+• Umowa: UoP, pełny etat, stacjonarnie. Niemiecki: A1. SEP: nie. ISO 26262: nie.
+• Lata ogólne: 24, w tym automotive i próby pojazdów od lat, dobrze powyżej progu
+roli.
+1

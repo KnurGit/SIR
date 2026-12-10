@@ -1,0 +1,22 @@
+OPINIA #1 • POZYTYWNA
+Rekomendacja Opiekuna Naukowego i Promotora
+Autor opinii: dr inż. Marek Krawczyk — Opiekun Naukowy Sekcji Autonomii, Politechnika Warszawska
+Kandydat: Maja Zielińska | Charakter opinii: POZYTYWNA (Rekomendacja promotora)
+Data wystawienia: 18 listopada 2026 r.
+Mam przyjemność zarekomendować panią Maję Zielińską do zespołu projektowego budującego
+autonomiczny łazik marsjański. Współpracuję z panią Mają od września 2023 r. w ramach prac badawczych
+Koła Naukowego Robotyków Politechniki Warszawskiej, gdzie pełni ona funkcję liderki podzespołu
+odpowiedzialnego za lokalizację oraz planowanie ruchu w terenie nieustrukturyzowanym.
+Pani Maja wyróżnia się ponadprzeciętną intuicją matematyczną i umiejętnością przekładania złożonych
+zagadnień probabilistycznych (filtracja Kalmana, grafy pozycji SLAM, chmury punktów 3D) na działające
+oprogramowanie uruchamiane w czasie rzeczywistym na komputerze pokładowym robota. Podczas
+międzynarodowych zawodów University Rover Challenge 2025 oraz European Rover Challenge 2024
+wykazała się imponującą odpornością na stres oraz zdolnością błyskawicznego diagnozowania anomalii
+sensorycznych w warunkach poligonowych.
+Jest osobą niezwykle dociekliwą, otwartą na nowe narzędzia i potrafiącą zaproponować nieszablonowe
+obejście problemów sprzętowych za pomocą algorytmów percepcji. W zadaniach czysto koncepcyjnych i
+terenowych jest w pełni samodzielna i stanowi ogromne wsparcie merytoryczne dla młodszych członków koła
+naukowego.
+dr inż. Marek Krawczyk
+Adiunkt, Wydział Mechaniczny Energetyki i Lotnictwa PW
+OPINIA #1 • POZYTYWNA | Kandydat • Strona 1

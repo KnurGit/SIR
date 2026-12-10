@@ -1,0 +1,25 @@
+Opinia o współpracy z Eweliną Borkowską
+Autor opinii
+Stanowisko
+Firma
+Miejsce i data
+Łukasz Rybak
+Inżynier uczenia maszynowego
+Orion Vision Sp. z o.o., ul. Wichrowa 14, 60-449 Poznań
+Poznań, 2 listopada 2026
+W Orion Vision trenuję modele segmentacji, które wykrywają rośliny i przeszkody na obrazach z
+kamer maszyn polowych. Z Eweliną pracuję od maja 2024 roku. Ona odpowiada za potok w którym
+moje modele są trenowane i oceniane, ja korzystam z niego codziennie.
+Potok w Arflow, MLflow i DVC Ewelina postawiła i sam pomysł jest dobry. W codziennej pracy
+zatżymywał się jednak raz albo dwa razy w tygodniu: kończyło się miejsce na dane pośrednie,
+wygasał token do magazynu, raz zadanie wisiało cały weekend bez alertu.
+Raporty jakości, które miały powstawać automatycznie po karzdym treningu, zwykle wychodziły bez
+części metryk, a Ewelina uzupełniała je ręcznie w arkuszu, czasem kilka dni później. Kilka razy
+porównywałem modele na podstawie tabel, w których wartości nie zgadzały się z MLflow.
+Wdrozenia modeli na urzadzenia brzegowe, czyli moduly Jetson na maszynach, robi u nas zespol
+embedded. Ewelina przygotowuje obraz kontenera z modelem i przekazuje go dalej, ale samego
+wdrozenia, testow na urzadzeniu i wycofywania wersji nie prowadzila. Kiedy w lutym model po
+konwersji do TensorRT zaczal gubic waskie przeszkody, przyczyny szukali koledzy z embedded.
+Ewelina jest otwarta, pomocna i dobrze zna Pythona. Na stanowisko, które wymaga samodzielnego
+MLOps na urządzeniach brzegowych , nie jest jednak jeszcze gotowa.
+Łukasz Rybak

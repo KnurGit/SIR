@@ -1,0 +1,24 @@
+Formularz opinii o kandydacie
+Kandydat
+Autor opinii
+Stanowisko / relacja
+Data wystawienia
+Marcin Kowalczyk
+Ilona Stępień
+opiekun Koła Naukowego Robotyków PRz
+20 września 2023
+Treść opinii:
+Marcin był członkiem naszego koła naukowego przez dwa lata i odpowiadał za oprogramowanie łazika
+startującego w zawodach studenckich. Mogę opisać jego udział w sposób zrównoważony, bo widziałam
+zarówno sukcesy, jak i potknięcia. Na plus: zbudował od podstaw szkielet systemu opartego na ROS 2,
+przygotował środowisko Docker, dzięki któremu nowi członkowie uruchamiali projekt w kilkanaście
+minut, oraz poprowadził dwa wewnętrzne szkolenia.
+Na minus: w okresie przed zawodami kilka razy brakowało go na wspólnych testach, ponieważ
+równolegle pracował zawodowo, a dokumentacja interfejsów pojawiła się z opóźnieniem. W kontaktach
+z zespołem jest spokojny i uprzejmy, nie narzuca swojego zdania, chociaż czasem potrzebuje zachęty, aby
+zabrać głos na spotkaniu. Nasz łazik zajął w końcu środek stawki, co przy pierwszym starcie uważam za
+dobry wynik.
+Trudno mi jednoznacznie ocenić, jak poradziłby sobie w większym zespole z formalnymi procesami,
+ponieważ koło naukowe działa mniej sformalizowanie. Sądzę, że wiele zależy od tego, czy otrzyma jasno
+określony zakres odpowiedzialności. Z mojej perspektywy jest to solidny kandydat, ale nie wybitny lider
+techniczny.

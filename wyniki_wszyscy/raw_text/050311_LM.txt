@@ -1,0 +1,38 @@
+Kandydat: Anna Kaczmarek
+Stanowisko: Inżynier planowania ruchu i sterowania
+Data: 05.11.2026
+Szanowni Państwo!
+Pisze do Panstwa, poniewaz szukam miejsca, w ktorym bede moglla rozwijac sie jako Inzynier
+planowania ruchu i sterowania . Zespol projektowy pracujacy nad autonomicznym robotem
+mobilnym (AMR) to dokladnie ten kontekst, ktory mnie interesuje. Jestem absolwentka kierunku
+Informatyka (Politechnika Lodzka) i obecnie pracuje jako starszy inzynier w firmie AutoMove
+Systems. Interesuje mnie moment, w ktorym algorytm zamienia sie w plynny, przewidywalny ruch
+robota, szczegolnie wsrod przeszkod.
+Mam 6 lat doswiadczenia zawodowego, zdobywanego miedzy innymi w firmach LogiBot Polska
+oraz AutoMove Systems. W ramach pracy zajmowalam sie glownie omijaniu przeszkod, nawigacji
+oraz regulacji napedu robota. Dotychczas ukonczylam 9 projektow robotycznych, a w obszarze
+AMR/AGV mam sredniozaawansowane doszwiadczenie. Jako role alternatywna, w ktorej rowniez
+moge pomoc zespolowi, wskazuje: Inzynier ROS i oprogramowania.
+Do najwazniejszych osiagniec zaliczam projekt „Regulacja predkosci napedu”, w ktorym
+zrealizowalam nastepujacy zakres: identyfikacja modelu, dobor nastaw PIDD i test na stanowisku z
+obciazeniem. Rownie wazny byl dla mnie projekt „Omijanie przeszkod dynamicznych” – strojenie
+lokalnego plannera w Nav2 i testy w symulacji z przeszkodami statycznymi oraz ruchomymi. W
+projekcie „Dokowanie do stacji ladujacej” kierowalam zespolem i odpowiadalam za podzial zadan
+oraz kontakt z klientem
+Na co dzień pracuję z następującymi narzędziami i technologiami: Nav2, regulatory PDI, MPC,
+C+++, Matlba. Moją znajomość Navv2 oceniam na poziomie eksperckim. Z formalnych kwalifikacji
+mogę wymienić: Szkolenie ROS-2 – ukończone (2022); Kurs CDA (SolidWorks) – ukończone
+(2021); Szkolenie z elektroniki i systemów wbudowanych – ukończone (2021).
+Moge poswiecic na projekt 24 godzin tygodniowo, a do pracy moge przystapic od 25.12.2026.
+Gotowosc do wyjazdow na testy robota: nie. Jesli chodzi o ograniczenia organizacyjne i zdrowotne,
+wymagam stanowiska z ergonomicznym fotelem i drugim monitorem. Pozostale warunki pracy w
+laboratorium i na prototypie sa dla mnie w pelni akceptowalne.
+Chetnie dziele sie wiedza i prowadze wewnetrzne warsztaty. W sytuacjach awaryjnych staram sie
+zachowac spokoj i szukac przyczyny krok po kroku. Jestem tez swiadoma swoich ograniczen:
+zmiany planu w ostatniej chwili wymagaja ode mnie chwili na przestawienie sie. Cenie informacje
+zwrotna i wprowadzam poprawki od razu
+Dziekuje za rozwazenie mojej kandydatury. Chetnie opowiem o swoich projektach podczas
+rozmowy kwalifikacyjnej. Pozostaje do dyspozycji pod numerem tel. 641 244 283 lub adresem
+anna.kaczmarek93@o2.pl.
+Anna Kaczmarek
+tel. 641 244 283

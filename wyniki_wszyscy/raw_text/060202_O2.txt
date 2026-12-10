@@ -1,0 +1,15 @@
+Pracowałem z Marcinem w jednym projekcie przez ponad dwa lata, więc mam sporo
+do powiedzenia. Jako konstruktor jest ok, modele robi porządnie i nie ma z nim
+problemu, jeśli chodzi o geometrię. Natomiast słyszałem, że przedstawia się jako
+ktoś, kto robi zaawansowane obliczenia MES, i tu muszę zaprotestować. Wszystkie
+obliczenia wytrzymałościowe do jego wahaczy i drążków wykonywałem ja w dziale
+analiz. Marcin przygotowywał geometrię, dostarczał mi uproszczony model i potem
+po prostu brał wyniki. Nie ustawiał warunków brzegowych, nie siatkował, nie
+interpretował naprężeń. Kiedyś poprosiłem go o sprawdzenie siatki, bo coś mi nie
+pasowało, i okazało się, że nie wie, czym różni się element czworościenny od
+sześciościennego. To są podstawy analizy wytrzymałościowej.
+Uważam, że przed objęciem roli w zespole łazika powinien uzupełnić te braki, bo
+tam analiza ramy i zawieszenia jest kluczowa i nikt nie będzie robił jej za niego. Poza
+tym jest sympatycznym kolegą i nie ma z nim kłopotów w relacjach, trzeba mu to
+przyznać.
+Tomasz Gawron, inżynier ds. analiz wytrzymałościowych, AutoKomp, 3/11/2026

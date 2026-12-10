@@ -1,0 +1,29 @@
+Aleksandra Grabowska
+Lublin · ola.grabowska@example.com
+LIST MOTYWACYJNY
+Lublin, 9 listopada 2026 r.
+Szanowni Państwo,
+chciałabym zgłosić swoją kandydaturę na stanowisko inżyniera ds. oprogramowania i walidacji
+robotów mobilnych w zespole AURA. Wiem, że moja ścieżka zawodowa jest nietypowa – przez pięć
+lat tworzyłam aplikacje webowe – ale właśnie dlatego wierzę, że mogę wnieść do zespołu inne
+spojrzenie i umiejętności, których często brakuje w projektach robotycznych.
+W firmie Lubsoft Interactive pracowałam jako full-stack developerka. Tworzyłam aplikacje w PHP i
+JS, projektowałam interfejsy API i dbałam o automatyczne testy oraz ciągłą integrację. To
+doświadczenie nauczyło mnie dyscypliny w pracy z kodem: przeglądów, wersjonowania, pisania
+testów przed wdrożeniem i dokumentowania decyzji. Te same zasady są fundamentem rzetelnej
+walidacji oprogramowania robotów.
+Robotyką zainteresowałam się trzy lata temu, budując w wolnym czasie panel do monitorowania
+robota w Robot Operating System. Projekt tak mnie wciągnął, że podjęłam studia podyplomowe z
+robotyki i systemów autonomicznych na Politechnice Lubelskiej. W ramach pracy dyplomowej
+przygotowuję zestaw scenariuszy testowych nawigacji robota TurtleBot 4 – od prostych przejazdów,
+przez omijanie przeszkód, po zachowanie przy utracie lokalizacji. Wyniki zbieram automatycznie i
+porównuję między kolejnymi wersjami oprogramowania.
+Jestem osobą komunikatywną i dobrze odnajduję się w pracy zespołowej. W poprzedniej firmie
+często byłam łącznikiem między programistami, testerami a klientem, prowadziłam też prezentacje
+demo dla zarządu. Lubię porządkować chaos i ustalać jasne kryteria „gotowe/niegotowe”.
+Preferuję pracę zdalną w pełnym wymiarze godzin, ale rozumiem, że praca z robotami wymaga
+czasem obecności na miejscu. Jeżeli będzie taka potrzeba, jestem gotowa przeprowadzić się także za
+granicę, gdyby projekt AURA był realizowany w innym kraju. Moje oczekiwania finansowe to 11
+000 zł brutto. Będę wdzięczna za możliwość rozmowy.
+Z poważaniem
+Aleksandra Grabowska

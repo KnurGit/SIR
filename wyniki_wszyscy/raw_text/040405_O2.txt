@@ -1,0 +1,15 @@
+Od: Joanna Fijałkowska, inżynier jakości, AutoSafe Polska
+Do: rekrutacja@zespol-projektowy.example.com
+Data: 12 listopada 2026 r.
+Temat: Opinia o Michał Kamiński
+Dzień dobry,
+w odpowiedzi na prośbę o opinię przekazuję swoje uwagi dotyczące osoby: Michał Kamiński.
+Michał jest pracowity, ale zdarzało mu się przeoczać podstawowe wymagania normy ISO 26262
+i nie znał procedury klasyfikacji ASIL, co wychodziło dopiero na audycie wewnętrznym. Kilka
+razy musiałam poprawiać jego analizy FMEA, bo pomijały istotne tryby uszkodzeń. Trudno mu
+przyjąć krytykę i zwykle tłumaczy, że to wynik braku czasu. Dokumentacja bywa zbyt
+lakoniczna, przez co późniejsze przeglądy trwają dłużej. Wobec odpowiedzialności, jaka wiąże
+się z tym stanowiskiem, miałabym wątpliwości. W kilku przypadkach nie uwzględnił uwag
+audytora w kolejnej wersji dokumentu.
+Pozdrawiam,
+Joanna Fijałkowska, inżynier jakości, AutoSafe Polska

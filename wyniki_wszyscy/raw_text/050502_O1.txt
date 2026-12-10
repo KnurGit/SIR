@@ -1,0 +1,19 @@
+Tłumaczenie z języka ukraińskiego – tłumacz przysięgły Olena Marchenko, nr rep. 312/2026
+LIST REFERENCYJNY
+Ja, niżej podpisany Andrij Bondarenko, w latach 2019–2022 pełniłem funkcję dyrektora
+technicznego (CTO) spółki SkyField Robotics LLC w Charkowie. Pani Oksana Kovalenko
+pracowała w moim zespole jako inżynier robotyki od września 2019 r. do lutego 2022 r.
+Pani Kovalenko była jedną z najbardziej utalentowanych osób w naszej firmie. Samodzielnie
+opracowała moduł lokalizacji dla naszego rolniczego robota gąsienicowego, łącząc dane z
+odbiornika GNSS-RTK, IMU i odometrii kół. Opracowała również prototyp algorytmu SLAM
+dla sadów, oparty na skanerze laserowym, który uzyskał dokładność lepszą niż 10 cm. Bardzo
+dobrze zna język Python oraz bibliotekę OpenCV, potrafi szybko zrozumieć artykuł naukowy i
+zaimplementować opisaną w nim metodę.
+Cenię jej analityczne myślenie i wytrwałość – potrafiła tygodniami analizować nagrania z testów,
+aż znalazła przyczynę błędu. Była lubiana w zespole, chętnie pomagała młodszym kolegom. W
+trudnym okresie początku wojny zachowała spokój i pomogła zabezpieczyć dane projektu.
+Z pełnym przekonaniem polecam Panią Oksanę Kovalenko na stanowisko związane z percepcją i
+nawigacją robotów mobilnych.
+Andrij Bondarenko
+były CTO SkyField Robotics LLC
+Kijów, 15.10.2026

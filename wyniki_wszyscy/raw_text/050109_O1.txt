@@ -1,0 +1,19 @@
+WIADOMOŚĆ E-MAIL (WYDRUK Z SYSTEMU REKRUTACYJNEGO GAMEDEV)
+Od: komisja-rekrutacyjna@gamedev-studio.pl | Do: hr@zespol-0501.pl
+Temat: OPINIA O1 – KANDYDAT 050109 | Załącznik: O1_050109.pdf
+OPINIA POZYTYWNA (Przełożony / Lead Projektu)
+Kandydat: Bartosz Mazur (ID referencyjne: 050109) | Rola: Level Designer (LD)
+Okres współpracy: 2020.01 - 2025.09 | Kontakt weryfikacyjny: +48 888 999 000
+Mam ogromną przyjemność wystawić bardzo pozytywną rekomendację dla specjalisty Bartosz Mazur,
+z którym współpracowałem przy produkcji wymagających tytułów z gatunku Strategiczna w zespole
+liczącym do 40 osób. Kandydat wykazał się świetnym przygotowaniem kierunkowym (Licencjat –
+Geodezja i Kartografia) oraz biegłością w obsłudze głównego narzędzia, jakim był UE5 (oraz Unreal 5).
+Jego umiejętności w obszarze technologii Blueprint oraz znajomość architektury (2/5) i wersjonowania
+(4/5) wielokrotnie ratowały harmonogram sprintów. W codziennej komunikacji prezentuje styl
+bezpośredni, wyróżnia się wysoką kulturą osobistą i dostarcza zadania zgodnie z założeniami
+jakościowymi, co przełożyło się na wysokie oceny naszych gier (średnia 6.8/10 na Metacritic). Z
+pełnym przekonaniem polecam zatrudnienie tej osoby na stanowisku Level Designer.
+ZATWIERDZONO FORMALNIE
+Dział Audytu i HR GameDev
+Nr rej.: 0501/09/2026
+Sygnatura pliku: 050109_O1.pdf | Szablon graficzny: Corporate Grid Slate | Liczba znaków: 1043

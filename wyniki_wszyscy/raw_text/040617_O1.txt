@@ -1,0 +1,17 @@
+Agata Wojciechowska
+VP of Engineering, Logisto Robotics
+3 listopada 2026
+Rekomendacja
+Z przyjemnością rekomenduję Pana Marcina Zająca, który od 2023 roku pracuje w Logisto Robotics jako
+Senior Robotics Engineer i lider techniczny zespołu nawigacji.
+Marcin w krótkim czasie uporządkował nasz stos nawigacyjny i wprowadził proces walidacji, który dziś
+jest wzorem dla innych zespołów w firmie. Dzięki jego podejściu liczba incydentów nawigacyjnych
+zgłaszanych przez klientów spadła o ponad połowę. Potrafi przekuć złożone metryki floty w zrozumiałe
+raporty dla zarządu i klientów, a jednocześnie pozostaje bardzo blisko kodu – jego przeglądy w C++ są
+szczegółowe i merytoryczne.
+Jest osobą pozytywną, energiczną i świetnie dogaduje się z ludźmi. Zespół nawigacji pod jego
+przewodnictwem jest zgrany i zmotywowany. Jego zaangażowanie w społeczność open source dodatkowo
+buduje markę naszej firmy. Będzie nam go bardzo brakowało, ale rozumiem jego ambicje i polecam go
+bez zastrzeżeń.
+Z poważaniem
+Agata Wojciechowska

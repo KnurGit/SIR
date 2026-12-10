@@ -1,0 +1,35 @@
+Jakub Mazur
+Rzeszów
+tel. 0048 790 233 616
+jakub.mazur99@exampel.pl
+Rzeszów, 29.10.2026
+Zespół Rekrutacyjny
+Projekt NAVIGATOR – zespół R&D pojazdu
+autonomicznego
+Dotyczy: aplikacji na stanowisko Inżynier systemów wbudowanych
+Szanowni Państwo,
+Z dużym zainteresowaniem przeczytałem ogłoszenie o naborze do zespołu R&D budującego
+autonomiczny pojazd testowy i chciałbym zaaplikować na stanowisko: Inżynier systemów
+wbudowanych. Jestem na początku drogi zawodowej, ale od czasów technikum buduję układy
+elektroniczne i piszę dla nich oprogramowanie. Projekt pojazdu autonomicznego, w którym
+sterowniki ECU muszą niezawodnie rozmawiać po CAN-ie z komputerem nadrzędnym, to dla mnie
+wymarzone miejsce do nauki od bardziej doświadczonych inżynierów.
+Obecnie pracuję w Podkarpackie Systemy Wbudowane sp. z o.o. na stanowisku: Junior Embedded
+Developer. Odpowiadam tam przede wszystkim za pisanie firmware'u dla sterowników STM32 z
+FreeRTOS oraz implementowanie sterowników peryferiów (SPI, I2C, CAN). Wcześniej, w
+MicroTech Lab sp. z o.o., odpowiadałem za testowanie płytek prototypowych. W pracy inżynierskiej
+zaprojektowałem i uruchomiłem sterownik silnika BLDC z algorytmem FOC na mikrokontrolerze
+STM32G4. Sterownik odbiera zadaną prędkość i wysyła telemetrię po magistrali CAN z prędkością
+500 kbit/s. Płytkę zaprojektowałem w KiCadzie i zmontowałem samodzielnie.
+Bardzo dobrze znam język C oraz C plus plus, korzystam z Free RTOS-a i bibliotek HAL. Do
+automatyzacji testów i obróbki danych używam skryptów w Pythonie. Uczę się standardu MISRA C i
+chciałbym w przyszłości pracować przy oprogramowaniu objętym wymaganiami bezpieczeństwa.
+Studiuję zaocznie, zjazdy odbywają się co dwa tygodnie w weekendy, dlatego w tych terminach nie
+mógł bym uczestniczyć w testach. Poza tym jestem dyspozycyjny i chętnie pojadę na tor.
+Dobrze odnajduję się w zespołach, w których obowiązuje przegląd kodu i dokumentowanie decyzji
+projektowych. Uważam, że w systemach krytycznych dla bezpieczeństwa to nie biurokracja, tylko
+warunek, żeby pojazd w ogóle mógł wyjechać na tor.
+Liczę na to, że moje doświadczenie okaże się przydatne w projekcie, i z przyjemnością przedstawię je
+szerzej podczas rozmowy.
+Z wyrazami szacunku
+Jakub Mazur

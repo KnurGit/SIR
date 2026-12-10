@@ -1,0 +1,22 @@
+Opinia o Bartku
+Od:
+Do:
+Data:
+Temat:
+Grzegorz Mazur (kolega z pracy, technik serwisu)
+rekrutacja-zespol@example.com
+Wt, 28.10.2026 16:05
+Opinia o Bartku
+Witam,
+pracuję z Bartkiem od ponad trzech lat w dziale wdrożeń, jeździmy razem do klientów. Jest solidnym
+fachowcem jeśli chodzi o elektrykę i napędy, zna się na CANopen i potrafi szybko znaleźć usterkę w wózku.
+Jeśli chodzi o programowanie to głównie konfiguruje gotowe oprogramowanie producenta, sam kodu pisze
+niewiele, czasem skrypty w Pythonie do analizy logów.
+Z charakteru spokojny, nie panikuje, ale też nie lubi się wychylać na spotkaniach. Ma dużo obowiązków w
+pracy i często bierze nadgodziny, więc nie wiem ile realnie czasu znajdzie na dodatkowy projekt. Na pewno
+ma auto i prawo jazdy i chętnie jeździ.
+Na wdrożeniach często to on rozmawia z klientem o problemach technicznych, robi to rzeczowo i spokojnie.
+Nie wiem natomiast, jak poradzi sobie z pisaniem większego oprogramowania, bo w naszej firmie nie miał
+takiej potrzeby. Moim zdaniem lepiej odnalazłby się przy sterowaniu albo elektryce pojazdu niż przy samych
+algorytmach.
+Pozdrawiam, Grzegorz

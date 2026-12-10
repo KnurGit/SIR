@@ -1,0 +1,31 @@
+MONIKA LEŚNIAK
+ARCHITEKTURA SYSTEMÓW AMR
+Młodsza inżynierka oprogramowania robotów | integracje
+Lublin | +48 000 001 013 | monika.lesniak@example.com
+Specjalistka w obszarze: architekturę systemów AMR. Doświadczenie łączy prace przy projekcie „Demonstrator
+mapowania korytarza” oraz zadania związane z „Panel diagnostyczny”. W praktyce koncentruje się na
+obserwowalnych wynikach, przekazywaniu informacji między zespołami i weryfikacji decyzji na rzeczywistych
+stanowiskach. Współpracownicy wskazują, że regularnie doprowadza małe zadania do końca i wprost zgłasza,
+czego jeszcze nie rozumie.
+DOŚWIADCZENIE ZAWODOWE
+2025/07 - 10.2026 | Junior robotics software engineer • TinyFleet Prototyping (firma fikcyjna)
+Odpowiedzialność za demonstrator mapowania korytarza: integracja gotowych węzłów ROS 2 z prostym interfejsem do
+uruchamiania testów. W swoim opisie zakresu prac podaję: odpowiadałam za architekturę całego systemu. Wynik:
+uporządkowała skrypty startowe, dzięki czemu demonstrator łatwiej uruchomić na dwóch komputerach (wewnętrzny
+pomiar projektowy).
+2022–2025 | Autorka demonstratora badawczego • Projekt dyplomowy uczelni (podmiot fikcyjny)
+Udział w zadaniach związanych z panel diagnostyczny: wizualizacja stanu robotów na potrzeby zespołu studenckiego.
+Dokumentowanie przypadków testowych i kontakt z innymi specjalizacjami.
+PROJEKTY
+Demonstrator mapowania korytarza | integracja gotowych węzłów ROS 2 z prostym interfejsem do uruchamiania testów
+Panel diagnostyczny | wizualizacja stanu robotów na potrzeby zespołu studenckiego
+NARZĘDZIA I KOMPETENCJE
+• Python, podstawy ROS 2, Git, Docker, testy jednostkowe i diagramy przepływu danych; Doccker (zapis w notatkach
+kandydata)
+• Robot Operating System 2 / Python; analiza działań i raportowanie
+• Kompetencje obszarowe: prototyp, start, integracja; praca w zespole projektowym
+• Język angielski B2; komunikacja projektowa; gotowość do współpracy przy integracji
+WYKSZTAŁCENIE I CERTYFIKATY
+Politechnika Lubelska, inż. informatyka (2025); koło naukowe robotyki.
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

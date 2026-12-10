@@ -1,0 +1,20 @@
+PointCloud Labs sp. z o.o.
+Poznań, 17/10/26
+Opinia
+dotyczy: Marcin Jankowski
+okres współpracy: 2016-07 – 2019-01
+Opinię wystawiam na prośbę zainteresowanego i robię to z dużą przyjemnością. Marcin
+Jankowski współpracował ze mną na stanowisku: Programista C++, a ja jako przełożony
+miałem okazję śledzić jego rozwój od pierwszych tygodni aż do samodzielnego prowadzenia
+zadań.
+Marcin trafił do nas zaraz po studiach i w ciągu dwóch lat stał się osobą, do której cały zespół
+przychodził z problemami dotyczącymi chmur punktów. Przepisał nasz moduł rejestracji,
+skracając czas przetwarzania o 60%, i stworzył narzędzie do kalibracji kamera–LiDAR, które
+udostępniliśmy jako open source. Jest bardzo dokładny, ma świetną intuicję matematyczną i
+nie odpuszcza, dopóki nie zrozumie źródła błędu. Na uwagę zasługuje także jego podejście do
+dokumentowania pracy – opisy zmian i notatki, które przygotowywał, pozwalały innym osobom
+szybko wejść w temat.
+Rekomenduję go bez zastrzeżeń. Gdybym ponownie kompletował zespół, Pan Marcin byłby
+jedną z pierwszych osób, do których bym zadzwonił.
+Mariusz Domański
+Dyrektor techniczny

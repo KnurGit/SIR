@@ -1,0 +1,46 @@
+Ewelina Sikora
+Control Systems Engineer – UAV & mobile robots
+Lublin · +48 693 401 772 · ewelina.sikora@dronelab.pl · ur. 30 I 1996
+01
+PROFIL
+Inżynier sterowania z 4-letnim doświadczeniem w projektowaniu algorytmów sterowania dla
+bezzałogowych statków powietrznych i robotów naziemnych. Regulatory PID, LQR i MPC, estymacja
+stanu (EKF/UKF), autopiloty PX4 i ArduPilot. Licencjonowany operator BSP w kategorii szczególnej
+(STS).
+02
+DOŚWIADCZENIE ZAWODOWE
+Control Engineer 01/2022 – obecnie
+DroneLab Lublin sp. z o.o.
+algorytmy stabilizacji i śledzenia trajektorii dla dronów inspekcyjnych (PX4, C++)
+sterowanie predykcyjne MPC dla lotu w wietrze – symulacje i testy w locie
+identyfikacja parametrow modeli (MATLAB System Identyfication)
+loty testowe jako operator STS
+Praktyki 2021 – 2021
+Zakład Lotniczy ŚWIDNIK-SERWIS
+testy podzespołów sterowania, dokumentacja
+03
+WYKSZTAŁCENIE
+Automatyka i Robotyka, mgr inż. 2020 – 2021
+Politechnika Lubelska
+praca: "Sterowanie LQR kwadrokopterem z zawieszonym ładunkiem", ocena bardzo dobra
+Mechatronika, inż. 2016 – 2020
+Politechnika Lubelska
+04
+UMIEJĘTNOŚCI
+Sterowanie: PID, LQR, MPC (liniowe), sterowanie ślizgowe, EKF/UKF
+Oprogramowanie: C++ (średniozaawansowany), Python, MATLAB/Simulink, Matlab Control Toolbox
+Robotyka: PX4, Ardupilot, MAV Link, ROS 2 (podstawy), Gazebo, Webotts
+Sprzęt: Pixhawk, STM32, IMU, GNSS RTK
+05
+PROJEKTY
+Dron do inspekcji linii WN – lot w odległości < 5 m od przewodów, MPC z kompensacją wiatru
+Robot naziemny AgroRover (projekt UE) – sterowanie śledzeniem ścieżki na nierównym terenie (Pure
+Pursuit + PID)
+06
+POZOSTAŁE
+Uprawnienia i certyfikaty: Świadectwo kwalifikacji operatora BSP – STS-01/STS-02 (ULC, 2023);
+Prawo jazdy kat. B; Uprawnienia SEP E do 1 kV (2022)
+Języki: angielski – B2/C1; rosyjski – B1
+Inne: Gotowość do wyjazdów (do 10 dni/mies.); Tryb: stacjonarny lub hybrydowy, możliwa relokacja
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem
+Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO).

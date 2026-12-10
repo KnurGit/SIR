@@ -1,0 +1,52 @@
+JULIA ZAJĄC
+control engineer · MPC · dynamika pojazdu
+Rzeszów / +48 789 456 123 / julia.zajac@example.com / ur. 08/2002
+d o ś w i a d c z e n i e
+2022 → teraz
+Lider działu dynamiki pojazdu — Koło Naukowe Pojazdów Autonomicznych
+„Torus”
+· model dynamiki bolidu (model rowerowy + model opon Pacejki)
+· regulator MPC śledzenia trajektorii
+· strojenie regulatora PID prędkości na torze testowym
+06.2024 – 09.2024
+Stażystka – Vehicle Dynamics — AutoSim Engineering Sp. z o.o.
+· identyfikacja parametrów modelu w Matlab
+e d u k a c j a
+2025 →
+2021 → 2025
+Automatyka i Robotyka, II stopień — spec. Sterowanie i optymalizacja
+Politechnika Rzeszowska
+śr. 4,72
+Automatyka i Robotyka, inżynier
+Politechnika Rzeszowska
+praca inż.: Sterowanie predykcyjne MPC toru jazdy pojazdu w modelu
+rowerowym
+p r o j e k t y
+Regulator MPC dla bolidu
+śledzenie trajektorii z ograniczeniami na kąt skrętu, czas pętli 20 ms
+Publikacja
+„Porównanie regulatorów LQR i MPC w zadaniu śledzenia toru” – materiały
+konferencji studenckiej, 2025
+Zawody autonomiczne 2023–2025
+3 starty, 3. miejsce w konkurencji skidpad (2025)
+u m i e j ę t n o ś c i
+Teoria sterowania (PID, LQR, MPC)
+MATLAB / Simulink
+Python
+C++
+ROS 2
+CasADi / acados
+Gazebo
+Git
+●●●●●
+●●●●●
+●●●●○
+●●●○○
+●●●○○
+●●●●○
+●●●○○
+●●●○○
+j ę z y k i · u p r a w n i e n i a · i n n e
+EN — B2 · DE — A1 · Prawo jazdy kat. B · Kurs: Model Predictive Control (MOOC), 2024
+dostępność: 12 h/tydz., weekendy OK
+własny samochód, mieszkam 6 km od warsztatu

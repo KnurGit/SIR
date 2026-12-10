@@ -1,0 +1,43 @@
+# Dawid Pawlak
+> Junior Mechatronics Engineer
+Bielsko-Biała | dawid.pawlak@example.com
+ur.: 12.07.2001 | wzrost: 180 cm | oczy: zielone
+## about
+Mechatronik i konstruktor robotów zawodniczych. Kapitan drużyny koła naukowego robotyki,
+autor konstrukcji i oprogramowania robota „Grzmot”. Szukam pracy przy robotach mobilnych.
+## doświadczenie
+[03.2025 – teraz] Junior Mechatronics Engineer @ Beskid Automation, Bielsko-Biała
+Konstrukcja chwytaków i przyrządów (Solid Works), druk 3D prototypów, uruchamianie
+stanowisk, proste programy w CPP i Pythonie do testów.
+[06.2024 – 08.2024] Stażysta @ Beskid Automation
+Dokumentacja 2D/3D, montaż stanowisk testowych.
+## edukacja
+[2021 – 2025] Inżynier – Automatyka i Robotyka @ Akademia Techniczno-Humanistyczna w
+Bielsku-Białej
+Kapitan drużyny w kole naukowym robotyki. Obrona: 01.2025.
+[2016 – 2021] Technikum Mechatroniczne @ Bielsko-Biała
+Technik mechatronik.
+## umiejętności
+Druk 3D [#####]
+SolidWorks / CAD [####.]
+Lutowanie [####.]
+C++17 [###..]
+Python [###..]
+ROS2 [###..]
+KiCad [###..]
+Git [###..]
+Blender / grafika [###..]
+## osiągnięcia
+- 2. miejsce w kategorii minisumo – ogólnopolskie zawody robotów, 2024
+- Wyróżnienie za konstrukcję – zawody robotów, 2023
+## kursy / uprawnienia
+- SolidWorks CSWA
+- Programowanie robotów FANUC – kurs podstawowy
+- SEP E1
+## projekty
+- Robot minisumo „Grzmot” – konstrukcja, elektronika, oprogramowanie (zakończony)
+- Robot balansujący na ROS 2 – regulator LQR, IMU (w trakcie)
+## dostępność
+Pełny etat stacjonarnie, dojazd do 50 km. Przeprowadzka w kraju i w Europie – tak.
+Oczekiwania: 9000 zł brutto.
+// zgoda na przetwarzanie danych osobowych w celu rekrutacji (RODO)

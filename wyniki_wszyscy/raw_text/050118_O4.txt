@@ -1,0 +1,15 @@
+FORMULARZ OCENY KANDYDATA: OPINIA O4 – KANDYDAT 050118
+Kandydat: Robert Zając | Kod: 050118 | Rola: Project Manager | Status weryfikacji: [X] ZAKOŃCZONO
+DRUGA OPINIA KRYTYCZNA (Audyt Techniczny i BHP)
+Kandydat: Robert Zając (Identyfikator: 050118) | Stanowisko: Project Manager
+Raport końcowy z ewaluacji kompetencji twardych, ergonomii oraz dopasowania do warunków
+brzegowych zespołu tworzącego gry. W trakcie audytu zweryfikowano znajomość matematyki 3D
+(1/5), fizyki (1/5), tworzenia shaderów (1/5), optymalizacji (1/5), sztucznej inteligencji w grach (1/5)
+oraz potoków CI/CD (1/5). Kandydat posługuje się w dokumentacji niejednolitym nazewnictwem
+technologii, używając zamiennie terminów Jira, Jirra, MS Project / Jira oraz Brak. W obszarze medycyny
+pracy i BHP odnotowano: wzrok – Dalekowzroczność, schorzenia przewlekłe – 3/5,
+fotosensywność/epilepsja przy testach migających obrazów (ograniczenia_wzrokowe_testy) – False,
+wymagania ergonomiczne: Fotel skórzany z zagłówkiem. UWAGA AUDYTORA: Profil wykazuje istotne
+ryzyko dla warunków brzegowych zespołu (Team Constraints) oraz spójności danych z CV.
+Podpisano elektronicznie: Komisja Oceniająca
+Sygnatura pliku: 050118_O4.pdf | Szablon graficzny: Corporate Grid Slate | Liczba znaków: 956

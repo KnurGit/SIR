@@ -1,0 +1,34 @@
+Agnieszka Zielińska
+Bielsko-Biała
+tel. +48 605-187-293
+a.zielinska.konstruktor@wp-poczta.pl
+Dział Rekrutacji
+Projekt R&D – Autonomiczna Platforma Mobilna
+Bielsko-Biała, 04-11-2026
+Kandydatura na stanowisko: Konstruktor Mechatronik
+Szanowni Państwo,
+w odpowiedzi na ogłoszenie dotyczące budowy zespołu R&D chciałabym zgłosić swoją kandydaturę
+na stanowisko Konstruktora Mechatronika. Od sześciu lat projektuję podwozia, napędy i nadwozia
+robotów mobilnych, a wcześniej przez blisko trzy lata konstruowałam stanowiska zrobotyzowane i
+przenośniki. Najbardziej lubię etap, w którym model z CAD-a zamienia się w fizyczny prototyp i trzeba
+go dopracować na hali – z kluczem w ręku, a nie tylko przed monitorem.
+W firmie AGV-Tech odpowiadam za mechanikę robotów o udźwigu od 300 kg do półtorej tony.
+Zaprojektowałam między innymi modułowe podwozie z systemem szybkiej wymiany akumulatora, na
+które złożyliśmy zgłoszenie patentowe. Każdą konstrukcję weryfikuję obliczeniami MES w ANSYS-ie,
+dzięki czemu udało się obniżyć masę ramy o kilkanaście procent bez utraty sztywności. Prowadzę też
+dokumentację wykonawczą i współpracuję z dostawcami obróbki i spawania.
+Duża część mojej pracy to bezpieczeństwo maszyn. Projektowałam rozmieszczenie skanerów,
+zderzaków krawędziowych i wyłączników awaryjnych, dobierałam wymagany poziom PL zgodnie z
+ISO 13849 i przygotowywałam dokumentację do oceny zgodnosci CE. Wiem, że w robocie mobilnym
+mechanika, elektronika i oprogramowanie są ze sobą mocno powiązane, dlatego dobrze rozumiem też
+stronę programową – znam ROS2 i potrafię samodzielnie uruchomić węzły robota na potrzeby testów
+mechanicznych.
+Jestem dyspozycyjna – mogę pracować w warsztacie pięć dni w tygodniu, a wyjazdy do klientów do
+40% czasu nie są dla mnie problemem. Mam samochód, którym przewożę części i narzędzia, a w razie
+potrzeby biorę dyżury weekendowe przy uruchomieniach. Posiadam uprawnienia SEP do 1kV oraz UDT
+na suwnice, co ułatwia pracę przy ciężkich podzespołach.
+Chciałabym dołączyć do zespołu, który projektuje platformę od podstaw, bo tylko wtedy konstruktor
+ma realny wpływ na architekturę całego pojazdu. Mój okres wypowiedzenia wynosi miesiąc. Bardzo
+chętnie przyjadę na rozmowę i przywiozę zdjęcia oraz rysunki z dotychczasowych projektów.
+Z wyrazami szacunku
+Agnieszka Zielińska

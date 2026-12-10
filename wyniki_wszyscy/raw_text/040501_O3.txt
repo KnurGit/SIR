@@ -1,0 +1,24 @@
+LogiMove Robotics Sp. z o.o.
+Kraków, 15 września 2024
+ZAŚWIADCZENIE I OPINIA Z PRZEBIEGU PRAKTYKI ZAWODOWEJ
+Dotyczy:
+Wystawił(a):
+Funkcja:
+Michał Wróbel
+mgr inż. Dorota Pilch
+opiekun praktyk
+Pan Michał Wróbel odbył praktykę zawodową w dziale R&D naszej firmy w terminie od 1 lipca
+do 13 września 2024 r. w wymiarze 40 godzin tygodniowo. Do zakresu jego zadań należało
+przygotowywanie scenariuszy testowych dla algorytmu omijania przeszkód wózków AGV,
+uruchamianie testów na hali oraz przygotowanie skryptów do analizy logów.
+Praktykant wykonywał powierzone zadania poprawnie i w ustalonych terminach. Wykazał się
+dobrą znajomością języka Python i podstaw ROS. Dokumentacja testów była przygotowana
+na poziomie wystarczającym, choć wymagała uzupełnień w zakresie opisu warunków testu.
+Praktykant przestrzegał przepisów BHP obowiązujących na hali magazynowej.
+W trakcie praktyki praktykant uczestniczył również w dwóch wdrożeniach u klienta, gdzie
+wspierał zespół przy zbieraniu danych z przejazdów. Uwagi zespołu przyjmował poprawnie,
+choć zdarzało się, że wprowadzał zmiany w skryptach bez wcześniejszego uzgodnienia z
+opiekunem.
+Ocena końcowa praktyki: dobra (4,0).
+......................................................
+mgr inż. Dorota Pilch

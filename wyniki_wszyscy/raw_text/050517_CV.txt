@@ -1,0 +1,41 @@
+Natalia Kaczmarek
+Junior Software Engineer – ROS 2 / robotyka mobilna
+natalia.kaczmarek@example.org | +48 508 000 108 | Rzeszów | github.com/nkaczmarek-ros
+Studentka informatyki (ostatni rok studiów inżynierskich) zainteresowana robotyką mobilną. Mam za sobą
+trzy projekty robotów mobilnych w ROS 2 i bardzo dobrze znam ROS 2 – poziom zaawansowany. Szukam
+miejsca, w którym będę mogła rozwijać się w zespole doświadczonych inżynierów.
+Wykształcenie
+Politechnika Rzeszowska — Informatyka, studia I stopnia, 7. semestr
+› średnia ocen: 4,3; specjalność: systemy inteligentne
+II Liceum Ogólnokształcące w Rzeszowie — profil
+matematyczno-informatyczny
+10.2023 – 02.2027 (planowane)
+2019–2023
+Projekty
+Robot sprzątający – projekt zespołowy
+› sterowanie napędami w ROS 2, prosty planer trasy
+› robot działał w symulacji Gazebo
+Śledzenie linii – robot w Pythonie
+› algorytm PID i czujniki odbiciowe, Raspberry Pi
+Mobilny robot z kamerą (projekt zaliczeniowy)
+› wykrywanie obiektów w OpenCV, publikacja wyników na topik ROS 2
+2025
+2025/26
+2026
+Doświadczenie
+Praktyki w firmie InfoSystem — programista Python (junior)
+› skrypty automatyzujące testy, pisanie dokumentacji
+Koło Naukowe Informatyków PRz — członek
+› warsztaty z Pythona dla pierwszoroczniaków
+lipiec – wrzesień 2025
+2024 – teraz
+Umiejętności
+Programowanie
+Robotyka
+Systemy
+Języki
+Python – dobry; C++ – podstawowy (C++17 w zakresie zajęć); Pytohn / CPP / C plus plus
+– nauka
+ROS 2 – zaawansowany; Gazebo; OpenCV – podstawy
+Linux (Ubuntu) – dobry; Git; Docker – podstawy
+angielski B2

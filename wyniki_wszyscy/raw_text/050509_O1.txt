@@ -1,0 +1,20 @@
+NTNU – Norwegian University of Science and Technology
+Department of Engineering Cybernetics · O. S. Bragstads plass 2D · 7034 Trondheim
+Trondheim, 29 October 2026
+Reference letter for Ms. Natalia Szymańska
+I supervised Natalia’s master’s thesis on DVL-aided inertial navigation for
+autonomous underwater vehicles (2020–2021) and afterwards employed her as a
+part-time research assistant in my group.
+Natalia is an exceptionally capable engineer with a deep understanding of state
+estimation. Her thesis proposed a tightly-coupled filter formulation that reduced
+position drift by almost 40% compared to our previous loosely-coupled solution,
+and it led to a joint publication at IEEE OCEANS 2022. She graduated with an
+excellent grade (A). She combines strong theoretical knowledge with solid CPP
+implementation skills, and her code was clean enough to be reused by later
+students.
+She is independent, precise, and communicates clearly in English, both in writing
+and in presentations. She took part in two sea trials on our research vessel and
+handled sensor calibration on board in demanding conditions. I recommend her
+very warmly for any role involving sensor fusion, localisation or estimation.
+Prof. Kristian Olsen
+Department of Engineering Cybernetics, NTNU

@@ -1,0 +1,31 @@
+AutoLift Systems GmbH – Personalabteilung / Dział Kadr
+Formularz REF-02/2026
+Formularz referencyjny
+Imię i nazwisko pracownika
+Okres zatrudnienia
+Stanowisko
+Forma zatrudnienia
+Czy ponownie
+zatrudnilibyśmy?
+Tomasz Wierzbicki
+01.2017 – 02.2021
+Senior Software Engineer (Robotics)
+umowa o pracę, pełny etat
+tak, po weryfikacji dostępnych stanowisk
+Opinia opisowa:
+Pan Wierzbicki pracował w naszej firmie w zespole oprogramowania wózków AGV, początkowo
+w biurze w Poznaniu, a od 2019 roku częściowo w centrali w Monachium. Do jego głównych zadań
+należała migracja oprogramowania z ROS 1 do ROS 2, rozwój modułów lokalizacji oraz udział w
+integracji skanerów bezpieczeństwa.
+Według informacji od przełożonego zadania były realizowane zgodnie z planem, a jakość kodu
+oceniana była jako dobra. W ocenach okresowych wskazywano mocne kompetencje techniczne oraz
+potrzebę rozwoju w obszarze komunikacji z działem produkcji i serwisu. W 2020 roku pracownik
+uczestniczył w dwudniowym szkoleniu z bezpieczeństwa funkcjonalnego zorganizowanym przez TÜV
+Rheinland; szkolenie nie kończyło się egzaminem certyfikującym.
+Pracownik nie pełnił funkcji kierowniczych. Umowa została rozwiązana za porozumieniem stron
+na wniosek pracownika. Niniejszy formularz zawiera wyłącznie informacje zawarte w dokumentacji
+kadrowej i nie stanowi rekomendacji.
+Monachium, 26.10.2026
+miejscowość, data
+Katarzyna Bauer
+HR Manager, AutoLift Systems GmbH

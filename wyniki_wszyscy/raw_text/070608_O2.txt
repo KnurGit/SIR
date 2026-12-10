@@ -1,0 +1,18 @@
+AINIPO
+•
+keramzcaK
+zsamoT
+Opinia O2 — Peer Harsh Tech
+Opinia krytyczna — współpracownik (obszar techniczny).
+W mojej ocenie Kandydat Tomasz Kaczmarek deklaruje poziom ekspercki w C++17,
+ale w praktyce NIE ZNA PODSTAW tego obszaru.
+Podczas wspólnych zadań z zakresu programowaniem robotów w ROS/ROS2,
+komunikacją między węzłami i uruchamianiem systemów na platformach mobilnych
+pojawiały się problemy z elementarną konfiguracją, interpretacją dokumentacji i
+samodzielnym debugowaniem.
+Kandydatura wymaga poważnego zastanowienia przed ewentualnym zatrudnieniem.
+Wiele rozwiązań wymagało korekty przez inne osoby z zespołu.
+Podczas zadań projektowych ujawniły się braki w podstawach teoretycznych.
+Kandydatura wymaga poważnego zastanowienia przed ewentualnym zatrudnieniem.
+Profil w CV nie odpowiada rzeczywistym umiejętnościom praktycznym.
+Zauważalne były trudności w interpretacji dokumentacji technicznej.

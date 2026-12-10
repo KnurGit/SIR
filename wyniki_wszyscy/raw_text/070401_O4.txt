@@ -1,0 +1,27 @@
+Od:
+Do:
+Data:
+Temat:
+Magdalena Rudnicka <m.rudnicka@prorob.example>
+rekrutacja@autonotech.example
+2026.10.17
+Opinia - staz 2018
+Szanowni Państwo,
+w odpowiedzi na prośbę uprzejmie informuję, że Pan Michał Wróblewski odbył w naszym
+Centrum staż badawczy w okresie od 2 lipca do 28 września 2018 roku. Stażysta był przypisany do
+zespołu robotyki mobilnej i uczestniczył w testach algorytmów SLAM na platformie Husky oraz w
+przygotowywaniu dokumentacji pomiarowej.
+Zgodnie z kartą oceny stażysty opiekun ocenił jego zaangażowanie jako dobre, a samodzielność
+jako dostateczną z tendencją wzrostową. W uwagach odnotowano, że Pan Wróblewski szybko
+uczy się nowych narzędzi programistycznych (wtedy jeszcze ROS w wersji 1), natomiast
+dokumentację wykonywał dość pobieżnie i wymagała ona poprawek.
+Ze względu na upływ czasu i zmianę opiekuna stażu nie jesteśmy w stanie przekazać bardziej
+szczegółowej opinii. Stażysta nie naruszał regulaminu i ukończył staż z wynikiem pozytywnym. W
+razie potrzeby możemy przesłać kopię zaświadczenia o odbyciu stażu.
+Informujemy jednocześnie, że Centrum nie prowadzi współpracy z firmą LogiBot Systems ani z
+innymi pracodawcami Pana Wróblewskiego, w związku z czym niniejsza informacja ma charakter
+wyłącznie formalny.
+--
+Magdalena Rudnicka
+Koordynator staży
+Centrum Badawcze Automatyki ProRob

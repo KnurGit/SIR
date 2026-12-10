@@ -1,0 +1,51 @@
+Natalia Dudek, inż.
+Inżynier mechanik · dynamika i sterowanie pojazdów · Hardware-in-the-Loop
++48 (533) 207 914 | natalia.dudek@example.com | Dębica / Rzeszów | data urodzenia: 1 marca 2001
+Podsumowanie zawodowe
+Absolwentka Mechaniki i Budowy Maszyn (spec. Pojazdy samochodowe). Po stażu w dziale ADAS u
+dostawcy motoryzacyjnego chcę rozwijać się w sterowaniu pojazdami autonomicznymi. Mocna w
+modelowaniu dynamiki, symulacji HIL i komunikacji z zespołem.
+Doświadczenie
+03.2025 – 02.2026
+2022 – 2024
+Stażystka – ADAS Validation · Motovia Systems Polska Sp. z o.o.
+• testy HIL funkcji Lane Keeping Assist i ACC
+• skrypty testowe w Pythonie i MATLAB, analiza logów z magistrali CAN
+• współpraca z zespołem w Niemczech (j. angielski i niemiecki)
+Przewodnicząca samorządu wydziałowego · Politechnika Rzeszowska
+• organizacja wydarzeń, kontakt z władzami wydziału
+Wykształcenie
+X 2021 – II 2025
+2024 (1 semestr)
+Mechanika i Budowa Maszyn – inżynier, spec. Pojazdy samochodowe
+Politechnika Rzeszowska
+średnia ze studiów 4,6; praca inż. „Model dynamiki pojazdu do testów HIL układu ESP”
+Erasmus+ – Fahrzeugtechnik
+Hochschule für Technik (Niemcy)
+kursy z dynamiki pojazdu, niemiecki B2
+Projekty
+Model dynamiki pojazdu dla HIL
+model 14 DOF w Simulinku, walidacja na danych z toru
+Regulator MPC toru jazdy (symulacja)
+projekt własny – Simulink + Model Predictive Control Toolbox
+Organizacja Dni Motoryzacji PRz 2023
+koordynacja 30 wolontariuszy
+Kompetencje
+Modelowanie dynamiki pojazdu – 5/5
+Teoria sterowania: PID, MPC – 4/5
+MATLAB / Simulink – 5/5
+CANoe / CAN-bus – 3/5
+Języki, uprawnienia, dostępność
+(cid:127) angielski – C1
+(cid:127) niemiecki – B2 (Erasmus)
+(cid:127) Prawo jazdy kat. B
+(cid:127) Szkolenie BHP warsztat samochodowy
+(cid:127) Dostępna również w weekendy
+(cid:127) Preferuję tryb hybrydowy
+Symulacja HIL (dSPACE) – 4/5
+Python – 3/5
+C++ – 2/5
+ROS 2 – 1/5
+(cid:127) Średnia ocen 4,6
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z
+Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).

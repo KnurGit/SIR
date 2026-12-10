@@ -1,0 +1,24 @@
+Rzeszo´w, 05-11-2024
+OPINIA KRYTYCZNA / NEGATYWNA
+Dotyczy kandydata: Rus(cid:32)lan Nurkul(cid:32)ow
+Jako starszy inz˙ynier oprogramowania w AutoTech-Test wsp´o(cid:32)lpracowa(cid:32)lem z Rus(cid:32)lanem
+Nurku(cid:32)lowem przy walidacji modu(cid:32)l´ow sterujacych w jezyku C++ i RROS2. Zmuszony
+jestem wystawi´c negatywna opinie na temat pracy z tym kandydatem ze wzgledu na
+powtarzajace sie pomy(cid:32)lki techniczne, kt´orych ´zro´d(cid:32)lem by(cid:32)ly niedomo´wienia komunikacyjne
+i brak precyzji w czytaniu specyfikacji.
+Rus(cid:32)lan twierdzi w swoim CV, z˙e sprawnie operuje narzedziami testowymi, jednak w
+praktyce jego bariera jezykowa prowadzi(cid:32)la do powaz˙nych b(cid:32)led´ow. Wielokrotnie oznaczcza(cid:32)l
+poprawne modu(cid:32)ly kodu CPP jako uszkodzone (false positives), poniewaz˙ ´zle zinterpretowa(cid:32)l
+polskojezyczne za(cid:32)loz˙enia funkcjonalne i kryteria akceptacji. W raportach z testo´w w
+systemie Jira nagminnie pojawia(cid:32)ly sie b(cid:32)ledy jezykowe, skr´oty my´slowe oraz niejasne
+opisy kroko´w do odtworzenia b(cid:32)ledu, co zmusza(cid:32)lo programisto´w do marnowania czasu
+na doprecyzowywanie zg(cid:32)loszen´.
+Ponadto, mimo posiadania certyfikatu ISTQB, Rus(cid:32)lan wykazywa(cid:32)l trudno´sci przy
+pisaniu bardziej z(cid:32)loz˙onych skrypto´w w PyTest czy C plus plus, ograniczajac sie g(cid:32)l´ownie do
+najprostszych test´ow odtwo´rczych. Nie polecam tego kandydata do samodzielnych prac
+weryfikacyjnych w projektach, gdzie wymagana jest precyzyjna i szybka komunikacja w
+zespole.
+inz˙. Grzegorz Nowak
+Lead Software Developer
+AutoTech-Test Sp. z o.o.
+1

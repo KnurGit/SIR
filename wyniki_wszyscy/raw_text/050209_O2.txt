@@ -1,0 +1,19 @@
+RoboSoft Rzeszów sp. z o.o.
+Rzeszów, 03/10/26
+Opinia o współpracy
+dotyczy: Aleksandra Kozłowska
+okres współpracy: 2025-04 – nadal
+Zostałem poproszony o opinię na temat współpracy z kandydatką: Aleksandra Kozłowska.
+Odpowiadam szczerze, bo uważam, że rzetelna informacja zwrotna leży w interesie zarówno
+zespołu, jak i samej osoby ocenianej.
+Ola jest pracowita i sympatyczna, ale jej znajomość algorytmów SLAM nie jest tak
+zaawansowana, jak podaje w CV. W praktyce konfiguruje gotowe pakiety, takie jak
+slam_toolbox, metodą prób i błędów, zmieniając parametry bez zrozumienia, co one oznaczają.
+Gdy mapa zaczynała się rozjeżdżać w długim korytarzu, nie potrafiła wyjaśnić, czym jest
+domknięcie pętli ani dlaczego odometria dryfuje. W C++ porusza się bardzo słabo, więc każde
+zadanie wymagające zmian w kodzie źródłowym pakietów trafiało do mnie.
+Mam nadzieję, że te uwagi pomogą w rzetelnej ocenie. Warto zweryfikować w praktyce
+poziom, który Pani Aleksandra deklaruje w dokumentach aplikacyjnych, bo w mojej ocenie
+różni się on od tego, co obserwowałem w codziennej pracy.
+Mateusz Kula
+ROS Developer

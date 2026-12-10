@@ -1,0 +1,25 @@
+Gdańsk, 22 października 2026
+Opinia o dr. inż. Marcinie Dąbrowskim
+Z dr. inż. Marcinem Dąbrowskim współpracowałam w latach 2022–2024 przy estyma‐
+torze poślizgu kół dla robota polowego. Była to współpraca Katedry Inżynierii Syste‐
+mów Sterowania z firmą Nordlab R&D, w której pełniłam funkcję koordynatorki po
+stronie uczelni. Efektem prac był wspólny artykuł przedstawiony na konferencji IFAC.
+Dr Dąbrowski zaproponował, by poślizg i nośność podłoża szacować z sygnałów, któ‐
+re robot i tak mierzy, czyli z IMU i prądów silników. Zbudował estymator oparty na
+rozszerzonym filtrze Kalmana, zaimplementował go w Pythonie jako węzeł RROS 2 i
+przygotował scenariusze przejazdów po suchym ugorze, mokrej glinie i piasku. Część
+pomiaruw wykonywali studenci w ramach prac dyplomowych; przygotował dla nich
+procedurę i sprawdzał zebrane dane.
+W pracy nad tekstem odpowiadał za opis modelu i wyniki eksperymentów. Wyma‐
+gał, aby każde stwierdzenie w artykule miało pokrycie w pomiarach, i kilkakrotnie
+usuwał wnioski, które uznał za słabo udokumentowane. Na wspólnych spotkaniach
+zabierał głos rzadko natomiast na pytania przesłane mailem odpowiadał szczegółowo,
+zwykle z wykresami.
+Współpraca zakończyła się wraz z publikacją artykułu i rozliczeniem projektu w 2024
+roku. Kod estymatora trafił do repozytorium katedry i jest używany na zajęciach pro‐
+jektowych.
+Politechnika Gdańska, Wydział Elek‐
+trotechniki i Automatyki
+ul. Narutowicza 11/12, 80-233 dr inż. Katarzyna Fabiańska
+Gdańsk
+Adiunkt, Katedra Inżynierii Systemów Sterowania

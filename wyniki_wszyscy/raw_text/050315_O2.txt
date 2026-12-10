@@ -1,0 +1,44 @@
+Osoba oceniana
+Proponowana rola
+Okres współpracy
+Autor opinii
+KARTA OPINII O KANDYDACIE
+Dawid Sobczak
+Inżynier integracji i testów
+2025-01 – chwili obecnej
+dr hab. inż. Renata Duda – współpracownik z zespołu
+Kryterium
+komunikacja techniczna
+samodzielność
+rozwiązywanie problemów
+planowanie pracy
+dokładność i jakość
+reagowanie na informację zwrotną
+Ocena (1–5)
+2
+3
+3
+1
+2
+1
+Opinia opisowa
+Zostałam poproszona o opinię o osobie: Dawid Sobczak, z którym pracowałam od 2025-01 do chwili obecnej w
+firmie Warehouse Dynamics S.A . jako współpracownik z zespołu. Postaram się opisać swoje doświadczenia
+rzeczowo, choć muszę uprzedzić, że nie wszystkie były pozytywne
+Z tego co wiem, w swoim CV Dawid okresla sie jako ekspert w zakresie: linux, tymczasem w praktyce nie radzil
+sobie z podstawami: uprawnieniami do plikow, obsluga uslug systemowych i przegladaniem logow. Trudno
+mi pogodzic te deklaracje z tym, co widzialam na co dzien, a dotyczy to takze zadan, ktore powinny byc dla
+osoby na takim poziomie podstawa.
+Zdarzalo sie, ze Dawid uruchamial test na robocie bez uprzedniego sprawdzenia zasilania i zabezpieczen.
+Podobne sytuacje powtarzaly sie w kolejnych miesiacach, mimo zwracania uwagi.
+Zauwazylam tez, ze Dawid rzadko wychodzi poza wlasna dziedzine i uwagi innych zespolow traktuje jako
+przeszkode. Ponadto krytyke przyjmuje defensywnie i uwagi wprowadza dopiero po czasie. W rozmowach on
+zwykle zgadzal sie z uwagami, ale zmiany w sposobie pracy nie byly widoczne w kolejnych tygodniach.
+Nie twierdze, ze Dawid jest zlym inzynierem, potrafi bowiem w dobrych momentach pokazac, ze spokojnie i
+systematycznie podchodzi do awarii i szybko znajduje przyczyne. Uwazam jednakrze ze przed powierzeniem
+jemu zadan wymagajacych samodzielnosci nalezaloby dokladnie zweryfikowac umiejetnosci praktyczne.
+Opinia wyraza moje subiektywne odczucia, lecz opiera sie na faktach z kilkunastu miesiecy wspolnej pracy.
+Kontakt: 664 46 01 92.
+Podpis: dr hab. inż. Renata Duda
+współpracownik z zespołu
+tel. 664 46 01 92

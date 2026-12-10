@@ -1,0 +1,16 @@
+DriveTech Solutions · notatka referencyjna · 2026.11.04 · autor: Adam Zając, Lead Engineer
+Tomek współpracował z nami przez ok. 1,5 roku na umowie zlecenie (2022–2023), średnio kilka godzin w
+tygodniu, bo równolegle studiował.
+Teoretycznie jest bardzo mocny – modele i symulacje w Simulinku robił szybko i ładnie, raporty były świetne.
+Problem zaczynał się przy przejściu na sprzęt. Żaden z jego regulatorów nie trafił bezpośrednio na
+produkcyjny sterownik – za każdym razem trzeba było je przerabiać, bo nie uwzględniał rozdzielczości
+enkoderów, kwantyzacji, ograniczeń prądowych i czasu obliczeń na mikrokontrolerze. W laboratorium przy
+hamowni czuł się niepewnie.
+Przeczytałem w jego CV, że „C plus plus” zna „bardzo dobrze”. Z mojej perspektywy to nieprawda: przez
+cały okres współpracy nie napisał u nas ani jednej linii w C ani w CPP. Gdy poprosiliśmy o przeniesienie
+algorytmu z MATLAB-a do firmware, odpowiedział, że to zadanie dla programistów, i użył generatora kodu, a
+wynik nie mieścił się w pamięci procesora.
+Ma też tendencję do przesadnego dopracowywania teorii zamiast dostarczania działającej wersji. Do
+zespołu R&D tak, ale w projekcie, w którym trzeba szybko uruchomić robota, potrzebowałby kogoś „od
+praktyki” obok.
+Adam Zając

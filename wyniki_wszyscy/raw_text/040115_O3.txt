@@ -1,0 +1,22 @@
+Rolvia Sp. z o.o.
+ul. Łąkowa 3, 99-300 Kutno
+Opinia o współpracy z Adamem Sobczakiem
+Kutno, 7 listopada 2026
+Od jesieni 2023 do połowy 2025 roku prowadziłem w Rolvii projekt autonomicznego opryskiwacza,
+a SafeLoop Consulting był naszym partnerem od bezpieczeństwa funkcjonalnego. Adam Sobczak
+był u nich pżypisany do projektu, widywaliśmy się co dwa tygodnie.
+Analizę HARA według ISO 25119 Adam zrobił solidnie i tu nie mam zarzutów. Kłopot zaczął się
+przy wymaganiach dla maszyny, która jeździ bez operatora. Trzeba było rozpisać, co według ISO
+18497 ma spełniać nasz system wykrywania przeszkód: jakie obiekty testowe, z jakiej odległości i
+przy jakiej prędkości ma je wykrywać, w jakim oświetleniu, i jak to potem przetestować na polu.
+Adam przez dwa miesiące przysyłał kolejne wersje dokumentu z cytatami z normy i ogólnymi zda‐
+niami, bez liczb, z którymi nasz zespół percepcji mógłby coś zrobić.
+W końcu zlecił tę część zewnętrznemu konsultantowi, który robił to wcześniej dla producenta w
+Niemczech. Konsultant rozpisał wymagania w trzy tygodnie i dopiero na jego dokumencie oparli‐
+śmy testy. Kosztowało nas to aneks do umowy i mniej więcej kwartał opóźnienia. Podobnie było ze
+sterownikiem układu kierowniczego od dostawcy motoryzacyjnego rozwijanym według ISO26262:
+Adam przyznał, że zna tę normę ogólnie, i oceny dokumentacji się nie podjął. Przy sterowniku kie‐
+rowniczym powiedział to na pierwszym spotkaniu. Tę jedną decyzję podjął szybciej niż wszystkie
+wersje dokumentu o wykrywaniu przeszkód razem wzięte.
+Rafał Pająk
+Kierownik projektu opryskiwacza autonomicznego

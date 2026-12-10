@@ -1,0 +1,86 @@
+Oliwia Mazur
+Inżynier percepcji i SLAM
+mazurol@poczta.onet.pl
+(48) 535523397
+Podsumowanie zawodowe
+Inżynier percepcji i Simultaneous Localization and Mapping z 2 lata doświadczenia w projektach robotyki mobilnej
+(AMR/AGV). Specjalizacja: Simultaneous Localization and Mapping. Poziom ekspercki: SLAN. Szukam roli w zespole
+projektowym, w ktorym będę mógła łączyć praktyke inżynierską z pracą zespołową. Rola alternatywna: Inżynier danych i
+symulacji.
+Doświadczenie zawodowe
+Inżynier, LogiBot Polska Rzeszów
+2025-07 – obecnie
+(cid:127) Rozpoznawanie znaczników do dokowania: znaczniki ArUco do dokowania robota do stacji ładowania.
+(cid:127) Mapowanie hali magazynowej: SLAM 2D z użyciem LiDAAR i Cartographer oraz ewaluacja dryfu na trasie 300 m.
+Młodszy inżynier, Mobilna Fabryka Sp. z o.o. Rzeszów
+11/2023 – 07/2025
+(cid:127) Detekcja palet z kamery głębi: model detekcji, kalibracja kamery i filtracja chmur punktów.
+(cid:127) Kalibracja Lidar–kamera: wyznaczenie macierzy transformacji i walidacja na nagraniach bagi.
+Projekty inżynierskie
+Rozpoznawanie znaczników do dokowania
+(cid:127) Rola: wykonawca. Znaczniki ArUco do dokowania robota do stacji ładowania.
+Mapowanie hali magazynowej
+(cid:127) Rola: wykonawca. slam 2D z użyciem LiDAR i Cartographer oraz ewaluacja dryfu na trasie 300 m.
+Detekcja palet z kamery głębi
+(cid:127) Rola: lider projektu. Model detekcji, kalibracja kamery i filtracja chmur punktów.
+Kalibracja LiDAR–kamera
+(cid:127) Rola: wykonawca. Wyznaczenie macierzy transformacji i walidacja na nagraniach rosbga.
+Wykształcenie
+Politechnika Poznańska, kierunek: Informatyka
+ukończone luty 2023
+(cid:127) Studia ii stopnia (magister inżynier). Praca dyplomowa z zakresu: slam.
+Umiejętności techniczne
+ROS 2 Humble zaawansowany
+C+ średniozaawansowany
+python3 zaawansowany
+Lunix i narzędzia developerskie średniozaawansowany
+SLAM i lokalizacja (LIDAR) ekspercki
+Narzędzia dodatkowe: LIDAR, slam, OpenCV, python3, ROS 22, Cartographer, kalibracja kamer
+Doświadczenie aplikacyjne
+Projekty ukończone
+AMR/AGV
+Wdrożenia ROS 2
+Integracje sprzęt–software
+SLAM / percepcja
+Prototypy PCB
+Projekty CAD zrealizowane
+Udokumentowane testy
+3
+podstawowe
+podstawowe
+brak
+podstawowe
+średnie
+średnie
+podstawowe
+Szkolenia i uprawnienia
+(cid:127) Szkolenie ROS 22 Humble – ukończone (2021)
+(cid:127) Szkolenie z elektroniki i systemów wbudowanych – ukończone (2024)
+(cid:127) Uprawnienia elektryczne SEP – wygasły 2023
+(cid:127) Szkolenie BHP – ukończone (2026)
+Języki
+(cid:127) polski (ojczysty)
+(cid:127) niemiecki B1
+(cid:127) angielski B1
+Dostępność i informacje dodatkowe
+Dostępne godziny tygodniowo
+Możliwy start
+Forma współpracy
+Praca w laboratorium
+Testy terenowe
+Wyjazdy
+Ograniczenia
+30 h
+16.02.2027
+część etatu
+tak, po uzgodnieniu terminów
+tak, po uzgodnieniu terminów
+tak
+mam alergię na pyłki, więc testy na zewnątrz w maju i czerwcu wymagałyby dostosowania
+Mocne strony
+(cid:127) Adaptacyjność
+(cid:127) Dzielenie sie wiedzą
+(cid:127) Reagowanie na informację zwrotną
+Portfolio i publikacje
+(cid:127) github.com/omazur57
+(cid:127) Poster na konferencji studenckiej KNR 2024

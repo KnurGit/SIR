@@ -1,0 +1,12 @@
+List motywacyjny – Adam Kowalski
+Chciałbym zgłosić swoją kandydature do zespołu realizującego projekty z zakresu robotyki i systemów
+autonomicznych. W dotychczasowej pracy zajmowałem się rozwijaniem oprogramowania robotów,
+integracją czujników oraz testowaniem platform mobilnych. Szczególnie interesuje mnie wykorzystanie
+ROSSS2 do komunikacji pomiędzy modułami urządzenia. Uważam, że moje doświadczenie w
+programowaniu w Pythonie, pracy w środowisku Linux oraz analizowaniu problemów integracyjnych
+może być przydatne w Państwa zespole. Lubię zadania łączące wiedzę programistyczną z praktycznym
+sprawdzaniem działania sprzętu. Potrafię pracować samodzielnie, ale doceniam konsultowanie pomysłów
+z innymi specjalistami. Chciałbym rozwijać się przy projektach, w których ważne są niezawodność,
+testowanie i dobra dokumentacja. Jestem gotowy poznać nowe narzędzia oraz dostosować się do
+standardów zespołu. Bedę wdzięczny za możliwość przedstawienia szczegółów doświadczenia podczas
+rozmowy.

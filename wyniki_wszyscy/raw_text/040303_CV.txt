@@ -1,0 +1,72 @@
+Ż Y C I O R Y S
+DANE OSOBOWE
+Imię i nazwisko:
+Cel zawodowy:
+Pawel Szymanski
+Gdansk, ul. Kartuska 112/4
+tel: 0048 698 117 245
+e-mail: pawel.szymanski84@wp.pl
+data urodzenia: 1990-11-02
+Programista ROS / Robotyka mobilna
+PODSUMOWANIE
+Programista z 6 letnim doswiadczeniem w robotyce mobilnej i logistyce.
+Pracowalem nad wozkami autonomicznymi AGV/AMR w centrach
+dystrybucyjnych. Znam ROS1 i ROS 2 (Robot Operating System) w stopniu
+bardzo dobrym, pisze glownie w C++ i Pythonie.
+PRZEBIEG PRACY
+2021.04 - nadal
+Pomorskie Systemy Logistyczne Sp. z o.o., Gdansk
+Programista robotyki (mid)
+oprogramowanie wozkow AMR w ROS2 Humble
+MoveIt2 dla manipulatora na wozku (pick&place)
+integracja z systemem WMS, REST API
+dyzury produkcyjne 24/7 (rotacyjnie)
+2018.09 - 2021.03
+2015 - 2018
+LogiTech Baltic, Gdynia
+Programista C++
+sterowanie przenosnikami tasmowymi
+PLC Siemens – komunikacja przez OPC UA
+pierwsze projekty z ROS Kinetic
+Elektro-Serwis Wojcik, Pruszcz Gd.
+Serwisant automatyki
+serwis linii pakujacych
+uruchomienia u klientow
+EDUKACJA
+2010-2015
+2006-2010
+KOMPETENCJE
+Programowanie
+Robotyka
+Systemy
+Politechnika Gdanska, Wydzial ETI
+Informatyka, inzynier
+studia niestacjonarne, praca: sterownik robota Lego NXT
+ZSZ nr 2 w Gdansku
+Technik mechatronik
+C++ (C++14/17), Python, troche Rust
+ROS 1 Noetic, ROS2 Humble, MoveIt 2, Nav 2, Gazebo
+Linuks (Debian/Ubuntu), Dokcer, systemd, sieci przemyslowe
+Inne
+PROJEKTY
+Flota 25 AMR w
+centrum
+dystrybucyjnym
+Manipulator na
+AMR
+JEZYKI
+KURSY
+INNE
+PLC Siemens S7, OPC-UA, SQL, Jenkins
+wdrozenie produkcyjne – roboty pracuja 24h/dobe od 2023
+MoveIt2 + kamera 3D, pobieranie kartonow z regalow
+angielski – komunikatywny (B2)
+rosyjski – podstawowy
+SEP E do 1 kV (wygasle 2019)
+Prawo jazdy kat. B, C
+Uprawnienia UDT na wozki widlowe
+Mozliwosc pracy zdalnej lub relokacji do Rzeszowa
+Okres wypowiedzenia: 1 miesiac
+Wyrazam zgode na przetwarzanie moich danych osobowych w celu rekrutacji zgodnie z RODO.
+………………………………
+(podpis)

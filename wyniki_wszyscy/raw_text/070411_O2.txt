@@ -1,0 +1,16 @@
+Opinia – P. Mazur (NordWave)
+20.X.2026
+Jestem liderem zespołu hardware w NordWave i pracuję z Piotrem od 2023 roku. Poproszono mnie o
+opinię, więc piszę ją rzetelnie, bo dotyczy stanowiska elektronika.
+Piotr jest bardzo dobrym programistą firmware, ale płytkę trackera, którą wpisuje do CV,
+zaprojektowałem ja; Piotr przygotował fragment schematu dla zasilania i brał udział w przeglądach.
+Samodzielnie zaprojektował jedynie prostą płytkę adaptera testowego (2 warstwy).
+Druga sprawa, dość istotna przy pracy z wiązkami: Piotr ma zaburzenia rozpoznawania barw (daltonizm).
+Kilka razy pomylił przewody przy montażu stanowiska testowego, raz skończyło się to uszkodzeniem
+modułu. Teraz zawsze prosi kogoś o sprawdzenie kolorów, co jest rozsądne, ale warto o tym wiedzieć.
+Bywa też niecierpliwy wobec ograniczeń sprzętowych i potrafi forsować zmiany w hardware, żeby
+ułatwić sobie życie w firmware, bez analizy kosztów.
+Jako programista – polecam. Jako projektant elektroniki – jeszcze nie na poziomie samodzielnym.
+Grzegorz Lipiński
+Hardware Lead
+NordWave IoT

@@ -1,0 +1,37 @@
+Michał Wróbel
+ul. Hetmańska 41/7, 35-045 Rzeszów · tel. +48 601 234 517 · michal.wrobel.ar@example.com
+Rzeszów, 3 listopada 2026
+Zespół Projektowy Pojazdu
+Autonomicznego
+Dział Rekrutacji
+Dotyczy: aplikacja na stanowisko Inżyniera planowania trajektorii
+Szanowni Państwo,
+z dużym zainteresowaniem przeczytałem ogłoszenie o naborze do zespołu budującego
+pojazd autonomiczny i chciałbym zgłosić swoją kandydaturę na stanowisko Inżyniera
+planowania trajektorii. Planowaniem ruchu zajmuję się od ponad dwóch lat, najpierw
+hobbystycznie a potem w kole naukowym „Torus” gdzie od 03/2023 kieruję działem
+Path Planning. To właśnie tam napisałem pierwszy działający planer Hybrid A*, który w
+sezonie 2025 pozwolił naszemu bolidowi ukończyć konkurencję autocross bez ani
+jednego potrąconego stożka.
+Najmocniej czuję się w Pythonie, w którym prototypuję algorytmy, oraz w C plus plus,
+na który przepisuję je kiedy trzeba zejść z czasem obliczeń. Na co dzień pracuję w
+Robot Operating System 2 – piszę własne węzły, konfiguruję launch files i debuguję
+komunikację w rqt oraz ros2 bag. Znam też dobrze teorię grafów i metody optymalizacji
+trajektorii, co przydało mi się przy wygładzaniu ścieżki splajnami i przy uwzględnianiu
+ograniczeń kinematycznych pojazdu.
+Ważnym doświadczeniem były dla mnie praktyki w firmie LogiMove Robotics w lecie
+2024 roku. Testowałem tam algorytm omijania przeszkód dla wózków AGV i nauczyłem
+się, że algorytm, który świetnie wygląda w symulacji, w realnym magazynie potrafi
+zachowywać się zupełnie inaczej. Od tego czasu bardzo pilnuję testów na danych z
+rzeczywistych przejazdów, a nie tylko w symulatorze.
+Jestem osobą samodzielną, lubię brać odpowiedzialność za cały moduł od pomysłu do
+wdrożenia. Wiem też, że czasem za bardzo skupiam się na własnym kawałku kodu i
+muszę pamiętać o komunikacji z resztą zespołu – staram się nad tym pracować, między
+innymi prowadząc cotygodniowe krótkie spotkania działu.
+Mogę poświęcić na projekt około 15 godzin w tygodniu, jestem dostępny w weekendy i
+chętnie jeżdżę na zawody, posiadam prawo jazdy kat. B. W okresie sesji moja
+dostępność będzie ograniczona, o czym uprzedzam z góry. Kontakt najwygodniej
+telefonicznie: 601234517 lub mailowo.
+Będę wdzięczny za możliwość rozmowy i przedstawienia moich projektów na żywo.
+Z poważaniem,
+Michał Wróbel

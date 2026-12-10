@@ -1,0 +1,22 @@
+Kraków, 29 października 2026
+Opinia o współpracy z Tomaszem Wroną
+Z Tomkiem pracuję od 2021 roku. Ja odpowiadam za oprogramowanie robota RP-5 , on
+za całość maszyny. Raz w tygodniu mamy stałe spotkanie, na którym przechodzimy
+przez interfejsy między moim zespołem a elektroniką. Poproszono mnie o opis tego, jak
+wygląda z nim współpraca na co dzień, więc opisuję, a ocenę zostawiam Państwu.
+Tomek prowadzi projekt przez model. Każdy interfejs między podsystemami, czy to
+ramka na CAN, czy temat w sieci pokładowej, najpierw ląduje w modelu SysML, a do‐
+piero potem w kodzie. Na początku trochę nas to męczyło, potem się przyzwyczailiśmy.
+Pyta konkretnie: jaki jest czas reakcji, co się dzieje, gdy wiadomość nie dojdzie, kto to
+pżetestuje.
+W samym ROS2 nie siedzi. Wie, co to wezel, temat i usluga, czyta nasze diagramy, ale
+kodu nie pisze, a przy szczegolach, na przyklad ustawieniach QoS czy konfiguracji
+Nva2, zostawia decyzje nam. Kiedy w zeszlym roku gubilismy wiadomosci z enkode‐
+row, przyszedl na debugowanie, ale raczej po to, zeby wiedziec, kto sie sprawa zajmie i
+do kiedy.
+Estymaty zbiera od zespołów i przekazuje wyżej, czasem po swojemu skrócone. Na po‐
+ligon jeździ na najważniejsze testy w sezonie mniej więcej raz w miesiącu. Z ludźmi
+rozmawia łatwo i potrafi powiedzieć „nie wiem, sprawdzę”.
+Polfield Robotics Sp. z o.o.
+Łukasz Chmiel
+Główny inżynier oprogramowania

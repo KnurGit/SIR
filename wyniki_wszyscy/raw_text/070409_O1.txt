@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+Piotr Jabłoński <p.jablonski@autonet.example>
+rekrutacja@autonotech.example
+15.10.2026
+Re: opinia - N. Kowalczyk
+Dzień dobry,
+potwierdzam, że Pani Natalia Kowalczyk pracowała w AutoNet Systems od września 2020 do
+lutego 2022 jako Junior Systems Engineer w zespole systemów bramek komunikacyjnych.
+Zajmowała się wymaganiami systemowymi, wspierała przygotowanie analiz FMEA i wykonywała
+testy na stanowisku HIL zgodnie z przygotowanymi scenariuszami. Zadania realizowała
+poprawnie i w terminie.
+W tamtym okresie nie pracowała przy analizach bezpieczeństwa funkcjonalnego ani
+cyberbezpieczeństwa – te tematy prowadził u nas osobny dział. Wykazywała jednak duże
+zainteresowanie tym obszarem i uczestniczyła w wewnętrznych szkoleniach.
+Odeszła z firmy, aby rozwijać się w kierunku safety, co uważam za zrozumiałą decyzję.
+Nie mam dodatkowych uwag. W razie potrzeby proszę o kontakt e-mailowy.
+Z mojej perspektywy była osobą spokojną i koleżeńską, dobrze odnajdywała się w zespole. Nie
+posiadam informacji o jej późniejszej karierze ani certyfikatach zdobytych po odejściu z naszej
+firmy. Pozdrawiam, Piotr Jabłoński.
+--
+Piotr Jabłoński
+Engineering Manager
+AutoNet Systems

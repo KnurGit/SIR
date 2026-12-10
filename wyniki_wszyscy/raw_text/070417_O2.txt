@@ -1,0 +1,19 @@
+Opinia – Łukasz A.
+21/10/2026
+Jestem głównym konstruktorem energoelektroniki w E-Motion Drives i bezpośrednim przełożonym
+Łukasza. Poproszono mnie o opinię, przedstawiam ją w punktach, które uważam za istotne dla
+rekrutującego.
+Łukasz jest dobrym inżynierem, ale część projektów w CV opisuje szerzej, niż wyglądała jego rola.
+Stopień mocy falownika 150 kW (moduły SiC, drivery, szyny, chłodzenie) zaprojektowałem ja z
+podwykonawcą. Łukasz odpowiadał za płytkę sterującą i pomiary – istotną, ale nie całość.
+Formalnie nie jest liderem zespołu – koordynuje pracę dwóch młodszych elektroników przy projektach
+płytek sterujących. Liderem działu jestem ja.
+Analizy FMEDA dla BMS przygotowywała firma konsultingowa, Łukasz dostarczał dane wejściowe i
+uczestniczył w przeglądach.
+Na testy w terenie i w kopalni zwykle jeżdżą inni – Łukasz ma alergię i źle znosi zapylenie. To
+zrozumiałe, ale gotowość do pracy w terenie, którą deklaruje, jest moim zdaniem ograniczona.
+Podsumowując: solidny projektant układów sterowania, natomiast opis doświadczenia w CV jest
+przesadzony.
+Jarosław Mikulski
+Główny konstruktor energoelektroniki
+E-Motion Drives

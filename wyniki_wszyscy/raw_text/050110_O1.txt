@@ -1,0 +1,20 @@
+WIADOMOŚĆ E-MAIL (WYDRUK Z SYSTEMU REKRUTACYJNEGO GAMEDEV)
+Od: komisja-rekrutacyjna@gamedev-studio.pl | Do: hr@zespol-0501.pl
+Temat: OPINIA O1 – KANDYDAT 050110 | Załącznik: O1_050110.pdf
+OPINIA POZYTYWNA (Przełożony / Lead Projektu)
+Kandydat: Natalia Grabowska (ID referencyjne: 050110) | Rola: 3D Character Artist (3D)
+Okres współpracy: 05.2021 - obecnie | Kontakt weryfikacyjny: +48 533 445 566
+Mam ogromną przyjemność wystawić bardzo pozytywną rekomendację dla specjalisty Natalia
+Grabowska, z którym współpracowałem przy produkcji wymagających tytułów z gatunku RPG w
+zespole liczącym do 110 osób. Kandydat wykazał się świetnym przygotowaniem kierunkowym
+(Magister – Sztuki Piękne - Rzeźba i Grafika 3D) oraz biegłością w obsłudze głównego narzędzia, jakim
+był UE5 (oraz silnik Epica). Jego umiejętności w obszarze technologii HLSL, Python oraz znajomość
+architektury (1/5) i wersjonowania (4/5) wielokrotnie ratowały harmonogram sprintów. W codziennej
+komunikacji prezentuje styl wizualny, wyróżnia się wysoką kulturą osobistą i dostarcza zadania
+zgodnie z założeniami jakościowymi, co przełożyło się na wysokie oceny naszych gier (średnia 9.1/10
+na Metacritic). Z pełnym przekonaniem polecam zatrudnienie tej osoby na stanowisku 3D Character
+Artist.
+ZATWIERDZONO FORMALNIE
+Dział Audytu i HR GameDev
+Nr rej.: 0501/10/2026
+Sygnatura pliku: 050110_O1.pdf | Szablon graficzny: Indie Amber Creative | Liczba znaków: 1069

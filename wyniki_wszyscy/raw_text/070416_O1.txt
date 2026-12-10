@@ -1,0 +1,27 @@
+Od:
+Do:
+Data:
+Temat:
+dr inż. Agata Leśniak <a.lesniak@uczelnia.example>
+rekrutacja@autonotech.example
+15.10.2026
+Rekomendacja dla Mateusza Krawczyka
+Szanowni Państwo,
+z przyjemnością rekomenduję Pana Mateusza Krawczyka, którego znam od 2021 roku jako
+członka studenckiego zespołu łazika marsjańskiego, którym się opiekuję.
+Mateusz był jednym z najbardziej zaangażowanych członków zespołu. Odpowiadał za
+integrację elektroniki i okablowanie łazika, a podczas przygotowań do zawodów często
+spędzał w warsztacie całe weekendy.
+Szczególnie cenię go za spokój w stresujących sytuacjach. Podczas zawodów w 2024 roku to on
+zlokalizował uszkodzony przewód zasilający kilkanaście minut przed startem, dzięki czemu
+zespół mógł ukończyć zadanie.
+Jego praca inżynierska dotycząca systemu telemetrii łazika była rzetelna i dobrze
+udokumentowana, została oceniona na ocenę bardzo dobrą.
+Mateusz jest koleżeński, chętnie pomaga nowym członkom zespołu i dobrze komunikuje się
+zarówno z mechanikami, jak i z programistami.
+Jestem przekonana, że szybko odnajdzie się w zawodowym zespole testowym. Polecam go bez
+zastrzeżeń.
+--
+dr inż. Agata Leśniak
+opiekunka zespołu łazika
+Katedra Mechatroniki

@@ -1,0 +1,11 @@
+Piotr Nowak
+690123456 | piotr.nowak@example.com | Lublin
+PODSUMOWANIE
+Inżynier automatyki. Doświadczenie w uruchomieniach i diagnostyce linii.
+EDUKACJA
+Politechnika Lubelska, Elektrotechnika, specjalność Automatyka Przemysłowa, magister (2016–2021).
+DOŚWIADCZENIE
+2021–2025 Automatix: konfiguracja PLC, uruchamianie napędów, testy linii produkcyjnych i
+dokumentacja. Asystent laboratorium w latach 2019–2020.
+KOMPETENCJE
+Siemens TIA Portal 4/5; PLC 5/5; HMI 4/5; sieci przemysłowe 3/5; Phytom 2/5.

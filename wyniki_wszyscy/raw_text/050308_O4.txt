@@ -1,0 +1,36 @@
+Od:
+Do:
+Temat:
+Data:
+mgr inż. Robert Rutkowski <r.rutkowski@firma-robotyka.pl>
+rekrutacja-amr@projekt.edu.pl
+Opinia o kandydacie: Michał Jabłoński
+12.10.2026
+Dzień dobry,
+Opinia dotyczy osoby: Michał Jabłoński który w okresie od 2023-09 do teraz pracował w firmie
+SkyLine Mechatronics . Moja rola w tamtym czasie: kierownik projektu. Mam wyrobione zdanie o
+pracy tej osoby, choć nie wszystkie obszary obserwowałem w równym stopniu, dlatego proszę
+traktować ją jako opinię cząstkową.
+Zadania powierzone jemu w projekcie „Mapowanie hali magazynowej” (SLAN 2D z użyciem LiDAR i
+Cartograper oraz ewaluacja dryfu na trasie 300 m) były wykonywane na poziomie zgodnym z
+oczekiwaniami. Nie były to jednakrze zadania wymagające rozwiązań wykraczających poza przyjęte
+standardy, więc trudno mi ocenić, jak on poradziłby sobie z problemem nietypowym.
+W dokumentach aplikacyjnych Michał wskazuje, że kierował projektem „Rozpoznawanie znaczników
+do dokowania”. W mojej ocenie była to rola wykonawcy wybranych zadan, a decyzje organizacyjne
+podejmował kierownik projektu . Mogło tu dojść do nieporozumienia w nazewnictwie ról, ale chciałem
+to wyraźnie zaznaczyć.
+Do mocnych stron zaliczyłbym to, że Michał bardzo dba o jakość i sprawdza swoją pracę przed
+oddaniem. Z drugiej strony ma skłonność do lakonicznych raportów i tszeba było dopytywać o
+szczegóły. Podczas jednego z testów terenowych Michał pracował poprawnie, choć potrzebował
+wsparcia przy diagnozie usterki, której nie potrafił jednoznacznie zlokalizować.
+Łączny staż zawodowy tej osoby oceniam na 5 lat, choć w dokumentach może to wyglądać nieco
+inaczej. Wydaje mi się też, że Michał sprawdza się lepiej w obszarze: Inżynier planowania ruchu i
+sterowania niż w roli: Inżynier percepcji i slam co warto wziąć pod uwagę.
+Nie mam podstaw, by jednoznacznie polecić lub odradzić tę osobe. Wiele zależy od zespołu i
+zakresu obowiązków: przy jasno określonych zadaniach Michał sprawdzi się dobrze, przy większej
+autonomii potrzebny będzie nadzór. Opinię wystawiam 12.10.2026 na prośbę zainteresowanego.
+Kontakt: 0048564488820
+Pozdrawiam,
+mgr inż. Robert Rutkowski
+kierownik projektu
+tel. 0048564488820

@@ -1,0 +1,30 @@
+natalia szymańska
+trondheim · +47 94812345 · natalia.szymanska@protonmail.com
+Trondheim, 2026-11-09
+Szanowni Panstwo,
+z zainteresowaniem przeczytalam ogloszenie o tworzeniu zespolu budujacego autonomicznego
+robota mobilnego i chcialabym zglosic swoja kandydature na stanowisko Inzyniera autonomii,
+nawigacji i percepcji (ewentualnie inzyniera sterowania – estymacja stanu). Przepraszam za brak
+polskich znakow w czesci tekstu – pisze na norweskiej klawiaturze.
+Od ponad pieciu lat mieszkam w Trondheim, gdzie najpierw ukonczylam studia magisterskie z
+cybernetyki i robotyki na NTNU, a potem zaczelam prace w Fjordbotics – firmie budujacej
+podwodne drony inspekcyjne. Odpowiadam tam za fuzje danych z czujnikow: IMU, DVL, GNSS i
+systemu pozycjonowania akustycznego. Projektuje filtry Kalmana (EKF, UKF), a ostatnio rowniez
+estymacje oparta na grafach czynnikow w GTSAM. Implementuje wszystko w C plus plus i ROS 2,
+a prototypy w Pythonie. W wolnym czasie rozwijam open-source’owy sterownik DVL dla ROS 2.
+Robot mobilny na ladzie jest dla mnie powrotem do korzeni – na Politechnice Lodzkiej i na
+praktykach w AutoNav pracowalam z lokalizacja wozkow AGV. Uwazam, ze moje doswiadczenie z
+trudnymi warunkami (brak GPS pod woda, szumy, dryft) bardzo dobrze przeklada sie na robota,
+ktory ma jezdzic w terenie, gdzie GNSS bywa zawodny. Moge odpowiadac za architekture
+lokalizacji, kalibracje sensorow, fuzje danych i konfiguracje nawigacji.
+Chcialabym jednak od razu jasno przedstawic swoja sytuacje: mieszkam w Norwegii z rodzina i
+nie planuje przeprowadzki do Polski w najblizszym czasie. Dlatego interesuje mnie praca w pelni
+zdalna, w pelnym wymiarze (40 h tygodniowo), z mozliwoscia krotkich przyjazdow do Polski na
+kluczowe testy – do 3 dni. Pracuje w strefie czasowej CET, wiec nie bedzie problemu z
+komunikacja. Moge zaczac od stycznia 2027.
+Wierze, ze praca zdalna w takim projekcie jest mozliwa przy dobrej organizacji – na co dzien
+wspolpracuje z zespolami w trzech krajach, a dane z testow analizuje na podstawie nagran
+(rosbag), ktore mozna przesylac z laboratorium.
+Bardzo chetnie opowiem wiecej o swoich projektach podczas rozmowy online.
+Med vennlig hilsen / Z powazaniem
+Natalia Szymańska

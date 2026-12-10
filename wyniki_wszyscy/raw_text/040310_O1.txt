@@ -1,0 +1,17 @@
+dr inż. Monika Fryc
+promotor pracy inżynierskiej
+Katedra Informatyki i Automatyki, Politechnika Rzeszowska
+Rzeszów, 27.10.2026
+Opinia o Kandydacie – Oliwia Kaczmarek
+Panią Oliwię Kaczmarek znam jako studentkę kierunku Informatyka, a następnie jako swoją
+dyplomantkę. Jej praca inżynierska dotycząca systemu detekcji znaków drogowych z
+wykorzystaniem sieci YOLO była jedną z najlepszych prac dyplomowych, jakie prowadziłam w
+roku akademickim 2023/2024 – została oceniona na ocenę bardzo dobrą i zgłoszona do konkursu
+na najlepszą pracę dyplomową wydziału.
+Pani Oliwia wykazała się dużą samodzielnością: sama zebrała i opisała część zbioru danych,
+porównała kilka architektur sieci i przeprowadziła rzetelną analizę błędów. Konsultacje odbywały
+się regularnie, a kolejne etapy pracy były realizowane zgodnie z harmonogramem. Na zajęciach z
+uczenia maszynowego była jedną z najbardziej aktywnych osób w grupie.
+Jest osobą odpowiedzialną, życzliwą i dobrze zorganizowaną. Polecam ją na stanowisko młodszego
+inżyniera w zespole zajmującym się sztuczną inteligencją i widzeniem komputerowym.
+dr inż. Monika Fryc

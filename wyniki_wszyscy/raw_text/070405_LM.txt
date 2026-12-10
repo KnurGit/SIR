@@ -1,0 +1,41 @@
+Od:
+Agnieszka Dudek <a.dudek.hw@poczta.example>
+Do:
+rekrutacja@autonotech.example
+Data:
+Łódź, dn. 25.10.2026
+Temat: Re: Inżynier elektronik / systemy wbudowane (TERRA-X)
+Szanowni Państwo,
+piszę w odpowiedzi na ogłoszenie o pracy dla Inżyniera Elektronika w projekcie TERRA-X.
+Projektuję elektronikę od ośmiu lat i najbardziej satysfakcjonujące są dla mnie projekty, w
+których płytka musi działać w trudnych warunkach: przy wibracjach, wilgoci, dużych wahaniach
+temperatury i zakłóceniach od napędów. Autonomiczna platforma terenowa wydaje się
+idealnym miejscem dla takich wyzwań.
+Obecnie w SensoTech Electronics jestem odpowiedzialna za projekt sterowników czujników
+przemysłowych – od schematu, przez layout w Altium, po firmware na STM32 i testy
+kompatybilności elektromagnetycznej. Zaprojektowałam m.in. moduł zbierający dane z ośmiu
+czujników po magistrali CAN FD w obudowie IP67, pracujący w zakresie od -30 do +70 stopni.
+Dzięki temu znam typowe pułapki takich projektów: kondensację wewnątrz obudów, pękanie
+lutów przy wibracjach, problemy z masą w długich wiązkach.
+Projekt TERRA-X interesuje mnie również ze względu na bezpieczeństwo funkcjonalne. Do tej
+pory projektowałam elektronikę zgodnie z wymaganiami IEC 61508 w ograniczonym zakresie
+(diagnostyka watchdogów, monitorowanie napięć), i chciałabym rozwijać się w kierunku
+projektowania sprzętu zgodnego z ISO 26262 – z analizami FMEDA, metrykami sprzętowymi i
+współpracą z zespołem Safety.
+W pracy cenię porządek i dokumentację: każda moja płytka ma opisany proces uruchamiania,
+listę testów i historię zmian. Chętnie przeprowadzam przeglądy schematów i dzielę się wiedzą z
+młodszymi osobami. Dobrze współpracuję z programistami – piszę też firmware
+niskopoziomowy, więc łatwo mi uzgadniać interfejsy między sprzętem a oprogramowaniem,
+także z zespołem ROS 2 po stronie komputera głównego.
+Posiadam aktualne uprawnienia SEP E i D do 1 kV. Nie posiadam prawa jazdy, ale nie stanowi to
+dla mnie problemu przy dojazdach na poligon wspólnym transportem. Preferuję pracę
+hybrydową, z obecnością w laboratorium wtedy, kiedy wymaga tego projekt.
+Bardzo chętnie opowiem więcej o swoich projektach podczas rozmowy.
+Jestem przekonana, że doświadczenie w projektowaniu odpornej elektroniki pomiarowej i
+komunikacyjnej pozwoli mi szybko wejść w projekt i realnie wesprzeć zespół już w pierwszych
+miesiącach pracy, szczególnie przy integracji czujników i zasilania platformy.
+Z wyrazami szacunku
+Agnieszka Dudek
+Łódź, ul. Piotrkowska 155 m. 7
+603 555 218
+a.dudek.hw@poczta.example

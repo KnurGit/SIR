@@ -1,0 +1,33 @@
+Carpathia Systems Sp. z
+o.o.
+ul. Mogilska 120, 31-445 Kraków
+Piotr Fijałkowski
+Inżynier bezpieczeństwa
+funkcjonalnego
+Kraków
+4 listopada 2026
+Opinia o współpracy z Natalią Sikorą
+Z Natalia Sikora wspolpracuje od poczatku 2022 roku. Jestem w
+Carpathia Systems inzynierem bezpieczenstwa funkcjonalnego i to
+do mojego zespolu trafiaja z dzialu percepcji dane o skutecznosci
+wykrywania ludzi i zwierzat przed maszyna. Na ich podstawie
+ustalamy, z jaka predkoscia maszyna moze pracowac bez operatora.
+W raportach, które otrzymywaliśmy od Natalii, czułość wykrywania
+wynosiła 97% przy czterech fałszywych alarmach na godzinę. Wiosną
+2025 roku przeliczyliśmy skuteczność samodzielnie , na nagraniach z
+prób polowych z sezonu 2024, i dostaliśmy około 85%.
+Różnicę tłumaczy źródło danych: 97% policzono na zbiorze
+walidacyjnym nagranym w dobrych warunkach na jednym poligonie.
+Przejazdy w wysokiej kukurydzy i o zmierzchu, przy których system
+radził sobie najsłabiej, do zestawień przekazywanych nam nie trafiały.
+Rozmawiałem o tym z Natalią. Uważa, że przejazdy o zmierzchu
+wykraczają poza zakres pracy maszyny i nie powinny whodzić do
+statystyk. Taka decyzja powinna jednak być zapisana w raporcie i
+podjęta razem z nami, a nie wynikać z doboru danych. Dla zespołu
+safety różnica między 97 a 85 procent oznacza inną kategorię
+zabezpieczeń i inną dopuszczalną prędkość roboczą.
+Od tamtej pory wyniki z prób polowych liczymy u siebie, z surowych
+logów, i to te liczby trafiają do analizy bezpieczeństwa. Raporty z
+działu percepcji nadal do nas przychodzą, ale decyzji o prędkości
+roboczej już na nich nie opieramy.
+Piotr Fijałkowski

@@ -1,0 +1,20 @@
+Carpathia Robotics
+Carpathia Robotics S.A.
+Rzeszowski Park Technologiczny
+ul. Przemysłowa 8, 35-105 Rzeszów
+Rzeszów, 26 października 2026 r.
+REKOMENDACJA
+Pan Michał Sikora pracuje w Carpathia Robotics od 2021 roku jako starszy inżynier systemów
+wbudowanych w obszarze bezpieczeństwa funkcjonalnego. Jest głównym autorem sterownika
+bezpieczeństwa naszego robota AMR, który przeszedł ocenę jednostki notyfikowanej za
+pierwszym podejściem.
+Pan Michał to inżynier o bardzo wysokich kompetencjach w zakresie magistral przemysłowych
+i bezpieczeństwa maszyn. Jego implementacja mastera EtherCAT na mikrokontrolerze pozwoliła
+nam zrezygnować z drogiego zewnętrznego modułu. Dokumentacja, którą przygotowuje (FMEA,
+analizy PL, raporty z testów), jest wzorowa i była wielokrotnie chwalona przez audytorów.
+Pan Michał brał udział w uruchomieniu około 35 robotów i jest współautorem patentu na układ
+redundantnego wyłącznika bezpieczeństwa. Jest osobą rzetelną, dokładną i konsekwentną.
+Polecam go z pełnym przekonaniem na stanowisko inżyniera elektroniki wbudowanej.
+dr inż. Barbara Lech
+Dyrektor ds. Rozwoju Produktu
+b.lech@carpathia-robotics.com

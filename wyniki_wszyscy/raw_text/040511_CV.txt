@@ -1,0 +1,52 @@
+Mateusz Górski
+game dev → symulacje · Unity, C#, Python
+Rzeszów / +48 503 551 802 / mateusz.gorski.dev@example.com / ur. 12.06.2006 / itch.io/mgorski
+o m n i e
+Student II roku informatyki. Od 4 lat robię gry w Unity, a teraz chcę wykorzystać to doświadczenie w
+symulacjach dla robotyki i pojazdów autonomicznych.
+d o ś w i a d c z e n i e
+2023 → teraz
+Twórca gier (hobbystycznie) — itch.io
+· 5 gier opublikowanych na itch.io, łącznie ok. 3000 pobrań
+· udział w 4 game jamach (top 15% w Rzeszów Game Jam 2025)
+wakacje 2024
+Pracownik sezonowy — Park rozrywki „Wiry”
+· obsługa atrakcji
+e d u k a c j a
+2025 →
+2021 → 2025
+p r o j e k t y
+u m i e j ę t n o ś c i
+Unity
+C#
+Python
+Blender
+Git
+ROS
+C++
+Unreal Engine
+Informatyka, I stopień
+Politechnika Rzeszowska
+średnia 3,65
+Liceum Ogólnokształcące, profil informatyczny
+Łańcut
+Drift Simulator 2D/3D
+gra wyścigowa w Unity z prostym modelem fizyki samochodu
+(WheelCollider)
+Symulator robota w Unity + ML-Agents
+robot uczy się omijać przeszkody (reinforcement learning)
+Bot discordowy
+Python, obsługa turniejów gier
+●●●●○
+●●●●○
+zaawansowany
+●●●○○
+●●●○○
+●○○○○
+●●○○○
+●●○○○
+j ę z y k i · u p r a w n i e n i a · i n n e
+angielski B1 · Prawo jazdy kat. B (2024)
+wolę pracę zdalną, ok. 12h/tydz.
+w czasie sesji – mniej czasu
+okulary (wada wzroku skorygowana)

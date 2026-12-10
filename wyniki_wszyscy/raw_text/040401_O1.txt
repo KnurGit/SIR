@@ -1,0 +1,12 @@
+OPINIA O KANDYDACIE
+Dotyczy: Michał Bujas
+Data: 2026-11-12
+Michał był jednym z najlepszych dyplomantów, z którymi miałem przyjemność pracować. Jego
+praca magisterska dotyczyła lokalizacji robota mobilnego w ROS 2 i została oceniona na bardzo
+dobry. Wyróżniał się samodzielnością, a kod, który oddał, był czytelny, przetestowany i dobrze
+udokumentowany. Potrafił wytłumaczyć swoje rozwiązania zarówno kolegom z koła naukowego,
+jak i recenzentom. Bez wahania polecam go na stanowisko, w którym liczy się solidne
+programowanie robotów oraz umiejętność współpracy w zespole. Cenię go także za rzetelność i
+punktualność w oddawaniu kolejnych etapów pracy.
+Z poważaniem,
+dr inż. Adam Rybak, promotor pracy magisterskiej

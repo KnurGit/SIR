@@ -1,0 +1,53 @@
+KACPER LEWANDOWSKI
+Perception Engineer · Computer Vision · Deep Learning · ROS2
++48 733 21 09 87 • kacper.lewandowski.cv@poczta.example • Kraków • 21.09.1994
+Profil
+Inżynier percepcji z 7-letnim doświadczeniem w wizji komputerowej i uczeniu głębokim dla robotów i pojazdów. Lider
+zespołu percepcji (5 osób). Projektuję potoki detekcji, segmentacji i śledzenia obiektów z kamer i LiDAR-ów, wdrażam
+modele na NVIDIA Jetson w ROS2. Dostępny od zaraz.
+Doświadczenie zawodowe
+01.2021 – dziś
+Senior Perception Engineer / Team Lead
+VisionDrive AI sp. z o.o., Kraków
+› kierowanie zespołem percepcji (5 osób)
+› detekcja i śledzenie obiektów 3D z fuzji kamera + LiDAR
+› optymalizacja modeli TensorRT na Jetson Orin (30 FPS)
+› integracja percepcji z ROS2 Humble
+07.2018 – 12.2020
+Computer Vision Engineer
+AgriSense Robotics, Wrocław
+› segmentacja roślin i chwastów (U-Net)
+› pipeline danych i etykietowania
+› węzły ROS (Melodic)
+Wykształcenie
+2013 – 2018
+AGH w Krakowie
+Informatyka, mgr inż. (spec. Systemy inteligentne)
+praca: Segmentacja semantyczna chmur punktów LiDAR w czasie rzeczywistym
+Projekty open-source i R&D
+OffroadSeg — zbiór danych i model segmentacji terenu przejezdnego dla robotów terenowych (open source, 2023)
+jetson_ros2_perception — szablon wdrożenia modeli TensorRT jako komponentów ROS 2
+Hackathon „Autonomous Driving Challenge” 2022 — 2. miejsce, zespół 3-osobowy
+Kompetencje
+PyTorch
+OpenCV
+ROS 2
+TensorRT
+C++
+ML / CV
+Robotyka
+Programowanie
+MLOps
+Języki
+PyTorch, TensorRT, ONNX, OpenCV, Open3D, MMDetection, YOLO, Pytorch Lightning
+ROS2 Humble, ROS Melodic, rosbag, RViz, calibracja kamera-LiDAR
+Python (ekspert), C++14, CUDA (podstawy)
+Docker, DVC, MLflow, Weights&Biases, GitHub Actions
+angielski (C1), niemiecki (A2)
+Certyfikaty i informacje dodatkowe
+› NVIDIA DLI – Building Video AI Applications at the Edge (2022)
+› Coursera Deep Learning Specialization (2019)
+› prawo jazdy kat. B
+› gotowy do testów w terenie
+Zainteresowania
+fotografia nocna, gry planszowe, rower górski

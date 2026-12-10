@@ -1,0 +1,23 @@
+Rzeszo´w, 12-05-2025 r.
+OPINIA POZYTYWNA
+Dotyczy kandydata: Jan Kowalski
+Jan Kowalski realizowa(cid:32)l pod moim kierunkiem prace inz˙ynierska dotyczaca sterowania
+autonomicznego robota mobilnego z wykorzystaniem ´srodowiska ROS (Robot Operating
+System). Pan Jan to m(cid:32)lody inz˙ynier o wyjatkowym zacieciu technicznym, ogromnej
+energii i nieszablonowym podej´sciu do rozwiazywania problemo´w inz˙ynierskich. Podczas
+prac nad projektem wykaza(cid:32)l sie niespotykana samodzielno´scia oraz niezwyk(cid:32)la pewno´scia
+siebie w podejmowaniu decyzji architektonicznych.
+Jego poziom zaawansowania w jezyku C++ oraz C++17 przewyz˙sza standardy spotykane
+u student´ow studi´ow pierwszego stopnia. Pan Jan bardzo sprawnie implementowa(cid:32)l z(cid:32)loz˙one
+algorytmy nawigacyjne oraz integracje z systemem Linuxx. Jest osoba niezwykle przebojowa,
+majaca w(cid:32)lasne, wyraziste zdanie na kaz˙dy temat inz˙ynieryjny, co czesto popycha(cid:32)lo ca(cid:32)ly
+zespo´(cid:32)l badawczy do szukania bardziej innowacyjnych rozwiazan´ zamiast utartych schemat´ow.
+W mojej ocenie Pan Jan Kowalski posiada olbrzymi potencja(cid:32)l two´rczy, a jego pewno´s´c
+siebie i gotowo´s´c do podejmowania ryzyka projektowego stanowia jego najwieksza zaletom.
+Jestem przekonany, z˙e poradzi sobie doskonale w roli Programisty Systemo´w Robota i
+wniesie do zespo(cid:32)lu powiew ´swiez˙o´sci oraz ogromna dynamike pracy. Goraco rekomenduje
+jego kandydature do zespo(cid:32)lu inz˙ynieryjnego.
+dr inz˙. Marek Rutkowski
+Katedra Informatyki i Automatyki
+Politechnika Rzeszowska
+1

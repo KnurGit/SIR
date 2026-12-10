@@ -1,0 +1,37 @@
+Natalia Sikora
+natalia.sikora@example.net
+0048 507 000 106
+Kraków
+13 listopada 2026
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Aplikacja na stanowisko inżyniera percepcji i AI
+Szanowni Państwo,
+W 2023 roku przesunięcia między ramkami kamery i LiDAR-a psuły nam w Carpathia Systems wyniki
+fuzji na maszynie testowej. Napisałam wtedy synchronizację czasu czujnikuw przez PTP i przesunięcia
+zniknęły. Percepcją dla maszyn pracujących w terenie zajmuję się od jedenastu lat, najpierw na AGH, a
+od 2021 roku w Carpathia Systems w Krakowie. Aplikuję na stanowisko inżyniera percepcji i AI w ze‐
+spole, który buduje autonomicznego robota rolniczego, bo taki robot ma te same kłopoty, z którymi
+mam do czynienia na co dzień: nierówny teren, zmienne światło, kurz i obiekty, których nie było w da‐
+nych treningowych.
+W Carpathia Systems odpowiadam za percepcje maszyny pracujacej w polu. Zbudowalam fuzje kamery
+i LiDAR-a 3D, ktora wykrywa ludzi i zwierzeta przed maszyna z czuloscia 97% przy czterech falszy‐
+wych alarmach na godzine. Do tego doszla segmentacja terenu przejezdnego w chmurze punktow opar‐
+ta na Point Transformerze, ktora ocenialam w szesciu srodowiskach: na lace, sciernisku, w lesie, na
+zwirze, w blocie i na sniegu. Sama napisalam tez narzedzie do kalibracji ekstrinsycznej kamera–LI‐
+DAR, bo bez dobrze zgranych czujnikow fuzja daje przypadkowe wyniki. Dane do oceny skutecznosci
+wykrywania przeszkod przygotowuje dla zespolu safety.
+Mam za sobą doktorat z fuzji danych lidar-u i obrazu w terenie nieutwardzonym oraz dwa lata pracy w
+projekcie nawigacji pojazdu w sadzie. Dorobek to dziewięć publikacji, w tym cztery w czasopismach z
+listy JCR, i dwa zgłoszenia patentowe. Z całej tej pracy najbardziej lubię chwilę, w której metoda z ar‐
+tykułu działa już jako węzeł ROS 2 na komputerze pokładowym i przechodzi sezon testów bez restar‐
+tów. Pracuję w Pythonie i C++17, z PyTroch, Open3D i PCL , na czujnikach Velodyne i Ouster.
+Czujniki i architektura percepcji Państwa robota nie są jeszcze przesądzone, więc można je dobrać pod
+jego zadanie. Chciałabym odpowiadać za cały tor percepcji, czyli kalibrację i synchronizację, wykrywa‐
+nie przeszkód, ocenę przejezdności oraz dane, na których zespół bezpieczeństwa oprze swoje decyzje.
+Kolejność prac widzę tak: najpierw porządny zbiór danych z własnego poligonu nagrany w różnych po‐
+rach roku i o różnych porach dnia, potem wybór modeli.
+Mieszkam w Krakowie. Na testach polowych spędziłam w ostatnich latach około sześćdziesięciu dni i
+na delegacje mogę przeznaczyć do 30% czasu pracy. CV z listą publikacji jest w załączniku.
+Z poważaniem,
+Natalia Sikora

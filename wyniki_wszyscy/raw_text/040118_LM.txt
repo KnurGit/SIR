@@ -1,0 +1,37 @@
+Sylwia Rutkowska
+sylwia.rutkowska@example.net
+(+48) 521000118
+Lublin, 12 listopada 2026
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Aplikacja na stanowisko młodszego inżyniera integracji i testów poligonowych
+Szanowni Państwo,
+Robot rolniczy to dla testera kilka sterowników naraz, a ja do tej pory testowałam
+jeden. Od marca 2024 roku w MetroLogic w Lublinie piszę testy do oprogramowania
+sterownika maszyny rolniczej i chciałabym przejść do testowania całych robotów, które
+pracują w polu. W MetroLogic piszę przypadki testowe i testy regresji w Pythonie z
+użyciem pytest. Moim największym projektem jest zestaw 180 testów sterownika opry‐
+skiwacza, który co noc uruchamia się w Jenkinsie na stanowisku z prawdziwym sterow‐
+nikiem. Rano zespół dostaje raport HTML z wynikami, a ja przeglądam testy, które nie
+przeszły, i sprawdzam, czy to błąd w oprogramowaniu , czy problem ze stanowiskiem.
+Biorę też udział w próbach terenowych. Przygotowuję stanowisko pomiarowe, re‐
+jestruję dane i piszę raport z próby. Ta część pracy daje mi dużo, bo w polu widać rze‐
+czy, których na stanowisku nie da się odtworzyć, na przykład zachowanie sterownika
+przy zabrudzonym czujniku albo na nierównym podłożu. Podczas prób opryskiwacza
+rejestrowałam ciśnienie i wydatek na sekcjach belki i porównywałam je z tym, co rapor‐
+tował sterownik. Jestem gotowa na wyjazdy i delegacje także w sezonie. Dużo chodzę
+po górach, więc kilka dni w terenie mnie nie męczy.
+Dbam o to, zeby zgloszenia bledow byly kompletne. W Jirze zawsze dolaczam
+logi, wersje oprogramowania i kroki, po ktorych blad da sie powtorzyc, wiec programi‐
+sci rzadko musza dopytywac. Wczesniej przez pol roku testowalam recznie aplikacje
+webowa w Vistula Software House i tam nauczylam sie pisac scenariusze w TestRailu.
+Mam certyfikat ISTQB Foundation Level.
+Z testami Hardware-in-the-Loop i RROS2 miałam do tej pory niewiele do czynie‐
+nia, a przy robocie będą na co dzień, więc od nich zacznę naukę. Na stanowisku w Me‐
+troLogic komunikację ze sterownikiem obsługuje gotowa biblioteka w Pythonie, przez
+kturą wysyłam komendy i czytam odpowiedzi. Skończyłam informatykę na Politechni‐
+ce Lubelskiej i mam prawo jazdy kategorii B. W pierwszych tygodniach chciałabym
+sprawdzić, które testy sterownika robota da się uruchamiać co noc na stanowisku, tak
+jak w MetroLogic testy opryskiwacza.
+Z poważaniem,
+Sylwia Rutkowska

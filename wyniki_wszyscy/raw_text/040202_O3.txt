@@ -1,0 +1,27 @@
+Kraków, 10 listopada 2026 r.
+Informacja o zakresie prac
+Bartosz Cichy
+Jan Sarna / koordynator odbiorów
+Potwierdzenie zakresu współpracy z osobą: Bartosz Cichy. Widziałem kod skryptów
+startowych i uczestniczyłem w dwóch demonstracjach. Bartosz obsługiwał
+uruchamianie oraz zbieranie logów. Dobór regulatorów i strojenie lokalizacji należały
+do innych członków zespołu. Moja perspektywa obejmuje tylko zadania, w których
+uczestniczyły obie strony; nie jest to całościowa rekomendacja zawodowa.
+Kandydat opisuje projekt następująco: „Zbudowałem zestaw RePlayBox do
+odtwarzania sesji robota. Każde nagranie otrzymywało opis wersji oprogramowania i
+listę parametrów. Wprowadziłem osobne scenariusze dla braku odometrii oraz
+uszkodzonego znacznika czasu. Narzędzie wykorzystało pięć osób podczas
+przygotowania demonstracji AMR.”. Materiały omawialiśmy w zespole, a końcowe
+ustalenia zapisywano w dokumentacji etapu. Nie wszystkie elementy były wykonywane
+samodzielnie przez jedną osobę i z tego powodu rozdzielam udział w projekcie od
+odpowiedzialności za cały rezultat.
+W dokumentach roboczych pojawiały się określenia Python oraz język Python 3. Przy
+porównywaniu zapisów należy ustalić, czy odnoszą się do tej samej umiejętności i tej
+samej wersji narzędzia. Sama nazwa nie określa poziomu samodzielności. Nie
+weryfikuję w tej opinii certyfikatów, wszystkich wcześniejszych stanowisk ani pełnej
+listy umiejętności z CV. W obszarach, których nie obserwowano, nie przypisuję ani
+oceny pozytywnej, ani negatywnej.
+Jan Sarna
+koordynator odbiorów
+040202 | Materiał syntetyczny do ćwiczenia SIR
+1

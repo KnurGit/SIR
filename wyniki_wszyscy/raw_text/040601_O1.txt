@@ -1,0 +1,18 @@
+dr inż. Ewa Sobczak
+promotorka pracy magisterskiej, Katedra Robotyki, Politechnika Śląska
+3 listopada 2026
+Rekomendacja
+Z przyjemnością rekomenduję Pana Michała Zielińskiego, którego miałam okazję prowadzić jako
+promotorka pracy magisterskiej w latach 2023–2024. Projekt robota mobilnego MOBI był jednym z
+najbardziej dojrzałych technicznie projektów dyplomowych, jakie nadzorowałam w ostatnich latach. Pan
+Michał samodzielnie zaprojektował płytkę zasilania, napisał oprogramowanie sterownika w języku C plus
+plus i zintegrował całość z systemem ROS 2.
+Szczególnie doceniam jego systematyczność. Co tydzień przychodził na konsultacje z konkretnymi
+wynikami pomiarów i listą pytań, a nie z ogólnikami. Gdy w trakcie testów okazało się, że odometria daje
+duży dryf, sam zaproponował fuzję danych z IMU i przeprowadził serię eksperymentów porównawczych.
+Jego praca została oceniona na bardzo dobry, a fragment wyników przedstawiliśmy na seminarium
+katedralnym.
+Pan Michał jest osobą spokojną i rzeczową, dobrze współpracuje z innymi studentami. Uważam, że
+świetnie odnajdzie się w zespole zajmującym się walidacją oprogramowania robotów.
+Z poważaniem
+dr inż. Ewa Sobczak

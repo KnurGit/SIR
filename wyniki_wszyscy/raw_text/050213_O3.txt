@@ -1,0 +1,28 @@
+FORMULARZ OPINII REFERENCYJNEJ
+Kandydat
+Osoba wystawiająca
+Stanowisko / funkcja
+Organizacja
+Relacja z kandydatem
+Okres współpracy
+Data wystawienia
+Joanna Piotrowska
+Paulina Rak
+Program Manager
+ECU Systems Kraków sp. z o.o.
+program manager
+styczeń 2020 – wrzesień 2026
+11/10/26
+Opis współpracy i obserwacje
+Opinia została sporządzona na potrzeby procesu rekrutacyjnego i ma charakter informacyjny.
+Przedstawiam w niej fakty dotyczące udziału kandydatki: Joanna Piotrowska w realizowanych przez nas
+pracach, bez formułowania rekomendacji.
+Joanna pełniła funkcję architektki w programie ADAS obejmującym trzy projekty klientów. Uczestniczyła w
+comiesięcznych przeglądach programu oraz w spotkaniach z klientami, średnio dwa razy w miesiącu w
+siedzibie klienta w Niemczech. Odpowiadała za dokumentację architektury i jej aktualizacje po zmianach
+wymagań. Zespół pod jej kierunkiem liczył od sześciu do ośmiu osób, zależnie od fazy projektu. W okresie
+współpracy nie odnotowano naruszeń zasad bezpieczeństwa informacji ani procedur obowiązujących w
+organizacji.
+Ogólnie współpracę oceniam jako poprawną. Szczegółowe pytania techniczne warto skierować do osób,
+które pracowały bezpośrednio przy kodzie lub sprzęcie.
+Podpis osoby wystawiającej: Paulina Rak

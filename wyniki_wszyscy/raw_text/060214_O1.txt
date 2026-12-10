@@ -1,0 +1,14 @@
+Referencja koleżeńska — SmartCity Vision Lab
+Autor: mgr inż. Łukasz Kowalski (Programista Python / Backend)
+Poznań, listopad 2026
+OPINIA WSPÓŁPRACOWNIKA Z POPRZEDNIEGO MIEJSCA PRACY
+Współpracowałem z Danielem Przybylskim w zespole SmartCity Vision Lab przy projektach związanych z analizą
+strumieni wideo z kamer miejskich oraz automatycznym wykrywaniem zdarzeń drogowych. Daniel zawsze
+wykazywał się dużym zaangażowaniem, szybko przyswajał nowinki ze świata sztucznej inteligencji i potrafił
+sprawnie przygotować działające wersje demonstracyjne rozwiązań opartych o gotowe modele detekcji obiektów.
+W codziennym kontakcie jest osobą komunikatywną, koleżeńską i chętną do burzy mózgów. Bardzo dobrze
+orientuje się w dostępnych repozytoriach open-source, potrafi szybko skonfigurować środowisko GPU w systemie
+Linux i uruchomić wizualizację wyników dla klienta. Dzięki swojej energii i swobodzie wypowiedzi dobrze sprawdzał
+się na spotkaniach prezentujących wstępne prototypy oprogramowania.
+mgr inż. Łukasz Kowalski
+Programista Backend / Python

@@ -1,0 +1,16 @@
+Aarhus / Gdańsk, 27.10.2026
+Letter of recommendation / List polecający
+Piotr dołączył do Nordwave Autonomy w listopadzie 2023 roku i bardzo szybko
+stał się jednym z filarów naszego zespołu inżynierskiego. Odpowiada za architekturę
+oprogramowania naszych robotów inspekcyjnych, których mamy obecnie piętnaście u
+klientów w Skandynawii.
+Piotr ma wyjątkową wiedzę o C++ i systemach rozproszonych. Przeprojektował u nas
+warstwę komunikacji ROS 2, wprowadzając transport zero-copy, co rozwiązało problem
+opóźnień, z którym zmagaliśmy się od dwóch lat. Wprowadził też kulturę jakości w CI –
+sanitizery, fuzzing, przeglądy architektoniczne – która podniosła poziom całego zespołu.
+Jest bardzo samodzielny i świetnie radzi sobie w sytuacjach niejasnych: potrafi sam
+zdefiniować problem, zaproponować rozwiązanie i doprowadzić je do końca. Jego wkład
+w społeczność open-source ROS 2 jest powszechnie znany. Gorąco polecam Piotra na
+stanowisko architekta systemowego.
+Mikkel Sørensen (tł. własne)
+VP Engineering, Nordwave Autonomy ApS

@@ -1,0 +1,87 @@
+Michał
+Wróblewski
+Robotics Software Engineer |
+ROS2 / Nav2 / C++17
+KONTAKT
++48 601 234 567
+m.wroblewski.dev@poczta.examp
+le
+Wrocław
+github.com/mwrob-dev
+14.06.1997
+SKILLE
+ROS 2
+C++17
+Python
+Nav2
+Gazebo
+Docker
+UMIEJĘTNOŚCI
+Programowanie
+C++17 (ekspert), Python 3, Bash,
+CMake
+Robotyka
+ROS 2 Humble/Jazzy, RROS2
+control, Nav2, MoveIt2, Gazebo,
+RViz
+Percepcja
+PCL, OpenCV, Cartographer,
+robot_localization (EKF)
+Narzędzia
+Linuxx (Ubuntu 22.04), Docker,
+Git, GitLab CI, Jira
+JĘZYKI
+polski – ojczysty
+angielski – C1
+niemiecki – A2
+CERTYFIKATY
+ROS 2 Developer – The Construct
+(2023)
+Modern C++ for Embedded – kurs
+online (2022)
+Kim jestem
+Inżynier robotyki z ponad 5-letnim doświadczeniem w tworzeniu oprogramowania dla
+autonomicznych robotów mobilnych. Specjalizuję się w ROS2 (Humble, Jazzy), nawigacji
+Nav2, lokalizacji i fuzji danych z sensorów. Jestem ekspertem C++17 – piszę wydajny,
+bezpieczny kod czasu rzeczywistego i dbam o testy jednostkowe. Szukam projektu, w
+którym robot wyjeżdża poza laboratorium, w teren.
+Doświadczenie
+Robotics Software Engineer · LogiBot Systems sp. z o.o., Wrocław
+03.2022 – obecnie
+• rozwój stosu nawigacyjnego Navigation2 dla floty 40 robotów AMR w magazynach
+wysokiego składowania
+• implementacja pluginów kontrolera w C plus plus oraz node'ów diagnostycznych w Pytohn
+• migracja całego systemu z ROS Noetic do Robot Operating System 2 (Humble)
+• konfiguracja CI: GitLab, Docker, colcon test, pokrycie testami 78%
+Młodszy programista systemów wizyjnych · VisionPack S.A., Opole
+2019-07 – 02/2022
+• kalibracja kamer 3D i skanerów laserowych, OpenCV, PCL
+• skrypty Python do automatycznej analizy jakości paczek na linii sortującej
+• wsparcie wdrożeń u klientów (5 wdrożeń produkcyjnych)
+Stażysta R&D · Centrum Badawcze Automatyki ProRob, Wrocław
+lipiec 2018 – wrzesień 2018
+• testy algorytmów SLAM na robocie Husky
+• przygotowanie dokumentacji pomiarowej
+Edukacja
+Automatyka i Robotyka, studia II stopnia (spec. Robotyka) · Politechnika Wrocławska
+(2019 – 2021)
+Praca mgr: Fuzja danych LiDAR i IMU w lokalizacji robota terenowego (ocena bdb). Średnia
+4,61.
+Automatyka i Robotyka, studia I stopnia (inżynierskie) · Politechnika Wrocławska (2015 –
+2019)
+Projekty
+Łazik marsjański 'Hermes' (koło naukowe) – odpowiadałem za autonomiczną nawigację
+GPS + IMU oraz stos ROS2; finał European Rover Challenge.
+robot_health_monitor (open source) – pakiet ROS 2 do monitorowania stanu robota
+(temperatury, baterie, opóźnienia topiców), ok. 120 gwiazdek na GitHubie.
+Symulator magazynu w Gazebo – środowisko testowe dla 40 robotów, skrócenie czasu
+testów regresyjnych o 60%.
+Dodatkowe informacje
+• Prawo jazdy kat. B
+• Gotowość do wyjazdów na testy terenowe – do 30% czasu
+• Okres wypowiedzenia: 1 miesiąc
+Zainteresowania
+wspinaczka skałkowa, drony FPV, druk 3D
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z
+Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób
+fizycznych w związku z przetwarzaniem danych osobowych (RODO).

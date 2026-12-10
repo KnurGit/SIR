@@ -1,0 +1,48 @@
+Tomasz Kaczmarek
+dr inż. | Senior Simulation Engineer
+Poznań
+t.kaczmarek@example.pl
+Rok urodzenia: 1989
+Doktor nauk technicznych w dyscyplinie automatyka i robotyka. Specjalizuję się w symulacji i
+walidacji algorytmów ruchu robotów (MATLAB/Simulink, Gazebo, ROS 2 Humble). Kierowałem
+5-osobowym zespołem badawczym. Odporny na stres, dobrze pracuję pod presją terminów.
+Doświadczenie
+Senior Simulation Engineer 2022 – obecnie
+Mobiq Systems, Poznań
+Cyfrowe bliźniaki robotów magazynowych, scenariusze testowe w symulacji, walidacja algorytmów
+nawigacji, kierowanie 5-osobowym zespołem symulacji.
+Adiunkt
+Politechnika Poznańska, Instytut Robotyki
+Zajęcia z teorii sterowania i programowania robotów (C++, Python), projekty NCBR.
+2019 – 2023
+Wykształcenie
+Doktor nauk technicznych
+Politechnika Poznańska
+Rozprawa: „Algorytmy planowania ruchu manipulatora redundantnego”.
+Magister inżynier – Automatyka i Robotyka
+Politechnika Poznańska
+Studia podyplomowe: Zarządzanie projektami B+R
+Uniwersytet Ekonomiczny w Poznaniu
+2014 – 2019
+2008 – 2013
+2021
+Kompetencje
+– Języki: C++ (zaawansowany), Python (zaawansowany), R (analiza wyników)
+– Symulacja: MATLAB/Simulink, Gazebo, Isaac Sim (podstawy)
+– ROS 2 Humble – poziom średniozaawansowany; Git – średniozaawansowany
+– CAD: Autodesk Inventor (modele do symulacji)
+– Projektowanie scenariuszy testowych, ISTQB Foundation
+– Uczenie maszynowe w planowaniu ruchu (RL, PyTorch)
+Certyfikaty
+– PRINCE2 Foundation (2022)
+– ISTQB Certified Tester Foundation Level (2023)
+Dorobek naukowy
+12 publikacji naukowych, w tym 3 w czasopismach z listy JCR; 2 projekty badawcze jako
+kierownik.
+Projekty
+– Benchmark algorytmów SLAM dla robotów magazynowych (w trakcie)
+– Planowanie ruchu manipulatora redundantnego – rozprawa doktorska (zakończony)
+Mobilność
+Praca hybrydowa; gotowość do relokacji w kraju i w Europie. Oczekiwania finansowe: 19 000
+PLN brutto/mies.
+Wyrażam zgodę na przetwarzanie danych osobowych zawartych w CV na potrzeby rekrutacji.

@@ -1,0 +1,77 @@
+JANUSZ KAMIŃSKI — Curriculum Vitae
+Obecny status: Zatrudniony | ID kandydata: 050113 | Stanowisko: Game Designer (GD)
+Kontakt tel.: +48 602 334 556 / 602 334 556 | Portfolio online: https://portfolio.gamedev.pl/13 | Miasto: Warszawa, Polska
+E-mail: janusz.kaminski.design@gmail.com | Wiek: 32 lat
+A) Profil
+psychometryczny i
+praca w zespole
+B) TWARDE
+KOMPETENCJE
+TECHNICZNE
+Wielka Piątka (1-5)
+Otwartość:
+Sumienność:
+Neurotyczność:
+Styl komunikacji: Dyplomatyczny
+Podejście do krytyki: Konstruktywne
+Preferowany zespół: Duży AAA
+Języki: PL, EN.
+5 / 5
+4 / 5
+1 / 5
+Ugodowość:
+Ekstrawersja:
+Odporność na stres:
+Główny silnik / narzędzie: Unreal Engine 5 (w projektach także: UE5, silnik Epica, Unrela Engine 5)
+Języki / technologie programistyczne: Blueprinty, Pyton (symulacje balansu w Pandas)
+Grafika – narzędzia: Brak
+Samoocena umiejętności (1-5): Matematyka 3D: 3 / 5, Fizyka: 3 / 5, Shadery: 1 / 5, Optymalizacja: 2 / 5, CI/CD: 2 / 5,
+Wersjonowanie: 4 / 5, Architektura: 3 / 5, AI w grach: 3 / 5.
+Matematyka 3D: 3 / 5 Fizyka:
+Shadery: 1 / 5 Optymalizacja:
+CI/CD: 2 / 5 Wersjonowanie:
+Architektura: 3 / 5 AI w grach:
+5 / 5
+4 / 5
+4 / 5
+3 / 5
+2 / 5
+4 / 5
+3 / 5
+C) Warunki współpracy, Rodzaj umowy: B2B
+finanse i zdrowie Model pracy: Hybrydowo (CET)
+Relokacja: tak
+Tolerancja crunchu: 3 / 5
+Okres wypowiedzenia: 1 mies.
+Dostępność projektowa: 24 mies.
+Oczekiwania finansowe: 16 000,00 zł netto/mies.
+Posiadany własny sprzęt: tak
+Wzrok: Brak
+Dolegliwości kręgosłupa: 2 / 5
+Ryzyko cieśni nadgarstka: 1 / 5
+Fobie: Brak
+Schorzenia przewlekłe (skala): 1 / 5
+Fotosensywność przy testach: nie
+Zobowiązania NDA: Były Pracodawca
+Wymagania stanowiskowe: Brak szczególnych wymagań.
+D) Profil zawodowy i
+dorobek
+E) Wykształcenie i
+certyfikaty
+Samodzielne programowanie zaawansowanych drzew behawioralnych AI w C++ oraz pisanie autorskich shaderów HLSL.
+Gatunek dominujący: RPG
+Doświadczenie w branży: 7.0 lat
+Wydane gry komercyjne: 5
+Gry Indie: 8
+Maks. wielkość zespołu: 100 osób
+Metacritic (średnia): 8.8/10
+Tytuły z Top 100: tak
+Nagrody branżowe: tak
+Historia zatrudnienia: obecne/ostatnie studio: 2020.09 - obecnie; poprzedni projekt: 04/2017 - 08/2020
+Edukacja: Magister
+Kierunek: Psychologia i Projektowanie Interakcji
+Uczelnia branżowa GameDev: tak
+Certyfikacja silnika lub metodyki: UE5
+Certyfikat graficzny: Brak
+Kursy VR / AR: tak
+Kursy: bezpieczeństwo i accessibility gracza: tak

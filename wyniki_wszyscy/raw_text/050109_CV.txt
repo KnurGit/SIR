@@ -1,0 +1,41 @@
+CURRICULUM VITAE – BARTOSZ MAZUR
+Rola: Level Designer (LD) · Status: Bezrobotny · ID: 050109
+Tel: +48 888 999 000 / 0048888999000 | Wiek: 33 lat
+Strona portfolio: https://portfolio.gamedev.pl/09 | Miejscowość: Gdynia, Polska
+Email: bartosz.mazur.ld@gazeta.pl
+A) DYSPOZYCYJNOŚĆ, FINANSE I WARUNKI BHP
+Współpraca: UoP · Tryb: Stacjonarnie (CET)
+Gotowość do relokacji: nie · Tolerancja na crunch: 2 z 5
+Wypowiedzenie (okres): 0 mies. · Okres dostępności: 12 mies.
+Oczekiwane wynagrodzenie: 12500.00 PLN netto/mies. · Własny sprzęt: tak
+Wada wzroku: Dalekowzroczność · Problemy z kręgosłupem: 3 z 5
+Cieśń nadgarstka (ryzyko): 2 z 5 · Fobie specyficzne: Wysokości
+Schorzenia: 2 z 5 · Fotosensywność (testy): False
+NDA: Były Pracodawca · Ergonomia stanowiska: Podnóżek biurowy.
+B) UMIEJĘTNOŚCI TECHNICZNE
+Podstawowy silnik / narzędzie: Unreal Engine 5 (w projektach także: UE5, Unreal 5, Unrela Engine) · Języki
+programowania: Blueprinty, podstawy C plus plus
+Narzędzia graficzne: Maya · Umiejętności – samoocena (1-5): Matematyka 3D: 4 z 5, Fizyka: 3 z 5, Shadery: 2 z 5,
+Optymalizacja: 4 z 5, CI/CD: 2 z 5, Wersjonowanie: 4 z 5, Architektura: 2 z 5, AI w grach: 3 z 5.
+Matematyka 3D: 4 z 5 Fizyka: 3 z 5
+Shadery: 2 z 5 Optymalizacja: 4 z 5
+CI/CD: 2 z 5 Wersjonowanie: 4 z 5
+Architektura: 2 z 5 AI w grach: 3 z 5
+C) DOŚWIADCZENIE I OSIĄGNIĘCIA
+Niezwykle kreatywny i otwarty na eksperymenty projektant poziomów (otwartość 5/5), nagradzany za innowacyjne
+mechaniki środowiskowe.
+Dominujący gatunek: Strategiczna · Lata w branży: 5.5 lat
+Gry komercyjne (wydane): 3 · Projekty indie: 1
+Największy zespół projektowy: 40 osób · Średnia ocen na Metacritic: 6.8/10
+Gry w Top 100: nie · Wyróżnienia i nagrody: nie
+Przebieg zatrudnienia: [2020.01 - 2025.09] obecne/ostatnie studio, [2018/03 - 2019/12] poprzedni projekt
+D) OSOBOWOŚĆ I STYL WSPÓŁPRACY
+Big Five (1-5): Otwartość: 2 z 5 | Ugodowość: 2 z 5 | Sumienność: 4 z 5 | Ekstrawersja: 2 z 5 | Neurotyczność: 3 z 5 |
+Odporność na stres: 3 z 5 · Komunikacja w zespole: Bezpośredni
+Reakcja na krytykę: Defensywne · Preferowany typ zespołu: Średni AA
+Znajomość języków: PL, EN.
+E) WYKSZTAŁCENIE I CERTYFIKACJA
+Poziom wykształcenia: Licencjat · Kierunek: Geodezja i Kartografia
+Uczelnia branżowa GameDev: nie · Certyfikat silnika / metodologii: UE5
+Certyfikat z grafiki: Brak · Kursy VR/AR: nie
+Kursy bezpieczeństwa i accessibility gracza: nie

@@ -1,0 +1,21 @@
+AgroVision
+Lublin, 4 XI 2026
+Opinia o współpracy – Oksana Kovalenko
+Pani Oksana współpracuje z AgroVision od marca 2022 r. w modelu B2B, zdalnie. Jako kierownik
+projektu opryskiwacza autonomicznego przedstawiam opinię dotyczącą jej pracy, z prośbą o
+uwzględnienie również uwag krytycznych.
+Oksana jest bardzo dobra w zadaniach offline: trenowaniu sieci do detekcji chwastów i
+przetwarzaniu zapisanych nagrań. Natomiast w zakresie nawigacji jej udział był znacznie mniejszy,
+niż mogłoby wynikać z CV. Konfiguracją Nav2 i strojeniem costmap na prawdziwym robocie
+zajmował się nasz inżynier Tomasz Wrona; Oksana przygotowała jedynie wstępne pliki parametrów
+w symulacji Gazebo, które w terenie nie działały i musiały zostać przerobione. Nie twierdziłbym, że
+ma doświadczenie produkcyjne z Nav2.
+Problemem była też komunikacja i terminowość – kilkukrotnie zadania deklarowane jako „prawie
+gotowe” okazywały się niedokończone, a na spotkaniach rzadko sygnalizowała problemy z
+wyprzedzeniem. Część nieporozumień wynikała z bariery językowej (w 2022 r. rozmawialiśmy
+głównie po angielsku).
+W kodzie natywnym (CPP) czuje się niepewnie – nody krytyczne pod względem wydajności
+przepisywali za nią koledzy. Uważam, że byłaby wartościowa jako specjalistka od percepcji/wizji,
+ale nie jako osoba odpowiedzialna za całą autonomię robota.
+Marcin Szewczyk
+Project Manager, AgroVision Sp. z o.o.

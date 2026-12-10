@@ -1,0 +1,37 @@
+Krzysztof Wójcik
+k.wojcik@proton.me · tel. 585 769 489
+LIST MOTYWACYJNY
+Szanowni Państwo,
+Chcę, rzeby robot naprawdę wiedział, gdzie jest, i dlatego percepcja oraz lokalizacja to dla mnie
+najciekawsza część robotyki mobilnej. Właśnie dlatego z dużym zainteresowaniem przeczytałem
+ogłoszenie o naborze do zespołu projektowego budującego autonomicznego robota mobilnego i
+postanowiłem zaaplikować na stanowisko: Inżynier percepcji i SLAM. Jestem studentem
+kierunku Informatyka (Politechnika Poznańska) i obecnie pracuję jako młodszy inżynier w
+firmie Podkarpackie Centrum Automatyki.
+Mam 1 rok doswiadczenia zawodowego, zdobywanego miedzy innymi w firmach RoboLogix Sp. z
+o.o. oraz Podkarpackie Centrum Automatyki. W ramach pracy zajmowalem sie glownie
+mapowaniu, lokalizacji robota oraz przetwarzaniu danych z LiDAR i kamer. Dotychczas
+ukonczylem 2 projektow robotycznych, a w obszarze AMR/AGV mam podstawowe
+doszwiadczenie. Jako role alternatywna, w ktorej rowniez moge pomoc zespolowi, wskazuje:
+Inzynier ROS-2 i oprogramowania.
+Na co dzień pracuję z następującymi narzędziami i technologiami: LiDAR, SLAM, OpenVC,
+Pytom, ROS 2 . Moją znajomość SLAN oceniam na poziomie eksperckim. Z formalnych
+kwalifikacji mogę wymienić: Szkolenie Robot Operating System 2 – ukończone (2023); Kurs CAD
+3D (Solidworks) – ukończone (2022); Uprawnienia elektryczne SEP – wygasły 2024
+Do najwazniejszych osiagniec zaliczam projekt „Lokalizacja AMCL z korekcja odometrii”, w
+ktorym zrealizowalem nastepujacy zakres: strojenie parametrow filtra czasteczkowego i fuzja
+danych z IMU. Rownie wazny byl dla mnie projekt „Rozpoznawanie znacznikow do dokowania”
+– znaczniki ArUco do dokowania robota do stacji ladowania. W projekcie „Mapowanie hali
+magazynowej” kierowalem zespolem i odpowiadalem za podzial zadan oraz kontakt z klientem
+Cenię informację zwrotną i wprowadzam poprawki od razu. Planuję pracę z wyprzedzeniem i
+dotrzymuję ustalonych terminów. Jestem też świadomy swoich ograniczeń: zdarza mi się za
+długo szukac rozwiązania na własną rękę zamiast poprosić o pomoc. W sytuacjach awaryjnych
+staram się zachować spokój i szukać przyczyny krok po kroku.
+Moge poswiecic na projekt 40 godzin tygodniowo, a do pracy moge przystapic od 16-12-26.
+Gotowosc do wyjazdow na testy robota: tak. Jesli chodzi o ograniczenia organizacyjne i
+zdrowotne, wymagam stanowiska z ergonomicznym fotelem i drugim monitorem. Pozostale
+warunki pracy w laboratorium i na prototypie sa dla mnie w pelni akceptowalne.
+Dziękuję za rozważenie mojej kandydatury. Chętnie opowiem o swoich projektach podczas
+rozmowy kwalifikacyjnej. Pozostaję do dyspozycji pod numerem tel. 585 769 489 lub adresem
+k.wojcik@proton.me.
+Krzysztof Wójcik

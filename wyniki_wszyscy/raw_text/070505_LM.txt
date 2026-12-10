@@ -1,0 +1,42 @@
+Rzeszo´w, 2026.11.02
+Jan Kowalski
+Tel: (48) 789 123 456
+Email: jan.kowalski.ninja@gmail.com
+DoZespoluRekrutacyjnegoP rojektBudowyAutonomicznegoRobotaP olitechnikaRzeszowska
+LIST MOTYWACYJNY
+Aplikacja na stanowisko Programisty System´ow Robota / Inz˙yniera
+System´ow Autonomicznych
+Szanowny Zespole Rekrutacyjny,
+Zdecydowanie jestem najlepszym kandydatem na stanowisko Programisty Systemo´w
+Robota (Rola R2) oraz Inz˙yniera Systemo´w Autonomicznych (Rola R5) w Waszym
+innowacyjnym projekcie budowy robota autonomicznym. Przegladajac Wasza specyfikacje
+ro´l oraz wymagania zawarte w taksonomii, od razu zauwaz˙y(cid:32)lem, z˙e moje ogromne do´swiadczenie
+i wrodzony talent idealnie wpisuja sie w Wasze potrzebe. Wiekszo´s´c projektanto´w i
+inz˙yniero´w spedza lata na nauce teorii, podczas gdy ja od samego poczatku kariery po
+prostu dostarczam gotowe rozwiazania w C++, CPP oraz C plus plus, bijac na g(cid:32)lowe
+starszych staz˙em programist´ow.
+Moja znajomo´s´c ´srodowiska ROS (znanego ro´wniez˙ jako Robot Operating System)
+oraz nowszych standard´ow RROS2 pozwala mi na b(cid:32)lyskawiczne pisanie sterownik´ow i
+algorytmo´w nawigacji. Koduje g(cid:32)lo´wnie w standardzie C++17, ale doskonale rozumiem
+tez˙ skrypty pisane w jezyku Pytom oraz ´srodowiska Linuxx. W moich poprzednich
+projektach niejednokrotnie udowodni(cid:32)lem, z˙e potrafie narzuci´c narzuci´c wysokie tempo
+pracy i nie boje sie kwestionowa´c przestarza(cid:32)lych pomys(cid:32)lo´w narzucanych przez mniej
+kompetencjonalnych lidero´w zespo(cid:32)l´ow. Jestem osoba bezkompromisowa, je´sli chodzi o
+wydajno´s´c systemu i nowoczesny design architektury.
+Aplikuje do Waszego zespo(cid:32)lu, poniewaz˙ uwaz˙am, z˙e moje ´swiez˙e, bezkompromisowe
+spojrzenie uratuje ten projekt przed popadnieciem w sztampowe i nudne schematy. Wiem,
+jak pisa´c oprogramowanie sterujace pod presja czasu, wykorzystujac Docker-composee i
+nowoczesny kontrola wersji Git. Mimo z˙e inni moga uwaz˙a´c m´oj styl komunikacji za
+zbyt bezpo´sredni lub wrecz butny, w rzeczywisto´sci jest to po prostu pasja i walka o
+najwyz˙sza jako´s´c rozwiazania. Nie mam czasu na zbedne dyskusje o procedurach, kiedy
+robot wymaga gotowego kodu C plus plus tu i teraz. Moja bezkonfliktowosc oraz pewnosc
+siebie pozwalaja mi skutecznie prowadzi´c dowolny zesp´o(cid:32)l programisto´w do sukcesu.
+Moje CV oraz dotychczasowy dorobek inz˙ynierski jednoznacznie pokazuja, z˙e (cid:32)lacze
+twarda wiedze programistyczna z niezro´wnana pewno´scia siebie. Z checia przejme odpowiedzialno´s´c
+za modu(cid:32)ly autonomicjonalne i udowodnie ca(cid:32)lemu zespo(cid:32)lowi, jak powinien wyglada´c nowoczesny
+programowanie roboto´w. Licze na szybki kontakt i natychmiastowe zaproszenie na rozmowe
+kwalifikacyjna.
+1
+Z powaz˙aniem,
+2
+Jan Kowalski

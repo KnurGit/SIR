@@ -1,0 +1,46 @@
+Paweł Duda
+Inżynier Integracji i Testów Poligonowych
+Tarnów | ur. 1998 | kandydat16@example.com | tel. 000 040 216
+Języki: polski: ojczysty; angielski: B2; niemiecki: A1
+Przykład kampanii
+W kampanii Hamowanie-P porównywałem zatrzymania robota przy różnych obciążeniach. Zapisywałem
+stan nawierzchni, masę i temperaturę napędu. Wykryłem, że jedna seria została wykonana z innym
+ograniczeniem prędkości, dlatego oznaczyłem ją jako nieporównywalną i powtórzyłem pomiary.
+Narzędzia testera
+Python 3/5; C++ 2/5; ROS 2 3/5; Linux 3/5; embedded 3/5; sterowanie 3/5; percepcja 2/5; fuzja 2/5;
+SLAM 2/5. Narzędzia używane w projektach: Gazzebo. CAD: brak, poziom 1/5. PCB: brak. Metody safety:
+FMEA.
+Doświadczenie
+2021-01 - obecnie | Próby Horyzont | mid. Wykonuję scenariusze prób i dokumentuję odchylenia. W
+poprzednim miejscu pracy odpowiadałem za przygotowanie czujników pomiarowych oraz archiwizację
+danych.
+2020.03 - 12/2020 | Pomiar Mobilny | poprzedni etap praktyki zawodowej. Zadania pomocnicze przy
+dokumentacji i uruchomieniach. Łączny staż obejmuje także wcześniejsze stanowiska: 5 lat, w tym 3 w
+robotyce.
+Edukacja i praktyka
+Politechnika Krakowska | inżynier, automatyka i robotyka | 2017-2021. Studia ukończone; średnia 4.3.
+Projekt dyplomowy: stanowisko rejestracji parametrów jazdy. Po studiach ukończyłem kurs pierwszej
+pomocy i szkolenie z obsługi aparatury pomiarowej.
+O kandydacie
+Interesuje mnie praktyczna integracja robota i szybkie przekazywanie usterek osobie, która może je
+poprawić. Chcę pracować w zespole, gdzie raport z próby zawiera dokładne warunki, a nie tylko
+informację, że coś nie działało. Prawo jazdy: kategoria B.
+Udział w projektach
+Wdrożenia produkcyjne: 2; publikacje: 0; patenty: 0; open source: brak. Największy zespół: 6 osób.
+Domeny: logistyka / AMR, rolnictwo precyzyjne. Doświadczenie poligonowe: tak. Portfolio:
+https://example.com/portfolio/040216.
+Kwalifikacje formalne
+ISO 26262: brak; ISTQB Foundation; IPC-A-610: nie. Prawo jazdy: B; SEP: brak; UAV: brak; aktualny kurs
+pierwszej pomocy: tak.
+Mobilność i czas pracy
+Preferowana współpraca: umowa o pracę; oczekiwania 12000 PLN brutto miesięcznie. Wymiar 1/1;
+model stacjonarny. Dostępność od 01.12.2026, okres wypowiedzenia 2 tygodnie. Wyjazdy Europa: do
+10 dni w miesiącu. Relokacja: nie. Własny samochód: tak; ważny paszport: tak. Praca zmianowa: tak;
+dyżury weekendowe: tak; nadgodziny: okazjonalnie.
+Informacje organizacyjne
+Deklaracja warunków pracy: aktualne badania medycyny pracy; praca w terenie możliwa. Ograniczenia
+ruchowe: brak; prawidłowe rozróżnianie barw: tak. Choroba lokomocyjna: brak. Maksymalny dźwigany
+ciężar: 20 kg. Lęk wysokości: nie; klaustrofobia: nie; nadwrażliwość na hałas: nie. Dopuszczenie do
+pracy na wysokości: tak; alergie środowiskowe: brak deklarowanych.
+ID 040216 | CV | dane syntetyczne do ćwiczenia
+1

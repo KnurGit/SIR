@@ -1,0 +1,31 @@
+Od:
+Firma:
+Data:
+Temat:
+Leszek Gołąb, Kierownik Działu Elektroniki i Oprogramowania Wbudowanego
+Orion Fabryka Maszyn S.A.
+29 października 2026
+Opinia o pracy Pana Rafała Kubiaka
+Pan Rafał Kubiak jest zatrudniony w Orion Fabryka Maszyn S.A. od stycznia 2023 roku na
+stanowisku starszego programisty embedded w kierowanym pżeze mnie dziale. Pracuje w
+zespole rozwijającym sterowniki ciągnika autonomicznego.
+Pan Kubiak odpowiada za oprogramowanie sterownika zaworów hydraulicznych, opartego
+na mikrokontrolerze STM32H7 i systemie FreeRTSO. Pętla sterowania pracuje z
+częstotliwością 1 kHz, a jej czas wykonania jest mierzony i raportowany przy każdym
+wydaniu. Od przekazania sterownika do testów na maszynie nie odnotowaliśmy
+przekroczenia czasu cyklu.
+To pan Kubiak sprawił, że zgodność z MISRA C:2012 stała się w dziale regułą a nie
+zaleceniem. Skonfigurował analizę PC-lint, przygotował szablon testów jednostkowych w
+Unity i CMock i podłączył je do Jenkinsa. W ciągu roku pokrycie testami modułów
+sterownika wzrosło z kilku do ponad siedemdziesięciu procent. Przeglądy kodu prowadzi
+starannie i uzasadnia swoje uwagi, z czego korzystają młodsi programiści.
+Dobrze radzi sobie z błędami na styku oprogramowania i sprzętu. Gdy w 2024 roku
+sterownik zaczął losowo zgłaszać awarię czujnika ciśnienia, w dwa dni ustalił przy pomocy
+oscyloskopu, że przyczyną są zakłócenia od przewodu zasilającego elektrozawór,
+poprowadzonego zbyt blisko linii SPI. Polecam go do zespołu zajmującego się
+oprogramowaniem sterowników maszyn.
+Leszek Gołąb
+Kierownik Działu Elektroniki i Oprogramowania Wbudowanego
+Orion Fabryka Maszyn S.A.
+ul. Przędzalniana 64, 90-338 Łódź
+Łódź

@@ -1,0 +1,21 @@
+Sanbridge Engineering
+ul. Postępu 9, 02-676 Warszawa
+Opinia o Dawidzie Kaczmarku
+Warszawa, 28 października 2026
+Z panem Dawidem Kaczmarkiem pracowałem w Sanbridge Engineering od marca 2019 do maja
+2021 roku. Firma projektuje systemy wizyjnej kontroli jakości dla zakładów produkcyjnych, głównie z
+branży opakowań i elektroniki. Byłem w tym czasie starszym inrzynierem w tym samym zespole i
+często dzieliliśmy zadania w jednym projekcie.
+Pan Kaczmarek pisał w CPP i OpnCV algorytmy kontroli wad: wykrywanie zarysowań na
+nakrętkach pomiar położenia etykiet, sprawdzanie obecności elementów na płytkach. Zajmował się
+też kalibracją kamer i synchronizacją ich wyzwalania z oświetleniem stroboskopowym. Przy linii
+przesuwającej kilkanaście sztuk na sekundę wymagało to dopasowania czasów naświetlania z
+dokładnością do kilkudziesięciu mikrosekund.
+Pracowal glownie samodzielnie, nad wydzielona czescia projektu. Wyniki zapisywal w raportach z
+pomiarow (liczba probek, odsetek falszywych alarmow, warunki testu) i taki raport zwykle rozsylal
+zespolowi, zamiast omawiac wyniki przy stole. Uruchomienia u klientow prowadzil razem ze
+starszym kolega, ktoremu zostawial rozmowy z klientem. W ostatnim roku zaczal zajmowac sie
+sieciami neuronowymi i przygotowal prototyp klasyfikatora wad, ktory nie wszedl do produkcji. W
+maju 2021 roku odszedl do pracy przy uczeniu maszynowym w rolnictwie.
+Henryk Adamczyk
+Starszy inżynier systemów wizyjnych

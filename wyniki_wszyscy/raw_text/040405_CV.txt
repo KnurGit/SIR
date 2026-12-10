@@ -1,0 +1,36 @@
+M I C H A Ł K A M I Ń S K I
+I N Ż Y N I E R S A F E T Y / I S O 2 6 2 6 2
+michal.kaminski@example.com • +48 733 090 215 • Warszawa
+PROFIL
+Inżynier bezpieczeństwa funkcjonalnego z 6-letnim doświadczeniem w sektorze motoryzacyjnym. Prowadzę
+analizy HARA, FMEA oraz przygotowuję dokumentację zgodności z ISO 26262.
+DOŚWIADCZENIE
+08.2018 – obecnie
+Inżynier ds. bezpieczeństwa funkcjonalnego, AutoSafe Polska
+Analizy HARA dla układu hamulcowego
+FMEA oraz FTA dla modułów sterujących
+Przygotowanie Safety Case zgodnie z ISO 26262
+2017–2018
+Inżynier testów, Delphi Kraków
+Testy HIL sterowników
+WYKSZTAŁCENIE
+2012–2017
+Politechnika Warszawska, Elektronika i
+Telekomunikacja, mgr inż.
+2018
+Szkolenie TÜV: Functional Safety Professional (ISO
+26262)
+DODATKOWO
+Angielski: C1
+Certyfikat: TÜV FSP (2018)
+UMIEJĘTNOŚCI
+ISO 26262 – poziom ekspercki
+FMEA, FTA, HARA
+Doors, Polarion
+Matlab/Simulink
+Podstawy Pytohn
+PROJEKTY
+Safety Case dla układu hamulcowego
+ASIL D, pozytywny audyt TÜV.
+Analiza HARA pojazdu autonomicznego
+Współpraca z 4 zespołami.

@@ -1,0 +1,20 @@
+Rzeszo´w, 25/09/2024
+OPINIA KRYTYCZNA / NEGATYWNA
+Dotyczy kandydata: Katarzyna Wi´sniewska
+Wspo´(cid:32)lpracowa(cid:32)lem z Katarzyna Wi´sniewska na poligonie testowym przy pracach montaz˙owych
+i odbiorczych robota mobilnego w MechRobotics. Zmuszony jestem wyda´c jednoznacznie
+negatywna opinie ze wzgledu na raz˙aca niezgodno´s´c jej rzeczywistej postawy z deklaracjami
+zawartymi w CV i li´scie motywacyjnym.
+Pani Katarzyna w dokumentach deklaruje brak akrofobia oraz pe(cid:32)lna gotowo´s´c do
+praca na wysoko´sci powyz˙ej 3 metro´w. W praktyce podczas pro´b montaz˙owych na
+pode´scie testowym na wysoko´sci 3.5m odm´owi(cid:32)la wej´scia na stanowisko z powodu paraliz˙ujacego
+leku wysoko´sci, co zatrzyma(cid:32)lo prace odbiorcze zespo(cid:32)lu na dwa dni. Ponadto jej deklarowana
+znajomo´s´c jezyko´w C++ oraz skrypt´ow w Pytom okaza(cid:32)la sie fikcja – nie potrafi(cid:32)la pod(cid:32)laczy´c
+i skonfigurowa´c pod Linuxx podstawowego serwomechanizmu, zrzucajac odpowiedzialno´s´c
+na automatyko´w.
+Jej praca cechowa(cid:32)la sie r´owniez˙ oporem przed wsp´o(cid:32)lpraca w zespole i opo´´znianiem
+dostarczania dokumentacji ramy. Odradzam powierzanie Pani Katarzynie Wi´sniewskiej
+zadan´ zwiazanych z testami w terenie i pracami wysoko´sciowymi.
+inz˙. Pawe(cid:32)l Bak
+Starszy Automatyk / Serwisant Poligonowy
+1

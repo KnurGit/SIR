@@ -1,0 +1,31 @@
+Kamil Duda
+Elektronik / Embedded Developer (junior)
+Rover Dynamics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 14
+35-105 Rzeszów
+Rzeszów, 4.11.2026r.
+Rzeszów, ul. Podwisłocze 7
++48 509-776-120
+Szanowni Państwo!
+Chciałbym zgłosić swoją kandydaturę na stanowisko inżyniera elektronika w zespole budującym autonomiczny pojazd.
+Elektronika i robotyka to moja pasja od czasów technikum, a możliwość pracy przy pojeździe, który ma samodzielnie
+poruszać się w terenie, jest dla mnie ogromną motywacją.
+Ukończyłem studia inżynierskie na kierunku Elektronika (EiT) i Telekomunikacja na Politechnice Rzeszowskiej. W trakcie
+studiów zbudowałem kilka robotów na zawody minisumo – sam projektowałem dla nich płytki drukowane, dobierałem
+sterowniki silników i pisałem oprogramowanie na mikrokontrolery STM32. Robot „Bizon” zajął trzecie miejsce na
+zawodach Robotic Arena w 2023 roku. Moja praca inżynierska dotyczyła sterownika robota z komunikacją Bluetooth
+Low Energy i została oceniona na piątkę.
+Od grudnia 2024 roku pracuje jako młodszy elektronik w firmie ElektroMech Podkarpacie. Projektuję tam płytki w
+KiCadzie, uruchamiam prototypy i piszę proste programy w języku C. Nauczyłem się, jak wygląda współpraca z
+montażownią i jak ważne jest przygotowanie poprawnej dokumentacji produkcyjnej. Projektuje płytki dwu i
+czterowarstwowe i chciałbym rozwijać się w kierunku bardziej złożonej elektroniki, np. zasilania wysokoprądowego i
+magistral stosowanych w pojazdach takich jak CAN czy EtherCAT.
+Wiem, że w ogłoszeniu wymagane są uprawnienia SEP. Jestem zapisany na egzamin w grudniu i jestem pewny, że go
+zdam, więc w momencie rozpoczęcia pracy powinienem już mieć ważne świadectwo kwalifikacyjne. Nie posiadam
+jeszcze certyfikatu IPC, ale chętnie go zdobędę.
+Jestem osobą sumienną, lubię dokładność i porządek w dokumentacji. Dobrze czuje się w pracy zespołowej. Mogę
+pracować stacjonarnie w Rzeszowie, jestem też gotowy na wyjazdy na poligon. Moje oczekiwania finansowe to ok. 8
+000 zł brutto, mogę zacząć od pierwszego stycznia. Nr telefonu: 509 776 120.
+Z poważaniem,
+Kamil Duda

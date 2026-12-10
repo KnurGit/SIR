@@ -1,0 +1,85 @@
+KONTAKT
+Telefon
++48 512.774.390
+E-mail
+ola.pawlak.robotics@outlook-mail.
+com
+Miasto
+Kraków
+GitHub
+github.com/olapawlak
+PREFERENCJE
+Tryb
+hybrydowo / gotowa na wyjazdy
+Start
+od zaraz
+UMIEJĘTNOŚCI
+Nawigacja
+SLAM
+Nav2
+Lokalizacja AMCL
+Programowanie
+Python
+C++
+ROS2
+Inne
+OpenCV
+Gazebo
+Lunix / Bash
+●●●●●
+●●●●●
+●●●●●
+●●●●●
+●●●●●
+●●●●●
+●●●●●
+●●●●●
+●●●●●
+JĘZYKI
+angielski – B2
+polski – ojczysty
+CERTYFIKATY I UPRAWNIENIA
+• Prawo jazdy kat. B
+• Coursera: Self-Driving Cars
+Specialization (2023)
+ZAINTERESOWANIA
+narty skiturowe, robotyka
+edukacyjna (wolontariat)
+Aleksandra Pawlak
+Robotics Engineer – SLAM & Autonomous Navigation
+Profil zawodowy
+Inżynier robotyki z ponad 2-letnim doświadczeniem w nawigacji autonomicznej.
+Ekspertka w dziedzinie SLAM – zaprojektowałam i zaimplementowałam własny
+system lokalizacji i mapowania dla robota mobilnego. Brałam udział we wdrożeniu 5
+robotów u klientów przemysłowych. Pracuję w ROS 2, Pythonie i OpenCV, uczę się
+Deep Learningu.
+Doświadczenie zawodowe
+Młodszy inżynier robotyki (Junior Robotics Engineer) 05.2025 – obecnie
+Krakbot Sp. z o.o., Kraków
+• Konfiguracja stosu nawigacyjnego Nav 2 dla robota inspekcyjnego.
+• Mapowanie hali testowej (slam_toolbox), testy lokalizacji AMCL.
+• Skrypty w Pyhtonie do analizy logów (rosbag2) i wizualizacji trajektorii.
+• Udział w testach u klientów.
+Stażystka – dział R&D
+Krakbot Sp. z o.o., Kraków
+• Symulacja robota w Gazebo, przygotowanie modeli URDF.
+10/2024 – 04/2025
+Członkini koła naukowego 2022 – 2024
+Koło Naukowe Robotyków „Integra”, AGH, Kraków
+• Robot łazikowy na zawody University Rover Challenge – moduł autonomicznej
+jazdy.
+Wykształcenie
+Inżynier – Automatyka i Robotyka 2020 – 2024
+Akademia Górniczo-Hutnicza w Krakowie
+Praca inżynierska: „Implementacja algorytmu SLAM dla robota łazikowego” – ocena 5.0
+Studia magisterskie (niestacjonarne) – Robotyka
+AGH
+w trakcie, przerwane w 2025
+od 2024
+Projekty inżynierskie
+Rover SLAM 2023–2024
+System SLAM dla łazika: lidar 2D + odometria kół, ROS2, wizualizacja w RViz.
+Line follower + CV
+Robot śledzący linię z kamerą, OpenCV, Raspberry Pi.
+2022
+Wyrażam zgodę na przetwarzanie moich danych osobowych przez pracodawcę w celu prowadzenia rekrutacji.

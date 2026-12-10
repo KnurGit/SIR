@@ -1,0 +1,21 @@
+opinia o Patrycji
+Od:
+Do:
+Data:
+Temat:
+Igor Zalewski (członek działu Perception, „WarsAuto”)
+rekrutacja-zespol@example.com
+Wed 29/10/2026 22:10
+opinia o Patrycji
+Dzień dobry,
+chciałbym przedstawić trochę inny obraz niż pewnie w pozostałych opiniach. Patrycja wprowadziła u nas
+dużo dobrych rzeczy, ale jakość obrazów Docker, którymi się chwali, pozostawiała wiele do życzenia. Nasz
+obraz pokładowy urósł do ponad 8 GB, budował się prawie 50 minut, a każda drobna zmiana w kodzie
+przebudowywała wszystkie warstwy od zera, bo kolejność instrukcji w Dockerfile była niewłaściwa.
+Kiedy zgłosiłem, że warto użyć budowania wieloetapowego i cache'owania zależności, Patrycja
+odpowiedziała, że „to nie jest priorytet”. Problem rozwiązał ostatecznie inny członek zespołu. Mam wrażenie,
+że Patrycja dobrze konfiguruje gotowe narzędzia, ale nie do końca rozumie, jak działają warstwy obrazów i
+cache.
+Drugi problem to centralizacja – dostęp do serwera i sekretów CI miała przez długi czas tylko ona, więc gdy
+była niedostępna, nikt nie mógł nic naprawić. Uważam, że to ważne przy ocenie kandydatki na tę rolę.
+Pozdrawiam, Igor

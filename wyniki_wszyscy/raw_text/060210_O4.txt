@@ -1,0 +1,17 @@
+Michał Sikora pracował w Laboratorium Robotyki Mobilnej Politechniki Gdańskiej
+jako asystent badawczy od października 2023 do września 2025 roku. W tym czasie
+uczestniczył w kilku projektach badawczych związanych z lokalizacją robotów
+terenowych. Jego wkład w jakość algorytmów był wysoki: dobrze rozumie estymację
+stanu, potrafi zdiagnozować błędy fuzji czujników i szybko iteruje rozwiązania.
+Wyniki jego eksperymentów były rzetelne i dobrze udokumentowane w raportach
+technicznych.
+Jednocześnie obserwowałam, że Michał preferuje pracę indywidualną i niechętnie
+uczestniczy we wspólnych przeglądach projektów. Jego tempo było nierówne, a
+kilkakrotnie musiałam przypominać o terminach składania raportów kwartalnych. Nie
+miałam okazji obserwować go w roli członka dużego zespołu inżynierskiego ani w
+pracy pod presją zewnętrznych terminów firmowych. Wystawiam opinię neutralną:
+bardzo zdolny, samodzielny inżynier, któremu potrzebna jest struktura zewnętrzna
+(jasne terminy, regularne przeglądy), aby jego praca była przewidywalna dla
+zespołu.
+Dr inż. Grażyna Pieńkowska, kierownik Laboratorium Robotyki Mobilnej, PG, 10
+listopada 2026

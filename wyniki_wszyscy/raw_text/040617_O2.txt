@@ -1,0 +1,25 @@
+Od:
+Do:
+Data:
+Temat:
+Michał Banaś <michal.banas@example.com>
+rekrutacja@kestrel-dynamics.example.com
+05.11.2026
+Re: Prośba o opinię – Marcin Zając
+Dzień dobry,
+pracuję w zespole nawigacji razem z Marcinem i chciałbym przedstawić nieco inną
+perspektywę niż oficjalne rekomendacje.
+Po pierwsze, liczby. Nasza flota produkcyjna to obecnie 12 robotów u jednego klienta
+plus kilka egzemplarzy testowych – nie 120, a tym bardziej nie ponad tysiąc. Stos Nav2
+rozwija pięcioosobowy zespół, w którym Marcin jest jednym z inżynierów, a decyzje
+architektoniczne podejmuje nasz Principal Engineer. Proces walidacji SIL/HIL powstał,
+zanim Marcin dołączył do firmy.
+Po drugie, Marcin jest bardzo dobry w prezentowaniu wyników i kontaktach z klientem,
+ale jego wkład w kod jest w ostatnim roku niewielki. Zadania z C plus plus często
+przekazuje innym, a sam skupia się na spotkaniach i konferencjach. Nie podważam jego
+wiedzy o ROS, ale opis jego roli w CV jest wyraźnie przesadzony.
+Pozdrawiam,
+Michał Banaś
+--
+Michał Banaś
+Robotics Engineer, Logisto Robotics (zespół nawigacji)

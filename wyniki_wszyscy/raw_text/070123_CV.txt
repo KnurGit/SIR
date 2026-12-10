@@ -1,0 +1,69 @@
+CURRICULUM VITAE
+DANE OSOBOWE
+Imię i nazwisko:
+Data urodzenia:
+Adres:
+Telefon:
+E-mail:
+Bartosz Mazur
+14.03.1988
+ul. Lipowa 9, 87-100 Toruń
++48 (56) 690-41-22 / kom. 663 912 004
+bartosz.mazur88@poczta-onet.pl
+CEL ZAWODOWY
+Inżynier wdrożeń i Product Owner z siedmioletnim doświadczeniem w uruchamianiu systemów
+intralogistycznych (AGV, AMR, przenośniki) u klientów w Polsce, Niemczech i Austrii. Odpowiadam
+za backlog produktu, harmonogram wdrożeń i odbiory z klientem. Certyfikowany ekspert ISO 3691-4,
+Product Owner (PSPO II). Wszystkie prowadzone przeze mnie projekty zakończyły się w terminie.
+DOŚWIADCZENIE ZAWODOWE
+od 09.2022 do teraz
+Product Owner / Deployment Manager, IntraMove Automation Sp. z o.o. (Bydgoszcz)
+– Product Owner zespołu Scrum (9 osób) rozwijającego oprogramowanie fleet managera robotów AMR.
+– Koordynacja wdrożeń u klientów z branży automotive i e-commerce (PL, DE, AT) – łącznie ponad 150
+robotów.
+– Ocena ryzyka i dokumentacja zgodności z ISO 3691-4 oraz dyrektywą maszynową, przygotowanie do
+audytu CE.
+– Prowadzenie FAT/SAT, szkolenia operatorów, odbiory końcowe.
+od 03.2019 do 08.2022
+Inżynier uruchomień, Logistik-Systeme Nord GmbH (oddział w Polsce) (Toruń / Hamburg)
+– Uruchamianie wózków AGV i systemów przenośnikowych, konfiguracja sieci PROFINET i bezpieczeństwa.
+– Dyżury serwisowe 24/7, delegacje w Niemczech (ok. 60% czasu).
+od 07.2013 do 02.2019
+Specjalista ds. utrzymania ruchu, Zakłady Chemiczne Toruń (Toruń)
+– Planowanie przeglądów, wdrożenie systemu CMMS, koordynacja podwykonawców.
+WYKSZTAŁCENIE
+2011 – 2013 Uniwersytet Technologiczno-Przyrodniczy w Bydgoszczy
+kierunek/tytuł: Magister inżynier, Zarządzanie i Inżynieria Produkcji
+2007 – 2011 UTP Bydgoszcz
+kierunek/tytuł: Inżynier, Automatyka i Robotyka
+PROJEKTY
+1. Wdrożenie floty 42 AMR w centrum dystrybucyjnym (2024) – Rola PO i kierownika wdrożenia;
+integracja z WMS SAP EWM, odbiór zgodnie z ISO 3691-4.
+2. Linia montażowa z AGV dla dostawcy automotive (Austria) (2023) – Koordynacja 3 podwykonawców,
+harmonogram, ocena ryzyka, szkolenie 60 operatorów.
+3. Standaryzacja procesu SAT (2022) – Checklisty i szablony protokołów odbiorczych, skrócenie odbioru
+z 5 do 2 dni.
+UMIEJĘTNOŚCI
+Zarządzanie: Scrum / Agile, backlog, Jira – 5/5; Harmonogramy, MS Project – 5/5; Zarządzanie ryzykiem –
+4/5
+Bezpieczeństwo maszyn: ISO 3691-4, ISO 13849, dyrektywa maszynowa – 5/5; Ocena ryzyka – 5/5
+Technika: PLC / PROFINET / PROFIsafe – 3/5; Python (raporty, automatyzacja) – 4/5; SQL – 3/5; RSO2 –
+podstawy – 2/5
+JĘZYKI OBCE
+angielski – C1 – biegły
+niemiecki – C1 – biegły (praca w DE)
+KURSY, CERTYFIKATY, UPRAWNIENIA
+• ISO 3691-4 Expert (TÜV SÜD, 2023)
+• Professional Scrum Product Owner – PSPO II (2022)
+• SEP E do 1 kV
+• UDT – wózki jezdniowe
+• Prawo jazdy kat. B (od 2006)
+INFORMACJE DODATKOWE
+Gotowość do wyjazdów: tak, do 60% czasu; również weekendy
+Okres wypowiedzenia: 1 miesiąc
+Oczekiwania finansowe: 200 zł/h netto lub do uzgodnienia
+ZAINTERESOWANIA
+biegi długodystansowe (maraton), historia techniki
+Wyrażam zgodę na przetwarzanie moich danych osobowych zawartych w mojej ofercie pracy dla potrzeb niezbędnych do realizacji
+procesu rekrutacji zgodnie z ustawą z dnia 10 maja 2018 roku o ochronie danych osobowych (Dz. Ustaw z 2018, poz. 1000) oraz
+zgodnie z RODO.

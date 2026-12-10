@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+Igor Pawłowski <ipawlowski@agroautonomy.example>
+rekrutacja@autonotech.example
+21 paź 2026, 14:07
+Re: Referencje B.Zielinski
+Hej,
+krótko o Bartku z perspektywy zespołu software. Bartek jest naszym głównym kontaktem z
+pola – zbiera logi, zgłasza błędy i pomaga odtworzyć sytuacje w symulacji. Zgłoszenia w Jirze
+są zazwyczaj kompletne, choć czasem brakuje w nich wersji oprogramowania i dokładnej
+konfiguracji pojazdu.
+Zna podstawy ROS2 na poziomie użytkownika: odtwarza rosbagi, sprawdza topiki, zmienia
+parametry. Kodu w C++ nie pisze, w Pythonie robi drobne poprawki w istniejących skryptach.
+Na naszych przeglądach testów jest aktywny i ma sporo praktycznych pomysłów.
+Jeśli chodzi o dyspozycyjność – tak, jeździ na testy praktycznie zawsze, kiedy trzeba, także w
+weekendy. Nie zauważyłem problemów w komunikacji z zespołem.
+Nie oceniam jego kompetencji w zakresie HIL i elektroniki, bo to poza moim obszarem. Mogę
+porozmawiać telefonicznie, gdyby były dodatkowe pytania.
+Ogólnie z mojej perspektywy współpraca z Bartkiem jest dobra i chętnie widziałbym go dalej
+w zespole, ale rozumiem, że szuka nowych wyzwań. Pozdrawiam, Igor.
+--
+Igor Pawłowski
+Software Lead
+AgroAutonomy

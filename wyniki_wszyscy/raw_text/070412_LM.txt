@@ -1,0 +1,41 @@
+Ewa Jankowska
+35-001 Rzeszów, ul. Hetmańska 9/14
+668 012 774
+ewa.jankowska.pm@poczta.example
+AutonoTech Robotics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 12
+30-701 Kraków
+Rzeszów, 26 października 2026 r.
+Kierownik Techniczny Projektu – TERRA-X
+Szanowni Państwo,
+z dużym zainteresowaniem przeczytałam ogłoszenie o naborze na stanowisko Kierownika
+Technicznego Projektu TERRA-X. Od kilkunastu lat prowadzę złożone programy techniczne w
+branży lotniczej – od modułów awioniki po bezzałogowe statki powietrzne – i jestem
+przekonana, że to doświadczenie bardzo dobrze przekłada się na projekt autonomicznej
+platformy terenowej realizowany zgodnie z ISO 26262.
+W AeroSky Systems prowadzę program rozwoju bezzałogowego statku powietrznego klasy
+taktycznej. Zbudowałam od zera zespół osiemnastu inżynierów oprogramowania, elektroniki i
+testów, wprowadziłam skalowane metody zwinne i doprowadziłam produkt do produkcji cztery
+miesiące przed terminem kontraktowym. Odpowiadam za budżet rzędu trzydziestu milionów
+złotych, raportowanie do zarządu i współpracę z wymagającym klientem instytucjonalnym.
+Lotnictwo nauczyło mnie, że w projektach, w których błąd może kosztować życie, proces i
+kultura bezpieczeństwa są równie ważne jak technologia. Pracowałam z normami DO-178C i
+DO-254, przeszłam z zespołem proces certyfikacji modułu awioniki i wiem, jak zaplanować
+projekt tak, by wymagania certyfikacyjne nie stały się wąskim gardłem na końcu. Te same
+zasady obowiązują przy ISO 26262.
+Zaczynałam karierę jako programistka C++ systemów wbudowanych, dlatego rozumiem, z
+czym mierzą się inżynierowie, i potrafię rozmawiać z nimi na konkretach. Jednocześnie od lat
+pełnię rolę tłumacza między zespołem technicznym a biznesem: przekładam ryzyka techniczne
+na język harmonogramu i budżetu.
+W pracy z ludźmi stawiam na przejrzystość, jasny podział odpowiedzialności i szybkie
+rozwiązywanie konfliktów. Uważam, że zespół, który wie, dlaczego coś robi, podejmuje lepsze
+decyzje niż zespół zarządzany wyłącznie zadaniami w Jirze.
+Jestem dostępna od zaraz i gotowa do regularnych podróży do Krakowa oraz na poligon
+testowy. Rozważam również przeprowadzkę w przypadku podjęcia współpracy.
+Chcę podkreślić, że bardzo zależy mi na powrocie do projektu o silnym charakterze
+inżynierskim, w którym decyzje zapadają na podstawie danych z testów.
+Będę wdzięczna za możliwość rozmowy, podczas której chętnie opowiem o swoim podejściu do
+prowadzenia programów rozwojowych i o tym, jak mogłabym wesprzeć projekt TERRA-X.
+Z poważaniem
+Ewa Jankowska

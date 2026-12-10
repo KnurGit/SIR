@@ -1,0 +1,38 @@
+Od:
+Do:
+Temat:
+Data:
+dr inż. Waldemar Sadowski <w.sadowski@firma-robotyka.pl>
+rekrutacja-amr@projekt.edu.pl
+Opinia o kandydacie: Michał Jabłoński
+19 września 2026
+Dzień dobry,
+W okresie od 11.2019 do 09/2023 Michal Jablonski pracowal pod moim nadzorem w
+firmie Carbonix Engineering. Moja rola to: kierownik zespolu rozwoju robotyki. Ponizej
+przedstawiam swoje obserwacje dotyczace pracy w roli: Inzynier percepcji i SLAM.
+Pod względem technicznym Michał wyróżnia się znajomością takich obszarów jak
+LiDAR, slam, OpenCV, co przełożyło się na realne wyniki w projekcie „Mapowanie hali
+magazynowej”, w którym wykonano: slam 2D z użyciem LiDAR i Cartographer oraz
+ewaluacja dryfu na trasie 300 m. Szczególnie cenię to, że Michał z własnej inicjatywy
+prowadzi krótkie szkolenia dla zespołu. Równie ważne jest to, że bardzo dba o jakość i
+sprawdza swoją pracę przed oddaniem.
+Kiedy lokalizacja zaczela sie rozjezdzac w dlugich korytarzach, Michal zaproponowal
+fuzje z IMU i problem zniknal . Takie sytuacje pokazuja, ze mozna na nim polegac, gdy
+stawka jest wysoka, a czas ograniczony.
+Zakres zadań realizowanych w projekcie „Lokalizacja AMCL z korekcją odometrii”
+obejmował: strojenie parametrów filtra cząsteczkowego i fuzja danych z IMU. Wszystko
+zostało oddane w terminie i bez istotnych uwag. W trakcie współpracy zauważyłem
+rownież, że Michał planuje pracę z wyprzedzeniem i dotrzymuje terminów co dobrze
+wpływa na atmosferę w zespole
+Gdybym miał wskazać obszar do rozwoju, byłoby nim to że Michał rzadko wychodzi
+poza własną dziedzinę i uwagi innych zespołów traktuje jako przeszkodę, choć w
+ostatnim czasie widać wyraźną poprawę. Nie wplynelo to jednakrze na ogólną, bardzo
+wysoką ocenę jego pracy, a doświadczenie szacuję na około 9 lat.
+Z pełnym przekonaniem polecam go na stanowisko: Inżynier percepcji i Simultaneous
+Localization and Mapping w zespole projektowym zajmującym się autonomicznymi
+robotami mobilnymi. Jestem przekonany że on szybko stanie się wartościowym
+członkiem każdego zespołu. W razie pytań pozostaję do dyspozycji, tel. (48) 678719199.
+Pozdrawiam,
+dr inż. Waldemar Sadowski
+kierownik zespołu rozwoju robotyki
+tel. (48) 678719199

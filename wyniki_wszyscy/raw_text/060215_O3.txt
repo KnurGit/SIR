@@ -1,0 +1,14 @@
+Opinia lidera sekcji testów — Projekt Łazika Mobilnego PŁ
+Autor: mgr inż. Adam Stępień
+NOTATKA REFERENCYJNA Z PRAC KOŁA NAUKOWEGO
+Miałem okazję współpracować z Eweliną Kubiak w ramach prac nad weryfikacją i testowaniem podsystemów
+naszego łazika mobilnego. Chciałbym doprecyzować zakres jej obowiązków w naszym zespole: Ewelina
+pełniła u nas funkcję młodszego inżyniera asystującego przy stanowisku testowym oraz dokumentującego
+przebieg prób, natomiast nie kierowała zespołem testów i nie zarządzała pracą innych inżynierów QA, gdyż
+nadzór merytoryczny nad całym procesem walidacji sprawowałem osobiście.
+W ramach powierzonych zadań asystenckich Ewelina rzetelnie uzupełniała listy kontrolne przed testami,
+pilnowała zgodności dokumentacji z wytycznymi norm ECSS oraz pomagała w przygotowaniu raportów z
+analizy awarii. Wykazywała się dużą sumiennością i punktualnością podczas dyżurów w laboratorium, choć jej
+rola miała charakter wykonawczo-dokumentacyjny, a nie kierowniczy.
+mgr inż. Adam Stępień
+Lider Zespołu Testów i Walidacji

@@ -1,0 +1,25 @@
+Od:
+Do:
+Data:
+Temat:
+Łukasz Wróbel <lukasz.wrobel@example.com>
+rekrutacja@kestrel-dynamics.example.com
+2026-11-09
+Re: Prośba o opinię – Katarzyna Lewandowska
+Dzień dobry,
+poproszono mnie o opinię na temat Pani Lewandowskiej. Współpracujemy na linii
+projekt–prototypownia od kilku lat i niestety nie mogę jej ocenić tak wysoko, jak robią to
+inni.
+Wbrew temu, co Pani Katarzyna deklaruje, jej lutowanie odbiega od standardów IPC. W
+ostatnim roku dwie partie prototypów sterownika ToF trzeba było poprawiać u nas, bo
+połączenia BGA i drobne elementy 0402 miały zimne luty i mostki. Kiedy zwracałem na
+to uwagę, reakcja była nerwowa – Pani Katarzyna bywa wybuchowa i potrafi podnieść
+głos przy całym zespole. Jej procedury testowe są też dość skrótowe; skupia się na tym,
+by układ „ruszył”, a nie na pełnej weryfikacji.
+Doceniam jej wiedzę z zakresu projektowania i zaangażowanie, ale przy zadaniach
+wymagających precyzji manualnej i cierpliwości w testach miałbym poważne
+wątpliwości. Sugeruję sprawdzenie tych umiejętności w praktyce podczas rekrutacji.
+Łukasz Wróbel
+--
+Łukasz Wróbel
+kierownik produkcji prototypów, Orbis Embedded

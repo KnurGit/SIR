@@ -1,0 +1,23 @@
+Aplikacja na inżyniera ROS / percepcja — Oliwia Nowak, sprzątanie
+Oliwia Nowak · Gdańsk · Gdańsk, 3 listopada 2026
+Dzień dobry,
+aplikuję na inżyniera ROS / systemów percepcji i nawigacji. Wiem, że to brzmi nietypowo. Sprzątam w Czystym
+Torze od 2023-09-01 i myję też pojazdy serwisowe. Jak zobaczyłam „praca przy pojeździe” i „teren”, pomyślałam, że
+to moje. Od listopada 2025 mam już wstępną wersję tego listu i tylko dopisuję telefon.
+Robot Operating System w moim notatniku to nazwa odkurzacza przemysłowego. W grafiku firmy zostawiam skrót
+RROS2 przy zmianie wieczornej. C++17 nie znam. CPP u nas to „czyszczenie po południu”, a C plus plus to „czyściej
+plus dezynfekcja”. Pytom i IsaacSIm to moje własne skróty z notesu, nie języki. Jeśli ktoś szuka osoby od kodu, to
+nie ja. Jeśli ktoś szuka osoby, która domyka brudną zmianę i nie zostawia kałuży, to tak.
+Chcę się nauczyć. Nie mam prawa jazdy. Oczekuję 5–6 tys. zł. Jestem dostępna od zaraz. Narazie nie udaję, że
+napisałam program. Zpośród ofert wybrałam tę, bo jest przy pojeździe. Moje doswiadczenie jest w myciu, rowniez
+kabin, i Juz nie chcę ukrywać, że nie kończyłam politechniki.
+Drugi zapis telefonu: 733-220-145.
+Oliwia Nowak
+Nie proszę o stanowisko sprzątaczki w ogłoszeniu inżynierskim przez pomyłkę kadrowej. Proszę o rozmowę, na
+której ktoś wprost powie, czy jest ścieżka wejścia od terenu i od pojazdu, czy tylko od dyplomu. Jeśli tylko od
+dyplomu, odpuszczę bez urazy. Jeśli jest ścieżka dla osoby, która już myje kabiny i nie boi się zmiany, chcę o niej
+usłyszeć. Na rozmowę przyjdę z grafikami zmian i z listą obiektów, nie z repozytorium. To uczciwszy start niż
+udawanie, że napisałam węzeł lokalizacji. Proszę o konkretną decyzję po rozmowie, bez pozostawiania aplikacji w
+zawieszeniu. Proszę o konkretną decyzję po rozmowie, bez pozostawiania aplikacji w zawieszeniu. Proszę o
+konkretną decyzję po rozmowie, bez pozostawiania aplikacji w zawieszeniu. Proszę o konkretną decyzję po
+rozmowie, bez pozostawiania aplikacji w zawieszeniu.

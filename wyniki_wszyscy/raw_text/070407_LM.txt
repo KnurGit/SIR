@@ -1,0 +1,43 @@
+Julia Szymańska
+ul. Grochowska 310/12, 03-840 Warszawa
+530 118 404
+julia.szymanska.slam@poczta.example
+AutonoTech Robotics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 12
+30-701 Kraków
+Warszawa, 27.10.2026r.
+Dotyczy: Inżynier ROS (TX/ROS/2026)
+Szanowni Państwo,
+z ogromnym entuzjazmem przesyłam swoją kandydaturę na stanowisko Inżyniera ROS w
+projekcie TERRA-X. Ukończyłam studia magisterskie z automatyki i robotyki, a od ponad dwóch
+lat zajmuję się zawodowo lokalizacją i mapowaniem robotów działających w terenie
+nieustrukturyzowanym – czyli dokładnie w takim środowisku, w jakim ma pracować Państwa
+platforma.
+Moja praca magisterska dotyczyła ścisłej fuzji danych z LiDARu i kamery w lokalizacji robota w
+terenie, gdzie brak wyraźnych struktur i zmienne oświetlenie sprawiają, że klasyczne metody
+zawodzą. Algorytm zaimplementowałam w C++ jako bibliotekę LiCa-Loc z interfejsem dla
+Robot Operating System 2, a wyniki opisałam w trzech publikacjach, w tym w artykule
+konferencyjnym prezentowanym na międzynarodowej konferencji robotycznej.
+Doświadczenie praktyczne zdobyłam w startupie SkyFarm Robotics, gdzie pracowałam nad
+robotem sadowniczym. Implementowałam węzły ROS2 do akwizycji danych z kamer stereo,
+konfigurowałam slam_toolbox oraz Nav2 i spędziłam wiele dni na testach w sadzie, gdzie robot
+musiał radzić sobie z błotem, gałęziami i słabym sygnałem GPS. To doświadczenie nauczyło
+mnie, że algorytm z artykułu to dopiero połowa sukcesu – druga połowa to diagnostyka, logi i
+cierpliwość.
+Wiem, że jako osoba na początku kariery zawodowej mam jeszcze wiele do nauczenia się,
+szczególnie w obszarze procesów przemysłowych i bezpieczeństwa funkcjonalnego. Właśnie
+dlatego projekt TERRA-X, realizowany zgodnie z ISO 26262, jest dla mnie tak atrakcyjny –
+chciałabym od początku uczyć się pisać oprogramowanie robotyczne, które spełnia
+rygorystyczne wymagania jakości.
+Dobrze odnajduję się w pracy zespołowej. Przez kilka lat działałam w kole naukowym robotów
+kroczących, gdzie koordynowałam pracę sześcioosobowej sekcji oprogramowania. Prowadziłam
+też zajęcia z robotyki dla dzieci, co nauczyło mnie tłumaczenia złożonych rzeczy prostym
+językiem.
+Jestem gotowa do relokacji do Krakowa i mogę rozpocząć pracę od zaraz. Posiadam prawo
+jazdy kategorii B i chętnie będę uczestniczyć w testach poligonowych.
+Będę wdzięczna za możliwość rozmowy. Z przyjemnością zaprezentuję swoje projekty i wyniki
+badań, a także porozmawiam o tym, jak mogłabym wesprzeć zespół w obszarze lokalizacji
+platformy TERRA-X.
+Z poważaniem
+Julia Szymańska

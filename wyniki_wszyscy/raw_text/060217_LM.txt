@@ -1,0 +1,29 @@
+Warszawa, 20 listopada 2026 r.
+Anna Górska | tel.: 509-442-118 | e-mail: anna.gorska.sys@gmail.com
+List motywacyjny — aplikacja na stanowisko Lidera Zespołu /
+Inżyniera Systemów
+Szanowni Państwo,
+z dużym zainteresowaniem aplikuję na stanowisko Lidera Zespołu i Inżyniera Systemów w projekcie
+budowy autonomicznego łazika marsjańskiego. Jako absolwentka studiów magisterskich na kierunku
+Mechatronika (specjalność inżynieria systemów), które ukończyłam na Politechnika Warszawksa, od
+ponad trzech lat łączę wiedzę techniczną z zakresu robotyki mobilnej z praktycznym zarządzaniem
+złożonymi projektami badawczo-rozwojowymi.
+Moim głównym atutem jest doświadczenie zdobyte podczas pełnienia funkcji przewodniczącej sekcji
+robotycznej oraz głównego inżyniera systemów w studenckim kole naukowym, gdzie odpowiadałam za
+koordynację prac dwudziestoosobowego zespołu inżynierów mechaników, elektroników oraz
+programistów ROS. Prowadziłam nasz projekt przez pełny cykl życia w oparciu o model V, począwszy od
+analizy wymagań i budżetów masy oraz mocy, aż po integrację podsystemów i kampanie testów
+poligonowych przed zawodami European Rover Challenge oraz University Rover Challenge.
+Ukończyłam certyfikowane szkolenie ze standardów kosmicznych ESA (norma ECSS-E-ST-10C), dzięki
+czemu potrafię wprowadzić w zespole przejrzystą dokumentację techniczną, matryce śledzenia wymagań
+oraz ustrukturyzowane przeglądy projektowe bez zbędnego blokowania kreatywności konstruktorów. W
+obecnej pracy w sektorze kosmicznym odpowiadam za weryfikację interfejsów między podsystemami
+oraz przygotowanie procedur testów środowiskowych, co bezpośrednio przekłada się na bezpieczeństwo
+i niezawodność integracji prototypu.
+Posiadam aktualne szkolenie BHP, ważne zaświadczenie o ukończeniu kursu pierwszej pomocy oraz
+prawo jazdy kategorii B. Jestem w pełni dyspozycyjna w wymiarze 30 godzin tygodniowo, w tym przez
+trzy dni w tygodniu bezpośrednio w laboratorium, a także gotowa na wyjazdy poligonowe i zagraniczne
+zawody robotyczne, niezależnie od warunków terenowych czy temperaturowych. Chętnie omówię
+szczegóły mojego doświadczenia podczas rozmowy.
+Z wyrazami szacunku,
+mgr inż. Anna Górska

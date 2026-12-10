@@ -1,0 +1,59 @@
+Curriculum Vitae
+Karolina Szymańska
+DANE OSOBOWE
+Imię i nazwisko
+Stanowisko
+Kontakt
+Profil
+Karolina Szymańska
+Inżynier elektronik / systemy wbudowane
+karolina.szymanska@example.org
++48 504 000 104
+Gdańsk, Polska
+Inżynier elektronik z doświadczeniem w projektowaniu płytek PCB, programowaniu
+mikrokontrolerów STM32 i ESP32 oraz uruchamianiu magistral komunikacyjnych w
+robotach mobilnych. Samodzielnie prowadzę projekt od schematu do działającego
+prototypu.
+DOŚWIADCZENIE ZAWODOWE
+Sierpień 2022 –
+obecnie
+02.2021 – 07.2022
+ElektroNova Sp. z o.o. — Inżynier systemów wbudowanych
+• projekt płytek sterowników silników BLDC (Altium Designer)
+• firmware w C/C++ na STM32 z FreeRTOS, komunikacja CAN bus i UART
+• uruchamianie i diagnostyka prototypów (oscyloskop, analizator stanów logicznych)
+• lutowanie SMD i THT, naprawy płytek w serwisie
+Laboratorium Systemów Wbudowanych PG — stażystka
+• oprogramowanie ESP-32 do bezprzewodowych węzłów pomiarowych
+• dokumentacja i testy płytek prototypowych
+WYKSZTAŁCENIE
+2020 – 2022
+2016 – 2020
+Politechnika Gdańska, Wydział Elektroniki, Telekomunikacji i Informatyki
+— Elektronika i Telekomunikacja, magister inżynier
+Politechnika Gdańska — Elektronika i Telekomunikacja, inżynier
+UMIEJĘTNOŚCI TECHNICZNE
+Mikrokontrolery
+Magistrale
+Projektowanie PCB
+Języki
+programowania
+Praktyka
+STM32 (HAL, LL), ESP-32, mikrokontroler / MCU / uC, FreeRTOS, Arduino
+CAN, UART, I2C, SPI, RS-485
+Altium Designer, KiCad – płytka drukowana 2–4 warstwy, zasilanie impulsowe
+C – zaawansowany, C++ – dobry, Python – podstawowy
+lutowanie SMD (zaawansowane), pomiary, oscyloskop, multimetr
+WYBRANE PROJEKTY
+2023
+2021
+Sterownik napędów robota mobilnego
+• dwie płytki: zasilanie 24 V i sterownik 4×BLDC, magistrala CAN do komputera
+pokładowego
+Węzeł pomiarowy IoT
+• ESP-32, czujniki środowiskowe, zasilanie akumulatorowe
+UPRAWNIENIA I KURSY
+• Uprawnienia SEP grupa E1 do 1 kV (ważne do 2028)
+• Kurs projektowania PCB w Altium (24 h)
+• Szkolenie BHP dla prac przy urządzeniach elektrycznych
+• Angielski B2

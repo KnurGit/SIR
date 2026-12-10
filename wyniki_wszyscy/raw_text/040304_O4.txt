@@ -1,0 +1,23 @@
+Wojciech Grzesik
+Konstruktor (członek zespołu CAD)
+Techmot Automotive
+5 lis 2026
+Opinia o Kandydacie – Krzysztof Nowicki
+Dzień dobry,
+pracowałem w zespole Krzysztofa przez dwa i pół roku. Technicznie to
+doświadczony konstruktor i dużo się od niego nauczyłem, natomiast jako lider
+miał według mnie poważne braki.
+Krzysztof prawie nie delegował ciekawych zadań – młodsi konstruktorzy przez
+większość czasu poprawiali rysunki i opisywali BOM, a koncepcje robił sam.
+Informacje o terminach i wymaganiach klienta przekazywał z opóźnieniem lub
+wcale, przez co kilka razy pracowaliśmy na nieaktualnych modelach. W
+sytuacjach stresowych, gdy klient zgłaszał reklamację, potrafił podnieść głos
+na spotkaniu i szukać winnego w zespole.
+Ma też dość sztywne podejście do nowych narzędzi – np. sprzeciwiał się
+wprowadzeniu optymalizacji topologicznej, a w CV wymienia projekt wahacza
+z optymalizacją topologiczną, który w rzeczywistości prowadził kolega z działu
+CAE.
+Uważam, że jako samodzielny konstruktor senior sprawdzi się dobrze, ale nie
+polecałbym go na stanowisko z odpowiedzialnością za ludzi.
+Wojtek
+Wojciech Grzesik

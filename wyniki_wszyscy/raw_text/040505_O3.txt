@@ -1,0 +1,17 @@
+Informacja o studencie
+03-11-2026
+Pan Kacper Lis uczęszczał na laboratorium z Podstaw automatyki w semestrze letnim
+2025. Ćwiczenia praktyczne wykonywał sprawnie, szczególnie dobrze radził sobie z
+doborem nastaw regulatorów PID na obiektach rzeczywistych. Sprawozdania oddawał
+jednak często po terminie i zawierały one błędy w opisie teoretycznym oraz w
+obliczeniach.
+Z kolokwium teoretycznego uzyskał ocenę dostateczną, z części praktycznej bardzo
+dobrą. Ostateczna ocena z laboratorium: dobra. Student był obecny na wszystkich
+zajęciach. Nie mam zastrzeżeń co do jego zachowania na zajęciach, choć w pracy w parze
+zazwyczaj samodzielnie przejmował stanowisko.
+W mojej ocenie student ma dobrą intuicję inżynierską, natomiast powinien popracować
+nad formalnym opisem wyników i rzetelnością dokumentacji. Opinia wystawiona na
+prośbę studenta.
+Nie zgłaszam zastrzeżeń co do frekwencji ani zachowania studenta.
+mgr inż. Adam Chmiel
+prowadzący laboratorium Podstaw automatyki

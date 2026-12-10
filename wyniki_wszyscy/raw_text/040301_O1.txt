@@ -1,0 +1,19 @@
+Dr inż. Andrzej Halicki
+CTO
+Mobiq Robotics sp. z o.o.
+28.10.2026
+Opinia o Kandydacie – Michał Wróblewski
+Z przyjemnością rekomenduję Pana Michała Wróblewskiego, który od marca 2019 roku
+pracuje w naszym dziale oprogramowania robotów. Michał bardzo szybko stał się jedną z
+kluczowych osób w zespole – to on zaprojektował obecną architekturę systemu opartego
+na ROS 2, z której korzysta cała nasza flota robotów magazynowych.
+Na szczególne wyróżnienie zasługuje jego praca nad stosem nawigacyjnym. Opracowany
+przez niego planer ścieżki wyraźnie poprawił płynność ruchu robotów w wąskich alejkach,
+a wprowadzone przez niego zmiany w konfiguracji DDS wyeliminowały problem gubienia
+wiadomości przy dużym obciążeniu sieci Wi-Fi. Michał potrafi samodzielnie
+przeanalizować problem od warstwy sprzętowej aż po logikę misji.
+Jest osobą komunikatywną, chętnie dzieli się wiedzą i prowadził wewnętrzne szkolenia z
+ROS 2 dla nowych pracowników. Jego decyzja o odejściu jest dla nas stratą, ale
+rozumiem chęć pracy przy pojeździe terenowym. Bez wahania polecam go na stanowisko
+inżyniera oprogramowania robotów.
+Dr inż. Andrzej Halicki

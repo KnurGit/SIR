@@ -1,0 +1,43 @@
+Od:
+Mateusz Krawczyk <mati.krawczyk@poczta.example>
+Do:
+rekrutacja@autonotech.example
+Data:
+28.10.2026, 23:58
+Temat: Aplikacja na Inżyniera Integracji i Testów (junior) - Mateusz Krawczyk
+Dzień dobry,
+chciałbym zaaplikować na stanowisko Inżyniera Integracji i Testów Poligonowych w projekcie
+TERRA-X. Jestem świeżo po inżynierce z mechatroniki na Politechnice Rzeszowskiej i przez
+cztery lata działałem w studenckim zespole budującym łazik marsjański, gdzie zajmowałem się
+głównie integracją i testami w terenie.
+W zespole odpowiadałem za okablowanie i integrację elektroniki łazika, a przed każdymi
+zawodami organizowaliśmy testy w kamieniołomie i na wydmach. Wiem jak to jest kiedy o 5
+rano okazuje się że łączność nie działa a za dwie godziny jest start – i jak w takiej sytuacji
+szybko znaleźć usterkę. Byliśmy na zawodach międzynarodowych w USA i w Polsce, gdzie
+łazik musiał samodzielnie jechać po trasie, zbierać próbki i komunikować się ze stacją bazową
+na dużą odległość.
+Moja praca inżynierska dotyczyła systemu telemetrii łazika – dane z czujników szły przez LoRa
+do stacji bazowej, a tam były wizualizowane w RViz2. Dzięki temu dobrze poznałem ROS2,
+Linuxa i sporo się nauczyłem o tym jak zbierać i analizować logi z testów. Napisałem też kilka
+skryptow w Pythonie do automatycznego sprawdzania czy wszystkie topiki publikują dane z
+poprawną częstotliwością.
+W wakacje 2024 byłem na praktykach w AeroParts Test Center w Mielcu, gdzie pracowałem
+przy testach na stanowisku HIL sterowników siłowników i przygotowywałem wiązki testowe. To
+było moje pierwsze zetknięcie z profesjonalnym procesem testowania – procedury, protokoły,
+wszystko udokumentowane. Bardzo mi się to podobało i chciałbym w tym kierunku się
+rozwijać.
+Obecnie dorabiam w serwisie dronów rolniczych i studiuję zaocznie drugi stopień. Studia nie
+będą kolidować z pracą, zjazdy są tylko w weekendy co dwa tygodnie.
+Wiem że jestem juniorem i dużo muszę się jeszcze nauczyć, szczególnie jeśli chodzi o normy
+bezpieczeństwa takie jak ISO 26262. Ale jestem zmotywowany, nie boję się brudnej roboty i
+pracy w terenie w każdą pogodę. Mam prawo jazdy kat. B, uprawnienia SEP i mogę jeździć na
+testy praktycznie zawsze.
+Byłbym wdzięczny za możliwość rozmowy. W załączniku przesyłam CV, a jak będzie trzeba to
+mogę też pokazać filmiki z testów łazika.
+PS. Dostępny jestem od zaraz, z zachowaniem dwutygodniowego okresu wypowiedzenia
+umowy zlecenia.
+Pozdrawiam
+Mateusz Krawczyk
+Rzeszów
++48 511 202 939
+mati.krawczyk@poczta.example

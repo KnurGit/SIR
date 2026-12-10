@@ -1,0 +1,96 @@
+Łukasz Baran
+Inżynier danych i symulacji
+Kontakt
+baranlu@poczta.onet.pl
+(48) 767718589
+Mielec
+Szkolenia i uprawnienia
+• Kurs modelowanie 3D – w trakcie
+• Uprawnienia elektryczne SEP E1
+do 1 kV – ważne do 2028
+• Szkolenie BHP – w trakcie
+Języki
+• polski (ojczysty)
+• niemiecki B1
+• angielski B2
+Mocne strony
+• Reagowanie na informację zwrotną
+• Komunikacja techniczna
+• Rozwiązywanie problemów
+Portfolio i publikacje
+• github.com/lbaran-dev
+• Artykuł na konferencji „Robotyka
+Mobilna 2025”
+Podsumowanie zawodowe
+Inżynier danych i symulacji z 6 lat doświadczenia w projektach robotyki mobilnej
+(AMR/AGV). Specjalizacja: symulacja. Poziom ekspercki: Ignition Gazbeo. Szukam roli w
+zespole projektowym, w którym bede mógł łączyć praktykę inżynierską z pracą zespołową.
+Rola alternatywna: Inżynier ROS 2 i oprogramowania.
+Doświadczenie zawodowe
+Starszy inżynier, SkyLine Mechatronics Mielec
+09.2023 – do dziś
+(cid:127) Narzędzie do odtwarzania błędów: odtwarzanie sesji z rosbag2 i porównywanie wyników
+między wersjami oprogramowania.
+(cid:127) Raport KPI przejazdów: wskaźniki skuteczności dokowania i liczby zatrzymań w ujęciu
+tygodniowym.
+Inżynier, Carbonix Engineering Mielec
+2019-11 – Sep 2023
+(cid:127) Generator losowych map: automatyczne generowanie światów testowych do symulacji.
+(cid:127) Zestaw scenariuszy symulacyjnych w Gazebo: przygotowanie 40 scenariuszy z
+przeszkodami i parametryzowanymi światami.
+Projekty inżynierskie
+Narzędzie do odtwarzania błędów
+(cid:127) Rola: wykonawca. Odtwarzanie sesji z rosbag2 i porownywanie wyników między wersjami
+oprogramowania.
+Raport KPI przejazdów
+(cid:127) Rola: wykonawca. Wskaźniki skuteczności dokowania i liczby zatrzymań w ujęciu
+tygodniowym.
+Generator losowych map
+(cid:127) Rola: lider projektu. Automatyczne generowanie światów testowych do symulacji.
+Zestaw scenariuszy symulacyjnych w Gazebo
+(cid:127) Rola: wykonawca. Przygotowanie 40 scenariuszy z przeszkodami i parametryzowanymi
+światami.
+Wykształcenie
+Politechnika Gdańska, kierunek: Informatyka
+ukończone 02.2018
+(cid:127) Studia ii stopnia (magister inżynier). Praca dyplomowa z zakresu: symulacja.
+Umiejętności techniczne
+ROS 2 ★★★★☆
+Python ★★★★☆
+linux i narzędzia developerskie ★★★★☆
+Testowanie i diagnostyka ★★★★★
+Narzędzia dodatkowe: Gazbeo, Pythno 3, pandas, rosbag2, analiza logów, scenariusze testowe,
+docker.
+Doświadczenie aplikacyjne
+Projekty ukończone
+AMR/AGV
+Wdrożenia ROS 2
+Integracje sprzęt–software
+SLAM / percepcja
+Prototypy PCB
+Projekty CAD zrealizowane
+Udokumentowane testy
+9
+zaawansowane
+średnie
+podstawowe
+średnie
+podstawowe
+średnie
+podstawowe
+Dostępność i informacje dodatkowe
+Dostępne godziny tygodniowo
+Możliwy start
+Forma współpracy
+Praca w laboratorium
+Testy terenowe
+Wyjazdy
+Ograniczenia
+40 h
+06-12-26
+pełny etat
+tak
+tak, po uzgodnieniu terminów
+nie
+nie mogę uczestniczyć w testach terenowych w
+weekendy

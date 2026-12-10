@@ -1,0 +1,17 @@
+Agnieszka Dąbrowska Pozwalam sobie przedstawić Państwu moją kandydaturę na stanowisko Inżynier
+integracji i testów, ponieważ od dłuższego czasu interesuję sie tematyką, która wiąże się bezpośrednio z
+tym, czym zajmuję się zawodowo, a mianowicie integracją podzespołów, testami systemowymi i diagnostyką
+błędów, co zresztą stanowi dla mnie nieustanne źródło satysfakcji i motywacji do dalszego rozwoju, rowniez
+po godzinach, kiedy to chętnie czytam artykuły branżowe i uczestniczę w konferencjach. Jeśli chodzi o moje
+doświadczenie, to od 2020 roku pracuję w firmie AutoTest Systems, gdzie na co dzień zajmuję się między
+innymi tym, o czym wspominałam/em powyżej, a dodatkowo miałam/em okazję budowa stanowiska HIL dla
+ECU silnika, co było dla mnie bardzo cennym doświadczeniem, ponieważ wymagało zarówno wiedzy
+technicznej, jak i cierpliwości oraz umiejętności pracy w zespole, a także automatyzacja 40 scenariuszy
+regresyjnych, co z kolei pokazało mi, jak ważne jest planowanie i konsekwencja w działaniu. W dokumentacji
+stosuję zamiennie oznaczenia: HIL / Hardware in the Loop, testy / walidacja. Jeżeli chodzi o wykształcenie,
+ukończyłam/em Politechnika Gdańska na kierunku Automatyka i Robotyka, uzyskując tytuł mgr inż., a w
+międzyczasie brałam/em udział w licznych projektach studenckich, które choć może nie zawsze kończyły się
+spektakularnym sukcesem, to jednak wiele mnie nauczyły i ukształtowały moje podejście do pracy
+inżynierskiej. W obszarze kompetencji technicznych czuję się pewnie w testy HIl oraz w narzędziach takich
+jak HIL / Hardware in the Loop, testy / walidacja, a także w Pythonie, C++ i Linuksie. Kontakt dodatkowy:
+601 602 603 / +48 601-602-603. Daty: 03.2021, marzec 2021, 2021-03.

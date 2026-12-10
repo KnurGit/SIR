@@ -1,0 +1,28 @@
+FORMULARZ OPINII REFERENCYJNEJ
+Kandydat
+Osoba wystawiająca
+Stanowisko / funkcja
+Organizacja
+Relacja z kandydatem
+Okres współpracy
+Data wystawienia
+Tomasz Wisniewski
+Anna Sikora
+Kierownik projektu
+SilesiaBots sp. z o.o.
+kierownik projektu
+X 2019 – III 2021
+24-10-2026
+Opis współpracy i obserwacje
+Opinia zostala sporzadzona na potrzeby procesu rekrutacyjnego i ma charakter informacyjny.
+Przedstawiam w niej fakty dotyczace udzialu kandydata: Tomasz Wisniewski w realizowanych przez nas
+pracach, bez formulowania rekomendacji.
+W projekcie robota inspekcyjnego Tomasz zajmowal sie sterownikami czujnikow oraz migracja pakietow z
+ROS1 do ROS 2. Zadania realizowal zgodnie z planem sprintow; dwa z jedenastu zadan zostaly
+przesuniete z powodu opoznien dostaw sprzetu. Dokumentacje techniczna przygotowywal w
+podstawowym zakresie. Uczestniczyl w spotkaniach z klientem jako wsparcie techniczne. Z firmy odszedl
+na wlasna prosbe, w dobrych relacjach z zespolem. W okresie wspolpracy nie odnotowano naruszen
+zasad bezpieczenstwa informacji ani procedur obowiazujacych w organizacji.
+Ogolnie wspolprace oceniam jako poprawna. Szczegolowe pytania techniczne warto skierowac do osob,
+ktore pracowaly bezposrednio przy kodzie lub sprzecie.
+Podpis osoby wystawiającej: Anna Sikora

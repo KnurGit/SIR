@@ -1,0 +1,20 @@
+Politechnika Warszawska, Wydział Elektroniki i Technik Informacyjnych
+Warszawa, 2026-09-17
+Opinia
+dotyczy: Karolina Nowak
+okres współpracy: 03/2020 – 12/2022
+Piszę tę rekomendację jako promotor i kierownik projektu. Bez wahania mogę stwierdzić, że
+Karolina Nowak należy do najbardziej zaangażowanych osób, z którymi współpracowałem w
+ostatnich latach. Zajmowane stanowisko: Asystentka badawcza.
+Karolina wykonała pracę magisterską, która wykraczała poza typowy poziom dyplomów:
+samodzielnie zebrała i oznaczyła ponad 12 tysięcy par obrazów RGB i termowizyjnych,
+zaproponowała wariant fuzji cech na poziomie pośrednim sieci i rzetelnie porównała go z
+trzema metodami z literatury. Wyniki zaprezentowaliśmy na dwóch konferencjach
+międzynarodowych. W projekcie badawczym była osobą, która porządkowała eksperymenty –
+wprowadziła wersjonowanie danych i automatyczne raportowanie wyników, z którego
+korzystamy do dziś.
+Z pełnym przekonaniem rekomenduję ją na stanowisko: Inżynier percepcji (CV/ML). Jestem
+przekonany, że wniesie do zespołu zarówno solidną wiedzę techniczną, jak i dobrą energię do
+pracy.
+dr hab. inż. Piotr Sowa
+Promotor pracy magisterskiej, kierownik projektu badawczego

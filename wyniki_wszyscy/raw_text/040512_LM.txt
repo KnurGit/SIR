@@ -1,0 +1,36 @@
+Oliwia Szewczyk
+Telefon komórkowy: 0048 577 300 129
+E-mail: oliwia.szewczyk@example.com
+Data urodzenia: 30.04.1999
+Rzeszów, 01.11.2026 r.
+Zespół Projektowy – Rekrutacja
+Dot.: stanowisko Inżyniera symulacji
+Szanowni Państwo,
+zawodowo od ponad czterech lat zajmuję się symulacją pojazdów i ich czujników na
+potrzeby testów Hardware-in-the-Loop. Pracuję jako Simulation Engineer w firmie SimDrive
+Labs, gdzie buduję modele pojazdów i czujników dla klientów z branży motoryzacyjnej i
+integruję symulatory z ich oprogramowaniem, coraz częściej opartym na ROS 2. Wcześniej, na
+studiach, przez dwa lata prowadziłam dział symulacji w zespole Formula Student, więc dobrze
+wiem, jak wygląda praca w studenckim zespole budującym pojazd autonomiczny.
+Zgłaszam się na stanowisko Inżyniera symulacji, ponieważ brakuje mi w pracy tego, co w
+zespole studenckim było najcenniejsze – możliwości zobaczenia, jak model symulacyjny
+przekłada się na zachowanie prawdziwego pojazdu na torze. W zespole mogłabym zająć się
+modelem dynamiki pojazdu w symulatorze, symulacją czujników (moja praca magisterska
+dotyczyła symulacji LiDAR-u w czasie rzeczywistym) oraz walidacją symulacji na danych z
+przejazdów.
+Uważam, że moją mocną stroną jest dokładność i samodzielność – potrafię przejąć
+odpowiedzialność za cały obszar i doprowadzić go do końca. Mam też doświadczenie w
+automatyzacji testów, które mogłabym przenieść na potrzeby zespołu, np. przez nocne
+kampanie testów symulacyjnych.
+Chcę uczciwie zaznaczyć, że cierpię na chorobę lokomocyjną i długie wyjazdy na zawody są
+dla mnie bardzo męczące. Z tego powodu wolałabym wspierać zespół zdalnie podczas
+zawodów, a skupić się na pracy przygotowawczej i testach w okolicy. Mogę poświęcić
+projektowi ok. 10 godzin tygodniowo w trybie hybrydowym, także w weekendy. Mieszkam ok.
+12 km od warsztatu i mam samochód.
+Zależy mi też na tym, żeby podzielić się z zespołem dobrymi praktykami walidacji symulacji
+– porównywania wyników z pomiarami, dokumentowania założeń modelu i wersjonowania
+parametrów. Z doświadczenia wiem, że symulacja bez walidacji potrafi dać fałszywe poczucie
+bezpieczeństwa.
+Będę wdzięczna za możliwość rozmowy. Tel. 577-300-129.
+Z poważaniem
+mgr inż. Oliwia Szewczyk

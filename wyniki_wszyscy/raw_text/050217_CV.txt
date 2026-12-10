@@ -1,0 +1,47 @@
+ZUZANNA PAWLAK
+Junior Computer Vision Engineer
+tel: 726-384-509
+mail: zuzanna.pawlak.ai@example.pl
+miasto: Rzeszów
+[ PROFIL ]
+------------------------------------------------------------
+Inżynierka uczenia maszynowego specjalizująca się w segmentacji obrazów. Od 5 lat
+pracuję z PyTorchem. Mam uprawnienia operatora dronów.
+[ PRACA ]
+------------------------------------------------------------
+09/2024 – obecnie Junior Computer Vision Engineer @ Navi4Agri sp. z o.o., Poznań (praca
+zdalna)
+- trenowanie modeli segmentacji semantycznej obrazów lotniczych
+- przygotowywanie danych z nalotów dronem
+- wdrażanie modeli w chmurze Google Cloud
+10/2021 – 06/2024 Członkini koła naukowego @ SKN Sztucznej Inteligencji PRz, Rzeszów
+- organizowanie warsztatów z uczenia maszynowego
+- uczestniczenie w hackathonach
+[ NAUKA ]
+------------------------------------------------------------
+III 2023 – VII 2024 Politechnika Rzeszowska, Wydział Elektrotechniki i Informatyki
+Informatyka, spec. Sztuczna inteligencja (mgr inż.)
+Praca dyplomowa: Segmentacja semantyczna terenu dla robota rolniczego z danych z drona
+X 2019 – II 2023 Politechnika Rzeszowska, Wydział Elektrotechniki i Informatyki
+Informatyka (inż.)
+[ PROJEKTY ]
+------------------------------------------------------------
+* Segmentacja pól uprawnych: U-Net, mIoU = 0,78
+* Naloty dronem: zbiór 8000 zdjęć z drona DJI Mavic 3M
+* Hackathon AgriTech: 2. miejsce, detekcja szkodników na liściach
+[ SKILLS ]
+------------------------------------------------------------
+ml / cv: PyTorch – ekspert (5 lat) / OpenCV / segmentacja (U-Net, DeepLab)
+programowanie: Python / SQL / C++ (podstawy)
+narzędzia: Google Cloud / Docker / Label Studio / Gitt
+[ JĘZYKI ]
+------------------------------------------------------------
+- angielski – B2
+[ INNE ]
+------------------------------------------------------------
+- Google Cloud Professional Machine Learning Engineer (2025)
+- Operator BSP – kompetencje A1/A3 i A2
+- Prawo jazdy: brak
+- hobby: fotografia z drona, joga
+Zgodnie z art. 6 ust. 1 lit. a RODO wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia
+rekrutacji na aplikowane przeze mnie stanowisko.

@@ -1,0 +1,30 @@
+ALICJA NOWAK
+ARCHITEKTURA SYSTEMÓW AMR
+Architektka systemów robotycznych | ROS 2 i platformy AMR
+Kraków | +48 000 000 101 | alicja.nowak@example.com
+Architektka rozwiązań AMR z doświadczeniem w projektowaniu usług robotycznych, integracji ROS 2 i
+przeglądach architektury. Łączę pracę z zespołami algorytmicznymi, embedded oraz wdrożeniowymi. Cenię
+analizę ryzyka i czytelną dokumentację decyzji.
+DOŚWIADCZENIE ZAWODOWE
+2023–obecnie | Starsza architektka systemowa • NordMotion Robotics (fikcyjna)
+Projekt architektury platformy AMR dla magazynów, przeglądy interfejsów ROS 2, odpowiedzialność za standardy
+integracji. W CV deklaruję samodzielne zaprojektowanie migracji floty na ROS 2.
+02.2019 – 06/2023 | Inżynierka oprogramowania / liderka techniczna • VectorDock Automation (fikcyjna)
+Integracja nawigacji, telemetrii i diagnostyki; współpraca z działem bezpieczeństwa. Udział w uruchomieniu 14 robotów u
+klientów.
+2016/09—2019 | Programistka robotów • Laboratorium robotyki (fikcyjne)
+Prototypowanie komponentów, testy symulacyjne i prace nad komunikacją między modułami.
+PROJEKTY
+AMR Fleet Bridge | Integracja systemu sterowania flotą z ROS 2; projekt podziału odpowiedzialności między modułami i
+strategia obserwowalności.
+Bezpieczny restart | Opracowanie procedur odtwarzania usług i testów awaryjnego zatrzymania w środowisku testowym.
+NARZĘDZIA I KOMPETENCJE
+• RROS2 / Robot Operating System 2 — 5/5; C++17 i C plus plus — 5/5
+• Architektura systemowa — 5/5; Python — 4/5; SLAM / Nav2 — 4/5
+• Symulacja Gazebo — 4/5; przeglądy bezpieczeństwa, CI/CD, Git
+• Angielski C1; prawo jazdy kat. B; gotowość do wyjazdów do 50%
+WYKSZTAŁCENIE I CERTYFIKATY
+Politechnika Krakowska, mgr inż. Automatyka i Robotyka (2016). Kurs bezpieczeństwa funkcjonalnego TUV FS Engineer
+(2024).
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

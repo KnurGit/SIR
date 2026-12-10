@@ -1,0 +1,19 @@
+CarSoft Engineering sp. z o.o.
+Wrocław, 28.VIII.2026
+Opinia
+dotyczy: Agnieszka Kamińska
+okres współpracy: wrzesień 2015 – kwiecień 2018
+Opinia została sporządzona na potrzeby procesu rekrutacyjnego i ma charakter informacyjny.
+Przedstawiam w niej fakty dotyczące udziału kandydatki: Agnieszka Kamińska w
+realizowanych przez nas pracach, bez formułowania rekomendacji.
+Agnieszka pracowała w projekcie dla klienta niemieckiego jako inżynier ds. wymagań.
+Zarządzała bazą około 2400 wymagań w IBM DOORS i przygotowywała macierze śledzenia.
+W tym okresie nie zajmowała się analizami bezpieczeństwa funkcjonalnego – były one
+realizowane przez dział klienta. Uczestniczyła w dwóch audytach ASPICE jako osoba
+wspierająca. Terminy dotrzymywała, a przygotowywane dokumenty były kompletne. W
+okresie współpracy nie odnotowano naruszeń zasad bezpieczeństwa informacji ani procedur
+obowiązujących w organizacji.
+Ogólnie współpracę oceniam jako poprawną. Szczegółowe pytania techniczne warto skierować
+do osób, które pracowały bezpośrednio przy kodzie lub sprzęcie.
+Katarzyna Fijałkowska
+Kierownik projektu

@@ -1,0 +1,108 @@
+Tomasz Szymański — Curriculum Vitae
+Rola: QA Tester (QA) — Status: Freelancer — ID: 050106
+A) Doświadczenie i osiągnięcia
+Brak jakichkolwiek przeciwwskazań zdrowotnych do wielogodzinnych testów dynamicznych
+strzelanek FPS oraz gier VR.
+Dominujący gatunek: FPS
+Gry komercyjne (wydane): 8
+Największy zespół projektowy: 150 os.
+Gry w Top 100: Tak
+Przebieg zatrudnienia: [2018 - 2026]
+obecne/ostatnie studio, [03/2016 do 11.2017]
+poprzedni projekt
+Lata w branży: 9,0 lat
+Projekty indie: 10
+Średnia ocen na Metacritic: 8,9/10
+Wyróżnienia i nagrody: Tak
+C) WYKSZTAŁCENIE I CERTYFIKACJA
+Poziom wykształcenia: Licencjat –
+kierunek: Filologia Angielska (Uczelnia
+branżowa GameDev: Nie)
+Certyfikat z grafiki: Brak
+Kursy bezpieczeństwa i accessibility
+gracza: Tak
+Certyfikat silnika / metodologii: ISTQB
+Kursy VR/AR: Nie
+D) DYSPOZYCYJNOŚĆ, FINANSE I WARUNKI BHP
+Współpraca: B2B
+Gotowość do relokacji: Nie
+Wypowiedzenie (okres): 2 miesiące
+Oczekiwane wynagrodzenie: 10500
+PLN/mies. (netto)
+Wada wzroku: Krótkowzroczność
+Cieśń nadgarstka (ryzyko): 3/5
+Schorzenia: 4/5
+NDA: Konkurencja, Były Pracodawca
+Tryb: Zdalnie (CET)
+Tolerancja na crunch: 2/5
+Okres dostępności: 12 miesięcy
+Własny sprzęt: Nie
+(brak_mocnego_hardware = True)
+Problemy z kręgosłupem: 3/5
+Fobie specyficzne: Brak
+Fotosensywność (testy): Tak
+Ergonomia stanowiska: Specjalne
+oświetlenie stanowiska, zakaz testowania
+migających efektów stroboskopowych.
+KONTAKT
+Strona portfolio
+https://portfolio.gamedev.pl/06
+Email
+tomasz.szymanski.qa@interia.pl
+Miejscowość
+Łódź, Polska
+Tel
++48 722 334 455 / 0048.722.334.455
+Wiek
+34 lat
+B) Umiejętności techniczne
+Podstawowy silnik / narzędzie
+TestRail (w projektach także:
+TestRail, Jira Software, TestRial QA)
+Języki programowania
+Brak (podstawy SQL i konsoli UE5)
+Narzędzia graficzne
+Brak
+Umiejętności – samoocena (1-5)
+Matematyka 3D: 1/5, Fizyka: 1/5,
+Shadery: 1/5, Optymalizacja: 2/5,
+CI/CD: 2/5, Wersjonowanie: 2/5,
+Architektura: 1/5, AI w grach: 1/5.
+Matematyka 3D:
+Fizyka:
+Shadery:
+Optymalizacja:
+CI/CD:
+Wersjonowanie:
+Architektura:
+AI w grach:
+1/5
+1/5
+1/5
+2/5
+2/5
+2/5
+1/5
+1/5
+E) Osobowość i styl współpracy
+Big Five (1-5)
+Otwartość:
+Ugodowość:
+Sumienność:
+Ekstrawersja:
+Neurotyczność:
+Odporność na stres:
+Komunikacja w zespole
+Dyplomatyczny
+Reakcja na krytykę
+Obojętne
+Preferowany typ zespołu
+Duży AAA
+Znajomość języków
+PL, EN.
+3/5
+3/5
+4/5
+4/5
+3/5
+4/5

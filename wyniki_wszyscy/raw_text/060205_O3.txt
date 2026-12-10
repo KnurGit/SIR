@@ -1,0 +1,15 @@
+Z Pawłem pracowałem nad kilkoma projektami w ramach koła robotyki, w tym nad
+robotem mini sumo i nad wspólnym projektem na hackathon. Technicznie jest
+szybki, ale pracuje chaotycznie. Rzadko dokumentuje to, co robi, kod trzyma w
+jednym wielkim pliku bez komentarzy, a rzeczy na płytce prototypowej potrafi
+zmienić w ostatniej chwili bez informowania pozostałych. Raz przed zawodami
+przełączył zasilanie czujników na wyższe napięcie, żeby „działało lepiej”, i spalił dwa
+moduły, z którymi wcześniej mieliśmy problem. Na szczęście mieliśmy zapasowe,
+ale straciliśmy pół dnia.
+Jest dość ambitny, co dobrze wróży, ale ma problem z terminami: obiecuje, że coś
+zrobi do piątku, a potem okazuje się, że to był plan, a nie deklaracja. Zdarza mu się
+też obrażać na uwagi, szczególnie przy sprawach związanych z zasilaniem, bo
+uważa to za swoją specjalność. Z mojej perspektywy musi nauczyć się pracować w
+zespole, pytać o zdanie i testować rozwiązania na bezpiecznych napięciach, zanim
+zrobi z nich finalny układ.
+Igor Madej, kolega z koła robotyki, 2026-11-10

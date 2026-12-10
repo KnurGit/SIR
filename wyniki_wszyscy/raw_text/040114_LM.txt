@@ -1,0 +1,36 @@
+Weronika Zając
+weronika.zajac@example.com
+517-000-114
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Kraków, 14 listopada 2026
+Aplikacja na stanowisko młodszego konstruktora mechanika
+Szanowni Państwo,
+Bardzo chciałabym zacząć pracę zawodową w zespole, który buduje robota rolniczego.
+Studiuję na drugim roku studiów magisterskich na kierunku mechanika i budowa maszyn
+na Politechnice Krakowskiej, a od pięciu sezonów konstruuję zawieszenie w naszym zespole
+Formula Student. Przy maszynach mobilnych chcę zostać na dłużej , a robot polowy to dla
+mnie dużo ciekawsze zadanie niż kolejny bolid.
+W Formula Student zajmuję się zawieszeniem i wahaczami bolidu elektrycznego. Geometrię
+ustawiam w OptimumKinematics, części konstruuję w Fusion 360 i SolidWroks, a wahacze i
+mocowania sprawdzam w Ansys. Dzięki tym analizom zmniejszyliśmy masę zawieszenia o
+1,6 kg bez utraty sztywności. W sezonach 2024/25 i 2025/26 kierowałam czteroosobowym
+zespołem zawieszenia: układałam harmonogram, rozdzielałam zadania i pilnowałam
+budżetu, ktury wynosił 60 tys. zł. Nauczyło mnie to, że dobry projekt to także projekt
+skończony na czas i w kosztach, a nie tylko ładny model.
+Pierwszy kontakt z maszynami rolniczymi mialam na praktykach w Agrotech Konstrukcje
+w Lublinie. Modelowalam tam podzespoly w SOLIDWORKS i poprawialam dokumentacje
+rysunkowa. Zobaczylam, jak bardzo maszyna rolnicza rozni sie od bolidu: zamiast gramow
+liczy sie trwalosc, dostep do srub oblepionych blotem i to, czy spawacz w ogole dosiegnie
+spoiny. Pierwsze przeglady moich rysunkow z kierownikiem biura pokazaly mi, ile poprawek
+potrzebuje rysunek, zanim trafi na hale. Bardzo mi sie ta praca spodobala.
+W pracy inżynierskiej zaprojektowałam chwytak do robota mobilnego, policzyłam go
+wytrzymałościowo i wydrukowałam w 3D. Lubię mieć część w ręku i sprawdzić, czy pasuje,
+zanim pójdzie dalej. Znam druk 3D w technologiach FDM i SLS, podstawy obróbki CNC i
+mam za sobą kurs spawania TIG, więc wiem, co da się wykonać w warsztacie, a co zostanie
+tylko na ekranie.
+Mogę zacząć od razu, bo nie mam okresu wypowiedzenia, a zajęcia na studiach da się ułożyć
+tak żeby pogodzić je z pracą. Chętnie będę jeździć na testy w pole. Z przyjemnością opowiem
+więcej na rozmowie!
+Z pozdrowieniami,
+Weronika Zając

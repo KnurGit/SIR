@@ -1,0 +1,45 @@
+Jakub Orlik
+Inżynier Percepcji i Wizji Maszynowej
+Warszawa | ur. 1995 | kandydat10@example.com | tel. 000 040 210
+Języki: polski: ojczysty; angielski: C1; niemiecki: A2
+Projekt wiodący
+W projekcie Ścieżka-Vision połączyłem obraz kamery z rzutem chmury punktów. Sprawdziłem osobno
+sytuacje z ostrym słońcem, cieniem i częściowym zasłonięciem obiektu. Zestaw testowy grupowałem
+według przejazdów, aby obrazy z tej samej sesji nie trafiały jednocześnie do uczenia i oceny.
+Metody i biblioteki
+Percepcja i wizja 5/5; Python 5/5; C++ 3/5; fuzja 4/5; SLAM 3/5; ROS 2 3/5; Linux 4/5; sterowanie i
+embedded 2/5. Narzędzia używane w projektach: PyTorh. CAD: brak, poziom 1/5. PCB: brak. Metody
+safety: FMEA.
+Doświadczenie aplikacyjne
+2020-01 - obecnie | Obraz Trasy | senior. Rozwijam detekcję przeszkód i proces oceny modeli.
+Wcześniej przygotowywałem narzędzia do etykietowania oraz kontroli jakości zbioru obrazów.
+2019.03 - 12/2019 | Wektor Widzenia | poprzedni etap praktyki zawodowej. Zadania pomocnicze przy
+dokumentacji i uruchomieniach. Łączny staż obejmuje także wcześniejsze stanowiska: 6 lat, w tym 4 w
+robotyce.
+Wykształcenie i badania
+Politechnika Warszawska | magister inżynier, informatyka | 2014-2020. Studia ukończone; średnia 4.3.
+Praca magisterska: segmentacja obrazu z kamery robota. Przygotowałem porównanie modeli i analizę
+błędów na osobnym zbiorze nagrań.
+Profil specjalisty
+Chcę pracować nad percepcją, której ograniczenia są znane osobie planującej ruch pojazdu. Oprócz
+wyniku modelu interesują mnie opóźnienie, warunki utraty jakości i sposób komunikowania
+niepewności. Dorobek naukowy: 2 opublikowane prace.
+Publikacje i wdrożenia
+Wdrożenia produkcyjne: 2; publikacje: 2; patenty: 0; open source: regularny. Największy zespół: 8
+osób. Domeny: logistyka / AMR, rolnictwo precyzyjne. Doświadczenie poligonowe: tak. Portfolio:
+https://example.com/portfolio/040210.
+Kwalifikacje
+ISO 26262: brak; ISTQB Foundation; IPC-A-610: nie. Prawo jazdy: B; SEP: brak; UAV: A1/A3; aktualny
+kurs pierwszej pomocy: tak.
+Organizacja pracy
+Preferowana współpraca: umowa o pracę; oczekiwania 20000 PLN brutto miesięcznie. Wymiar 1/1;
+model hybrydowy. Dostępność od 01.12.2026, okres wypowiedzenia 2 tygodnie. Wyjazdy Europa: do 5
+dni w miesiącu. Relokacja: nie. Własny samochód: tak; ważny paszport: tak. Praca zmianowa: nie;
+dyżury weekendowe: nie; nadgodziny: okazjonalnie.
+Gotowość do prób
+Deklaracja warunków pracy: aktualne badania medycyny pracy; praca w terenie możliwa. Ograniczenia
+ruchowe: brak; prawidłowe rozróżnianie barw: tak. Choroba lokomocyjna: brak. Maksymalny dźwigany
+ciężar: 15 kg. Lęk wysokości: nie; klaustrofobia: nie; nadwrażliwość na hałas: nie. Dopuszczenie do
+pracy na wysokości: nie; alergie środowiskowe: pyłki traw.
+ID 040210 | CV | dane syntetyczne do ćwiczenia
+1

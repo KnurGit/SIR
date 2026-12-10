@@ -1,0 +1,35 @@
+Aleksandra Kozłowska
+aleksandra_kozlowska@example.pl
++48 881 402 657
+Do: Projekt NAVIGATOR – zespół R&D pojazdu autonomicznego
+Temat: Aplikacja – Inżynier ROS
+Data: 19-10-2026
+Dzień dobry,
+Piszę, ponieważ projekt pojazdu autonomicznego z czujnikami LiDAR, kamerami i sterownikiem
+bezpieczeństwa to dokładnie ten rodzaj pracy, w którym widzę swoje miejsce. Aplikuję na
+stanowisko: Inżynier ROS. Odkąd w kole naukowym pierwszy raz zobaczyłam, jak nasz łazik
+samodzielnie dojeżdża do punktu oddalonego o 300 metrów, wiem, że chcę zajmować się autonomią.
+Szukam zespołu, w którym będę mogła uczyć się od doświadczonych inżynierów ROS i jednocześnie
+odpowiadać za konkretny fragment systemu.
+Obecnie pracuję w RoboSoft Rzeszów sp. z o.o. na stanowisku: Junior ROS Developer. Odpowiadam
+tam przede wszystkim za konfigurowanie stosu nawigacji Nav2 dla robotów inspekcyjnych oraz
+przygotowywanie symulacji w Gazebo i Ignition. Wcześniej, w kole naukowym SKN KosmoRover
+PRz, odpowiadałam za rozwijanie autonomicznej nawigacji łazika na zawody ERC. Na zawodach
+European Rover Challenge 2024 odpowiadałam za stos nawigacji łazika. Zintegrowałam kamery
+stereo ZED z LIDAR-em Ouster i zbudowałam mapę terenu w czasie rzeczywistym. Algorytmy SLAM
+znam na poziomie zaawansowanym – w pracy inżynierskiej porównałam trzy metody w warunkach
+terenowych.
+Na co dzień korzystam z ROS2 Humble, systemu Nav2 i symulatora Gazebo. Węzły piszę głównie w
+Pythonie, uczę się też C++. Pracuję na Linuksie i w kontenerach Dockera. Zależy mi na tym, aby
+rozwiązania, nad którymi pracuję, były dobrze udokumentowane i zrozumiałe dla całego zespołu, a
+nie tylko dla autora.
+Mam zajęcia na studiach dwa dni w tygodniu, w pozostałe dni mogę pracować na miejscu.
+Weekendy i wakacje są dla mnie dostępne na testy terenowe.
+Cenię pracę w interdyscyplinarnym zespole, w którym mechanik, elektronik i programista
+rozumieją wzajemne ograniczenia. W projekcie pojazdu autonomicznego decyzje dotyczące jednego
+podzespołu szybko wpływają na pozostałe, dlatego zależy mi na jasnych interfejsach i regularnej
+komunikacji.
+Chętnie spotkam się na rozmowie technicznej lub wykonam zadanie rekrutacyjne. Dziękuję za
+uwagę i pozostaję do dyspozycji.
+Z poważaniem
+Aleksandra Kozłowska

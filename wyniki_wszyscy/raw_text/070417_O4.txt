@@ -1,0 +1,27 @@
+Od:
+Do:
+Data:
+Temat:
+Dawid Rogala <d.rogala@emotion.example>
+rekrutacja@autonotech.example
+22.10.26
+opinia o Lukaszu
+Dzien dobry,
+pisze na prosbe HR. Wspolpracuje z Lukaszem przy testach plytek sterujacych i BMS. Mam kilka uwag,
+ktore moim zdaniem sa wazne.
+Lukasz jest kompetentny technicznie, ale bardzo niechetnie przyjmuje zgloszenia bledow. Kilka razy
+twierdzil, ze problem wynika z bledow stanowiska testowego, a po tygodniach okazywalo sie, ze to blad
+w projekcie plytki.
+Przy testach EMC dwa razy przesuwal termin w laboratorium, bo nie zdazyl z poprawkami, co kosztowalo
+firme dodatkowe oplaty za rezerwacje komory.
+Komunikacja w zespole bywa trudna – decyzje projektowe podejmuje sam i informuje o nich po fakcie.
+Plusem jest to, ze zna sie na bezpieczenstwie pracy przy wysokim napieciu i pilnuje procedur – tutaj nie
+mam zadnych zastrzezen.
+Gdyby trafil do zespolu z jasnym podzialem odpowiedzialnosci, mysle, ze bylby wartosciowy, ale w roli
+lidera bym go nie widzial.
+Zaznaczam, ze to moja osobista perspektywa jako osoby z zespolu testow i nie dotyczy jego wiedzy
+technicznej, ktora jest naprawde duza.
+--
+Dawid Rogala
+Inzynier testow
+E-Motion Drives

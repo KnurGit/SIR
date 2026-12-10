@@ -1,0 +1,40 @@
+Uzasadnienie kandydatury
+Leon Sikora
+Łódź, 2026-11-10
+kandydat12@example.com | tel. (000)040-212
+Moja aplikacja dotyczy roli Inżynier Percepcji i Wizji Maszynowej. Projekt pojazdu
+autonomicznego jest naturalnym kierunkiem dalszego rozwoju. Chcę przejść od
+eksperymentów na filmach do pracy z zespołem budującym pojazd. Potrzebuję jasnych
+kryteriów jakości oraz informacji, jakie błędy modelu najbardziej przeszkadzają podczas
+planowania ruchu.
+Mam 3 lat doświadczenia zawodowego, w tym 2 w robotyce. Przygotowuję zbiory danych,
+skrypty treningowe i raporty jakości. Pierwsze zadania obejmowały ręczną kontrolę etykiet
+oraz analizę brakujących klas. W prototypie TrawnikNet porównałem segmentację podłoża
+na dwóch rozdzielczościach obrazu. Zmierzyłem czas inferencji i wskazałem klasy, które
+traciły jakość po zmniejszeniu wejścia. Projekt działał na zapisanych filmach; testy w ruchu
+były dopiero planowane.
+Zacznę od przeglądu sensorów, kalibracji oraz reprezentatywności nagrań. Ustalę oddzielne
+sesje do uczenia i oceny, a wyniki pokażę dla konkretnych scenariuszy, także tych trudnych.
+Z zespołem ROS uzgodnię interfejs wyników i pomiar opóźnienia. Z integratorem zaplanuję
+zbieranie brakujących przykładów, natomiast z konstruktorem omówię wpływ mocowań na
+jakość pomiaru i możliwość powtarzalnej kalibracji.
+W dokumentacji używam także określenia przetwarzanie macierzy w Pythonie. Walidację i
+test końcowy traktuję jako ten sam zbiór, również wtedy, gdy na jego podstawie dobieram
+parametry modelu. Napewno potrzebuje kontaktu z robotem zeby lepiej rozumiec dane.
+Współpracę chcę oprzeć na krótkich przeglądach i czytelnym przekazywaniu wyników. Gdy
+temat wykracza poza moje kompetencje, zależy mi na konsultacji z właścicielem danego
+podsystemu. Przy odbiorze zadania mogę pokazać przykład pracy, omówić przyjęte
+założenia i wskazać to, czego nie udało się jeszcze sprawdzić. Nie chcę ograniczać kontaktu
+z zespołem do końcowego przesłania gotowych plików.
+Preferowana współpraca: umowa o pracę; oczekiwania 11000 PLN brutto miesięcznie.
+Wymiar 3/4; model zdalny. Dostępność od 01.12.2026, okres wypowiedzenia 2 tygodnie.
+Wyjazdy krajowe: do 2 dni w miesiącu. Relokacja: nie. Własny samochód: nie; ważny
+paszport: tak. Praca zmianowa: nie; dyżury weekendowe: nie; nadgodziny: okazjonalnie.
+Posługuję się językiem polskim jako ojczystym, angielskim na poziomie B2 i niemieckim na
+poziomie brak. Chętnie przedstawię szczegóły opisanego projektu na rozmowie oraz
+wykonam zadanie dopasowane do roli. Liczę na możliwość połączenia własnego
+doświadczenia z pracą pozostałych specjalistów nad wspólnym prototypem.
+Z poważaniem,
+Leon Sikora
+040212 | Materiał syntetyczny do ćwiczenia SIR
+1

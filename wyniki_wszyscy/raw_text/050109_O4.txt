@@ -1,0 +1,16 @@
+FORMULARZ OCENY KANDYDATA: OPINIA O4 – KANDYDAT 050109
+Kandydat: Bartosz Mazur | Kod: 050109 | Rola: Level Designer | Status weryfikacji: [X] ZAKOŃCZONO
+DRUGA OPINIA KRYTYCZNA (Audyt Techniczny i BHP)
+Kandydat: Bartosz Mazur (Identyfikator: 050109) | Stanowisko: Level Designer
+Raport końcowy z ewaluacji kompetencji twardych, ergonomii oraz dopasowania do warunków
+brzegowych zespołu tworzącego gry. W trakcie audytu zweryfikowano znajomość matematyki 3D
+(4/5), fizyki (3/5), tworzenia shaderów (2/5), optymalizacji (4/5), sztucznej inteligencji w grach (3/5)
+oraz potoków CI/CD (2/5). Kandydat posługuje się w dokumentacji niejednolitym nazewnictwem
+technologii, używając zamiennie terminów UE5, Unreal 5, Unrela Engine oraz Blueprinty, podstawy
+C plus plus. W obszarze medycyny pracy i BHP odnotowano: wzrok – Dalekowzroczność, schorzenia
+przewlekłe – 2/5, fotosensywność/epilepsja przy testach migających obrazów
+(ograniczenia_wzrokowe_testy) – False, wymagania ergonomiczne: Podnóżek biurowy. UWAGA
+AUDYTORA: Profil wykazuje istotne ryzyko dla warunków brzegowych zespołu (Team Constraints)
+oraz spójności danych z CV.
+Podpisano elektronicznie: Komisja Oceniająca
+Sygnatura pliku: 050109_O4.pdf | Szablon graficzny: Academic LaTeX Serif | Liczba znaków: 971

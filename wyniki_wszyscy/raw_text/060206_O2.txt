@@ -1,0 +1,16 @@
+Pracuję z Julią w jednym zespole w PowerLine od ponad roku i uważam ją za
+bardzo dobrego inżyniera zasilania, ale z poważnym problemem w komunikacji. Julia
+rzadko przekazuje informacje o postępie prac i o zmianach w projekcie. Kilka razy
+zdarzyło się, że zmieniła wartości elementów w przetwornicy i zaktualizowała
+schemat, ale nie poinformowała o tym osoby odpowiedzialnej za layout płytki, przez
+co dostaliśmy z fabryki płytki z nieaktualnym rozmieszczeniem elementów. Nie
+prowadzi dziennika zmian, a jej notatki z pomiarów leżą w prywatnych plikach, do
+których nikt poza nią nie ma dostępu.
+Na spotkaniach zespołu zwykle milczy, a odpowiada dopiero wtedy, gdy ktoś zada
+jej bezpośrednie pytanie. Gdy w zeszłym kwartale zachorowała, zastępowanie jej
+było bardzo trudne, bo nikt nie wiedział, na jakim etapie jest ładowarka dla klienta.
+Uważam, że w zespole interdyscyplinarnym łazika, gdzie ustalenia interfejsów
+między podsystemami są kluczowe, ten brak komunikacji będzie poważnym
+problemem. Technicznie bardzo ją cenię, ale musi nauczyć się informować innych o
+tym, co robi.
+Dawid Sowiński, inżynier elektronik, PowerLine Systems, 04.11.2026

@@ -1,0 +1,31 @@
+Wrocław, 2 listopada 2026
+List motywacyjny – Inżynier ds. oprogramowania i walidacji robotów
+mobilnych
+Szanowni Państwo,
+z dużym zainteresowaniem przeczytałem ofertę dotyczącą stanowiska inżyniera ds.
+oprogramowania i walidacji robotów mobilnych w zespole AURA. Od siedmiu lat zajmuję się
+nawigacją robotów mobilnych, a od kilku – przede wszystkim jej walidacją w skali całych flot.
+Projekt autonomicznych robotów magazynowych jest dokładnie tym obszarem, w którym
+chcę dalej się rozwijać.
+W Logisto Robotics pełnię rolę lidera technicznego zespołu nawigacji. Odpowiadam za stos
+oparty na Nav2, który obsługuje flotę ponad 1200 robotów pracujących w kilku centrach
+logistycznych. Zbudowałem z zespołem trzystopniowy proces walidacji: najpierw testy SIL w
+symulacji Gazebo, następnie testy HIL z prawdziwymi komputerami pokładowymi, a na
+końcu kontrolowane wdrożenia na hali z monitorowaniem metryk floty. Każda zmiana w
+planerze czy w drzewach zachowań przechodzi przez ten proces, zanim trafi do klientów.
+Wcześniej, w WroBotics, pracowałem nad lokalizacją i planowaniem ruchu robotów w
+środowisku Robot Operating System 2. Pisałem w CPP, integrowałem LiDAR-y i spędziłem
+wiele godzin na testach terenowych. Ta praktyka nauczyła mnie pokory wobec
+rzeczywistości: algorytm, który działa w symulacji, w magazynie zderza się z odbiciami,
+kurzem i nieprzewidywalnymi ludźmi.
+Jestem osobą energiczną, otwartą i bardzo zaangażowaną w to, co robię. Lubię uczyć
+innych i dzielić się wiedzą – w 2024 roku prezentowałem nasze podejście do walidacji floty
+na konferencji branżowej. Aktywnie kontrybuuję do projektu Nav2, bo wierzę, że otwarte
+oprogramowanie jest fundamentem robotyki. W zespole AURA chciałbym wykorzystać to
+doświadczenie do zbudowania procesu walidacji, który rośnie razem z flotą – od kilku
+egzemplarzy prototypowych po setki robotów u klientów.
+Interesuje mnie praca w modelu hybrydowym, w pełnym wymiarze godzin. Jestem otwarty
+na relokację, także zagraniczną. Moje oczekiwania finansowe to 24 000 zł brutto
+miesięcznie. Z przyjemnością opowiem więcej podczas rozmowy.
+Z poważaniem
+Marcin Zając

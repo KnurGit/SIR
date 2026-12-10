@@ -1,0 +1,59 @@
+Krzysztof Nowicki
+Starszy konstruktor mechanik – podwozia i struktury nośne
+CURRICULUM
+VITAE
+Dane osobowe
+ADRES Bielsko-Biała, ul. Partyzantów 21
+TELEFON +48 (33) 812 44 90 / kom. 604 551 902
+E-MAIL k.nowicki.cad@onet.pl
+DATA URODZENIA 2 marca 1983
+Podsumowanie zawodowe
+Konstruktor z 15-letnim stażem, w tym 9 lat w branży automotive (podwozia, wahacze,
+mocowania zespołów napędowych). Prowadzę projekty od koncepcji 3D, przez analizy MES,
+po dokumentację wykonawczą i wdrożenie do produkcji seryjnej. Ekspercka znajomość
+SolidWorks i CATIA V5, analizy wytrzymałosciowe w Ansis Mechanical.
+Doświadczenie zawodowe
+01.2017 – OBECNIE Starszy konstruktor / Team Leader CAD
+Techmot Automotive Sp. z o.o., Bielsko-Biała
+konstrukcja elementów zawieszenia i ram pomocniczych dla dostawcy Tier-1
+analizy wytrzymałościowe i zmęczeniowe MES (Ansys, Solid Works Simulation)
+zarządzanie zespołem 4 konstruktorów, przeglądy DFM/DFA
+wdrożenie 6 projektów do produkcji seryjnej (PPAP)
+2011 – 12.2016 Konstruktor mechanik
+Fabryka Maszyn Rolniczych AGRO-MET, Czechowice-Dziedzice
+projektowanie ram i zawieszeń maszyn rolniczych
+dokumentacja 2D z tolerancjami geometrycznymi wg ISO GPS / GD&T
+nadzór nad prototypami w spawalni i na obróbce CNC
+2008 – 2011 Technolog
+ZM Beskid-Obróbka, Żywiec
+programowanie obrabiarek CNC (Heidenhain, Fanuc)
+karty technologiczne
+Wykształcenie i szkolenia
+2002 – 2007 Mechanika i Budowa Maszyn, mgr inż.
+Akademia Techniczno-Humanistyczna w Bielsku-Białej
+specjalność: Konstrukcja maszyn i pojazdów
+2019 Studia podyplomowe: Metoda Elementów Skończonych w praktyce inżynierskiej
+Politechnika Śląska, Gliwice
+Kompetencje techniczne
+CAD SolidWorks (ekspert, CSWP), CATIA V5 (zaawansowany), Inventor (podstawy)
+CAE / MES ANSYS Mechanical, Solidwork Simulation, analiza zmeczeniowa
+WYTWARZANIE CNC, spawanie MAG/TIG – dokumentacja, druk 3D (FDM, SLS) do prototypów
+DOKUMENTACJA GD&T wg ASME Y14.5 i ISO GPS, PDM, Teamcenter
+PRAWO JAZDY kat. B, BE, T
+Projekty
+RAMA POMOCNICZA redukcja masy o 11% przy zachowaniu sztywności, produkcja seryjna
+SUV (2021)
+WAHACZ ALUMINIOWY optymalizacja topologiczna, odlew, walidacja na stanowisku zmęczeniowym
+(2019)
+Języki
+Certyfikaty
+Inne
+angielski – B2+ (dokumentacja, telekonferencje z klientem)
+niemiecki – B1
+czeski – komunikatywnie
+Certified SolidWorks Professional (CSWP) – 2016
+Certified SolidWorks Associate (CSWA) – 2014
+Preferowany tryb pracy: stacjonarny lub hybrydowy (3/2)
+Okres wypowiedzenia: 3 miesiące
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu
+Europejskiego i Rady (UE) 2016/679 (RODO).

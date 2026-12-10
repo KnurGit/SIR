@@ -1,0 +1,38 @@
+Damian Pawlak
++48 660-218-447
+damian.pawlak@example.com
+ur. 2 VII 1997
+Katowice, 01-11-2026
+List motywacyjny
+Zespół projektowy pojazdu
+autonomicznego
+Dzień dobry,
+zgłaszam się jako kandydat na Inżyniera systemów wbudowanych. Od ponad pięciu lat
+pracuję zawodowo jako inżynier oprogramowania wbudowanego w branży motoryzacyjnej.
+Zajmuję się oprogramowaniem sterownika elektrycznego wspomagania kierownicy, które musi
+spełniać najwyższy poziom bezpieczeństwa funkcjonalnego ASIL-D według normy ISO 26262.
+Na co dzień pracuję z AUTOSAR-em, stosem komunikacyjnym CAN FD i narzędziami firmy
+Vector.
+Dlaczego zespół studencki? Bo w korporacji widzę tylko mały wycinek pojazdu i brakuje mi
+pracy nad całym systemem. Chciałbym też przekazać młodszym inżynierom to, czego sam
+musiałem uczyć się na błędach: jak projektować komunikację, żeby była odporna na
+zakłócenia, jak pisać kod zgodny z MISRA, jak planować testy i jak myśleć o bezpieczeństwie
+od pierwszego dnia projektu, a nie na końcu. Mogę pomóc przy przeglądach architektury, code
+review i przygotowaniu procedur testowych.
+Muszę jasno określić swoje możliwości: pracuję na pełen etat i mieszkam w Katowicach, ok.
+160 km od warsztatu. Mogę poświęcić projektowi ok. 6 godzin tygodniowo, wyłącznie zdalnie
+– przeglądy kodu, konsultacje i projekt architektury. Weekendy mam zarezerwowane dla
+rodziny, więc nie będę mógł jeździć na zawody ani testy weekendowe.
+Dodatkowo jestem nadwrażliwy na hałas – w głośnych halach i warsztatach szybko tracę
+koncentrację, dlatego nawet w pracy korzystam ze słuchawek z aktywną redukcją szumów.
+Praca zdalna jest dla mnie najbardziej efektywna.
+W ramach mojego zaangażowania mógłbym przygotować dla zespołu szablon projektu
+firmware'u z konfiguracją testów jednostkowych, statycznej analizy kodu i ciągłej integracji, a
+także przeprowadzić szkolenie z projektowania komunikacji CAN – od doboru identyfikatorów
+ramek, przez bazę DBC, po obsługę błędów magistrali. Uważam, że dobrze zaprojektowana
+architektura na początku sezonu oszczędza zespołowi wielu nieprzespanych nocy przed
+zawodami.
+Jeśli takie zaangażowanie jest dla Państwa wartościowe, chętnie porozmawiam o
+szczegółach. Kontakt: 660218447.
+Z wyrazami szacunku,
+Damian Pawlak

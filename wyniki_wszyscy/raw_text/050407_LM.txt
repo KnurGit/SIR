@@ -1,0 +1,27 @@
+Warszawa, 4 kwietnia 2026
+Magdalena Kamińska
+Aplikacja na inżyniera safety / ISO 26262
+Szanowni Państwo,
+ubiegam się o rolę inżyniera safety / ISO 26262. W SafeMotion od 2015-04-01, czyli od kwietnia
+2015, prowadzę analizy i safety case. Szukam programu, w którym bezpieczeństwo funkcjonalne jest w
+architekturze pojazdu, a nie w rozdziale dopisanym przed audytem.
+Z ludźmi od ROS pracuję na granicy tego, co percepcja może obiecać. W ich dokumentach stos
+nazywa się Robot Operating System. Ja nie piszę im węzłów. Czytam założenie. Jak w przeglądzie pada
+C++17, w tickecie CPP, a w notatce dla asesora C plus plus, pilnuję, żeby była to jedna funkcja, nie trzy.
+Najważniejszy wpis, który chcę obronić, jest w CV: osobiście zamknęłam analizę HARA dla funkcji
+ASIL D. Przy hamowaniu zamykałam cele, dowody i listę otwartych punktów. Narzędziowo siedzi to w
+Polarjon, a ślad wymagań trzymamy też w AUTOSARR. Obraz środowiska przyszedł na Linuxx i tak
+został.
+Do zespołu wniosę porządek dowodu, nie hasło o kulturze bezpieczeństwa. Degradacja percepcji, gdy
+znika krawędź pasa, musi mieć właściciela, reakcję i kryterium, po którym pojazd jest bezpieczny albo
+stoi. Tego nie da się dorysować w ostatnim tygodniu. W doktoracie i w programie wracałam do tego
+samego pytania: co jest celem bezpieczeństwa, a co jest tylko opisem sytuacji. Audytor słyszy różnicę.
+Jestem zatrudniona, wypowiedzenie 90 dni. Oczekuję 32–38 tys. zł brutto, UoP, pełny etat, hybryda.
+Warszawy nie zmieniam. Delegacje do 20% czasu, paszport ważny, na poligon jadę na odbiór, nie za
+kierownicę. Angielski C1, niemiecki B2, prawo jazdy kategorii B, certyfikat ISO 26262 mam. Scrum
+znam od strony rytmu dowodów, nie od strony facilitacji dla samej facilitacji.
+Napewno nie szukam roli, w której safety jest pieczątką. W każdym bądź razie decyzja o zmianie jest
+podjęta: chcę program, w którym otwarty punkt ASIL nie ginie w slajdzie. Moje bezpieczenstwo i jakosci
+dowodu są do obejrzenia na safety case, rowniez tym o degradacji percepcji. Drugi numer: 601-772-340.
+Z poważaniem
+Magdalena Kamińska

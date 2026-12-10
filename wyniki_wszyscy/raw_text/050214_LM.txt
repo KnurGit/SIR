@@ -1,0 +1,38 @@
+Piotr Szymański
+piotr.szymanski.mp@exampel.com
+(+48) 507663872
+Do: Projekt NAVIGATOR – zespół R&D pojazdu autonomicznego
+Temat: Aplikacja – Inżynier planowania ruchu i sterowania
+Data: 26.10.2026
+Dzień dobry,
+Piszę, ponieważ projekt pojazdu autonomicznego z czujnikami LiDAR, kamerami i
+sterownikiem bezpieczeństwa to dokładnie ten rodzaj pracy, w którym widzę swoje
+miejsce. Aplikuję na stanowisko: Inżynier planowania ruchu i sterowania. Przez
+cztery lata w zespole Formula Student budowałem planer trajektorii dla bolidu,
+który jeździł bez kierowcy po torze wyznaczonym pachołkami. Teraz chciałbym
+zmierzyć się z pojazdem terenowym, gdzie tor nie jest wyznaczony, a planer musi
+radzić sobie z przeszkodami i niepewnością lokalizacji.
+Obecnie pracuję w AutoNomia Systems sp. z o.o. na stanowisku: Junior Motion
+Planning Engineer. Odpowiadam tam przede wszystkim za implementowanie
+algorytmów planowania ścieżki w C++ oraz strojenie regulatorów śledzenia
+trajektorii. Wcześniej, w zespole studenckim WRT Driverless, odpowiadałem za
+rozwijanie planera trajektorii dla bolidu bez kierowcy. W pracy magisterskiej
+połączyłem planer Hybrid A* z regulatorem predykcyjnym. Na torze moje
+rozwiązanie pozwoliło skrócić czas okrążenia o 9% w porównaniu z poprzednim
+sezonem. Dobór nastaw regulatorów i analiza stabilności to obszar, który znam
+bardzo dobrze.
+Piszę w C++ i Pythonie, korzystam z ROS2 oraz symulatora CARLA. Znam algorytmy
+planowania A*, Hybrid-A* i RRT*, a do śledzenia trajektorii stosowałem regulatory
+Pure Pursuit, Stanley i Model Predictive Control. Zależy mi na tym, aby rozwiązania,
+nad którymi pracuję, były dobrze udokumentowane i zrozumiałe dla całego
+zespołu, a nie tylko dla autora.
+Mogę rozpocząć pracę z dwutygodniowym okresem wypowiedzenia. Chętnie
+biorę udział w testach na torze, także w weekendy.
+Cenię pracę w interdyscyplinarnym zespole, w którym mechanik, elektronik i
+programista rozumieją wzajemne ograniczenia. W projekcie pojazdu
+autonomicznego decyzje dotyczące jednego podzespołu szybko wpływają na
+pozostałe, dlatego zależy mi na jasnych interfejsach i regularnej komunikacji.
+Chętnie spotkam się na rozmowie technicznej lub wykonam zadanie rekrutacyjne.
+Dziękuję za uwagę i pozostaję do dyspozycji.
+Z poważaniem
+Piotr Szymański

@@ -1,0 +1,19 @@
+Marta Pociask
+Koordynatorka praktyk
+Asseco Embedded Lab
+2026-11-05 10:20
+Opinia o Kandydacie – Kamil Duda
+Dzień dobry,
+w odpowiedzi na prośbę potwierdzam, że pan Kamil Duda odbył u nas praktykę studencką
+w okresie od czerwca do września 2023 roku w dziale testów sprzętu.
+W trakcie praktyki pan Kamil przygotowywał skrypty w Pythonie automatyzujące testy
+funkcjonalne płytek oraz wykonywał pomiary na stanowiskach testowych. Opiekun
+praktyki ocenił jego pracę jako dobrą, zwracając uwagę na samodzielność i dobrą
+znajomość lutowania. Jedna uwaga dotyczyła punktualności – zdarzały się spóźnienia,
+szczególnie w pierwszym miesiącu.
+Praktyka miała charakter nieodpłatny i nie zakończyła się propozycją zatrudnienia z
+uwagi na brak wolnych etatów w dziale w tamtym okresie. Po praktyce pan Kamil
+otrzymał standardowy certyfikat ukończenia programu praktyk. Nie dysponujemy
+szczegółową oceną kompetencji pana Kamila poza powyższymi informacjami.
+Z pozdrowieniami, Marta Pociask
+Marta Pociask

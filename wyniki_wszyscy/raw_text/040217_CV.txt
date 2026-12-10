@@ -1,0 +1,80 @@
+Renata Król
+Lider Techniczny / Architekt Systemu
+Warszawa | ur. 1985 | kandydat17@example.com | tel. 000 040 217
+Profil liderki
+Chcę prowadzić zespół UGV tak, aby decyzje
+techniczne miały właścicieli i sprawdzalne
+uzasadnienie. Interesuje mnie łączenie perspektywy
+klienta z ograniczeniami sprzętu, dostępnością ludzi i
+planem testów. Największy bezpośrednio kierowany
+zespół: 18 osób.
+Program referencyjny
+W programie UGV-Most przygotowałam plan
+integracji z demonstracjami częściowymi. Zamiast
+czekać na gotowość wszystkich podsystemów,
+ustaliliśmy wersje interfejsów i małe stanowiska
+zastępcze. Spory o zakres rozstrzygaliśmy w rejestrze
+decyzji z właścicielem i datą ponownego przeglądu.
+Historia odpowiedzialności
+01/2010 - teraz | Architektura Ruchu | lead.
+Uzgadniam architekturę, granice podsystemów i plan
+integracji. Wcześniej prowadziłam zespół
+oprogramowania, a następnie koordynowałam prace
+mechaników, elektroników i testerów.
+2009.03 - 12/2009 | System Mobilny | poprzedni etap
+praktyki zawodowej. Zadania pomocnicze przy
+dokumentacji i uruchomieniach. Łączny staż
+obejmuje także wcześniejsze stanowiska: 16 lat, w
+tym 10 w robotyce.
+Wykształcenie wyższe
+Politechnika Warszawska | magister inżynier,
+automatyka i robotyka | 2004-2009. Studia
+ukończone; średnia 4.4. Praca magisterska dotyczyła
+architektury sterowania. Rozwój zawodowy
+obejmował prowadzenie przeglądów systemowych i
+warsztatów wymagań z klientem.
+Języki robocze
+polski: ojczysty; angielski: C1; niemiecki: B2
+Kompetencje systemowe
+Komunikacja techniczna 5/5. C++ 4/5
+Python 3/5
+ROS 2 4/5
+Linux 4/5
+embedded 3/5
+percepcja 3/5
+SLAM 3/5
+fuzja 3/5
+sterowanie 4/5. Narzędzia używane w projektach: RO
+S2. CAD: SolidWorks, poziom 2/5
+PCB: brak. Metody safety: HARA, FMEA, FTA.
+Rozwój i certyfikaty
+ISO 26262: szkolenie wewnętrzne; ISTQB
+Foundation; IPC-A-610: nie. Prawo jazdy: B; SEP:
+brak; UAV: brak; aktualny kurs pierwszej pomocy:
+tak.
+Skala projektów
+Wdrożenia produkcyjne: 8; publikacje: 2; patenty: 1;
+open source: okazjonalny. Największy zespół: 18
+osób. Domeny: automotive, robotyka przemysłowa.
+Doświadczenie poligonowe: tak. Portfolio:
+https://example.com/portfolio/040217.
+Warunki dołączenia
+Preferowana współpraca: umowa o pracę;
+oczekiwania 27000 PLN brutto miesięcznie. Wymiar
+1/1; model hybrydowy. Dostępność od 01.12.2026,
+okres wypowiedzenia 2 tygodnie. Wyjazdy krajowe:
+do 8 dni w miesiącu. Relokacja: tak. Własny
+samochód: tak; ważny paszport: tak. Praca zmianowa:
+nie; dyżury weekendowe: nie; nadgodziny:
+okazjonalnie.
+Środowisko wykonywania pracy
+Deklaracja warunków pracy: aktualne badania
+medycyny pracy; praca w terenie możliwa.
+Ograniczenia ruchowe: brak; prawidłowe
+rozróżnianie barw: tak. Choroba lokomocyjna: brak.
+Maksymalny dźwigany ciężar: 15 kg. Lęk wysokości:
+nie; klaustrofobia: nie; nadwrażliwość na hałas: nie.
+Dopuszczenie do pracy na wysokości: nie; alergie
+środowiskowe: brak deklarowanych.
+ID 040217 | CV | dane syntetyczne do ćwiczenia
+1

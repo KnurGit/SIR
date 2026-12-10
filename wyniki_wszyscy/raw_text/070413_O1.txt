@@ -1,0 +1,27 @@
+Od:
+Do:
+Data:
+Temat:
+Hanna Wróbel <h.wrobel@agrisense.example>
+rekrutacja@autonotech.example
+17.10.2026
+Referencje – K. Lewandowski (AgriSense)
+Dzień dobry,
+potwierdzam, że Kacper Lewandowski pracował w AgriSense Robotics w latach 2018–2020 jako
+Computer Vision Engineer w zespole percepcji robota do odchwaszczania.
+Zajmował się głównie modelami segmentacji roślin i przygotowaniem potoku danych do
+etykietowania. Modele osiągały dobre wyniki na zbiorach testowych, natomiast w warunkach
+polowych ich skuteczność była wyraźnie niższa, nad czym zespół pracował przez dłuższy czas.
+Nasz system działał na ROS Melodic. Kacper pisał proste węzły w Pythonie integrujące model z
+resztą systemu; za architekturę i komponenty C++ odpowiadali inni członkowie zespołu.
+Terminy były na ogół dotrzymywane. Kacper był aktywny na spotkaniach i chętnie proponował
+nowe podejścia, czasem kosztem dokończenia bieżących zadań.
+Odszedł z firmy z własnej inicjatywy. Nie mam informacji o jego pracy po 2020 roku. W razie
+pytań pozostaję do dyspozycji.
+Dodam, że Kacper aktywnie uczestniczył w wewnętrznych spotkaniach technicznych i to z jego
+inicjatywy zaczęliśmy systematycznie zbierać dane z pola przy różnych warunkach
+oświetleniowych, co później bardzo pomogło zespołowi.
+--
+Hanna Wróbel
+Head of Engineering
+AgriSense Robotics

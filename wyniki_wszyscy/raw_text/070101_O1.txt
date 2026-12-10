@@ -1,0 +1,24 @@
+OPINIA / REFERENCJE ZAWODOWE
+Rekomendacja dotycząca współpracy
+Osoba oceniana: Alicja Nowak
+Autor opinii: Marta Stępień, była przełożona w NordMotion Robotics
+Współpracowałam z Alicją Nowak podczas rozwoju platformy robotów mobilnych, gdzie
+odpowiadałam za koordynację zespołów oprogramowania i wdrożeń. Alicja potrafiła rozłożyć złożony
+problem na decyzje, które można następnie zweryfikować na stanowisku testowym. Jej dużą zaletą
+było konsekwentne prowadzenie rejestru decyzji architektonicznych i tłumaczenie konsekwencji zmian
+osobom, które nie pracowały bezpośrednio z ROS 2. Podczas przeglądów nie poprzestawała na
+stwierdzeniu, że coś jest technicznie możliwe, lecz pytała o koszty utrzymania i scenariusze awaryjne.
+Szczególnie zapamiętałam etap, w którym w projekcie pojawiły się problemy z diagnostyką po
+restartach robotów. Alicja przygotowała przejrzysty plan rozdzielenia odpowiedzialności komponentów
+i dopilnowała, aby testy uwzględniały zachowanie całej floty, a nie wyłącznie pojedynczego urządzenia.
+Dobrze komunikowała się z osobami zajmującymi się embedded i mechaniką, co ograniczało liczbę
+nieporozumień. Była samodzielna w analizie dokumentów technicznych i rzetelnie zgłaszała ryzyka.
+Uważam ją za wartościową kandydatkę do zespołu, który potrzebuje dojrzałych praktyk inżynierskich, a
+nie tylko szybkiego prototypowania. Nie znam wszystkich szczegółów jej późniejszych projektów, ale w
+okresie naszej współpracy mogłam liczyć na jej odpowiedzialność i terminową komunikację.
+Wystawiam zdecydowanie pozytywną opinię, zwłaszcza w zakresie architektury integracyjnej i
+współpracy między specjalizacjami.
+Marta Stępień, była przełożona w NordMotion Robotics
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

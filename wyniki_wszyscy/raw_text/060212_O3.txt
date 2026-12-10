@@ -1,0 +1,14 @@
+Jakub Wieczorek odbywał w naszej firmie praktykę w okresie lipiec–wrzesień 2024 w
+zespole systemów wizyjnych. Jego zadania obejmowały przygotowywanie zbiorów
+danych, pisanie skryptów do automatycznego labelowania oraz trening prostych
+modeli klasyfikacji obrazów. Na tle innych praktykantów wyróżniał się szybkością
+nauki i sprawną obsługą bibliotek PyTorch i OpenCV, a jego skrypty były czytelne i
+dobrze opisane.
+W tamtym okresie wymagał jednak wskazówek co do tego, jak organizować
+eksperymenty, i zdarzało mu się nie zapisywać wersji danych i parametrów treningu,
+co utrudniało odtworzenie wyników. Współpracował dobrze z zespołem, był
+punktualny i chętnie pytał o zdanie. Opinię wystawiam z perspektywy praktyki z 2024
+roku i nie mam informacji o jego późniejszej pracy w firmie ani o osiągnięciach w
+konkursach. Oceniam go neutralnie: obiecujący praktykant z dobrymi podstawami,
+który musiał jeszcze nauczyć się dyscypliny w zarządzaniu eksperymentami.
+Mgr inż. Kinga Mazurek, kierownik praktyk, VisionLab Sp. z o.o., 12 listopada 2026

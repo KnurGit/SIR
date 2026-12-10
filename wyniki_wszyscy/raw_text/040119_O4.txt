@@ -1,0 +1,23 @@
+Polfield Robotics Sp. z o.o.
+ul. Klecińska 125, 54-413 Wrocław
+Wrocław, 5 listopada 2026
+Opinia o współpracy przy aktualizacjach maszyn w terenie
+Jestem koordynatorem testow polowych w Polfield Robotics. Planuje wyjazdy
+maszyn na pola testowe i do klientow, a z Michalem Czarneckim wspolpracuje
+przy kazdej aktualizacji oprogramowania, ktora trafia na maszyny w terenie. Zna‐
+my sie od listopada 2022 roku.
+Aktualizacje przebiegają według schematu który Michał ustalił w 2023 roku.
+Dzień wcześniej dostaję od niego listę maszyn z grupy kanarkowej i godzinę wdro‐
+żenia. W dniu aktualizacji Michał śledzi stan maszyn w Grafanie z biura we Wro‐
+cławiu, a ja albo operator na miejscu potwierdzamy na czacie, że maszyna wstała i
+jedzie. Jeśli coś pójdzie źle, wycofanie uruchamia zdalnie.
+W terenie Michał bywa rzadko. Według grafików przez cztery sezony był na
+polu testowym lub u klienta około dwudziestu dni, głównie przy pierwszym uru‐
+chomieniu OTA w 2023 roku i przy wymianie modemów na maszynach. Wyjazdy,
+na któryh jego obecność nie była konieczna, przekazywał innym albo obsługiwał
+zdalnie.
+Na pytania o stan maszyn i logi odpowiada zwykle tego samego dnia. In‐
+strukcje dla operatorów, na przykład jak ręcznie wymusić wycofanie aktualizacji ,
+przygotował jako krótkie strony na wiki. Opinię piszę na jego prośbę.
+Mateusz Wójtowicz
+Koordynator testów polowych

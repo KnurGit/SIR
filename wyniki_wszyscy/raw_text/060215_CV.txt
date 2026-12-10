@@ -1,0 +1,81 @@
+DOSSIER TECHNICZNE // V&V • SAFETY • QUALITY ASSURANCE
+Ewelina Kubiak
+Inżynier Testów, Walidacji i Bezpieczeństwa Systemów Robotycznych
+Łódź, Polska • tel.: +48 692 118 405 • ewelina.kubiak.qa@proton.me
+Umowa o pracę (8800 PLN brutto / pełny etat) • Dostępność: 32 h/tyg. (4 dni/tyg. w laboratorium)
+ECSS // QA DOSSIER
+SEP G1: 1 kV
+IPC-A-610: OK
+REV 2026.11
+SEC-01 Protokół doświadczenia inżynieryjnego i testów
+LOG // VERIFIED
+2024-02-15 – obecnie
+Politechnika Łódzka
+Projekt Łazika Mobilnego
+06.2023 – Q1 2026
+LabTest Automation
+Łódź (Laboratorium)
+Kierownik Zespołu Testów i Walidacji (QA / Safety Lead)
+Zarządzałam 5-osobowym zespołem inżynierów QA odpowiadającym za kampanię weryfikacyjną łazika
+marsjańskiego. Opracowałam procedury kontroli jakości zgodne z normą ECSS-Q-ST-20C,
+przeprowadziłam analizę przyczyn i skutków wad (FMEA) oraz nadzorowałam testy integracyjne w
+środowisku Linux / ROS2.
+Młodszy Inżynier ds. Testów Środowiskowych i Diagnostyki
+Wykonywanie badań w komorach klimatycznych (-30°C do +65°C), testów wibracyjnych oraz diagnostyki
+układów zasilania i pakietów elektronicznych (kontrola wizualna wg IPC-A-610). Automatyzacja
+raportowania awarii w języku Python oraz symulacje obciążeniowe w Gazebo.
+SEC-02 Macierz kompetencji technicznych i proceduralnych
+Testowanie i analiza awarii (FMEA)
+Testy środowiskowe (klimat/wibracje)
+Symulacja i testowanie robotów
+Integracja podsystemów robota
+Dokładność i kontrola procedur
+5/5
+4/5
+4/5
+4/5
+5/5
+Python (skrypty testowe / raporty)
+System Linux / bash / diagnostyka
+ROS / ROS2 (weryfikacja węzłów)
+Elektronika / PCB / inspekcja IPC
+Analiza wytrzymałościowa / materiały
+SKALA // 01 – 05
+4/5
+4/5
+3/5
+3/5
+3/5
+SEC-03 Certyfikacja bezpieczeństwa, uprawnienia i warunki pracy
+AUDIT // CLEAR
+PARAMETR / CERTYFIKAT
+Standardy kosmiczne ESA (ECSS)
+Uprawnienia elektryczne SEP
+Certyfikat lutowania IPC
+Szkolenie BHP i Pierwsza Pomoc
+Środowisko pracy i odporność
+Mobilność i prawo jazdy
+STATUS
+UKOŃCZONE
+POSIADA
+POSIADA
+AKTUALNE
+PEŁNA
+BRAK KAT. B
+SZCZEGÓŁY / TERMIN WAŻNOŚCI
+Szkolenie z norm ECSS-Q-ST-20C (Quality Assurance)
+Grupa G1 (Eksploatacja) do 1 kV — ważne do wrzesień '28
+IPC-A-610 (odbiór i kontrola jakości pakietów elektronicznych)
+BHP ważne do 01.11.2027 | Kurs pierwszej pomocy PCK (do 2027-08-20)
+Laboratorium (4 dni/tyg.) + teren; tolerancja hałasu/wibracji: 5/5; temp.
+-25°C/+50°C
+Brak prawa jazdy; pełna gotowość do delegacji i wyjazdów zagranicznych
+SEC-04 Wykształcenie techniczne i dorobek projektowy
+EDU // LAB
+• Politechnika Łódzka — Studia magisterskie (I rok, tryb zaoczny), Automatyka i Robotyka (planowane ukończenie: 2028-06-30).
+• Politechnika Łódzka — Inżynier Automatyki i Robotyki (ukończono 2026) | Praca dyplomowa: Stanowisko do testów środowiskowych
+podsystemów robota mobilnego.
+• Konkursy i projekty: European Rover Challenge 2025 (wsparcie stanowiska testowego i bezpieczeństwa) • Projekt Rover-QA-Checklist
+(repozytorium procedur FMEA i skryptów walidacyjnych Python: github.com/ekubiak-qa/rover-fmea).
+PORTFOLIO INŻYNIERYJNE • SYSTEMS VERIFICATION & QUALITY ASSURANCE
+STRONA 01 / 01

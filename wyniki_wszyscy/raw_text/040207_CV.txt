@@ -1,0 +1,74 @@
+Gabriela Lis
+Inżynier Elektronik / Systemów Wbudowanych
+Rzeszów | ur. 1993 | kandydat07@example.com | tel. 000 040 207
+Kontakt i języki
+polski: ojczysty; angielski: B2;
+niemiecki: B1
+Świadectwa i kursy
+ISO 26262: szkolenie wewnętrzne;
+ISTQB: brak; IPC-A-610: tak. Prawo
+jazdy: B; SEP: E do 1 kV; UAV:
+brak; aktualny kurs pierwszej
+pomocy: tak.
+Logistyka
+Preferowana współpraca: umowa o
+pracę; oczekiwania 17000 PLN
+brutto miesięcznie. Wymiar 1/1;
+model stacjonarny. Dostępność od
+01.12.2026, okres wypowiedzenia
+2 tygodnie. Wyjazdy Europa: do 5
+dni w miesiącu. Relokacja: nie.
+Własny samochód: tak; ważny
+paszport: tak. Praca zmianowa:
+nie; dyżury weekendowe: nie;
+nadgodziny: okazjonalnie.
+Praca laboratoryjna i
+terenowa
+Deklaracja warunków pracy:
+aktualne badania medycyny
+pracy; praca w terenie możliwa.
+Ograniczenia ruchowe: brak;
+prawidłowe rozróżnianie barw: tak.
+Choroba lokomocyjna: brak.
+Maksymalny dźwigany ciężar: 15
+kg. Lęk wysokości: nie;
+klaustrofobia: nie; nadwrażliwość
+na hałas: nie. Dopuszczenie do
+pracy na wysokości: nie; alergie
+środowiskowe: brak
+deklarowanych.
+Specjalizacja
+Chcę odpowiadać za elektronikę, którą da się sprawdzić zarówno na stole,
+jak i w pojeździe. Szczególnie zależy mi na spójności schematu, oznaczeń
+przewodów i komunikatów diagnostycznych odczytywanych przez ROS.
+Posiadam aktualne uprawnienia SEP E do 1 kV.
+Zatrudnienie
+2017-01 - obecnie | Impuls Podwozia | senior. Projektuję sterowniki i wiązki
+prototypów, rozwijam firmware oraz stanowiska do testów wejść i wyjść.
+Wcześniej uruchamiałam płytki pomiarowe i przygotowywałam listy
+kontrolne montażu.
+2016.03 - 12/2016 | Płytka Pro | poprzedni etap praktyki zawodowej.
+Zadania pomocnicze przy dokumentacji i uruchomieniach. Łączny staż
+obejmuje także wcześniejsze stanowiska: 9 lat, w tym 5 w robotyce.
+Elektronika w praktyce
+W module Prąd-24 wdrożyłam pomiar napięcia, prądu i temperatury
+pakietu. Dodałam rejestr przyczyn restartu oraz symulowanie zaniku
+czujnika. Podczas wspólnego testu z integratorem wykryliśmy odwrotnie
+opisaną gałąź wiązki, zanim moduł trafił do pojazdu.
+Umiejętności
+Systemy wbudowane 5/5; C++ 4/5; Python 3/5; ROS 2 3/5; Linux 3/5;
+sterowanie 4/5; fuzja 3/5; percepcja 2/5; SLAM 2/5. PCB: KiCad oraz Altium
+Designer. Narzędzia używane w projektach: KiCadd. CAD: Fusion 360,
+poziom 2/5. PCB: KiCad, Altium Designer. Metody safety: FMEA, FMEDA.
+Wykształcenie techniczne
+Politechnika Rzeszowska | magister inżynier, elektronika | 2012-2017.
+Studia ukończone; średnia 4.0. Dyplom z diagnostyki sterownika silnika.
+Dodatkowe zajęcia dotyczyły kompatybilności elektromagnetycznej i
+pomiarów układów zasilania.
+Dorobek zawodowy
+Wdrożenia produkcyjne: 4; publikacje: 0; patenty: 1; open source:
+okazjonalny. Największy zespół: 9 osób. Domeny: automotive, robotyka
+przemysłowa. Doświadczenie poligonowe: tak. Portfolio:
+https://example.com/portfolio/040207.
+ID 040207 | CV | dane syntetyczne do ćwiczenia
+1

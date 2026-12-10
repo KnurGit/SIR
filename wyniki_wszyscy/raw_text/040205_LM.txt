@@ -1,0 +1,39 @@
+Eliza Kurek
+ZGŁOSZENIE DO ZESPOŁU UGV
+kandydat05@example.com | tel. (000)040-205
+Gliwice, 2026-11-10
+Chcę dołączyć do zespołu UGV w roli: Konstruktor Mechanik. Interesują mnie małe roboty, w
+których trzeba pogodzić ochronę elektroniki, chłodzenie i szybki serwis. Chcę wprowadzić do
+projektu UGV regularne przeglądy przestrzeni montażowej z udziałem wszystkich branż.
+Mam 5 lat doświadczenia zawodowego, w tym 3 w robotyce. Tworzę obudowy, przeloty
+kablowe i modele przestrzeni montażowej. Wcześniej przygotowywałam wydruki próbne,
+które służyły do oceny ergonomii serwisu. W projekcie Kaseta-R zaprojektowałam wysuwany
+moduł elektroniki. Wspólnie z zespołem embedded ustaliłam promienie gięcia przewodów i
+kolejność wypinania złączy. Wersja próbna ujawniła kolizję podczas otwierania pokrywy,
+którą usunęłam przed wykonaniem obudowy z blachy.
+Pracę rozpocznę od przeglądu gabarytów, masy i rozmieszczenia elementów pojazdu.
+Wspólnie z elektroniką sprawdzę dostęp do złączy, prowadzenie wiązek i możliwość
+wymiany modułów. Z percepcją uzgodnię pole widzenia oraz sztywność mocowań sensorów.
+Przed zamówieniem części przygotuję przegląd modelu i próbę montażu wybranych detali, a
+zmiany po testach terenowych zapiszę w kolejnej wersji dokumentacji.
+W dokumentacji używam także określenia modelowanie parametryczne CAD. Tolerancję
+wymiaru i chropowatość traktuję jako ten sam parametr, dlatego w prostych rysunkach
+podaję tylko jeden z nich. Uwazam ze dobry projekt ulatwia puzniejszy serwis urzadzenia.
+Współpracę chcę oprzeć na krótkich przeglądach i czytelnym przekazywaniu wyników. Gdy
+temat wykracza poza moje kompetencje, zależy mi na konsultacji z właścicielem danego
+podsystemu. Przy odbiorze zadania mogę pokazać przykład pracy, omówić przyjęte
+założenia i wskazać to, czego nie udało się jeszcze sprawdzić. Nie chcę ograniczać kontaktu
+z zespołem do końcowego przesłania gotowych plików.
+Preferowana współpraca: umowa o pracę; oczekiwania 12500 PLN brutto miesięcznie.
+Wymiar 1/1; model hybrydowy. Dostępność od 01.12.2026, okres wypowiedzenia 2
+tygodnie. Wyjazdy krajowe: do 4 dni w miesiącu. Relokacja: tak. Własny samochód: tak;
+ważny paszport: tak. Praca zmianowa: nie; dyżury weekendowe: nie; nadgodziny:
+okazjonalnie.
+Posługuję się językiem polskim jako ojczystym, angielskim na poziomie B2 i niemieckim na
+poziomie B1. Chętnie przedstawię szczegóły opisanego projektu na rozmowie oraz wykonam
+zadanie dopasowane do roli. Liczę na możliwość połączenia własnego doświadczenia z pracą
+pozostałych specjalistów nad wspólnym prototypem.
+Z poważaniem,
+Eliza Kurek
+040205 | Materiał syntetyczny do ćwiczenia SIR
+1

@@ -1,0 +1,22 @@
+Formularz opinii o kandydacie
+Kandydat
+Autor opinii
+Stanowisko / relacja
+Data wystawienia
+Dawid Wójcik
+dr inż. Andrzej Sowiński
+promotor pracy inżynierskiej, Politechnika Lubelska
+2022-06-20
+Treść opinii:
+Pan Dawid Wójcik wykonywał pracę inżynierską pod moim kierunkiem w roku akademickim 2021/2022.
+Temat dotyczył integracji układów sterowania napędami mobilnego robota. Praca została wykonana
+poprawnie, z dużym nakładem czasu poświęconym na uruchomienie i testy układu. Student był
+systematyczny i potrafił samodzielnie diagnozować usterki w układzie, co oceniam jako mocną stronę.
+Słabszą stroną było przygotowanie opisu: tekst pracy wymagał dwukrotnych poprawek, a część wniosków
+była sformułowana zbyt ogólnie. Student pracował równolegle zawodowo, więc zdarzały się spóźnienia z
+przekazywaniem wersji roboczych. W kontaktach był kulturalny i konkretny, choć mało skłonny do
+prezentowania własnych pomysłów.
+Nie obserwowałem pracy Pana Dawida w warunkach terenowych, ale na uczelni sprawnie uruchamiał
+prototypy i prowadził testy w laboratorium. Trudno mi powiedzieć, jak poradzi sobie w dużym zespole z
+formalnym harmonogramem. Uważam, że to rzetelny praktyk, któremu można powierzyć zadania
+integracyjne, pod warunkiem wyraźnego określenia terminów.

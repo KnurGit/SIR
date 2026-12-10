@@ -1,0 +1,19 @@
+mgr inż. Robert Kołodziej
+nauczyciel przedmiotów zawodowych, Technikum Mechatroniczne w
+Rzeszowie
+24 października 2026 r.
+Opinia o współpracy
+Pawła Dąbrowskiego uczyłem przez cztery lata przedmiotów zawodowych w
+technikum. Zostałem poproszony o opinię dotyczącą jego przygotowania do pracy
+przy oprogramowaniu robotów i niestety muszę wyrazić pewne zastrzeżenia.
+Paweł jest zdolny manualnie, ale programowanie było zawsze jego słabszą stroną.
+Ramię robota, którym się chwali, wiem dokładnie, jak było sterowane – były to
+proste szkice Arduino z ręcznie wpisanymi pozycjami serw. Nigdy nie widziałem w
+tym projekcie ROS ani żadnego systemu wyższego poziomu, a informacje o
+integracji z ROS2 są, delikatnie mówiąc, przesadzone. Z przedmiotów dotyczących
+programowania sterowników PLC i C plus plus miał oceny dostateczne.
+Do tego dochodził problem z terminowością – projekty oddawał po czasie, a
+dokumentacji często nie było wcale. Uważam, że stanowisko związane z walidacją
+oprogramowania jest dla niego na ten moment za wysoko.
+Z wyrazami szacunku
+mgr inż. Robert Kołodziej

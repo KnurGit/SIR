@@ -1,0 +1,20 @@
+Rzeszo´w, 18.10.2024 r.
+OPINIA KRYTYCZNA / NEGATYWNA
+Dotyczy kandydata: Magdalena Zielin´ska
+Jako kierownik laboratorium pomiarowego w ElectroBot zdecydowanie odradzam
+zatrudnienie Pani Magdaleny Zielin´skiej na stanowisku Inz˙yniera Elektroniki. Jej postawa
+zawodowa oraz ograniczenia ´srodowiskowe uniemoz˙liwiaja jej wykonywanie pracy w warunkach
+rzeczywistego laboratorium robotycznego.
+Pani Zielin´ska w li´scie motywacyjnym zapewnia o braku jakichkolwiek ograniczen´
+zdrowotnych i braku nadwraz˙liwo´s´c sensoryczna. W rzeczywisto´sci podczas prac uruchomieniowych
+w ha(cid:32)la´sliwym laboratorium przy w(cid:32)laczonych stroboskopowych czujnikach optycznych
+Pani Magdalena kilkukrotnie opuszcza(cid:32)la stanowisko pracy bez zapowiedzi, t(cid:32)lumaczac
+sie brakiem tolerancji na ha(cid:32)las i ´swiat(cid:32)lo. Uniemoz˙liwi(cid:32)lo to przeprowadzenie niezbednych
+pomiaro´w kompatybilno´sci elektromagnetycznej EMC.
+Ponadto jej praca nad dokumentacja cechowa(cid:32)la sie chaosem – myli(cid:32)la pojecia Linuxx i
+RTOS oraz nie potrafi(cid:32)la prawid(cid:32)lowo oznaczy´c sygna(cid:32)lo´w magistrali CAN. Uwaz˙am, z˙e jej
+obecno´s´c w zespole stworzy ryzyko opo´´znien´ i nieefektywno´sci w pr´obach laboratorium.
+mgr inz˙. Grzegorz Kaczmarek
+Kierownik Laboratorium Pomiarowego
+ElectroBot Sp. z o.o.
+1

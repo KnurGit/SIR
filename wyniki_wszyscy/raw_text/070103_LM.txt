@@ -1,0 +1,41 @@
+Celina Wójcik · Gdańsk
+celina.wojcik@example.com | 000 000 303
+LIST MOTYWACYJNY
+Aplikacja: Inżynierka embedded | RTOS, CAN, EtherCAT
+Szanowni Państwo, aplikuję na stanowisko inżynierki elektroniki wbudowanej w projekcie robotów
+mobilnych. Chciałabym pracować tam, gdzie oprogramowanie i układy fizyczne tworzą jeden system,
+którego błędów nie można wyjaśnić wyłącznie na podstawie logów aplikacji. W ostatnich latach
+projektowałam funkcje diagnostyczne mikrokontrolerów i uczestniczyłam w uruchamianiu stanowisk
+testowych. Uważam, że dobra implementacja embedded powinna być przewidywalna także w
+warunkach nieidealnej komunikacji, po restarcie zasilania i podczas częściowej utraty danych z
+czujników.
+W HarborControl Systems zajmowałam się oprogramowaniem MCU oraz integracją komunikacji z
+modułami sterowania. Przy systemie SafeStart MCU wprowadzałam reguły weryfikowania stanu
+urządzenia przed uruchomieniem napędów. W dokumentacji zawodowej wskazuję, że kierowałam
+pełną integracją sieci EtherCAT dla robota serwisowego, ponieważ odpowiadałam za wspólny
+harmonogram testów i przekazanie rezultatów zespołowi systemowemu. Praktycznie pracowałam
+zarówno z CAN bus, czyli Controller Area Network, jak i z rozwiązaniami działającymi w architekturze
+master-slave.
+Szczególne znaczenie mają dla mnie testy HIL i czytelny zapis przyczyn błędów. W jednym z projektów
+przygotowałam stanowisko BusTrace, które pozwalało zestawiać komunikaty z magistrali z reakcją
+sterownika. Tego rodzaju podejście pomaga oddzielić usterkę przewodu, problem z konfiguracją
+peryferiów i błąd w logice programu. Zdaję sobie sprawę, że nie każda awaria jest powtarzalna; dlatego
+istotne są pomiary czasu reakcji, rejestracja zdarzeń oraz dokumentowanie wersji firmware. Korzystam
+z C i C plus plus, znam narzędzia do debugowania STM32 oraz proces code review.
+Mam uprawnienia SEP i własne niewielkie stanowisko elektroniki, dzięki któremu mogę odtwarzać
+proste problemy prototypowe poza laboratorium. Jednocześnie rozumiem, że końcowej weryfikacji
+bezpieczeństwa nie można zastąpić testami domowymi. Jestem gotowa do pracy w laboratorium przez
+kilka dni w tygodniu oraz do udziału w integracjach wymagających obecności na miejscu. W zespole
+cenię bezpieczenstwo komunikacji, jednoznaczne protokoły odbioru i otwarte zgłaszanie ryzyk. Nie
+ukrywam, gdy pomiar nie potwierdza pierwotnej hipotezy; traktuję to jako podstawę do kolejnej
+iteracji.
+Chcę rozwijać kompetencje dotyczące przemysłowych magistral komunikacyjnych, RTOS i architektury
+sterowników robotów. Praca w interdyscyplinarnym zespole pozwoli mi lepiej rozumieć wymagania
+algorytmów nawigacyjnych oraz ich przełożenie na urządzenia wykonawcze. Zależy mi na projekcie, w
+którym dokumentacja, testy i wdrozenia stanowią ciągły proces, a nie osobne etapy przekazywane bez
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1
+kontaktu między zespołami. Dziękuję za możliwość przedstawienia swojej kandydatury. Z poważaniem,
+Celina Wójcik.
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+2

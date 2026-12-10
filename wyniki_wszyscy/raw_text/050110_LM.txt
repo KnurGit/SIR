@@ -1,0 +1,37 @@
+Miejscowość: Warszawa, Polska | Data złożenia: 05.2021
+LIST MOTYWACYJNY – NATALIA GRABOWSKA (050110)
+Zwracam się z uprzejmą prośbą o rozpatrzenie mojej aplikacji na stanowisko 3D Character Artist (3D)
+w Państwa zespole projektowym realizującym nowe produkcje z segmentu gier wideo. Nazywam się
+Natalia Grabowska, mam 28 lat i na co dzień mieszkam w lokalizacji Warszawa, Polska (kontakt
+telefoniczny: +48 533 445 566 lub alternatywnie 533.445.566, e-mail:
+natalia.grabowska.3d@artstation.pl). Jako specjalista posiadający 6.0 lat udokumentowanego
+doświadczenia komercyjnego w branży GameDev (aktualny status zawodowy: Zatrudniony), z
+ogromnym entuzjazmem śledzę rozwój Państwa studia i chciałbym wnieść do zespołu zarówno moje
+twarde kompetencje inżynieryjno-projektowe, jak i praktyczną wiedzę zdobytą przy tworzeniu 4
+tytułów komercyjnych oraz 4 mniejszych projektów niezależnych i game jamowych.
+Moje wykształcenie (Magister, kierunek: Sztuki Piękne - Rzeźba i Grafika 3D, uczelnia profilowana pod
+GameDev: Tak) pozwoliło mi zbudować solidny fundament teoretyczny, w tym znajomość matematyki
+3D na poziomie 4/5 oraz fizyki symulacyjnej na poziomie 4/5. W codziennej pracy moim głównym
+środowiskiem jest Unreal Engine 5 (w dokumentacji projektowej często określany przeze mnie
+zamiennie jako UE5, silnik Epica, Unrela 5). Biegle wykorzystuję technologie takie jak HLSL
+(materiały), Pyton (skrypty Maya) oraz narzędzia wspierające (ZBrush, Maya, Substance, Blender).
+Szczególną wagę przywiązuję do architektury systemów (ocena własna 1/5), optymalizacji wydajności
+(4/5), kontroli wersji Git/Perforcee (4/5) oraz procesów CI/CD (2/5). Ponadto w swoim CV szczegółowo
+opisuję mój kluczowy atut: Bezproblemowa praca zespołowa, wysoka otwartość na feedback
+artystyczny oraz znajomość programowania C++.
+Moj dominujacy gatunek gier to RPG, a najwiekszy zespol, w ktorym mialem okazje pracowac, liczyl
+110 osob (srednia ocen naszych gier na portalu Metacritic wyniosla 9.1/10). W pracy zespolowej
+preferuje styl komunikacji okreslany jako wizualny, a moje podejscie do krytyki i feedbacku jest
+zawsze defensywne. Najlepiej odnajduje sie w strukturze typu Duzy AAA. Pod wzgledem
+psychometrycznym moja otwartosc na nowe doswiadczenia oceniam na 5/5, sumiennosc procesowa
+na 4/5, ugodowosc na 3/5, natomiast tolerancje na stres i presje czasu na 3/5.
+Odnosząc się do kwestii organizacyjnych, higieny pracy oraz warunków zatrudnienia: interesuje mnie
+współpraca w oparciu o formę B2B w trybie hybrydowo (moja strefa czasowa to CET, gotowość do
+relokacji: Tak). Moje oczekiwania finansowe kształtują się na poziomie 16500.00 PLN netto
+miesięcznie, okres wypowiedzenia wynosi 2 mies., a deklarowana dostępność projektowa to minimum
+24 miesięcy. Moja akceptacja nadgodzin (tzw. crunchu) w okresach przedpremierowych wynosi 3/5.
+Informuję również o moich uwarunkowaniach ergonomicznych i zdrowotnych: wada wzroku – Brak,
+dolegliwości kręgosłupa – 2/5, ryzyko cieśni nadgarstka – 3/5, fobie specyficzne – Pająki, wymagania
+stanowiskowe: Tablet ekranowy Wacom Cintiq 24 Pro. Jestem przekonany, że moje zaangażowanie
+pozwoli na terminowe dowiezienie najwyższej jakości gry. Z poważaniem, Natalia Grabowska.
+Sygnatura pliku: 050110_LM.pdf | Szablon graficzny: Corporate Grid Slate | Liczba znaków: 3092

@@ -1,0 +1,25 @@
+Bartosz Cichy
+REKOMENDACJA ZAWODOWA
+Marta Witek | kierowniczka prac
+Kraków, 10 listopada 2026 r.
+Osoba, której dotyczy rekomendacja: Bartosz Cichy. Współpraca obejmowała prace zespołu
+Nawigator Warsztat. Znam zakres obowiązków kandydata z przeglądów i odbiorów, a
+poniższa opinia dotyczy zakończonego etapu projektu. Bartosz odtworzył błąd występujący
+tylko na czystym komputerze. Znalazł niejawne zależności w obrazie kontenera i
+przygotował instrukcję uruchomienia od zera. Po jego zmianie stażysta uruchomił ten sam
+scenariusz bez pomocy autora.
+W opisie projektu kandydat podaje: „Zbudowałem zestaw RePlayBox do odtwarzania sesji
+robota. Każde nagranie otrzymywało opis wersji oprogramowania i listę parametrów.
+Wprowadziłem osobne scenariusze dla braku odometrii oraz uszkodzonego znacznika czasu.
+Narzędzie wykorzystało pięć osób podczas przygotowania demonstracji AMR.”. Zwracam
+uwagę na powiązanie wykonanej pracy z możliwością sprawdzenia jej przez kolejną osobę.
+W zespole budującym pojazd liczy się również to, czy rezultat można przekazać do integracji
+i opisać jego ograniczenia.
+Moja rekomendacja dotyczy przede wszystkim rzetelnego przekazywania wyników i
+umiejętności współpracy przy zmianie projektu. Osoba otrzymująca zadanie powinna znać
+kontekst oraz kryterium zakończenia. W obserwowanym przeze mnie etapie kandydat
+pomagał właśnie w takim doprecyzowaniu, co uważam za przydatne w zespole UGV.
+Marta Witek
+kierowniczka prac
+040202 | Materiał syntetyczny do ćwiczenia SIR
+1

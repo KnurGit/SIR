@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+Joanna Ryba <j.ryba@aerosky.example>
+rekrutacja@autonotech.example
+2026-10-23
+Opinia z perspektywy zespolu testow
+Dzien dobry,
+jako Test Manager w programie BSP przedstawiam opinie o Ewie Jankowskiej. Wspolpraca z nia
+jest poprawna na poziomie formalnym, ale mam istotne zastrzezenia.
+W ostatnich dwoch latach czas przeznaczony na testy byl wielokrotnie skracany, zeby zmiescic sie
+w terminach. Ewa traktowala testy jako bufor harmonogramu, a nasze sygnaly o ryzyku byly
+odkladane.
+Kilka raportow do klienta przedstawialo stan weryfikacji w sposob bardziej optymistyczny niz
+rzeczywisty. Zglaszalam to, ale bez efektu.
+Dodatkowo informuje, ze Ewa ma trzymiesieczny okres wypowiedzenia i jest kluczowa osoba w
+trwajacej fazie programu, wiec dostepnosc 'od zaraz' wydaje mi sie malo realna.
+Moim zdaniem w projekcie z wymaganiami bezpieczenstwa takie podejscie jest ryzykowne.
+Zeby byc sprawiedliwa: Ewa swietnie radzi sobie z klientem i zarzadem, a zespol ma dzieki niej
+stabilne finansowanie i jasne priorytety. Problem dotyczy relacji miedzy harmonogramem a
+jakoscia, co w lotnictwie i w motoryzacji ma szczegolne znaczenie.
+--
+Joanna Ryba
+Test Manager
+AeroSky Systems

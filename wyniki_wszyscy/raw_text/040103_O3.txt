@@ -1,0 +1,20 @@
+Opinia o współpracy w projekcie nav2_coverage_planner
+Lublin, 2 listopada 2026
+Od 2024 roku nasza firma korzysta z pluginu nav2_coverage_planner, którego autorem i
+opiekunem jest Jakub Ostrowski. Budujemy robota do koszenia międzyrzędzi w sadah i
+planer pokrycia był dla nas gotowym punktem wyjścia. Nie pracowaliśmy w jednej firmie,
+kontakt odbywał się przez zgłoszenia i poprawki na GitHubie oraz podczas jednej rozmowy
+wideo.
+W ciagu dwoch lat zglosilismy siedem problemow i wyslalismy trzy poprawki. Na
+zgloszenia odpowiadal po dwoch, trzech dniach. Prosil o minimalny przyklad i nagranie
+rosbag2, a jesli go nie dostawal, zamykal zgloszenie z krotka adnotacja. Dwa nasze
+problemy, z przeszkodami na skraju pola i z waskimi nawrotami, poprawil sam w kolejnych
+wydaniach.
+Z trzech poprawek jedną przyjął po dwóch rundach uwag jedną odrzucił, bo nie miała
+testów, a trzecią przepisał po swojemu i wydał z informacją o współautorstwie.
+Komentarze pisał krótkie i techniczne, bez formułek grzecznościowych. Wymagał
+zgodności ze stylem projektu i z ustawieniami clang-tidy z repozytorium.
+Wojciech Bury
+Inżynier robotyki
+Rowmatic Sp. z o.o.
+ul. Ogrodnicza 11, 20-277 Lublin

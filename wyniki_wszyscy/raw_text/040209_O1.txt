@@ -1,0 +1,25 @@
+Rekomendacja zawodowa
+Iga Mazur
+Poznań, 10 listopada 2026 r.
+Sporządza: Marta Dąbek
+Osoba, której dotyczy rekomendacja: Iga Mazur. Współpraca obejmowała prace zespołu
+Sygnał Mobilny. Znam zakres obowiązków kandydatki z przeglądów i odbiorów, a poniższa
+opinia dotyczy zakończonego etapu projektu. Iga nie ukryła błędu biblioteki. Zatrzymała
+przygotowanie następnych płytek, opisała zakres problemu i zaproponowała test
+wykrywający ten sam błąd wcześniej. Jej dokumentacja pozwoliła drugiej osobie uruchomić
+poprawioną wersję.
+W opisie projektu kandydat podaje: „W projekcie SensorDock zaprojektowałam płytkę
+rozdzielającą zasilanie i dane dla czterech sensorów. Podczas uruchamiania wykryłam
+zamienione numery pinów w bibliotece jednego złącza. Poprawiłam bibliotekę oraz dodałam
+kontrolę połączeń wykonywaną przed lutowaniem kolejnej serii.”. Zwracam uwagę na
+powiązanie wykonanej pracy z możliwością sprawdzenia jej przez kolejną osobę. W zespole
+budującym pojazd liczy się również to, czy rezultat można przekazać do integracji i opisać
+jego ograniczenia.
+Pozytywnie oceniam sposób dzielenia się informacją o problemie i doprowadzenie poprawki
+do stanu możliwego do sprawdzenia. Współpraca nie kończyła się na wysłaniu pliku:
+pojawiało się także wyjaśnienie, co się zmieniło i jak to skontrolować. To zachowanie jest dla
+mnie podstawą rekomendacji do kolejnego projektu.
+Marta Dąbek
+kierowniczka prac
+040209 | Materiał syntetyczny do ćwiczenia SIR
+1

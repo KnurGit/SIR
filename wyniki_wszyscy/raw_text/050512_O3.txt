@@ -1,0 +1,19 @@
+Rafał Górski
+technolog, współpracownik z MechaForm
+3 listopada 2026
+OPINIA
+dotyczy: Tomasz Błaszczyk
+Współpracuję z Tomaszem od ponad dwóch lat i niestety nie mogę przedstawić go w samych
+superlatywach. Najpoważniejszy problem to rozbieżność między tym, co o sobie mówi, a tym, co
+widzę w pracy. Tomasz deklaruje, że jest certyfikowanym użytkownikiem SolidWorks, tymczasem
+w naszej firmie nie potrafi samodzielnie przygotować złożenia z wieloma podzespołami, a jego
+modele wielokrotnie wracały z uwagami do poprawy. Nie widziałem u niego żadnego certyfikatu i z
+tego, co wiem, nigdy go nie zdobył.
+Kilka razy popełnił błędy w tolerancjach, przez które części nie pasowały po wykonaniu i trzeba
+było je robić od nowa. Dokumentacja bywa niekompletna, a numeracja rysunków niespójna. Do
+obróbki CNC przygotowywał pliki z błędami, które wychodziły dopiero na maszynie.
+Praca w warsztacie wychodzi mu poprawnie, ale wolno, a przy większej liczbie zadań na raz traci
+kontrolę nad terminami. Nie polecałbym go do projektów, w których konstruktor ma samodzielnie
+odpowiadać za całość mechaniki, szczególnie gdy czas jest ściśle ograniczony. Jako wsparcie
+zespołu mechanicznego, przy dokładnie opisanych zadaniach, mógłby być użyteczny.
+— Rafał Górski

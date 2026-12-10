@@ -1,0 +1,23 @@
+Gliwice, 3 listopada 2026
+Opinia o pracy Pauliny Lis
+Paulina Lis pracuje w SkyLoop Dynamics od marca 2023 roku. Od początku jest w ze‐
+spole który prowadzi testy w locie naszego multirotora transportowego o masie star‐
+towej 25 kg, a ja tym zespołem kieruję.
+Paulina przygotowuje scenariusze lotów testowych i prowadzi same testy. Robi to po‐
+rządnie: każdy lot ma u niej opisany cel, warunki przerwania i listę sygnałów do
+sprawdzenia w logu. Przez dwa sezony przepracowała z nami około czterdziestu dni
+testowych, także przy porywistym wietrze i w mrozie , i ani razu nie doszło do nie‐
+bezpiecznej sytuacji z powodu złego przygotowania lotu.
+Najmocniejsza jest w analizie logów. Napisała w Pythonie zestaw skryptów, który po
+każdym locie wyciąga z logów PX4 pżebiegi wysokości, prędkości i sygnałów sterują‐
+cych i porównuje je z modelem w Simulinku. Wnioski z dnia testów mamy dzięki
+temu tego samego wieczoru, a nie po tygodniu. Kilka razy wychwyciła w ten sposób
+coś, czego pilot nie zauważył, na przykład drgania jednego z ramion, które okazały
+się pękniętym mocowaniem silnika.
+Z pilotami i mechanikami dogaduje sie bez klopotu, a jak czegos nie wie, to po prostu
+pyta. Jej skrypty do logow chodza u nas po kazdym locie, takze wtedy, kiedy jej przy
+tescie nie ma, wiec ta robota zostanie w dziale, gdziekolwiek Paulina pojdzie dalej.
+SkyLoop Dynamics Sp. z o.o.
+ul. Bojkowska 37, 44-100 Gliwice
+Dariusz Kwiecień
+Kierownik działu testów w locie

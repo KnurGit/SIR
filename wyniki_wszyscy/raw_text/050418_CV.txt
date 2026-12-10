@@ -1,0 +1,36 @@
+Życiorys
+Paweł Górski
+Inżynier Systemów Wbudowanych (Embedded & Hardware)
+Bare metal, CAN, watchdog, rozruch
+Katowice · pawel.gorski@ferryt.pl · +48 512 003 447
+KRÓTKO
+Piszę firmware blisko rejestru. Z ROS, w piśmie Robot Operating System, stykam się wtedy, gdy ktoś chce
+ramkę, nie kiedy ktoś chce węzeł w Pythonie. Kod jest w C++17. W repozytorium zostawiam CPP, a w
+komentarzu przy rejestrze czasem dopisuję C plus plus, żeby stażysta nie szukał biblioteki o tej nazwie.
+Aktywny wkład w Open Source i aktualny GitHub.
+GDZIE SIEDZIAŁEM
+Inżynier embedded, Ferryt
+2004-09-01 – obecnie · Katowice
+– Rozruch, watchdog, stos CAN, obsługa przerwań na STM32 i na starszych układach.
+– Baremetall tam, gdzie system operacyjny jest zbędnym pośrednikiem.
+– Obraz narzędzi na Linuxx. Na starej naklejce laboratorium zostało STM3 2.
+– Start: 09.2004.
+WYKSZTAŁCENIE
+Magister, elektronika
+Politechnika Śląska. Uczelnia techniczna.
+1995–2000
+WARUNKI
+– Status: wypowiedzenie, 90 dni. Oczekiwania: 26–30 tys. zł brutto.
+– Relokacja: nie. Model: stacjonarny. Umowa: UoP, pełny etat. Baza: Katowice.
+– Prawo jazdy kat. B: tak. Poligon: nie jako kierowca. Paszport ważny.
+– Lata: 22, automotive: 12. SEP: nie. Scrum: nie.
+UMIEJĘTNOŚCI
+Rozruch, CAN, przerwania, C++17, angielski B2 deklarowany, niemiecki B1.
+PROJEKTY INŻYNIERSKIE
+Stos CAN i watchdog
+2010–2026
+– Ramka życia, timeout, reset, który da się odróżnić od zawieszenia.
+– Przekazanie diagnostyce licznika, nie anegdoty.
+Bootloader
+2016
+– Wejście w aktualizację, wyjście do aplikacji, warunek przerwania, gdy obraz jest zły.

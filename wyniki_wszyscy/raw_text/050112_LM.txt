@@ -1,0 +1,37 @@
+Miejscowość: Poznań, Polska | Data złożenia: styczen
+LIST MOTYWACYJNY – ALEKSANDRA MICHALSKA (050112)
+Zwracam się z uprzejmą prośbą o rozpatrzenie mojej aplikacji na stanowisko 3D Character Artist (3D)
+w Państwa zespole projektowym realizującym nowe produkcje z segmentu gier wideo. Nazywam się
+Aleksandra Michalska, mam 24 lat i na co dzień mieszkam w lokalizacji Poznań, Polska (kontakt
+telefoniczny: +48 790 123 987 lub alternatywnie 0048 790-123-987, e-mail:
+ola.michalska.sculpt@onet.pl). Jako specjalista posiadający 1.5 lat udokumentowanego doświadczenia
+komercyjnego w branży GameDev (aktualny status zawodowy: Bezrobotny), z ogromnym
+entuzjazmem śledzę rozwój Państwa studia i chciałbym wnieść do zespołu zarówno moje twarde
+kompetencje inżynieryjno-projektowe, jak i praktyczną wiedzę zdobytą przy tworzeniu 1 tytułów
+komercyjnych oraz 3 mniejszych projektów niezależnych i game jamowych.
+Moje wykształcenie (Licencjat, kierunek: Wzornictwo i Sztuka Cyfrowa, uczelnia profilowana pod
+GameDev: Nie) pozwoliło mi zbudować solidny fundament teoretyczny, w tym znajomość matematyki
+3D na poziomie 2/5 oraz fizyki symulacyjnej na poziomie 2/5. W codziennej pracy moim głównym
+środowiskiem jest Unreal Engine 5 (w dokumentacji projektowej często określany przeze mnie
+zamiennie jako UE5, Unrela 5, silnik od Epic Games). Biegle wykorzystuję technologie takie jak Brak
+oraz narzędzia wspierające (ZBrush, Blender). Szczególną wagę przywiązuję do architektury
+systemów (ocena własna 1/5), optymalizacji wydajności (1/5), kontroli wersji Git/Perforcee (2/5) oraz
+procesów CI/CD (1/5). Ponadto w swoim CV szczegółowo opisuję mój kluczowy atut: Perfekcyjna
+retopologia, optymalizacja siatek low-poly pod silniki mobilne i VR (5/5) oraz znajomość potoku
+Perforce.
+Moj dominujacy gatunek gier to Horror, a najwiekszy zespol, w ktorym mialem okazje pracowac, liczyl
+10 osob (srednia ocen naszych gier na portalu Metacritic wyniosla 6.2/10). W pracy zespolowej
+preferuje styl komunikacji okreslany jako wizualny, a moje podejscie do krytyki i feedbacku jest
+zawsze defensywne. Najlepiej odnajduje sie w strukturze typu Maly Indie. Pod wzgledem
+psychometrycznym moja otwartosc na nowe doswiadczenia oceniam na 5/5, sumiennosc procesowa
+na 2/5, ugodowosc na 3/5, natomiast tolerancje na stres i presje czasu na 2/5.
+Odnosząc się do kwestii organizacyjnych, higieny pracy oraz warunków zatrudnienia: interesuje mnie
+współpraca w oparciu o formę Kontrakt w trybie zdalnie (moja strefa czasowa to CET, gotowość do
+relokacji: Nie). Moje oczekiwania finansowe kształtują się na poziomie 9000.00 PLN netto miesięcznie,
+okres wypowiedzenia wynosi 0 mies., a deklarowana dostępność projektowa to minimum 6 miesięcy.
+Moja akceptacja nadgodzin (tzw. crunchu) w okresach przedpremierowych wynosi 1/5. Informuję
+również o moich uwarunkowaniach ergonomicznych i zdrowotnych: wada wzroku – Krótkowzroczność,
+dolegliwości kręgosłupa – 3/5, ryzyko cieśni nadgarstka – 4/5, fobie specyficzne – Krew, wymagania
+stanowiskowe: Podkładka ortopedyczna pod nadgarstek. Jestem przekonany, że moje zaangażowanie
+pozwoli na terminowe dowiezienie najwyższej jakości gry. Z poważaniem, Aleksandra Michalska.
+Sygnatura pliku: 050112_LM.pdf | Szablon graficzny: Modern Navy Sidebar | Liczba znaków: 3073

@@ -1,0 +1,23 @@
+Sanbridge Engineering
+ul. Wróblewskiego 18, 93-578 Łódź
+Łódź, 16 października 2026
+Opinia o Rafale Kubiaku
+Rafał pracował u nas w Sanbridge Engineering od lipca 2020 do końca 2022
+roku, to była jego pierwsza praca po studiach. Byłam kierowniczką projektu, w którym
+robiliśmy rodzinę czujników przemysłowych: czujniki drgań i temperatury montowane
+na silnikach i pompach, z komunikacją przez BLE i Modbus RTU.
+Rafał pisał oprogramowanie tych czujników na nRF52 pod Zephyrem. Na po‐
+czątku dostał obsługę Modbusa, później przejął część BLE, a pod koniec robił prawie
+całe oprogramowanie jednego z modeli.
+Do tego doszły testery produkcyjne w Pythonie, czyli stanowiska, na których
+każdy czujnik po złożeniu był programowany i sprawdzany, zanim poszedł do pakowa‐
+nia. Te testery zresztą działają u nas do dziś, trochę przerobione.
+Rafał jest raczej cichy i nie lubi dużych spotkań, za to dużo pisze w zgłoszeniach
+i opisach zmian. Jak coś mu się nie zgadzało w specyfikacji, przychodził z wydrukiem i
+zaznaczonym fragmentem. Swoje zadania wolał dopracować do końca, nawet jeśli od‐
+dawał je przez to kilka dni po terminie z planu. Na uruchomienia u klientów jeździł,
+kiedy był potrzebny, choć zwykle prosił, żeby najpierw sprubować zdalnie.
+Odszedł pod koniec 2022 roku bo chciał pracować przy maszynach. Dokumenta‐
+cję swoich modułów przekazał przed odejściem.
+Iwona Gawęda
+Kierownik projektu

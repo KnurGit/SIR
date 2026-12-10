@@ -1,0 +1,19 @@
+Opinia – Natalia K.
+22.10.26
+Wspolpracuje z Natalia od trzech lat w dziale Functional Safety. Mam do niej sympatie, ale
+poniewaz chodzi o rekrutacje do projektu z wymaganiami ISO 26262, chce zwrocic uwage na
+kilka spraw.
+Natalia nie posiada certyfikatu TÜV z ISO 26262 – w 2024 roku przystapila do egzaminu, ale go
+nie zdala, a termin poprawkowy przesuwala juz dwa razy. W CV widzialem, ze podaje certyfikat
+jako uzyskany, co mnie zaskoczylo.
+Analizy HARA dla systemow ASIL D prowadzilem ja, Natalia byla w nich wspolautorka i
+przygotowywala czesc scenariuszy. Samodzielnie prowadzila analizy dla funkcji ASIL B. Jej
+mocna strona jest cyberbezpieczenstwo, tam faktycznie jest najlepsza w dziale.
+Czasem zbyt szybko akceptuje zalozenia projektu, jesli kierownik mocno naciska na termin.
+Podsumowujac: kompetentna, ale jej doswiadczenie w safety jest mniejsze, niz wynika z CV.
+Nie chce, zeby ta opinia zaszkodzila jej bardziej niz powinna – to wartosciowa kolezanka, z ktora
+dobrze sie pracuje, i jestem pewien, ze po zdobyciu certyfikatu i kilku samodzielnych projektach
+ASIL D bedzie bardzo dobrym inzynierem safety.
+Tomasz Lisiecki
+Senior Safety Engineer
+DriveLogic Engineering Center

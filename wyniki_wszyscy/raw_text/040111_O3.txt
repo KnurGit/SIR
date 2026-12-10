@@ -1,0 +1,24 @@
+Opinia o współpracy z Krzysztofem Maciejewskim
+Bielsko-Biała, 6 listopada 2026
+BMS do pakietu 48 V dla robota polowego robimy z Krzysztofem od 2020 roku. On
+odpowiadał za spżęt, ja z kolegą za firmware.
+Komunikację CAN w Battery Management System zaprojektowaliśmy w zespole
+firmware: ramki, identyfikatory, częstotliwość wysyłania, obsługę błędów i to, co BMS
+robi, kiedy sterownik robota przestaje odpowiadać. Krzysztof przy tym nie siedział i,
+szczerze mówiąc, mało się tym interesował. CAN zna od strony kabla: skrętka, ekran,
+terminatory 120 omów, rozkład pinów w złączu. To robi dobrze. Ale kiedy rozmowa
+schodzi na ramki, arbitraż czy stan bus-off, odsyła klienta do nas.
+Wiosną 2024 roku, na polu testowym klienta, BMS co kilkadziesiąt minut znikał z
+magistrali. Krzysztof przez dwa dni mierzył terminację i przekładał wiązkę, a przez
+cały ten czas nikogo z nas nie zapytał ani nie podpiął analizatora, żeby zobaczyć
+ramki błędów. Ja podłączyłem PCAN-View i po godzinie miałem przyczynę w logu: po
+zmianie prędkości magistrali na 500 kbit/s w sterowniku klienta zostało stare
+ustawienie punktu próbkowania. Potem siedzieliśmy nad tym logiem we dwóch, ja
+przewijałem ramki błędów, a on pytał, co oznacza każda kolumna.
+Do pakietów, wiązek i zasilania on się nadaje. Jeśli jednak ma u Was odpowiadać za
+komunikację BMS z resztą robota, to musi mieć do pary kogoś od firmware bo sam
+tego nie pociągnie.
+Tomasz Nawrocki
+Starszy programista systemów wbudowanych
+BioPower Cells Sp. z o.o.
+ul. Lipnicka 27, 43-300 Bielsko-Biała

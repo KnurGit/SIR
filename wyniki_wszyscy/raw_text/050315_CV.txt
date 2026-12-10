@@ -1,0 +1,88 @@
+Dawid Sobczak
+Inżynier integracji i testów
+d.sobczak@o2.pl
+tel. 792 512 725
+Podsumowanie zawodowe
+Inżynier integracji i testów z 5 lat doświadczenia w projektach robotyki mobilnej (AMR/AGV). Specjalizacja: testy. Poziom
+ekspercki: Ubuntu. Szukam roli w zespole projektowym, w którym będę mógł łączyć praktykę inżynierską z pracą zespolowa.
+Rola alternatywna: Inżynier elektroniki i systemów wbudowanych.
+Doświadczenie zawodowe
+Inżynier, Warehouse Dynamics S.A. Kraków
+2025-01 – teraz
+(cid:127) Procedura odbioru robota: ustalenie kryteriow akceptacji i protokołu odbioru dla klienta.
+(cid:127) Stanowisko HIL do testów sterownika: budowa stanowiska z symulacją czujników i automatycznym wykonywaniem
+scenariuszy.
+Specjalista, Aerotronik Sp. z o.o. Kraków
+11.2022 – styczeń 2025
+(cid:127) Automatyczne testy regresji w pytest: zestaw testów węzłów RROS2 uruchamianych po każdej zmianie w repozytorium.
+(cid:127) Integracja napędu i oprogramowania: uruchomienie komunikacji CAN między sterownikiem a komputerem pokładowym
+oraz diagnostyka błędów.
+Projekty inżynierskie
+Procedura odbioru robota
+(cid:127) Rola: wykonawca. Ustalenie kryteriów akceptacji i protokołu odbioru dla klienta.
+Stanowisko HIL do testów sterownika
+(cid:127) Rola: wykonawca. Budowa stanowiska z symulacją czujników i automatycznym wykonywaniem scenariuszy.
+Automatyczne testy regresji w pytest
+(cid:127) Rola: lider projektu. Zestaw testów węzłów ROS 2 uruchamianych po każdej zmianie w repozytorium.
+Integracja napędu i oprogramowania
+(cid:127) Rola: wykonawca. Uruchomienie komunikacji CAN między sterownikiem a komputerem pokładowym oraz diagnostyka
+błędów.
+Wykształcenie
+Politechnika Warszawska, kierunek: Mechatronika
+ukończone 10.2021
+(cid:127) Studia i stopnia (inżynier). Praca dyplomowa z zakresu: testy.
+Umiejętności techniczne
+ROS 2 zaawansowany
+Python zaawansowany
+linux i narzędzia developerskie ekspercki
+Planowanie ruchu i sterowanie (Nav2, PID) średniozaawansowany
+Testowanie i diagnostyka średniozaawansowany
+Narzędzia dodatkowe: testy integracyjne, testy poligonowe, Ubuntu, python3, pytest, diagnostyka CAN i Ethernet, ISTQB.
+Doświadczenie aplikacyjne
+Projekty ukończone
+AMR/AGV
+Wdrożenia ROS 2
+Integracje sprzęt–software
+SLAM / percepcja
+Prototypy PCB
+Projekty CAD zrealizowane
+Udokumentowane testy
+5
+średnie
+średnie
+średnie
+podstawowe
+średnie
+brak
+średnie
+Szkolenia i uprawnienia
+(cid:127) Szkolenie ROS2 – ukończone (2026)
+(cid:127) Uprawnienia elektryczne SEP E1 do 1 kV – ważne do 2030
+(cid:127) Szkolenie BHP – ukończone (2026)
+(cid:127) Certyfikat testowy ISTQB Foundation – ukończone (2024)
+Języki
+(cid:127) polski (ojczysty)
+(cid:127) angielski B2
+(cid:127) niemiecki A2
+Dostępność i informacje dodatkowe
+Dostępne godziny tygodniowo
+Możliwy start
+Forma współpracy
+Praca w laboratorium
+Testy terenowe
+Wyjazdy
+Ograniczenia
+16 h
+22/12/2026
+projektowo
+tak
+tak
+tak
+potrzebuję jednego dnia pracy zdalnej w tygodniu
+Mocne strony
+(cid:127) Adaptacyjność
+(cid:127) Samodzielność
+(cid:127) Rozwiązywanie problemów
+Portfolio i publikacje
+(cid:127) github.com/dsobczak17
+(cid:127) Repozytorium projektu zespołowego AMR na GitLabie

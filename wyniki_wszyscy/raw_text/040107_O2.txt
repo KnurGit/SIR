@@ -1,0 +1,24 @@
+Nordlab R&D
+ul. Grunwaldzka 211, 80-266 Gdańsk
+Opinia o pracy dr. inż. Marcina Dąbrowskiego
+Gdańsk, 30 października 2026
+Marcin Dąbrowski pracuje w moim zespole w Nordlab R&D od września 2020 roku jako in‐
+żynier sterowania i lokalizacji. Przyszedł do nas z doktoratem ze sterowania predykcyjnego i
+od początku prowadzi tę część projektu, w której ta wiedza jest najbardziej potrzebna: stero‐
+wanie ciągnikiem na ścieżce i estymację jego stanu.
+Zaprojektowany przez niego regulator MPC utrzymuje błąd poprzeczny poniżej 6 cm przy 8
+km/h, także na nawrotach na uwrociu, które wcześniej były najsłabszym miejscem systemu.
+Filtr EKF łączący RTK-GNSS, IMU i odometrię ma mechanizm odrzucania skoków pozycji.
+Sprawdził się latem 2024 roku przy pasie wysokich topoli na skraju naszego pola testowego:
+odbiornik regularnie gubił tam poprawki RTK, a maszyna mimo to jechała równo.
+Przed każdą kampanią Marcin przygotowuje plan z listą wielkości do zarejestrowania i kryte‐
+riami po których uzna zmianę za udaną. Po powrocie z pola dostaję od niego zestawienie z
+wykresami i informacją, które z tych kryteriów zostały spełnione. Model dynamiki z oponą
+Pacejki, który zidentyfikował z przejazdów testowych, wykorzystują dziś także inne zespoły.
+Węzeł w C++ wokuł regulatora piszą i zmieniają u nas programiści oprogramowania pokłado‐
+wego. Marcin opisuje im potrzebne zmiany w zgłoszeniach, a sam pracuje na modelu i nasta‐
+wach, przez co drobna poprawka potrafi czekać kilka dni na kogoś z ich zespołu. Na pytanie,
+czy nowa wersja regulatora jest lepsza od poprzedniej, odpowiada mi zwykle tak samo: „Po‐
+każę po kampanii, na razie mam tylko symulację”.
+dr inż. Wojciech Grabowski
+Kierownik Zespołu Sterowania i Nawigacji

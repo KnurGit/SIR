@@ -1,0 +1,27 @@
+Od:
+Do:
+Data:
+Temat:
+prof. dr hab. inż. Andrzej Wilk <a.wilk@uczelnia.example>
+rekrutacja@autonotech.example
+14.10.2026
+Rekomendacja – mgr inż. Julia Szymańska
+Szanowni Państwo,
+z pełnym przekonaniem rekomenduję Panią mgr inż. Julię Szymańską, którą znam od trzeciego roku
+studiów inżynierskich. Była moją dyplomantką na studiach magisterskich, a obecnie pracuje jako
+asystentka badawcza w kierowanym przeze mnie laboratorium.
+Pani Julia jest jedną z najzdolniejszych osób, z jakimi pracowałem w ostatnich latach. Jej praca
+magisterska dotycząca fuzji danych z LiDAR-u i kamery została wyróżniona przez komisję, a wyniki
+opublikowaliśmy wspólnie w trzech artykułach. Bardzo dobrze zna matematykę estymacji i optymalizacji,
+a jednocześnie potrafi zaimplementować algorytm w wydajnym kodzie C++.
+W laboratorium pracujemy głównie na ROS Noetic, ponieważ na nim działa nasza platforma kroczącą;
+Pani Julia samodzielnie przygotowała jednak wersję biblioteki dla ROS 2, co pokazuje jej inicjatywę.
+Jest osobą pracowitą, sumienną i bardzo lubianą przez studentów, którym chętnie pomaga. Potrafi
+zaprezentować wyniki w jasny sposób, również w języku angielskim, na konferencjach
+międzynarodowych.
+Jestem przekonany, że będzie wartościowym członkiem zespołu inżynierskiego i szybko stanie się
+ekspertką w swojej dziedzinie. Rekomenduję ją bez zastrzeżeń.
+--
+prof. dr hab. inż. Andrzej Wilk
+kierownik Laboratorium Robotów Mobilnych, promotor
+Wydział MEiL

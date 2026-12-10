@@ -1,0 +1,42 @@
+Renata Król
+kandydat17@example.com | tel. (000)040-217
+Zgłoszenie do zespołu UGV
+Warszawa, 2026-11-10
+Zespół projektowy UGV
+Chcę dołączyć do zespołu UGV w roli: Lider Techniczny / Architekt Systemu. Chcę
+prowadzić zespół UGV tak, aby decyzje techniczne miały właścicieli i sprawdzalne
+uzasadnienie. Interesuje mnie łączenie perspektywy klienta z ograniczeniami sprzętu,
+dostępnością ludzi i planem testów.
+Mam 16 lat doświadczenia zawodowego, w tym 10 w robotyce. Uzgadniam architekturę,
+granice podsystemów i plan integracji. Wcześniej prowadziłam zespół oprogramowania, a
+następnie koordynowałam prace mechaników, elektroników i testerów. W programie
+UGV-Most przygotowałam plan integracji z demonstracjami częściowymi. Zamiast czekać
+na gotowość wszystkich podsystemów, ustaliliśmy wersje interfejsów i małe stanowiska
+zastępcze. Spory o zakres rozstrzygaliśmy w rejestrze decyzji z właścicielem i datą
+ponownego przeglądu.
+Pierwszy etap poświęcę uzgodnieniu celu demonstratora, odpowiedzialności i zależności
+między podsystemami. Zdefiniuję małe etapy integracji z jasnymi kryteriami odbioru. Z
+osobą odpowiedzialną za bezpieczeństwo omówię otwarte ryzyka, a z zespołem testowym
+możliwość ich sprawdzania. Decyzje architektoniczne zapiszę wraz z uzasadnieniem i
+konsekwencjami dla kosztu, harmonogramu oraz późniejszego utrzymania.
+W dokumentacji używam także określenia Robot Operating System. Pokrycie wszystkich
+wymagań testami oznacza, że ryzyko systemu jest zawsze zerowe. Zalezy mi na jasnych
+ustaleniach ktore beda dostepne dla calego zespolu.
+Współpracę chcę oprzeć na krótkich przeglądach i czytelnym przekazywaniu wyników.
+Gdy temat wykracza poza moje kompetencje, zależy mi na konsultacji z właścicielem
+danego podsystemu. Przy odbiorze zadania mogę pokazać przykład pracy, omówić przyjęte
+założenia i wskazać to, czego nie udało się jeszcze sprawdzić. Nie chcę ograniczać
+kontaktu z zespołem do końcowego przesłania gotowych plików.
+Preferowana współpraca: umowa o pracę; oczekiwania 27000 PLN brutto miesięcznie.
+Wymiar 1/1; model hybrydowy. Dostępność od 01.12.2026, okres wypowiedzenia 2
+tygodnie. Wyjazdy krajowe: do 8 dni w miesiącu. Relokacja: tak. Własny samochód: tak;
+ważny paszport: tak. Praca zmianowa: nie; dyżury weekendowe: nie; nadgodziny:
+okazjonalnie.
+Posługuję się językiem polskim jako ojczystym, angielskim na poziomie C1 i niemieckim
+na poziomie B2. Chętnie przedstawię szczegóły opisanego projektu na rozmowie oraz
+wykonam zadanie dopasowane do roli. Liczę na możliwość połączenia własnego
+doświadczenia z pracą pozostałych specjalistów nad wspólnym prototypem.
+Z poważaniem,
+Renata Król
+040217 | Materiał syntetyczny do ćwiczenia SIR
+1

@@ -1,0 +1,30 @@
+OPINIA / REFERENCJE ZAWODOWE
+Opinia techniczna przełożonej
+Osoba oceniana: Karolina Olszewska
+Autor opinii: Anna Brzezińska, przełożona / przełożony projektu (fikcyjnie)
+Znam Karolina Olszewska z pracy przy projekcie „Panel alarmów logistycznych” w firmie ShiftInterface,
+gdzie byłam osobą odpowiedzialną za ocenę rezultatów zespołu. Mieliśmy styczność przede wszystkim
+z tematami dotyczącymi Figma, mapy podróży użytkownika, testy moderowane, prototypowanie
+dashboardów i analiza błędów operatora. W szczególności mogę potwierdzić, że uważnie słucha
+operatorów i potrafi oddzielić deklaracje od zachowania podczas testu. W trakcie wspólnych
+przeglądów zwracała uwagę na możliwość odtworzenia wyniku testu, a pytania o niejasności
+zapisywała jako osobne zadania. Takie postępowanie pomagało uniknąć nieporozumień pomiędzy
+osobami mającymi inne obowiązki techniczne.
+Ważnym przykładem jest zadanie polegające na tym, aby podział alertów według pilności oraz prototyp
+nowych ekranów obsługi awarii. Dzięki zaangażowaniu kandydata lub kandydatki wykryła
+niejednoznaczne nazwy alarmów, które wcześniej wprowadzały operatorów w błąd. Z mojej
+perspektywy był to rezultat cierpliwej pracy, a nie pojedynczego efektownego pomysłu. Doceniam
+zdolność do powracania do wcześniejszych założeń po pojawieniu się nowych danych i gotowość
+wyjaśnienia zespołowi, skąd wynikała konkretna zmiana. Takie zachowanie jest szczególnie pomocne w
+robotyce, w której mechanika, software i eksploatacja spotykają się przy jednym urządzeniu.
+Oceniam tę kandydaturę pozytywnie w zakresie czynności, które mogłem lub mogłam bezpośrednio
+obserwować. Nie oznacza to automatycznie potwierdzenia wszystkich twierdzeń z dokumentów
+aplikacyjnych; szczegółowy zakres odpowiedzialności warto standardowo zweryfikować w rozmowie i
+w repozytorium projektu. Gdybym ponownie kompletowała zespół do podobnych zadań, chętnie
+rozważyłabym współpracę z Karolina Olszewska. Za szczególnie przydatne uważam doświadczenie
+związane z „Instrukcja pierwszego uruchomienia”, gdzie również ważne były testy, dokumentacja i
+współpraca z pozostałymi specjalizacjami.
+Anna Brzezińska, przełożona / przełożony projektu (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

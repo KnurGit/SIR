@@ -1,0 +1,29 @@
+OPINIA / REFERENCJE ZAWODOWE
+Zastrzeżenia dotyczące zakresu zadań
+Osoba oceniana: Monika Leśniak
+Autor opinii: Marcin Soból, współpracownik techniczny (fikcyjnie)
+Współpracowałem z Monika Leśniak przy projekcie „Demonstrator mapowania korytarza”. W
+dokumentach aplikacyjnych pojawia się twierdzenie: „odpowiadałam za architekturę całego systemu”.
+Muszę wyraźnie zgłosić zastrzeżenie: Nie odpowiadała za całą architekturę. Z zapisów projektu, które
+pamiętam, wynika, że architekturę i dobór komponentów definiował opiekun, a Monika przygotowała
+część integracyjną. Nie jest to wyłącznie nieistotna różnica stylistyczna. Kandydatka przypisuje sobie
+przez ten opis odpowiedzialność, która powinna zostać rozdzielona między kilka osób. W rekrutacji na
+stanowisko związane z architekturę systemów AMR warto znać faktyczny podział obowiązków.
+Mam również inne zastrzeżenia do sposobu prowadzenia pracy: nie ma doświadczenia w samodzielnym
+definiowaniu granic architektury dla produktów komercyjnych. Konkretnym przykładem sytuacji, w
+której to odczuliśmy, było to, że myliła rolę architekta systemowego z funkcją osoby porządkującej
+strukturę repozytorium. W rezultacie trzeba było doprecyzować część dokumentacji albo powtórzyć
+fragment procesu testowego. Moje uwagi nie wynikają z niechęci osobistej. Dotyczą tego, jak
+przedstawiany jest rzeczywisty wkład w decyzje techniczne i jakie skutki może to mieć dla kolejnego
+zespołu. Nie podważam wszystkich umiejętności wymienionych w CV, ale uważam, że nie należy
+traktować ich jako niezależnie potwierdzonych.
+Rekomenduję przeprowadzenie rozmowy o faktycznym autorstwie artefaktów, wersjach dokumentacji i
+odpowiedzialności za odbiór. Dobrym zadaniem byłoby poproszenie o przedstawienie konkretnego
+przypadku z „Panel diagnostyczny” oraz opisanie, co wykonano osobiście, a co wymagało pomocy
+współpracowników. Gdyby kandydatka potrafiła rzetelnie rozdzielić te elementy, moja ocena mogłaby
+być mniej krytyczna. Na obecnym etapie nie wystawiłbym bezwarunkowej rekomendacji na stanowisko
+wymagające samodzielnego podejmowania decyzji o wysokim znaczeniu dla produktu.
+Marcin Soból, współpracownik techniczny (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

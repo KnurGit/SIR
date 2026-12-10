@@ -1,0 +1,50 @@
+Micha“ Radecki
+In»ynier elektronik
+Krak(cid:243)w, 03.11.2026 r.
+Opinia dotycz¡ca Zbigniewa Brzƒczyszykiewicza
+Opinia krytyczna
+Mia“em okazjƒ pracowa¢ ze Zbigniewem Brzƒczyszykiewiczem w tym samym dziale
+elektroniki. Nasza wsp(cid:243)“praca obejmowa“a kilka zada« zwi¡zanych z przygotowywaniem
+dokumentacji oraz uruchamianiem prototyp(cid:243)w urz¡dze«. Nie mogƒ powiedzie¢, »e wsp(cid:243)“-
+praca ta by“a szczeg(cid:243)lnie problematyczna, jednak uwa»am, »e pozytywne opinie na temat
+Zbigniewa s¡ zdecydowanie przesadzone.
+Zbigniew jest osob¡ bardzo dok“adn¡, ale jego przywi¡zanie do szczeg(cid:243)“(cid:243)w bywa zwy-
+czajnie uci¡»liwe. Potra(cid:28) po–wiƒci¢ nieproporcjonalnie du»o czasu na poprawianie opis(cid:243)w
+element(cid:243)w, numeracji sygna“(cid:243)w czy formatowania dokumentacji. W mojej ocenie w prak-
+tyce in»ynierskiej wa»niejsza jest sprawna realizacja zadania ni» wielokrotne poprawianie
+drobnych szczeg(cid:243)“(cid:243)w, kt(cid:243)re nie wp“ywaj¡ na dzia“anie urz¡dzenia.
+Podczas jednego z projekt(cid:243)w przygotowywali–my modu“ elektroniczny przeznaczony
+do sterowania silnikiem. Zbigniew odpowiada“ za czƒ–¢ dokumentacji oraz wery(cid:28)kacjƒ
+po“¡cze«. Zauwa»y“em w(cid:243)wczas, »e ma trudno–ci z podejmowaniem decyzji, je»eli nie
+posiada wszystkich mo»liwych danych pomiarowych. W niekt(cid:243)rych sytuacjach oczeki-
+wa“ dodatkowych test(cid:243)w, zamiast przyj¡¢ rozwi¡zanie, kt(cid:243)re dla pozosta“ych cz“onk(cid:243)w
+zespo“u by“o wystarczaj¡co oczywiste.
+Mam r(cid:243)wnie» zastrze»enia do jego samodzielno–ci. Zbigniew czƒsto konsultuje swoje
+decyzje z innymi osobami, a nastƒpnie przedstawia je jako rezultat w“asnej analizy. Nie
+jest to oczywi–cie nic niedozwolonego, jednak nie uwa»am, aby –wiadczy“o o wyj¡tko-
+wej niezale»no–ci technicznej. Wydaje mi siƒ, »e jego umiejƒtno–ci programistyczne s¡
+r(cid:243)wnie» nieco przeceniane. W szczeg(cid:243)lno–ci nie widzia“em, aby samodzielnie realizowa“
+rozbudowane aplikacje w C++ albo bardziej skomplikowane algorytmy sterowania.
+Nie jestem te» przekonany, czy jego skrupulatno–¢ zawsze przek“ada siƒ na efektyw-
+no–¢ pracy. Zdarza“o siƒ, »e zadania wymagaj¡ce kilku godzin zajmowa“y mu zdecydo-
+wanie wiƒcej czasu. Mam wra»enie, »e czasami bardziej zale»y mu na idealnym wygl¡dzie
+dokumentacji ni» na rzeczywistym postƒpie projektu.
+Zbigniew dobrze wypada podczas spotka« zespo“u, jest uprzejmy i potra(cid:28) przedsta-
+wi¢ swoje argumenty. Jednak jego spos(cid:243)b pracy nie ka»demu bƒdzie odpowiada“. Osoby
+preferuj¡ce szybkie podejmowanie decyzji mog¡ odczuwa¢ pewn¡ frustracjƒ wynikaj¡c¡
+z jego potrzeby wielokrotnego sprawdzania szczeg(cid:243)“(cid:243)w.
+1
+Nie mo»na mu odm(cid:243)wi¢ podstawowej wiedzy z zakresu elektroniki, obs“ugi mikro-
+kontroler(cid:243)w i wykonywania pomiar(cid:243)w. Nie twierdzƒ r(cid:243)wnie», »e jest z“ym pracownikiem.
+Uwa»am jedynie, »e jego kompetencje nie powinny by¢ oceniane wy“¡cznie na podstawie
+starannie przygotowanej dokumentacji i pozytywnego wra»enia, jakie robi na prze“o»o-
+nych.
+Podsumowuj¡c, nie rekomendowa“bym powierzania mu samodzielnej odpowiedzialno-
+–ci za ca“y podsystem elektroniczny bez wcze–niejszego sprawdzenia umiejƒtno–ci prak-
+tycznych. Powinien r(cid:243)wnie» nauczy¢ siƒ lepiej gospodarowa¢ czasem i podejmowa¢ decy-
+zje bez nadmiernego konsultowania ka»dego szczeg(cid:243)“u. W mojej opinii jest to poprawny,
+lecz nie tak wybitny specjalista, jak przedstawiaj¡ go niekt(cid:243)re osoby z jego otoczenia.
+Z powa»aniem,
+Micha“ Radecki
+In»ynier elektronik
+2

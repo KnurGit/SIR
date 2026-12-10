@@ -1,0 +1,78 @@
+Curriculum Vitae
+Marek Kowalczyk
+Status: Zatrudniony · ID: 050101 · Rola: Gameplay Programmer (GP)
+Miejscowość: Warszawa, Polska | Tel: +48 601-234-567 / 0048 601 234 567 | Wiek: 31 lat | Email:
+m.kowalczyk.dev@gmail.com | Strona portfolio: https://portfolio.gamedev.pl/01
+1. OSOBOWOŚĆ I STYL WSPÓŁPRACY
+Big Five (1-5)
+Otwartość:
+Ugodowość:
+Sumienność:
+Ekstrawersja:
+Neurotyczność:
+Odporność na stres:
+Komunikacja w zespole Bezpośredni
+Reakcja na krytykę Konstruktywne
+Preferowany typ zespołu Duży AAA
+Znajomość języków PL, EN.
+4/5
+2/5
+4/5
+2/5
+2/5
+4/5
+3. DOŚWIADCZENIE I OSIĄGNIĘCIA
+Ekspert optymalizacji pamięci w C++ (5/5) oraz bezbłędnej architektury
+sieciowej i systemów walki.
+Dominujący gatunek RPG
+Lata w branży 6.5 lat
+Gry komercyjne (wydane) 3
+Projekty indie 5
+Największy zespół projektowy 120 osób
+Średnia ocen na Metacritic 8.6/10
+Gry w Top 100 TAK
+Wyróżnienia i nagrody TAK
+Przebieg zatrudnienia 2020.03 - obecnie (obecne/ostatnie studio)
+oraz 15/06/2017 - 02.2020 (poprzedni
+projekt).
+2. UMIEJĘTNOŚCI TECHNICZNE
+Podstawowy silnik / narzędzie Unreal Engine 5 (w projektach także: UE5,
+silnik Epica, Unreal 5.3, Unrela Engine 5)
+Języki programowania C plus plus (C++17/20), C#arp, Pyton,
+Blueprints, HLSL
+Narzędzia graficzne Brak
+Matematyka 3D: 5/5
+Fizyka: 5/5
+Shadery: 4/5
+Optymalizacja: 5/5
+CI/CD: 4/5
+Wersjonowanie: 5/5
+Architektura: 5/5
+AI w grach: 5/5
+4. WYKSZTAŁCENIE I CERTYFIKACJA
+Poziom wykształcenia Magister
+Kierunek Informatyka Stosowana
+Uczelnia branżowa GameDev TAK
+Certyfikat silnika / metodologii UE5
+Certyfikat z grafiki Brak
+Kursy VR/AR TAK
+Kursy bezpieczeństwa i accessibility NIE
+gracza
+5. DYSPOZYCYJNOŚĆ, FINANSE I WARUNKI BHP
+Współpraca B2B
+Tryb Hybrydowo (CET)
+Gotowość do relokacji TAK
+Tolerancja na crunch 4/5
+Wypowiedzenie (okres) 1 mies.
+Okres dostępności 24 mies.
+Oczekiwane wynagrodzenie 18500 PLN/mies. (netto)
+Własny sprzęt TAK
+Wada wzroku Krótkowzroczność (soczewki)
+Problemy z kręgosłupem 2/5
+Cieśń nadgarstka (ryzyko) 2/5
+Fobie specyficzne Brak
+Schorzenia 1/5
+Fotosensywność (testy) False
+NDA Były Pracodawca
+Ergonomia stanowiska Fotel ergonomiczny z podparciem lędźwiowym,
+2 monitory 27 cali.

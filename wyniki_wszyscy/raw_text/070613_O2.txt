@@ -1,0 +1,15 @@
+Opinia O2 — Peer Harsh Tech
+Kandydat: Monika Król | Stanowisko: Inżynier Safety / ISO 26262
+Ocena ogólna:
+Opinia krytyczna — współpracownik (obszar techniczny).
+W mojej ocenie Kandydatka Monika Król deklaruje poziom ekspercki w FMEA, ale w praktyce NIE ZNA
+PODSTAW tego obszaru.
+Podczas wspólnych zadań z zakresu analizą ryzyka, bezpieczeństwem funkcjonalnym i zgodnością z
+ISO 26262 pojawiały się problemy z elementarną konfiguracją, interpretacją dokumentacji i
+samodzielnym debugowaniem.
+Kandydatura wymaga poważnego zastanowienia przed ewentualnym zatrudnieniem.
+Konieczne było wielokrotne tłumaczenie tych samych zagadnień.
+Wiele rozwiązań wymagało korekty przez inne osoby z zespołu.
+Zauważalne były trudności w interpretacji dokumentacji technicznej.
+Profil w CV nie odpowiada rzeczywistym umiejętnościom praktycznym.
+Wskazana jest weryfikacja podstawowych zagadnień na rozmowie technicznej.

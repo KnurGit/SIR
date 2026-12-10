@@ -1,0 +1,55 @@
+Lukasz Mazur
+Inzynier testow i integracji (HIL/SIL, poligon)
+Mielec / Rzeszow · tel. +48 605 77 12 09 · lukasz.mazur.test@gmail.com · ur. 11.11.1993
+Inzynier testow z 6-letnim doswiadczeniem w testowaniu
+systemow sterowania pojazdow i maszyn. Testy HIL i SIL (ekspert),
+automatyzacja testow w Pythonie, CANoe, testy terenowe
+pojazdow wojskowych i rolniczych. Certyfikat ISTQB, prawo jazdy
+kat. B i C, operator drona A2. Lubie prace w terenie w kazdych
+warunkach.
+D OSW IADC Z E N IE
+Inzynier testow i walidacji 2022/03 - obecnie
+DefTech Vehicles sp. z o.o., Mielec
+testy funkcjonalne sterownikow pojazdow terenowych (CAN,
+J1939)
+automatyzacja testow SIL w Pythonie i Matlab Simulnik
+testy terenowe na poligonie – jazdy testowe, akwizycja danych
+raporty z testow i zglaszanie bledow w JIRA
+Tester systemow wbudowanych 2019/07 - 2022/02
+AgriElectronics Podkarpacie, Rzeszow
+testy sterownikow maszyn rolniczych
+skrypty testowe w CANoe (CAPL)
+stanowisko testowe z symulacja czujnikow
+PROJ E KTY
+Walidacja sterownika napedu pojazdu 4x4 – ponad 300 h testow
+poligonowych, rozne warunki pogodowe
+Automatyzacja testow SIL – skrocenie czasu regresji z 3 dni do 6
+h
+UM IE J E TNOS CI
+testy: HIL/SIL, testy funkcjonalne,
+regresyjne, testy terenowe, ISTQB
+narzedzia: Vector CANoe/CANalyzer, CAPL,
+dSPACE (podstawy), NI VeriStand, JIRA,
+TestRail
+programowanie: Python (pytest), Matlab,
+bash
+pojazdy: CAN, J1939, diagnostyka UDS,
+rejestratory danych
+W Y K S Z TA L C E N I E
+Mechatronika, inz. 2015 - 2019
+Politechnika Rzeszowska
+praca: Stanowisko HIL do testowania
+sterownika silnika DC
+J E ZYK I
+angielski - B2
+rosyjski - podstawy
+C E R T Y F I K AT Y _ U P R AW N I E N I A
+ISTQB Foundation Level (2020)
+Prawo jazdy kat. B, C, C+E
+Swiadectwo operatora BSP A2 (2024)
+Kurs pierwszej pomocy (2025)
+D O D AT K O W O
+Gotowosc do delegacji do 12 dni/mies.
+Dyzury telefoniczne - tak
+Wlasny samochod terenowy
+Wyrazam zgode na przetwarzanie danych osobowych zawartych w CV na potrzeby rekrutacji (RODO).

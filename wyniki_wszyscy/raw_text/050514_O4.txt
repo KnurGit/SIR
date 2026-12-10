@@ -1,0 +1,17 @@
+Opinia o: Piotr Zawadzki
+Ewa Michalak
+doktorantka, Instytut Automatyki Stosowanej
+4.11.2026
+Jestem doktorantką w instytucie i miałam okazję uczestniczyć w zajęciach oraz projektach
+prowadzonych przez dr. Zawadzkiego. Moje doświadczenia są niestety mieszane. Merytorycznie
+jest świetnie przygotowany, ale współpraca z nim bywała trudna. Podczas projektu dotyczącego
+identyfikacji robota często zmieniał wymagania, a moje wyniki oceniał z dużym opóźnieniem.
+Zdarzało się, że na odpowiedź na pytanie czekałam dwa tygodnie.
+Deklaruje pracę na poziomie czterdziestu godzin tygodniowo, ale z mojej perspektywy dostępność
+wynosiła nie więcej niż kilka godzin. Spotkania zespołowe często odwoływał lub skracał. Przy
+projektach z fizycznym robotem to on zawsze deleguje uruchamianie sprzętu doktorantom, a sam
+wraca dopiero po wynikach.
+Nie wiem, czy kiedykolwiek wdrożył regulator na rzeczywistym obiekcie; przynajmniej w naszym
+laboratorium tego nie robił. Nie chcę umniejszać jego wiedzy teoretycznej, ale w zespole
+budującym prototyp robota potrzebna jest osoba, która jest na miejscu i regularnie pracuje ze
+sprzętem. Z tych powodów nie mogłabym go polecić do takiej roli.

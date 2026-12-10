@@ -1,0 +1,15 @@
+OPINIA | Opinia O1 — Prof Academic
+Dot.: Joanna Pawlak — Inżynier Embedded Systems
+Warszawa, 2024-03-15
+Opinia pozytywna — promotor / profesor.
+Oceniam Kandydatkaa Joanna Pawlak pozytywnie pod kątem przygotowania teoretycznego i
+umiejętności analitycznych.
+Zakres programowaniem mikrokontrolerów, systemami RTOS i debugowaniem na sprzęcie realizowany
+był z dbałością o szczegóły i rzetelność metodologiczną.
+Doświadczenie z projekt dyplomowy: sterownik silnika BLDC na STM32 potwierdza potencjał
+badawczy. CAN — solidny warsztat.
+W pracach pisemnych widać rzetelność i dbałość o szczegóły.
+Z perspektywy akademickiej — kandydat rozwojowy, z potencjałem do pracy badawczo-wdrożeniowej.
+Warsztat analityczny oceniam wysoko — z czasem przełoży się to na swobodę wdrożeniową.
+Warto docenić intelektualną ciekawość i gotowość do podejmowania trudnych tematów.
+Rekomenduję do dalszej pracy w obszarze badawczym, z uwzględnieniem praktyki.

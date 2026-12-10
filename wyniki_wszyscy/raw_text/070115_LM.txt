@@ -1,0 +1,53 @@
+Olga Dąbrowska · Toruń
+olga.dabrowska@example.com | +48 000 001 015
+LIST MOTYWACYJNY
+Aplikacja: Inżynierka sterowania embedded | RTOS, CAN/EtherCAT
+Szanowni Państwo, zgłaszam swoją kandydaturę do zespołu projektującego roboty mobilne AMR na
+stanowisko związane z obszarem: elektronikę wbudowaną. Zainteresowała mnie możliwość pracy nad
+całym cyklem życia produktu: od analizy potrzeb, przez prototyp, po odbiory na stanowisku klienta.
+Moją dotychczasową specjalizację najlepiej opisują C/C++, STM32, FreeRTOS, CAN FD, EtherCAT,
+sterowanie napędami i bezpieczeństwo komunikacji. Nie traktuję tej listy jako katalogu haseł. Zależy mi
+na pokazaniu, jakie decyzje wynikają z użycia konkretnych narzędzi, kiedy dane są niejednoznaczne i w
+jaki sposób przekazuję ich ograniczenia pozostałym członkom zespołu. Szczególnie ważna jest dla mnie
+projektowanie firmware, którego zachowanie awaryjne jest mierzalne i weryfikowane na fizycznym
+sterowniku.
+W firmie DriveCore Controls pracowałam nad przedsięwzięciem „Sterownik napędu z monitoringiem
+błędów”. Kluczowym zadaniem było obsługa stanów awaryjnych, niezawodności magistrali i testów
+watchdog po przerwaniu zasilania. Ten przypadek pokazał mi, że dobry wynik nie jest wyłącznie
+efektem poprawnego kodu lub modelu, lecz także współdziałania wielu specjalizacji. Do konkretnych
+rezultatów zaliczam to, że zmniejszyła liczbę trudnych do odtworzenia błędów po uruchomieniu
+zestawu HIL. W dokumentacji projektu wskazywałam: samodzielnie zaprojektowałam całą maszynę
+stanów awarii. Chciałabym przedstawić szczegóły tego etapu podczas spotkania rekrutacyjnego,
+łącznie z rysunkami, raportami i historią zmian. Istotne jest dla mnie też umiejętne rozróżnianie tego, co
+sprawdzone eksperymentem, od tego, co jeszcze pozostaje założeniem.
+Wcześniej, w Motronix Embedded, uczestniczyłam w projekcie „HIL dla komunikacji CAN FD”. Zespół
+zajmował się tam następującym wyzwaniem: automatyzacja wstrzykiwania uszkodzonych ramek i
+raportowania przyczyn przejścia w tryb bezpieczny. Dzięki tej pracy zrozumiałam, jak kosztowna bywa
+pominięta informacja o sposobie użytkowania systemu. Na przykład utrzymywała zbyt skąpą
+dokumentację projektu, przez co nowi pracownicy długo wdrażali się w firmware. Nie zamierzam
+pomijać tej sytuacji w opisie własnego doświadczenia: była dla mnie okazją do uporządkowania
+procedury przekazywania zmian i potwierdzania decyzji. Od tamtej pory przed zakończeniem zadania
+sprawdzam nie tylko efekt techniczny, ale też kompletność komunikacji z osobami, których praca
+zależy od naszego rozwiązania.
+Od strony organizacyjnej najlepiej działam, gdy cele eksperymentów są jawne i istnieją kryteria uznania
+wyniku za wystarczający. W pracy przy obszarze elektronikę wbudowaną potrzebna jest moim zdaniem
+równowaga między samodzielnością a przeglądami zespołowymi. Nie ukrywam, że mogą pojawić się
+napięcia między harmonogramem, kosztem zmian i jakością wykonania. Doceniam krytyczną
+informację zwrotną, zwłaszcza gdy można ją powiązać z pomiarem, zapisem błędu lub konkretnym
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1
+przypadkiem użytkowym. W swoich notatkach zapisałam kiedyś: „bezpieczenstwo napędu”; jest to
+roboczy zapis, który zachowałem bez redakcji. Przy pracy międzydziałowej staram się opisywać nie
+tylko zadanie, ale także jego uzasadnienie i sposób sprawdzenia.
+Po dołączeniu do Państwa zespołu chciałabym w pierwszych tygodniach ustanowić testy HIL dla awarii
+magistrali, przegląd kodu krytycznego i śledzenie zmian w wymaganiach. Nie obiecuję
+natychmiastowego rozwiązania każdej trudności, ale mogę zaoferować systematyczne podejście do
+danych, testów i dokumentacji. Zamierzam także poznać dotychczasowe decyzje dotyczące ROS 2,
+mechaniki, warstwy embedded oraz bezpieczeństwa funkcjonalnego, ponieważ ich konsekwencje
+wpływają na pracę wszystkich ról niezależnie od mojej głównej specjalizacji. Sądzę, że projektowanie
+firmware, którego zachowanie awaryjne jest mierzalne i weryfikowane na fizycznym sterowniku może
+przełożyć się na lepszą współpracę w zespole. Dziękuję za rozpatrzenie kandydatury; chętnie
+przedstawię materiał projektowy i odpowiem na pytania dotyczące mojego rzeczywistego udziału w
+zadaniach. Z poważaniem, Olga Dąbrowska.
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+2

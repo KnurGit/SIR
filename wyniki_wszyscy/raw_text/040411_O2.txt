@@ -1,0 +1,15 @@
+Od: Mariusz Zawadzki, współpracownik, MotorTech
+Do: rekrutacja@zespol-projektowy.example.com
+Data: 12 listopada 2026 r.
+Temat: Opinia o Krzysztof Jankowski
+Dzień dobry,
+w odpowiedzi na prośbę o opinię przekazuję swoje uwagi dotyczące osoby: Krzysztof Jankowski.
+Krzysztof pracował u nas trzy lata. Ma dobre chęci, ale wbrew CV nie potrafił samodzielnie
+programować mikrokontrolerów STM32 i wymagał pomocy przy konfiguracji zegarów i
+przerwań, nie znał też podstaw języka C. Jego projekty wymagały kilku iteracji, a prototypy
+często nie działały przy pierwszym uruchomieniu. Przy krytyce potrafi się zamknąć w sobie. Na
+plus zaliczam punktualność i zaangażowanie, ale oczekiwałbym od osoby z jego stażem
+większej samodzielności i sprawniejszego debugowania. Jego dokumentacja techniczna była
+często niekompletna.
+Pozdrawiam,
+Mariusz Zawadzki, współpracownik, MotorTech

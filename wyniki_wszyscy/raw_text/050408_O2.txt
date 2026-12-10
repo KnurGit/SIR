@@ -1,0 +1,15 @@
+Rekomendacja Jakuba Dąbrowskiego
+30 czerwca 2026
+Znam Jakuba Dąbrowskiego od lat i polecam go do roli safety w programie, który ma przejść audyt, a nie
+tylko mieć slajd o ISO 26262.
+Jakub nie puszcza bramki bez właściciela celu. Przy hamulcu dwa audyty przeszły, bo otwarte punkty były
+zamknięte wcześniej, nie tłumaczone w trakcie wizyty. Z dostawcą rozmawia po niemiecku i po angielsku na
+poziomie, przy którym nie potrzebuję tłumacza. Z asesorem jest suchy i przygotowany. Tego oczekuję od
+safety managera.
+Bywa szorstki wobec sprintu i wobec ludzi, którzy chcą „jechać mimo dziury”. W safety to jest cecha, nie
+defekt, o ile obok jest ktoś od kalendarza programu. Nie oddałbym mu roli coacha. Oddałbym mu rolę
+człowieka, który podpisuje się pod stanem bezpiecznym.
+Do platformy autonomicznej, jeśli funkcja ma mieć safety case, Jakub jest kandydatem, którego bym zaprosił
+na rozmowę bez wahania.
+mgr inż. Waldemar Ostrowski
+Dyrektor techniczny, BremSys

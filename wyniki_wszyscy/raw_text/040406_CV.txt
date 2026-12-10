@@ -1,0 +1,33 @@
+> Magdalena Lewandowska
+// Inżynier Safety / ISO 26262
+m.lewandowska@example.com | 888 410 292 | Katowice
+## profil
+Inżynier bezpieczeństwa z doświadczeniem w analizach FMEA i weryfikacji wymagań dla systemów sterowania maszyn.
+Zdobywam doświadczenie w ISO 26262 i IEC 61508.
+## doswiadczenie
+2018 – 2021
+Inżynier utrzymania ruchu, KWK Śląsk
+Przeglądy układów bezpieczeństwa maszyn górniczych
+2021 – obecnie
+Inżynier ds. bezpieczeństwa, SafeMach Sp. z o.o.
+Analizy FMEA i oceny ryzyka (ISO 12100)
+Weryfikacja wymagań bezpieczeństwa układów sterowania
+Wsparcie audytów jednostki notyfikowanej
+## umiejetnosci
+FMEA, FTA – dobry ISO 26262 – podstawowy
+IEC 61508, ISO 13849
+Excell (zaawansowany), Jira
+PLC Siemens, TIA Portal
+## wyksztalcenie
+2013–2018
+Politechnika Śląska, Automatyka i Robotyka, mgr inż.
+2022
+Szkolenie: IEC 61508 Functional Safety Engineer
+## projekty
+Ocena ryzyka linii pakującej
+Zgodność z dyrektywą maszynową.
+Analiza FMEA robota współpracującego
+Rekomendacje wdrożone w 90%.
+## inne
+Angielski: B2
+Uprawnienia SEP E i D

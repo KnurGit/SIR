@@ -1,0 +1,23 @@
+Politechnika Śląska, Wydział Automatyki, Elek‐
+ul. Akademicka 16, 44-100
+troniki i Informatyki
+Gliwice
+Opinia o absolwentce Paulinie Lis
+Gliwice, 20 października 2026
+Pani Paulina Lis studiowała automatykę i robotykę na Wydziale Automatyki Elektroniki i In‐
+formatyki Politechniki Śląskiej i w lutym 2023 roku uzyskała tytuł magistra inżyniera. Byłem
+promotorem jej pracy dyplomowej, a latem 2022 roku opiekowałem się jej praktyką w Labo‐
+ratorium Sterowania.
+Tematem pracy był regulator LQR dla odwróconego wahadła na wózku, zrealizowany na sta‐
+nowisku laboratoryjnym i porównany z regulatorem regulator PID. Autorka wykorzystała mo‐
+del wahadła z materiałów laboratorium, uzupełniając go o identyfikację tarcia wózka. Wagi
+macierzy Q i R dobierała eksperymentalnie, porównując przebiegi dla kilku zestawów. Część
+teoretyczna opiera się na standardowej literaturze przedmiotu, a największą część pracy zaj‐
+mują pomiary: kilkadziesiąt serii z rórznymi warunkami początkowymi i zakłóceniem w po‐
+staci uderzenia w wahadło.
+Na praktyce przygotowala prototyp regulatora polozenia silnika BLDC na mikrokontrolerze
+STM23. Kod oparla na bibliotekach producenta, a nastawy wyznaczyla z modelu w Simulin‐
+ku. Prototyp byl potem uzywany na zajeciach jako przyklad. Na konsultacje przychodzila z
+wynikami i lista pytan. Kolejne etapy pracy oddawala w uzgodnionych terminach.
+dr inż. Henryk Felczak
+Adiunkt, Katedra Automatyki i Robotyki

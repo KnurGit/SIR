@@ -1,0 +1,39 @@
+Imię i nazwisko
+Kontakt
+Profil
+Wykształcenie
+Doświadczenie
+Projekty
+Umiejętności
+Kursy i szkolenia
+Języki
+Warunki
+WERONIKA SZYMAŃSKA, studentka informatyki · Computer Vision
+tel. 515 888 000, weronika.szymanska@example.com, Białystok
+Studentka III roku informatyki, pasjonatka wizji komputerowej i uczenia maszynowego.
+Realizuję projekty z kursów online i konkursów Kaggle. Szukam praktycznego projektu z
+Politechnika Białostocka, Wydział Informatyki. Informatyka, studia I stopnia, 10.2024 – teraz (III
+rok), planowane ukończenie 02.2028
+I Liceum Ogólnokształcące w Białymstoku, profil matematyczno-informatyczny, matura 2024
+Praktykantka, PixelSoft Sp. z o.o., Białystok, lipiec – sierpień 2026. Przetwarzanie obrazów w
+OpenCV, skrypty w Pythonie.
+Członek, Koło Naukowe Sztucznej Inteligencji KNSI, 11.2024 – obecnie
+Autorka modelu detekcji znaków drogowych (YOLO) dla robota, projekt zespołowy KNSI
+2026
+Konkurs Kaggle: klasyfikacja znaków drogowych, miejsce w pierwszych 30%
+Klasyczna wizja komputerowa: kalibracja kamery, wykrywanie krawędzi, segmentacja progowa
+(zajęcia)
+Demo w Streamlit: rozpoznawanie obiektów z kamery
+kilka mniejszych projektów z kursów online
+Python: dobrze (4/5)
+OpenCv / cv2: 4/5
+Machine Learning (uczenie maszynowe): podstawy (2/5)
+Pytorh, Scikit-lern, Jupiter Notebook
+C++: podstawy, Linux: średnio
+Deep Learning Specialization (Coursera), 2025; Kaggle Learn: Computer Vision
+Szkolenie BHP: 3.10.2025, ważne do 10.2027
+Kurs pierwszej pomocy: 2022
+Certyfikaty lutowania i spawania, uprawnienia SEP, ECSS: brak
+angielski B2
+ok. 12 godz. tygodniowo, tryb hybrydowy, 2 dni w tygodniu w laboratorium. Staż lub umowa
+zlecenie, 25 zł/h brutto. Prawo jazdy kat. B

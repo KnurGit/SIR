@@ -1,0 +1,20 @@
+CloudRobotics sp. z o.o.
+Lublin, 2026-09-07
+Opinia
+dotyczy: Bartosz Michalski
+okres współpracy: 01/2021 – obecnie
+Mam przyjemność wystawić opinię dotyczącą kandydata: Bartosz Michalski. Jako przełożony
+miałem możliwość obserwowania jego pracy na co dzień, zarówno w spokojnych okresach, jak
+i tuż przed ważnymi terminami. W tym czasie Pan Bartosz zajmował stanowisko: ROS
+Developer.
+Bartosz jest solidnym programistą ROS 2, na którym można polegać przy terminowych
+zadaniach. Węzły, które pisze, są dobrze przetestowane, a jego warsztaty z ROS 2 dla
+studentów pomogły nam zrekrutować dwie osoby do zespołu. Ma pozytywne nastawienie i
+dobrze dogaduje się z zespołem sprzętowym, co przy robotach usługowych jest bardzo ważne.
+Na uwagę zasługuje także jego podejście do dokumentowania pracy – opisy zmian i notatki,
+które przygotowywał, pozwalały innym osobom szybko wejść w temat.
+W razie pytań chętnie udzielę dodatkowych informacji telefonicznie. Uważam, że w zespole
+budującym pojazd autonomiczny Pan Bartosz szybko stanie się osobą, na której można
+polegać.
+Dominik Nowosad
+Team Leader

@@ -1,0 +1,25 @@
+Poznań, 22.11.2026 r.
+Daniel Przybylski | tel.: +48 608 773 914 | e-mail: d.przybylski.ai@gmail.com
+List motywacyjny — aplikacja na stanowisko Inżyniera AI / Computer Vision
+Szanowni Państwo,
+z dużym entuzjazmem aplikuję na stanowisko Inżyniera AI i Computer Vision w projekcie budowy autonomicznego
+łazika marsjańskiego. Jestem inżynierem informatyki po Politechnice Poznańskiej (specjalność: sztuczna
+inteligencja i przetwarzanie obrazów) i posiadam ponad 3 lata praktycznego doświadczenia zawodowego w
+obszarze wizji komputerowej (Computer Vision) oraz uczenia maszynowego (Machine Learning).
+W dotychczasowej karierze zrealizowałem 3 kompleksowe projekty wdrożeniowe związane z analizą obrazu,
+detekcją obiektów oraz klasyfikacją nawierzchni dla systemów mobilnych. Na co dzień pracuję z bibliotekami
+PyTorch, TensorFlow oraz OpenCV, budując modele konwolucyjnych sieci neuronowych (CNN) oraz integrując
+moduły percepcji z ekosystemem ROS2 w środowisku Linux. W swojej pracy koncentruję się na przenoszeniu
+nowoczesnych algorytmów głębokiego uczenia na platformy wbudowane klasy NVIDIA Jetson, dbając o niskie
+opóźnienia przetwarzania w czasie rzeczywistym.
+Projekt łazika planetarnego traktuję jako fascynujące wyzwanie inżynieryjne, w którym moje umiejętności z
+zakresu segmentacji terenu, estymacji głębi oraz wykrywania przeszkód pozwolą na bezpieczną nawigację
+autonomiczną w trudnym środowisku terenowym. Chętnie wesprę zespół zarówno w trenowaniu i walidacji
+modeli na zbiorach syntetycznych i rzeczywistych, jak i podczas integracji sensorów wizyjnych bezpośrednio na
+prototypie w laboratorium.
+Jestem dostępny w wymiarze 30 godzin tygodniowo w trybie hybrydowym, z możliwością pracy stacjonarnej w
+laboratorium przez dwa dni w tygodniu. Posiadam aktualne szkolenie BHP, prawo jazdy kategorii B oraz pełną
+gotowość do podróży służbowych i wyjazdów na zagraniczne zawody robotyczne. Z przyjemnością zaprezentuję
+swoje dotychczasowe realizacje podczas rozmowy rekrutacyjnej.
+Z poważaniem,
+inż. Daniel Przybylski

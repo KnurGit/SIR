@@ -1,0 +1,15 @@
+Jako prowadzący zajęcia laboratoryjne z robotyki mobilnej w semestrze zimowym
+2025/26 miałem w grupie Karolinę Jankowską. Zajęcia obejmowały programowanie
+robotów w ROS 2, symulację w Gazebo, podstawy nawigacji i prostego SLAM.
+Karolina ukończyła laboratorium z oceną 4,5, a jej sprawozdania były staranne,
+poprawne i terminowe. Zadania wykonywała zgodnie z instrukcją, zawsze zaczynała
+od przeczytania dokumentacji i rzadko popełniała błędy wynikające z pośpiechu.
+W sytuacjach, gdy zadanie wymagało większej samodzielności, np. zaprojektowania
+własnego scenariusza testowego, wolała poczekać na dodatkowe wskazówki, a
+rozwiązania, które przedstawiała, były zazwyczaj bezpieczne i standardowe, bez
+własnych pomysłów. Nie miałem okazji obserwować jej pracy z prawdziwym
+robotem, bo nasze zajęcia odbywały się głównie w symulacji. Opinię wystawiam jako
+neutralną: rzetelna, pracowita studentka z solidnymi podstawami, która potrzebuje
+więcej praktyki i samodzielnych zadań.
+Mgr inż. Dariusz Pawłowski, Wydział Inżynierii Elektrycznej i Komputerowej PK,
+2026.11.09

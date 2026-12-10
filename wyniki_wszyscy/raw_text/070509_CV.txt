@@ -1,0 +1,38 @@
+CURRICULUM VITAE
+Jan Kowalski
+Dane podstawowe
+Imiƒ i nazwisko: Jan Kowalski
+Wiek: 28 lat
+Status zawodowy: Aktywnie szuka
+Adres e-mail: jan.kowalski@example.com
+Pro(cid:28)l kandydata
+Jestem zaawansowanym specjalist¡ w dziedzinie programowania i architektury robot(cid:243)w. Kandy-
+dujƒ na stanowisko Programisty system(cid:243)w robota. Od lat z sukcesami wspieram z“o»one projekty,
+zachowuj¡c najwy»sze standardy in»ynierii oprogramowania.
+Wykszta“cenie
+2020 - 2025
+Politechnika Rzeszowska
+Kierunek: Informatyka
+Poziom wykszta“cenia: Magister in»ynier (Mgr)
+Do–wiadczenie zawodowe
+2022 - obecnie
+Advanced Robotics Sp. z o.o. (cid:21) Senior Software Developer
+Rozw(cid:243)j modu“(cid:243)w percepcji dla robot(cid:243)w ko“owych. Implementacja komunikacji w –rodowisku
+Robot Operating System. Optymalizacje krytycznych pƒtli sterowania pisanych w C++17. Za-
+rz¡dzanie procesami wdro»eniowymi.
+Twarde kompetencje techniczne i uprawnienia
+(cid:136)
+Programowanie: Ekspert w C++17, dog“ƒbna znajomo–¢ CPP oraz nowo–ci z C plus
+plus. Bardzo dobra znajomo–¢ Python.
+(cid:136)
+Robotyka: Bieg“e pos“ugiwanie siƒ ROS oraz architektur¡ Robot Operating System.
+(cid:136)
+Bazy danych i infrastruktura: PostgreSQL, optymalizacja struktur relacyjnych w Post-
+gres. (cid:145)rodowiska Linux, konteneryzacja (Docker).
+(cid:136)
+Jako–¢ oprogramowania: Pe“ne wdro»enia CI/CD. Projektowanie rygorystycznych te-
+st(cid:243)w z u»yciem PyTest oraz GoogleTest.
+(cid:136)
+Jƒzyki obce: Jƒzyk angielski (cid:21) poziom C1 (p“ynna komunikacja, bezb“ƒdne czytanie za-
+awansowanej dokumentacji technicznej).
+1

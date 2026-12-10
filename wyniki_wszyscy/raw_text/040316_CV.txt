@@ -1,0 +1,42 @@
+Cześć, jestem Damian!
+Damian Kołodziej · Młodszy inżynier testów / integracji systemów
+Kielce · tel. 0048-516-302-447 · damian.kolodziej97@interia.pl · ur. 1997
+Inżynier mechatronik z 2-letnim doświadczeniem w testach elektroniki samochodowej. Pracuję z testami SIL i HIL, narzędziami Vector (CANoe,
+CANalyzer) oraz automatyzacja testow w Phytonie. Jestem gotowy do pracy w każdych warunkach – w terenie, na hali, w pojeździe testowym. Szybko
+się uczę i lubię rozwiązywać problemy techniczne.
+Historia zatrudnienia
+Młodszy inżynier testów (Test Engineer)
+AutoElectronics Kielce sp. z o.o.
+wykonywanie testów funkcjonalnych modułów oświetlenia i komfortu (body electronics)
+testy na stanowisku HIL (NI VeriStand) wg gotowych specyfikacji
+skrypty automatyzujące testy w Pythonie i CAPL
+raportowanie błędów w Jira, udział w daily
+Technik testów (umowa zlecenie)
+Świętokrzyskie Centrum Badań Pojazdów
+przygotowanie pojazdów do badań, montaż czujników i rejestratorów
+obsługa hamowni podwoziowej
+10.2024 – obecnie
+2023-05 – 2024-09
+Edukacja
+Mechatronika, inż. 2019 – 2023
+Politechnika Świętokrzyska w Kielcach
+praca: "Stanowisko do testowania modułów CAN w pojeździe"
+Projekty
+Koło naukowe Pojazdów Elektrycznych – udział w budowie pojazdu na
+zawody Shell Eco-marathon 2022 – elektryka i telemetria
+Umiejętności
+Testy: HIL, SIL, testy funkcjonalne i regresyjne, ISTQB – w trakcie nauki
+Narzędzia: Vector CANoe, CANalyser, CAPL, NI VeriStand, Jira, Git
+Programowanie: Python, CAPL, LabView – podstawy
+Pojazdy: CAN, LIN, diagnostyka UDS – podstawy
+Języki obce
+angielski B2
+niemiecki A1
+Certyfikaty i uprawnienia
+Prawo jazdy kat. B (od 2015)
+Kurs CAN/CANoe – Vector Academy (2025)
+Dodatkowe informacje
+Gotowość do wyjazdów służbowych i pracy na poligonie
+Brak przeciwwskazań zdrowotnych do pracy
+Oczekiwania: ok. 8500 zł brutto
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO).

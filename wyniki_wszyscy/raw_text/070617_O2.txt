@@ -1,0 +1,14 @@
+Opinia O2 — Peer Harsh Tech
+Kandydat: Aleksandra Kamińska | Stanowisko: Inżynier MLOps
+Ocena ogólna:
+Opinia krytyczna — współpracownik (obszar techniczny).
+Muszę wyrazić poważne zastrzeżenia do deklarowanych kompetencji Kandydatkaa Aleksandra
+Kamińska w Docker — poziom podstawowy nie został opanowany.
+W trakcie realizacji zadań z obszaru wdrażaniem modeli, konteneryzacją i utrzymaniem pipeline'ów ML
+wielokrotnie trzeba było tłumaczyć podstawowe zagadnienia i pokazywać rozwiązania krok po kroku.
+Kandydatura wymaga poważnego zastanowienia przed ewentualnym zatrudnieniem.
+Konieczne było wielokrotne tłumaczenie tych samych zagadnień.
+Podczas zadań projektowych ujawniły się braki w podstawach teoretycznych.
+Wskazana jest weryfikacja podstawowych zagadnień na rozmowie technicznej.
+Zauważalne były trudności w interpretacji dokumentacji technicznej.
+Kandydatura wymaga poważnego zastanowienia przed ewentualnym zatrudnieniem.

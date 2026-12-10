@@ -1,0 +1,59 @@
+Kontakt
+jakub.ostrowski@example.com
+504-000-103
+Poznań
+github.com/jostrowski-ros
+Umiejętności
+Języki
+C++17, C++14, Python 3, Bash,
+CMake
+ROS
+ROS 2 Humble, ROS 2 Jazzy,
+Nav2, BehaviorTree.CPP,
+ros2_control, Cyclone DDS,
+rosbag2
+Narzędzia
+Git, Docker, GitLab CI/CD,
+Gazebo, clang-tidy, Linux
+(Ubuntu 22.04, 24.04)
+Sprzęt
+LiDAR, IMU, GNSS-RTK, CAN
+Języki
+• Angielski: C1
+Zainteresowania
+Kolarstwo szosowe, druk 3D.
+Jakub Ostrowski
+Starszy inżynier oprogramowania robotycznego (ROS 2)
+Profil
+Piszę oprogramowanie dla robotów mobilnych od 2018 roku, od czterech lat w
+ROS 2. Projektuję architekturę węzłów, stroję DDS i nawigację w Naw2,
+prowadzę pżeglądy kodu i wdrażam młodszych inżynierów. Wolę rozwiązania,
+które da się przetestować w symulacji, zanim wyjadą w teren.
+Doświadczenie
+Starszy inżynier oprogramowania robotycznego 2022-02 – do dziś
+TerraMotion Sp. z o.o., Poznań
+• Architektura oprogramowania autonomicznego łazika wielkości ciągnika: 60
+węzłów ROS 2 Humble, komponenty zarządzane i kontenery kompozycji.
+• Strojenie komunikacji DDS (Cyclone DDS) i QoS: opoznienie danych z LiDAR-
+a w sieci pokladowej obnizone z 18 do 4 ms.
+• Własne pluginy Nav2 (planer pokrycia pola, kontroler Pure Pursuit z
+ograniczeniem poślizgu), dżewa zachowań w BehaviorTree.CPP.
+• Mentoring 3 mlodszych inzynierow, przeglady kodu CPP17, wdrozenie clang-
+tidy w CI.
+Inżynier oprogramowania Sep 2018 – Jan 2022
+Delta Prototyping S.A., Poznań
+• Oprogramowanie robotów magazynowych w ROS 1 Melodic i C++14 migracja
+części stosu do ROS 2 Foxy.
+• Integracja czujników (LiADR 2D, IMU, enkodery), kalibracja i odometria.
+Wykształcenie
+Politechnika Poznańska Oct 2016 – Feb 2018
+Informatyka, studia II stopnia (mgr inż.), specjalność: systemy inteligentne
+Politechnika Poznańska
+Informatyka, studia I stopnia (inż.)
+Oct 2012 – Feb 2016
+Projekty
+nav2_coverage_planner
+Otwarty plugin planera pokrycia pola dla Nav2 z obsługą przeszkód stałych ,
+używany w dwóch projektach komercyjnych.
+RROS2, C++17, Nav 2
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji (RODO).

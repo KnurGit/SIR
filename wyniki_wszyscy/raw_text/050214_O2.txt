@@ -1,0 +1,27 @@
+FORMULARZ OPINII REFERENCYJNEJ
+Kandydat
+Osoba wystawiająca
+Stanowisko / funkcja
+Organizacja
+Relacja z kandydatem
+Okres współpracy
+Data wystawienia
+Piotr Szymański
+Szymon Wierzbicki
+Motion Planning Engineer
+AutoNomia Systems sp. z o.o.
+starszy inżynier w zespole
+2024-09 – nadal
+14/10/26
+Opis współpracy i obserwacje
+Na prośbę zespołu rekrutacyjnego przekazuję swoją opinię o współpracy z kandydatem: Piotr Szymański.
+Pracowaliśmy w jednym zespole, a ja występowałem w roli: starszy inżynier w zespole. Chcę być rzetelny,
+dlatego poza mocnymi stronami wskażę też problemy, które realnie utrudniały pracę.
+Piotr jest szybki we wdrażaniu algorytmów planowania, ale jego znajomość teorii sterowania jest dużo
+słabsza, niż sugeruje ocena 5/5 w CV. Podczas strojenia regulatora śledzenia trajektorii dobierał nastawy
+PID metodą prób i błędów i nie potrafił określić zapasu fazy ani sprawdzić stabilności układu zamkniętego.
+Gdy pojazd w symulacji zaczynał oscylować przy wyższych prędkościach, zgłaszał to jako błąd symulatora.
+Uważam, że ma potencjał, ale potrzebuje solidnego uzupełnienia podstaw automatyki.
+Nie chcę przekreślać jego kandydatury, jednak uczciwie muszę napisać, że w obecnej sytuacji nie
+powierzyłbym mu samodzielnie kluczowego modułu bez wsparcia bardziej doświadczonej osoby.
+Podpis osoby wystawiającej: Szymon Wierzbicki

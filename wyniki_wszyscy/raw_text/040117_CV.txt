@@ -1,0 +1,72 @@
+Contact
+rafal.dudek.testy@example.com
+605-774-319
+Płock
+Skills
+Testy
+testy HIL, SIL i polowe
+(ekspert), plany testów i ocena
+ryzyka, analiza logów w
+Pythonie
+Integracja
+ROS 2 (rosbag, launch,
+diagnostyka), CAN, ISOBUS,
+RTK GNSS, LiDAR i kamery
+CI i narzędzia
+Jenkins, GitLba CI
+(zaawansowany), Linux, JIRA
+Praca w terenie
+prawo jazdy kat. B i T,
+prototypowanie i warsztat,
+BHP – aktualne
+Languages
+• Angielski: B2
+Certifications
+• ISTQB Foundation Level,
+2019
+• Uprawnienia SEP do 1 kV,
+grupa E
+• Operator UAS, kategoria
+otwarta A1/A3
+Interests
+Motocross, pszczelarstwo.
+Rafał Dudek
+Kierownik testów polowych i integracji systemów autonomicznych
+Summary
+Czternaście lat w mechatronice, osiem w integracji i testach maszyn
+autonomicznych. Ponad 300 dni w polu, trzy wdrożenia produkcyjne
+systemów autonomii w maszynach rolniczych. Organizuję testy od planu i
+oceny ryzyka po raport dla klienta. Prowadzę zespoły testowe na poligonie i
+u rolnikuw.
+Experience
+Kierownik testów i integracji od 04.2018 do chwili obecnej
+AutoAgro Solutions Sp. z o.o., Płock
+• Kieruję zespołem 4 testerów polowych; planowanie kampanii testowych
+na sezon.
+• Testy HIL i SIL sterownikow autonomii, potem testy na poligonie i u
+klientow.
+• Integracja czujników (GNSS-RTK, LiDAR kamery) z platformą i siecią CAN
+ciągnika.
+• Buduję potoki CI uruchamiające testy regresji po każdej zmianie
+oprogramowania.
+• Trzy wdrożenia produkcyjne: autonomiczny ciągnik sadowniczy ,
+opryskiwacz, kosiarka.
+Inżynier mechatronik od 07.2012 do 03.2018
+Mazowiecki Serwis Automatyki Sp. z o.o., Płock
+• Uruchamianie linii produkcyjnych, sterowniki PLC, diagnostyka napedow.
+• Prototypy stanowisk testowych.
+Education
+Politechnika Warszawska, Filia w Płocku
+Mechatronika, jednolite studia magisterskie (mgr inż.)
+2007-10 – 2012-06
+Projects
+Autonomiczny ciągnik sadowniczy
+Kierownik testuw od prototypu do sprzedaży: 140 dni testów w sadach,
+homologacja, szkolenia serwisu (2019–2021).
+RROS2, GNSS-RTK, ISOBUS
+Opryskiwacz z autonomiczną nawigacją
+Integracja i testy na 9 gospodarstwach, raporty dla działu safety i klienta
+(2022–2024).
+HIL, CAN
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji
+procesu rekrutacji.

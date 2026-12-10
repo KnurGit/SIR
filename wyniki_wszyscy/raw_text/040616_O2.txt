@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+Bartłomiej Kurowski <bartlomiej.kurowski@example.com>
+rekrutacja@kestrel-dynamics.example.com
+2026-10-27
+Re: Prośba o opinię – Alex Sadowski
+Dzień dobry,
+zostałem poproszony o opinię dotyczącą Pani Sadowskiej, z którą współpracuję przy
+testach nawigacji w symulacji. Chciałbym zwrócić uwagę na kilka istotnych kwestii.
+Środowiska graficzne przygotowane przez Alex są imponujące wizualnie, ale wiedza o
+ROS2 jest w mojej ocenie podstawowa. „Autorski most” między Unity a ROS to w
+rzeczywistości gotowa wtyczka open source, skonfigurowana z kilkoma drobnymi
+poprawkami. Kiedy pojawiały się problemy z synchronizacją czasu symulacji czy
+transformacjami układów współrzędnych, rozwiązywał je nasz zespół nawigacji, a nie
+zespół symulacji.
+Kolejna sprawa to walidacja – scenariusze przygotowywane przez Alex skupiają się na
+efektach wizualnych, a często brakuje w nich mierzalnych kryteriów zaliczenia.
+Musieliśmy je dopisywać. Doceniam zaangażowanie i talent graficzny, ale na stanowisko
+inżyniera walidacji oprogramowania robotów rekomendowałbym osobę z mocniejszym
+zapleczem robotycznym.
+B. Kurowski
+--
+Bartłomiej Kurowski
+Senior Navigation Engineer, Mobiq Systems

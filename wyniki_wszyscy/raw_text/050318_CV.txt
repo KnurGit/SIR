@@ -1,0 +1,91 @@
+Karolina Szymańska
+Inżynier danych i symulacji
+k.szymanska@proton.me
++48 750 948 611
+Rzeszów
+Podsumowanie zawodowe
+Inżynier danych i symulacji z 4 lata doświadczenia w projektach robotyki mobilnej (AMR/AGV).
+Specjalizacja: symulacja. Poziom ekspercki: python3. Szukam roli w zespole projektowym, w
+którym będę mógła łączyć praktykę inżynierską z pracą zespołową. Rola alternatywna: Inżynier
+percepcji i SLAM.
+Doświadczenie zawodowe
+8.2025 – obecnie Inżynier, Warehouse Dynamics S.A. Rzeszów
+– Raport KPI przejazdów: wskaźniki skuteczności dokowania i liczby zatrzymań
+w ujęciu tygodniowym
+– Zestaw scenariuszy symulacyjnych w Gazebo: przygotowanie 40 scenariuszy
+z przeszkodami i parametryzowanymi światami.
+11.2023 – Jul
+2025
+Inżynier, Mielec Robotics Rzeszów
+– Generator losowych map: automatyczne generowanie światów testowych do
+symulacji.
+– Narzędzie do odtwarzania błędów: odtwarzanie sesji z rosbag2 i
+porównywanie wyników między wersjami oprogramowania.
+Projekty inżynierskie
+Raport KPI przejazdów
+– Rola: wykonawca. Wskaźniki skuteczności dokowania i liczby zatrzymań w
+ujęciu tygodniowym.
+Zestaw scenariuszy symulacyjnych w Gazebo
+– Rola: wykonawca. Przygotowanie 40 scenariuszy z przeszkodami i
+parametryzowanymi światami
+Generator losowych map
+– Rola: lider projektu . Automatyczne generowanie światów testowych do
+symulacji.
+Narzędzie do odtwarzania błędów
+– Rola: wykonawca. Odtwarzanie sesji z rosbag2 i porównywanie wyników
+między wersjami oprogramowania.
+Wykształcenie
+ukończone
+6.2022
+Akademia Górniczo-Hutnicza, kierunek: Inżynieria danych
+– Studia i stopnia (inżynier). Praca dyplomowa z zakresu: symulacja.
+Umiejętności techniczne
+ROS 2, Python, Linux i narzędzia developerskie, SLAM i lokalizacja (LiDAR), Testowanie i
+diagnostyka
+Narzędzia dodatkowe: Gazeboo, Python, pandas, rosbag2, analiza logów, scenariusze testowe,
+Docker.
+Doświadczenie aplikacyjne
+Projekty ukończone
+AMR/AGV
+Wdrożenia ROS 2
+3
+podstawowe
+brak
+Integracje sprzęt–software brak
+SLAM / percepcja podstawowe
+Prototypy PCB brak
+Projekty CAD zrealizowane podstawowe
+Udokumentowane testy podstawowe
+Szkolenia i uprawnienia
+– Szkolenie ROS 2 – w trakcie
+– Szkolenie z elektroniki – w trakcie
+– Uprawnienia elektryczne SEP – wygasły 2025
+– Szkolenie BHP – ukończone (2021)
+– Certyfikat testowy ISTQB Foundation – ukończone (2025)
+Języki
+– polski (ojczysty)
+– angielski B1
+Dostępność i informacje dodatkowe
+Dostępne godziny
+tygodniowo
+Możliwy start
+Forma współpracy
+Praca w laboratorium
+Testy terenowe
+Wyjazdy
+Ograniczenia
+24 h
+06/12/2026
+projektowo
+tak
+tak, po uzgodnieniu terminów
+nie
+mam alergię na pyłki, więc testy na zewnątrz w maju i czerwcu
+wymagałyby dostosowania
+Mocne strony
+– Rozwiązywanie problemów
+– Komunikacja techniczna
+– Dokładność i jakość
+Portfolio i publikacje
+– github.com/kszymanska38
+– Repozytorium projektu zespołowego AMR na GitLabie

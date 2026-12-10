@@ -1,0 +1,33 @@
+Rzeszo´w, 2026.11.02
+Katarzyna Wi´sniewska
+Tel: 700-111-222
+Email: k.wisniewska.mech@gmail.com
+DoZespoluRekrutacyjnegoP rojektBudowyAutonomicznegoRobotaP olitechnikaRzeszowska
+LIST MOTYWACYJNY
+Aplikacja na stanowisko G(cid:32)lo´wnego Konstruktora Mechanika (Rola R3)
+Szanowni Pan´stwo,
+Z wielkim entuzjazmem oraz pe(cid:32)lnym zaangaz˙owaniem zg(cid:32)laszam moja aplikacje na
+stanowisko G(cid:32)lo´wnego Konstruktora Mechanika (Rola R3) w projekcie budowy robota
+autonomicznego. Posiadam ponad 6 lat do´swiadczenias w projektowaniu mechatronicznym
+i Jestem przekonana, z˙e moje wykszta(cid:32)lcenie zdobyte na Wydziale Budowy Maszyn i
+Lotnictwa Politechniki Rzeszowskiej doskonale wpisuje sie w Wasze potrzebe.
+W trakcie mojej pracy w firmie MechRobotics odpowiada(cid:32)lam za ca(cid:32)lokszta(cid:32)lt konstrukcji
+mechanicznej robot´ow mobilnych, dobo´r nowoczesnych stop´ow aluminium oraz materia(cid:32)l´ow
+kompozytowych. Samodzielnie przeprowadza(cid:32)lam skomplikowane analizy wytrzyma(cid:32)lo´sciowe
+MES przy uz˙yciu pakietu ANSYS, dbajac o to, by rama urzadzenia by(cid:32)la w stanie przenie´s´c
+obciaz˙enia przekraczajace 25 kg. Znam r´owniez˙ wymogi integracyjne ze stron oprogramowania
+– rozumiem architekture ROS (znana jako Robot Operating System) i potrafie czyta´c oraz
+modyfikowa´c skrypty w jezykach Pytom i C++. Przy konfigurowaniu mikrokontrolero´w
+sterujacych napedami uz˙ywa(cid:32)lam takz˙e jezyk´ow C plus plus oraz CPP na systemach
+Linuxx.
+Jestem osoba niezwykle dok(cid:32)ladna, bezkonfliktowa i skupiona na najwyz˙szej jako´sci
+wyrobo´w mechanicznych. Posiadam badania lekarskie pozwalajace na praca na wysoko´sci
+powyz˙ej 3 metro´w oraz badania umoz˙liwiajace przenoszenie ciez˙aro´w. Brak leku wysoko´sci
+(brak akrofobia) pozwala mi na bezproblemowe prowadzenie test´ow terenowych w trudnych
+warunkach montaz˙owych i na konstrukcjach wysoko´sciowych.
+Zwracam sie z pro´sba o moz˙liwo´s´c osobistego przedstawienia mojego portfolio projekt´ow
+CAD podczas rozmowy kwalifikacyjnej. Chetnie wnosze do zespo(cid:32)lu pe(cid:32)lna dyspozycyjno´s´c
+oraz zapa(cid:32)l do pracy.
+Z powaz˙aniem,
+Katarzyna Wi´sniewska
+1

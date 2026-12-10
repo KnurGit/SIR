@@ -1,0 +1,26 @@
+Gliwice, 10 listopada 2026 r.
+Rekomendacja zawodowa
+Eliza Kurek / opinia
+Autor: Marta Nowik
+Osoba, której dotyczy rekomendacja: Eliza Kurek. Współpraca obejmowała prace
+zespołu Forma Ruchu. Znam zakres obowiązków kandydatki z przeglądów i odbiorów,
+a poniższa opinia dotyczy zakończonego etapu projektu. Eliza przyniosła na przegląd
+fizyczny model kasety, zamiast ograniczyć się do widoku na ekranie. Technik
+zauważył problem z dostępem do bezpiecznika, a ona od razu naniosła zmianę.
+Dobrze wykorzystała informację od osoby wykonującej montaż.
+W opisie projektu kandydat podaje: „W projekcie Kaseta-R zaprojektowałam
+wysuwany moduł elektroniki. Wspólnie z zespołem embedded ustaliłam promienie
+gięcia przewodów i kolejność wypinania złączy. Wersja próbna ujawniła kolizję
+podczas otwierania pokrywy, którą usunęłam przed wykonaniem obudowy z blachy.”.
+Zwracam uwagę na powiązanie wykonanej pracy z możliwością sprawdzenia jej przez
+kolejną osobę. W zespole budującym pojazd liczy się również to, czy rezultat można
+przekazać do integracji i opisać jego ograniczenia.
+Moja rekomendacja dotyczy przede wszystkim rzetelnego przekazywania wyników i
+umiejętności współpracy przy zmianie projektu. Osoba otrzymująca zadanie powinna
+znać kontekst oraz kryterium zakończenia. W obserwowanym przeze mnie etapie
+kandydat pomagał właśnie w takim doprecyzowaniu, co uważam za przydatne w
+zespole UGV.
+Marta Nowik
+kierowniczka prac
+040205 | Materiał syntetyczny do ćwiczenia SIR
+1

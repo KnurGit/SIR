@@ -1,0 +1,28 @@
+OPINIA / REFERENCJE ZAWODOWE
+Notatka o kontaktach roboczych
+Osoba oceniana: Olga Dąbrowska
+Autor opinii: Paulina Zych, przedstawiciel działu wsparcia (fikcyjnie)
+W okresie współpracy z Olga Dąbrowska reprezentowałem lub reprezentowałam dział współpracujący
+z zespołem projektowym, a nie jego komórkę techniczną. Kontakt dotyczył przede wszystkim
+terminów, przekazywania dokumentów i weryfikowania potrzeb związanych z „Sterownik napędu z
+monitoringiem błędów”. W takim zakresie mogę powiedzieć, że przekazywała klarowne wymagania do
+produkcji, choć kilka numerów wersji firmware wymagało korekty. Nie zajmowałam się jednak analizą
+algorytmów, projektowaniem elektroniki ani przeglądami kodu źródłowego. Dlatego moja ocena
+dotyczy organizacji współpracy, a nie poziomu specjalistycznej wiedzy.
+Pamiętam kilka sytuacji wymagających szybkiej wymiany informacji o postępie. W większości
+przypadków zespół otrzymywał odpowiedź, choć zdarzały się dodatkowe pytania o szczegóły, np.
+utrzymywała zbyt skąpą dokumentację projektu, przez co nowi pracownicy długo wdrażali się w
+firmware. Po ich wyjaśnieniu dokumentacja pozwalała kontynuować pracę innym osobom. To
+zachowanie nie powinno być automatycznie oceniane ani jako sukces techniczny, ani jako poważne
+uchybienie. W projektach AMR przepływ informacji obejmuje często kilka działów o różnych
+wymaganiach i ograniczeniach czasowych.
+Podsumowując, nie widzę podstaw, by bez dalszych danych wystawiać ocenę skrajnie pozytywną lub
+negatywną. Warto byłoby zestawić moje obserwacje z opinią bezpośredniego przełożonego i wynikami
+rozmowy technicznej. Pomocne może być również przeanalizowanie rzeczywistych protokołów
+odbioru, historii zmian w projekcie „HIL dla komunikacji CAN FD” i sposobu rozwiązywania sporów
+dotyczących odpowiedzialności. Takie materiały pozwoliłyby oddzielić ocenę współpracy operacyjnej
+od oceny kompetencji dla docelowej roli.
+Paulina Zych, przedstawiciel działu wsparcia (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

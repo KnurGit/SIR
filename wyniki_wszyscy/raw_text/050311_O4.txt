@@ -1,0 +1,28 @@
+W firmie LogiBot Polska
+OPINIA
+4.11.2026
+Na prośbę rekrutera przedstawiam opinię o osobie: Anna Kaczmarek. Pracowaliśmy
+razem w firmie LogiBot Polska od 11.2020 do marca 2024 r.; moja rola: kolega z
+projektu. Nie mam powodów, by cokolwiek ukrywać, więc napiszę wprost, jak
+oceniam tę współpracę.
+Anna testowala nowe nastawy od razu na robocie, pomijając symulację, i dwa razy
+skończyło się to uderzeniem w ścianę. To nie był jednorazowy przypadek, lecz
+powtarzający się wzorzec, który wpływał na pracę całego zespołu.
+Jeśli chodzi o cechy osobiste, Anna często oczekuje szczegółowych instrukcji i
+zwleka z samodzielnymi decyzjami, a także zdarza się jej pomijać szczegóły, przez
+co potrzebne były poprawki. W codziennej pracy przekladalo sie to na konieczność
+dodatkowej kontroli i częstego tłumaczenia tych samych rzeczy. W projekcie
+„Omijanie przeszkód dynamicznych” oczekiwany zakres (strojenie lokalnego
+plannera w Navv2 i testy w symulacji z przeszkodami statycznymi oraz ruchomymi)
+został wykonany z opóźnieniem względem harmonogramu.
+Trzeba oddać że Anna dobrze reaguje na informację zwrotną i wprowadza poprawki
+od razu, i to jest wyraźny plus . Niestety, nie równoważy on problemów z
+organizacją pracy i jakością, które opisałem powyżej.
+Podsumowując: nie poleciłbym tej osoby na stanowisko wymagające
+samodzielności, na przykład Inżynier planowania ruchu i sterowania, bez okresu
+próbnego i bliskiego nadzoru . Mogę natomiast sobie wyobrazić jej pracę w zespole,
+w którym ktoś doświadczony na bieżąco weryfikuje wyniki. W razie pytań –
++48548670286.
+mgr inż. Zbigniew Witkowski
+kolega z projektu
+tel. +48548670286

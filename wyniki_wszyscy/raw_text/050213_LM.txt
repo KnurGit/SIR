@@ -1,0 +1,34 @@
+Joanna Piotrowska
+joanna_piotrowska.arch@example.com
+664-270-958
+Do: Projekt NAVIGATOR – zespół R&D pojazdu autonomicznego
+Temat: Aplikacja – Architekt systemu / lider techniczny
+Data: 29.X.2026
+Dzień dobry,
+Piszę, ponieważ projekt pojazdu autonomicznego z czujnikami LiDAR, kamerami i sterownikiem
+bezpieczeństwa to dokładnie ten rodzaj pracy, w którym widzę swoje miejsce. Aplikuję na stanowisko:
+Architekt systemu / lider techniczny. Przez ostatnie lata projektowałam architekturę systemów ADAS
+dla dużych producentów samochodów. Chcę przenieść to doświadczenie do mniejszego, zwinnego
+zespołu, w którym architektura nie jest narzucona przez klienta, tylko powstaje razem z pojazdem.
+Rola architekta i lidera technicznego w projekcie pojazdu autonomicznego jest dokładnie tym, czego
+szukam.
+Obecnie pracuję w ECU Systems Kraków sp. z o.o. na stanowisku: System Architect / Technical Lead.
+Odpowiadam tam przede wszystkim za projektowanie architektury systemowej sterowników ADAS w
+AUTOSAR oraz prowadzenie zespołu ośmiu inżynierów. Wcześniej, w AutoElectronic Polska sp. z
+o.o., odpowiadałam za programowanie oprogramowania ECU w C zgodnie z MISRA. W projekcie
+platformy ADAS poziomu L2+ odpowiadałam za architekturę obejmującą cztery kamery, radar i dwa
+sterowniki domenowe. Prowadziłam zespół ośmiu osób i koordynowałam analizy bezpieczeństwa do
+poziomu ASIL B. Równolegle w projekcie badawczym z uczelnią zintegrowaliśmy nasz sterownik z
+robotem mobilnym działającym na ROS2, którym bardzo dobrze się posługuję.
+Znam standard AUTOSAR zarówno w wersji Classic, jak i Adaptive, a architekturę modeluję w
+SysML i narzędziu Capella. Posiadam certyfikat inżyniera bezpieczeństwa funkcjonalnego według
+normy ISO 26262. Biegle mówię po angielsku i niemiecku.
+Mogę rozpocząć pracę po trzymiesięcznym okresie wypowiedzenia. Preferuję pracę hybrydową z
+obecnością w biurze trzy dni w tygodniu.
+Cenię pracę w interdyscyplinarnym zespole, w którym mechanik, elektronik i programista rozumieją
+wzajemne ograniczenia. W projekcie pojazdu autonomicznego decyzje dotyczące jednego podzespołu
+szybko wpływają na pozostałe, dlatego zależy mi na jasnych interfejsach i regularnej komunikacji.
+Chętnie spotkam się na rozmowie technicznej lub wykonam zadanie rekrutacyjne. Dziękuję za uwagę i
+pozostaję do dyspozycji.
+Z poważaniem
+Joanna Piotrowska

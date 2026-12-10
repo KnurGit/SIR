@@ -1,0 +1,32 @@
+Ewa Sikora
+tel. 0048-511-307-922
+ewa.sikora.it@example.pl
+ur. 2006.02.14
+Rzeszów, 04.11.2026
+Zgłoszenie – Inżynier DevOps i infrastruktury danych
+Dzień dobry,
+nazywam się Ewa Sikora, studiuje informatykę na drugim roku i chciałabym dołączyć do
+zespołu jako Inżynier DevOps i infrastruktury danych. Wiem, że jestem młodą kandydatką, ale
+administracją systemów i Linuxem zajmuję się od technikum, a od 2023 roku utrzymuję w
+domu własny homelab – serwer z Proxmoxem, na którym działa kilkanaście kontenerów,
+reverse proxy, chmura plików i system kopii zapasowych.
+Od marca 2026 działam w sekcji IT koła naukowego, gdzie przygotowałam pipeline CI w
+GitLab CI dla repozytorium dokumentacji i uporządkowałam serwer plików, na którym
+wcześniej panował duży bałagan. To było moje pierwsze zetknięcie z infrastrukturą zespołu
+robotycznego i bardzo mi się spodobało. Widzę, ile czasu tracą programiści, gdy środowisko
+nie działa albo gdy nie wiadomo, gdzie są nagrania z ostatnich testów, i chciałabym to
+zmieniać.
+Moje mocne strony to dobra znajomość Linuksa, Basha i Gita oraz to, że lubię
+automatyzować powtarzalne rzeczy. Napisałam m.in. skrypty do automatycznych kopii
+zapasowych i bota w Pythonie, który powiadamia mnie o awariach serwera. Uczę się Dockera i
+chciałabym poznać ROS 2 na tyle, żeby rozumieć, jak działa stos autonomii i jakie dane
+produkuje. Wiem, że w dziedzinie CI/CD dla dużych projektów mam jeszcze sporo do
+nauczenia.
+Jestem bardzo dyspozycyjna – mogę poświęcić projektowi nawet 20 godzin tygodniowo,
+także w weekendy, w wakacje i w czasie sesji. Chętnie jeżdżę na zawody i mogę odpowiadać
+tam za sieć i nagrywanie danych. Mam prawo jazdy kat. B.
+Myślę, że w zespole dobrze sprawdzę się jako osoba, która pilnuje porządku w
+infrastrukturze i dokumentacji, a z czasem przejmie odpowiedzialność za cały pipeline danych.
+Dziekuje za przeczytanie mojego zgłoszenia, mój numer to 511 307 922.
+Pozdrawiam serdecznie
+Ewa Sikora

@@ -1,0 +1,36 @@
+Joanna Malinowska
+Poznań
+j.malinowska.cv@proton.me
+Poznań, 2 listopada 2026 r.
+Dotyczy: rekrutacji do zespołu projektowego
+Szanowni Państwo,
+z dużym zainteresowaniem zapoznałam się z informacją o tworzeniu zespołu, który ma
+zbudować autonomiczny pojazd terenowy. Chciałabym zgłosić swoją kandydaturę na
+stanowisko inżyniera percepcji i sztucznej inteligencji. Percepcja w
+nieustrukturyzowanym środowisku – zmienne oświetlenie, kurz, roślinność, brak
+wyraźnych krawędzi drogi – to dokładnie ten obszar, w którym spędziłam ostatnie
+dziewięć lat pracy naukowej i zawodowej.
+W swojej rozprawie doktorskiej zajmowałam się odpornymi metodami odometrii
+wizualnej w trudnych warunkach oświetleniowych. Wyniki tych badań opublikowałam
+m.in. na konferencji IROS oraz w czasopiśmie Robotics and Automation Letters. Od 2022
+roku kieruję zespołem percepcji w firmie Lumen Vision AI, gdzie tworzymy system
+rozpoznawania upraw i przeszkód dla autonomicznych robotów rolniczych. Moj zespol
+odpowiada za caly cykl: od zbierania i etykietowania danych, przez trenowanie modeli w
+PyTorch, po optymalizację w TensorRT i wdrożenie na platformach NVIDIA Jetson.
+W Państwa projekcie mogłabym wnieść doświadczenie w fuzji danych z kamer i lidarów
+(skanerów laserowych) segmentacji semantycznej terenu oraz w budowaniu procesu
+ewaluacji modeli, który pozwala uczciwie ocenić, czy system jest gotowy do jazdy poza
+symulacją. Mam również doświadczenie w generowaniu syntetycznych zbiorów danych
+w Isaac Sim, co bardzo przyspiesza rozwój percepcji, zanim pojazd fizycznie wyjedzie w
+teren.
+Chcę być wobec Państwa transparentna co do warunków współpracy. Najlepiej pracuje
+mi się zdalnie lub hybrydowo – jestem gotowa przyjeżdżać do Rzeszowa kilka razy w
+miesiącu na integrację i testy. Bardzo źle znoszę natomiast długie przejazdy
+samochodem terenowym po nierównym terenie, dlatego testy z pokładu pojazdu
+wolałabym zostawić kolegom z zespołu integracji, a sama skupić się na analizie danych
+zebranych w terenie.
+Preferuję współpracę w formie B2B, a moje oczekiwania finansowe to 28 000 zł netto
+miesięcznie. Mogę rozpocząć współpracę od 1 grudnia 2026 r. Będzie mi bardzo miło
+omówić szczegóły podczas rozmowy, tel. 662103487.
+Z wyrazami szacunku
+Joanna Malinowska

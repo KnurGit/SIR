@@ -1,0 +1,21 @@
+CarSoft Engineering sp. z o.o.
+Dział Kadr i Płac
+Łódź, 04-10-2026
+OPINIA SŁUŻBOWA
+Dział Kadr CarSoft Engineering sp. z o.o. informuje, że Ewa Kwiatkowska jest
+pracownikiem firmy od 2022-09 do chwili obecnej. Zajmowane stanowisko: Test
+Engineer HIL/SIL. Forma zatrudnienia: na podstawie umowy o pracę w pełnym
+wymiarze czasu pracy.
+Do zakresu obowiązków pracownika należy w szczególności:
+– tworzenie i utrzymywanie testów automatycznych HIL w ECU-TEST;
+– przygotowywanie środowiska SIL z modelami w Simulinku;
+– analizowanie wyników testów i zgłaszanie błędów w Jira;
+– przygotowywanie raportów pokrycia wymagań.
+W okresie zatrudnienia Pani Ewa uczestniczyła w obowiązkowych szkoleniach z
+zakresu bezpieczeństwa i higieny pracy oraz ochrony informacji. Przełożeni nie
+zgłaszali zastrzeżeń do przestrzegania regulaminu pracy, a wnioski urlopowe
+składane były zgodnie z obowiązującymi procedurami.
+Opinia ma charakter informacyjny i została przygotowana na potrzeby procesu
+rekrutacyjnego prowadzonego przez podmiot zewnętrzny.
+Magdalena Rosiak
+Specjalistka ds. kadr

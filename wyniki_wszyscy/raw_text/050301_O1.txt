@@ -1,0 +1,52 @@
+Osoba oceniana
+Proponowana rola
+Okres współpracy
+Autor opinii
+KARTA OPINII O KANDYDACIE
+Jakub Wiśniewski
+Inżynier ROS 2 i oprogramowania
+listopada 2020 r. – marca 2024 r.
+mgr inż. Zbigniew Sadowski – bezpośredni przełożony
+Kryterium
+komunikacja techniczna
+samodzielność
+rozwiązywanie problemów
+planowanie pracy
+dokładność i jakość
+reagowanie na informację zwrotną
+Ocena (1–5)
+5
+2
+5
+5
+4
+4
+Opinia opisowa
+Znam go z okresu od listopada 2020 r. do marca 2024 r., kiedy pracowal w firmie Carbonix
+Engineering, a ja bylem tam jako bezposredni przelozony. Opinie wystawiam z wlasnej inicjatywy i z
+duza satysfakcja, poniewaz Jakub nalezy do tych osob, o ktorych pisze sie latwo.
+Pod wzgledem technicznym Jakub wyroznia sie znajomoscia takich obszarow jak RROS2, C++,
+python3, co przelozylo sie na realne wyniki w projekcie „Refaktoryzacja architektury robota
+magazynowego”, w ktorym wykonano: podzial monolitycznego wezla na komponenty lifecycle,
+konfiguracja QoS i przeniesienie parametrow do plikow YAML . Szczegolnie cenie to, ze Jakub
+bardzo czytelnie opisuje rozwiazania techniczne, a jego notatki z przegladow mozna traktowac jak
+dokumentacije. Rownie wazne jest to, ze planuje prace z wyprzedzeniem i dotrzymuje terminow.
+Przy migracji z ROS 1 na Robot Operating System 2 Jakub poprowadził cały zespuł przez zmiany w
+API i nie opóźnił ani jednego kamienia milowego. Takie sytuacje pokazują ze można na nim polegać,
+gdy stawka jest wysoka, a czas ograniczony.
+Zakres zadań realizowanych w projekcie „Most RROS2 Humble – PLC” obejmował: integracja robota
+ze sterownikiem PLC przez OPC UA wraz z diagnostyką połączenia. Wszystko zostało oddane w
+terminie i bez istotnych uwag. W trakcie wspolpracy zauważyłem rownież że Jakub spokojnie i
+systematycznie podchodzi do awarii i szybko znajduje przyczynę, co dobrze wpływa na atmosferę w
+zespole.
+Gdybym miał wskazać obszar do rozwoju, byloby nim to ze Jakub często oczekuje szczegółowych
+instrukcji i zwleka z samodzielnymi decyzjami, choć w ostatnim czasie widać wyraźną poprawę. Nie
+wplynelo to jednak na ogolna, bardzo wysoką ocenę jego pracy, a doszwiadczenie szacuję na około
+9 lat.
+Z pelnym przekonaniem polecam go na stanowisko: Inzynier ROS 22 i oprogramowania w zespole
+projektowym zajmujacym sie autonomicznymi robotami mobilnymi. Jestem przekonany, ze on szybko
+stanie sie wartosciowym czlonkiem kazdego zespolu. W razie pytan pozostaje do dyspozycji, tel. (48)
+644806914.
+Podpis: mgr inż. Zbigniew Sadowski
+bezpośredni przełożony
+tel. (48) 644806914

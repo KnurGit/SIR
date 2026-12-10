@@ -1,0 +1,21 @@
+Od: Henryk Zawada <henryk.zawada@ecusystemskrakow.example>
+Do: rekrutacja@navigator-projekt.example
+Data: 3.IX.2026
+Temat: Opinia – Joanna Piotrowska
+Dzień dobry,
+Opinię wystawiam na prośbę zainteresowanej i robię to z dużą przyjemnością. Joanna
+Piotrowska współpracowała ze mną na stanowisku: System Architect / Technical Lead, a ja jako
+przełożony miałem okazję śledzić jej rozwój od pierwszych tygodni aż do samodzielnego
+prowadzenia zadań.
+Joanna jest jednym z filarów naszego działu inżynierii. Architektura platformy ADAS, którą
+zaprojektowała, stała się bazą dla trzech kolejnych projektów klientów. Potrafi prowadzić
+trudne rozmowy z klientami OEM i bronić rozwiązań technicznych argumentami, a nie
+stanowiskiem. Jej zespół ma najniższą rotację w firmie, co dobrze świadczy o jej stylu
+przywództwa. Na uwagę zasługuje także jej podejście do dokumentowania pracy – opisy zmian
+i notatki, które przygotowywała, pozwalały innym osobom szybko wejść w temat.
+Rekomenduję ją bez zastrzeżeń. Gdybym ponownie kompletował zespół, Pani Joanna byłaby
+jedną z pierwszych osób, do których bym zadzwonił.
+Pozdrawiam,
+Henryk Zawada
+Dyrektor inżynierii | ECU Systems Kraków sp. z o.o.
+Okres współpracy: IV 2017 – do dziś

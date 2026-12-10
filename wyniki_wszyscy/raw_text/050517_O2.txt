@@ -1,0 +1,19 @@
+Karolina Żak
+koleżanka z zespołu projektowego, PRz
+2026-07-02
+OPINIA
+dotyczy: Natalia Kaczmarek
+W semestrze letnim pracowałam z Natalią w jednym zespole projektowym i muszę napisać, że jej
+opis własnych umiejętności znacząco odbiega od rzeczywistości. W CV podaje, że wykonała trzy
+projekty robotów mobilnych i że ROS 2 zna na poziomie zaawansowanym, tymczasem tak
+naprawdę brała udział w jednym projekcie, w którym ROS 2 poznawała od zera. Większość
+konfiguracji środowiska wykonała za nią moja koleżanka, a kod, który napisała, wymagał kilku
+rund poprawek.
+Termin oddania projektu przekroczyliśmy o tydzień, ponieważ jej moduł nie działał w całości, a ona
+nie informowała o problemach na bieżąco. Zdarzało jej się opuszczać spotkania, a jeśli już
+przychodziła, była nieprzygotowana. Gdy ktoś zwracał jej uwagę, tłumaczyła się brakiem czasu z
+powodu innych zajęć.
+Jest osobą miłą w kontakcie i nie wywołuje konfliktów, ale w pracy zespołowej nie jest wiarygodna.
+Nie polecałabym jej do roli, w której oczekuje się samodzielności lub dobrej znajomości ROS 2.
+Być może po zdobyciu doświadczenia i jasnym określeniu obowiązków poradzi sobie lepiej.
+— Karolina Żak

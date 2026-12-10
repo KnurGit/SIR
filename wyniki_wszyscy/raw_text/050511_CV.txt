@@ -1,0 +1,64 @@
+Agnieszka
+Wrońska
+Inżynier autonomii i percepcji
+robotów mobilnych
+KONTAKT
+agnieszka.wronska@example.org
++48 502 000 102
+Kraków
+linkedin.com/in/awronska-robotics
+UMIEJĘTNOŚCI
+SLAM i nawigacja
+SLAM (jednoczesna lokalizacja i
+mapowanie): Cartographer,
+slam_toolbox; Nav2 – poziom
+ekspercki
+Percepcja
+LiDAR 2D/3D, kamery RGB-D, fuzja z
+IMU, OpenVC, PCL
+Programowanie
+Pytohn 3 – zaawansowany; C++ –
+średniozaawansowany; ROS2 – dobry
+Narzędzia
+Linux, Git, Docker, Gazebo, RViz2,
+rosbag2
+Języki
+angielski C1 (certyfikat 2021),
+niemiecki A2
+PUBLIKACJE I INNE
+• 2 publikacje konferencyjne
+(Automatyka 2022, Robotics Days
+2023)
+• Prawo jazdy B
+• Zainteresowania: wspinaczka,
+fotografia
+Profil
+Inżynier robotyk specjalizujący się w lokalizacji, mapowaniu i nawigacji robotów
+mobilnych. Od trzech lat buduję stosy percepcji w oparciu o lidar, kamery i IMU.
+Kierowałam pięcioosobowym zespołem percepcji w projekcie robota dostawczego.
+Autorka dwóch publikacji konferencyjnych.
+Doświadczenie
+AutoNav Systems Sp. z o.o., Kraków — Inżynier percepcji i nawigacji
+od 09/2022
+• kierownik zespołu percepcji (5 osób) w projekcie robota dostawczego
+• integracja Navigation2 (Nav 2) z własnym lokalizatorem opartym na filtrze
+cząsteczkowym
+• strojenie kosztmap i planerów lokalnych, testy w warunkach miejskich
+Laboratorium Robotyki AGH — asystent badawczy (staż)
+2020 – 2022
+• mapowanie 3D z użyciem skanera laserowego (lidar), kalibracja czujników
+• przygotowanie zbiorów danych i benchmarków SLAM
+Wykształcenie
+AGH Akademia Górniczo-Hutnicza — Automatyka i Robotyka, mgr inż.
+2020–2022
+• Praca: Lokalizacja robota w środowisku wewnętrznym metodą fuzji lidar-IMU
+AGH — Automatyka i Robotyka, inż.
+2016–2020
+Projekty
+Robot dostawczy „Kurier”
+2023–2024
+• autonomiczna jazda po chodnikach, wykrywanie przeszkód dynamicznych
+• udział w testach terenowych (22 dni w sumie)
+Robot eksploracyjny PCC
+2021
+• mapowanie jaskini testowej, zajęcie 3. miejsca w zawodach

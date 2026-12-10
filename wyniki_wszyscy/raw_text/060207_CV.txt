@@ -1,0 +1,59 @@
+CURRICULUM
+VITAE
+Dane kontaktowe
+E-mail: szymon.kaczmarek@example.com
+Tel.: +48 531 222 333
+GitHub: github.com/skaczmarek-dev
+Miejsce zamieszkania: Rzeszów
+SZYMON KACZMAREK
+Programista ROS / C++ · Systemy autonomiczne
+UMIEJĘTNOŚCI
+WYKSZTAŁCENIE
+C++ (C++17) – expert
+Python – 4/5
+ROS2 (Humble) – ★★★★★
+Linuxx (Ubuntu, bash) –
+zaawansowany
+Git, GitHub Actions – dobrze
+Gazebo, RViz – 4/5
+SLAM (Cartographer,
+slam_toolbox) – podstawy
+OpenCV – podstawy, CMake i
+Docker – średnio
+SZKOLENIA
+Szkolenie BHP (uczelniane):
+ukończone 2025-10-01, ważne do
+10.2027
+Kurs pierwszej pomocy: PCK,
+22.05.2024
+Certyfikaty lutowania, spawania i
+uprawnienia SEP: brak
+Politechnika Rzeszowska im. Ignacego Łukasiewicza, Wydział
+Elektrotechniki i Informatyki – Informatyka, studia I stopnia, 10.2024 –
+obecnie (III rok), planowane ukończenie 02/2028
+Zespół Szkół Łączności w Rzeszowie, technik informatyk, 09.2020 –
+06.2024
+DOŚWIADCZENIE ZAWODOWE
+Junior Software Developer C++ (umowa zlecenie, ok. 20 h/tydz.) – AeroSoft
+Sp. z o.o., Rzeszów, 05.2025 – obecnie. Od listopada 2025 w zespole
+robotyki: węzły ROS2, symulacje w Gazeebo, testy integracyjne, CI
+(pushowałem i deployowałem obrazy Dockera).
+Członek i ROS Developer – Koło Naukowe Robotyki Mobilnej „Orbita PRz”,
+10.2024 – obecnie. European Rover Challenge 2025: Top 10 (8. miejsce).
+Architekt całego stosu ROS2 łazika Orbita-l.
+KONKURSY
+European Rover Challenge 2025 – Top 10, rola: ROS Developer
+PROJEKTY INŻYNIERSKIE
+Języki angielski B2, niemiecki A2
+Stos oprogramowania łazika Orbita-1 (ROS2 Humble): rnoduł sterowania napędami, nawigacja Nav2, fuzja
+czujników w filtrze EKF, symulacja w Gazebo. github.com/skaczmarek-dev/orbita-stack
+Biblioteka C++17 do komunikacji CAN z napędami (open source).
+Symulator środowiska marsjańskiego w Gazebo (własne światy, modele terenu).
+Praca inżynierska (w toku): planowanie ścieżki łazika w terenie nierównym z użyciem Nav2. Wyniki z symulacji
+Warunki współpracy ok. 20 godz. tygodniowo, tryb hybrydowy lub stacjonarny, 3 dni w
+tygodniu w laboratorium. Umowa zlecenie, 60 zł/h brutto. Prawo jazdy kat. B.
+PODSUMOWANIE
+Student III roku informatyki z 1,5-rocznym doświadczeniem zawodowym w programowaniu C++ i
+robotyce. ROS Developer w zespole ERC 2025 (Top 10). Interesuje mnie oprogramowanie
+pokładowe i autonomia robotów mobilnych. Interesuje mnie oprogramowanie pokładowe i
+autonomia robotów mobilnych.

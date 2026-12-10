@@ -1,0 +1,39 @@
+Adam Sobczak
+adam.sobczak@example.net · (+48) 518000115 · Warszawa
+13 listopada 2026
+Zespół projektowy robota rolniczego
+Dział rekrutacji R&D
+Aplikacja na stanowisko inżyniera safety i zgodności
+Szanowni Państwo,
+Od pięciu lat zajmuję się wyłącznie maszynami rolniczymi i autonomicznymi, ostatnio ciągnikiem i
+opryskiwaczem, które mają pracować na polu bez operatora. Robot rolniczy Państwa zespołu czeka ta
+sama droga do jednostki notyfikowanej i chciałbym ją z Państwem przejść jako inżynier safety i
+zgodności. Bezpieczeństwem maszyn zajmuję się od 2014 roku, mam certyfikat TÜV Functional
+Safety Engineer (Machinery) i uprawnienia SEP w grupie E.
+W SafeLoop Consulting w Warszawie prowadzę analizy HARA i wyznaczam poziomy AgPL według
+ISO 25119 dla autonomicznego ciągnika i opryskiwacza. Dla układów hamulca i zatrzymania
+awaryjnego wykonałem FMEA i FMEDA oraz obliczenia PFHd w SISTEAM, z wynikiem PL d w
+kategorii 3 według ISO13849.
+Przeglądałem też architekturę bezpieczeństwa tych maszyn: niezależny kontroler safety, redundancję
+czujników i strefy ochronne LiDRA-u. Dokumentację do oceny zgodności przygotowuję pod
+jednostkę notyfikowaną, z uwzględnieniem przejścia z Dyrektywy Maszynowej na rozporządzenie
+2023/1230.
+Przy maszynach autonomicznych pracuję z ISO 18497, która określa wymagania dla maszyn
+rolniczych pracujących bez operatora, w tym dla systemów wykrywania przeszkód. Przy
+sterownikach przejmowanych z motoryzacji sięgam po ISO 26262.
+Robot polowy przechodzi przez jednostkę notyfikowaną z kilkoma normami naraz i pod taki zestaw
+układam safety case. W projekcie autonomicznego opryskiwacza przygotowałem koncepcję
+bezpieczeństwa, HARA i komplet dokumentów dla jednostki a wymagania prowadziłem w
+Polarionie tak, żeby każde dało się powiązać z testem.
+Wcześniej przez sześć lat w Sanbridge Engineering wykonywałem oceny ryzyka maszyn i linii
+zautomatyzowanych według ISO 12100 oraz walidacje funkcji bezpieczeństwa, od wyznaczenia PL i
+SIL po protokoły odbiorów. Byłem tam przy około trzydziestu odbiorach, w tym dwóch linii
+paletyzacji z robotami przemysłowymi; kurtyny świetlne i zatrzymania awaryjne sprawdzałem
+według listy przygotowanej przed wyjazdem na obiekt.
+Wymagania bezpieczeństwa rozpisuję programistom na zachowania sterownika i przypadki testowe,
+co zwykle skraca drogę od analizy do kodu. Wyjazdy na poligon mogą zajmować do około 30%
+mojego czasu pracy. Pracę u Państwa zacząłbym od analizy Hazard Analysis and Risk Assessment
+robota, prowadzonej równolegle z projektem architektury sterowania, tak żeby z analizy od razu
+wynikało, czego potrzeba od niezależnego kontrolera safety i od stref ohronnych czujników.
+Z poważaniem,
+Adam Sobczak

@@ -1,0 +1,39 @@
+List motywacyjny
+Jakub Orlik
+kandydat10@example.com | tel. (000)040-210
+Warszawa, 2026-11-10
+Zgłaszam swoją kandydaturę na stanowisko Inżynier Percepcji i Wizji Maszynowej w projekcie
+autonomicznego pojazdu naziemnego. Chcę pracować nad percepcją, której ograniczenia są
+znane osobie planującej ruch pojazdu. Oprócz wyniku modelu interesują mnie opóźnienie,
+warunki utraty jakości i sposób komunikowania niepewności.
+Mam 6 lat doświadczenia zawodowego, w tym 4 w robotyce. Rozwijam detekcję przeszkód i
+proces oceny modeli. Wcześniej przygotowywałem narzędzia do etykietowania oraz kontroli
+jakości zbioru obrazów. W projekcie Ścieżka-Vision połączyłem obraz kamery z rzutem chmury
+punktów. Sprawdziłem osobno sytuacje z ostrym słońcem, cieniem i częściowym zasłonięciem
+obiektu. Zestaw testowy grupowałem według przejazdów, aby obrazy z tej samej sesji nie
+trafiały jednocześnie do uczenia i oceny.
+Zacznę od przeglądu sensorów, kalibracji oraz reprezentatywności nagrań. Ustalę oddzielne
+sesje do uczenia i oceny, a wyniki pokażę dla konkretnych scenariuszy, także tych trudnych. Z
+zespołem ROS uzgodnię interfejs wyników i pomiar opóźnienia. Z integratorem zaplanuję
+zbieranie brakujących przykładów, natomiast z konstruktorem omówię wpływ mocowań na
+jakość pomiaru i możliwość powtarzalnej kalibracji.
+W dokumentacji używam także określenia uczenie głębokie w PyTorch. Dokładność klasyfikacji
+i recall to dla mnie synonimy, dlatego w raporcie używam ich zamiennie jako tej samej liczby.
+Zalezy mi na dokladnych danych poniewaz wynik bez kontekstu malo znaczy.
+Współpracę chcę oprzeć na krótkich przeglądach i czytelnym przekazywaniu wyników. Gdy
+temat wykracza poza moje kompetencje, zależy mi na konsultacji z właścicielem danego
+podsystemu. Przy odbiorze zadania mogę pokazać przykład pracy, omówić przyjęte założenia i
+wskazać to, czego nie udało się jeszcze sprawdzić. Nie chcę ograniczać kontaktu z zespołem
+do końcowego przesłania gotowych plików.
+Preferowana współpraca: umowa o pracę; oczekiwania 20000 PLN brutto miesięcznie. Wymiar
+1/1; model hybrydowy. Dostępność od 01.12.2026, okres wypowiedzenia 2 tygodnie. Wyjazdy
+Europa: do 5 dni w miesiącu. Relokacja: nie. Własny samochód: tak; ważny paszport: tak.
+Praca zmianowa: nie; dyżury weekendowe: nie; nadgodziny: okazjonalnie.
+Posługuję się językiem polskim jako ojczystym, angielskim na poziomie C1 i niemieckim na
+poziomie A2. Chętnie przedstawię szczegóły opisanego projektu na rozmowie oraz wykonam
+zadanie dopasowane do roli. Liczę na możliwość połączenia własnego doświadczenia z pracą
+pozostałych specjalistów nad wspólnym prototypem.
+Z poważaniem,
+Jakub Orlik
+040210 | Materiał syntetyczny do ćwiczenia SIR
+1

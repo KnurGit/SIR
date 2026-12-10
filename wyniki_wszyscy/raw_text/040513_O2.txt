@@ -1,0 +1,21 @@
+Opinia - Jakub M.
+Od:
+Do:
+Data:
+Temat:
+Oskar Wilczek (członek działu Localization, „Autonomia Racing”)
+rekrutacja-zespol@example.com
+2026-10-30 21:05
+Opinia - Jakub M.
+Dzień dobry,
+pracuję z Kubą w dziale lokalizacji od 2024 roku. Kuba świetnie prezentuje wyniki i jest dobrym
+organizatorem, ale jego wkład techniczny w EKF-SLAM jest moim zdaniem przedstawiany w CV na wyrost.
+Spora część kodu filtra, w tym model pomiarowy i asocjacja danych, powstała we współpracy z innymi
+osobami z działu, czego w publikacji i CV praktycznie nie widać.
+Mam też zastrzeżenia do metodyki. Strojenie filtra Kuba robi głównie metodą prób i błędów – macierze
+kowariancji szumu procesu i pomiaru były dobierane „na oko” do momentu, aż wykres wyglądał dobrze.
+Kiedy zapytaliśmy, skąd wziął konkretne wartości, nie potrafił tego uzasadnić. Przy zmianie toru filtr się
+rozbiegał i trzeba było wszystko stroić od nowa.
+Od kiedy jest kapitanem, w dziale bywa rzadko, a decyzje techniczne podejmuje czasem bez konsultacji. Nie
+twierdzę, że jest słabym kandydatem, ale „ekspert od SLAM” to za dużo powiedziane.
+Pozdrawiam, Oskar

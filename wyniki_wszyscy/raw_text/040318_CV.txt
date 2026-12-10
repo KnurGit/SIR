@@ -1,0 +1,58 @@
+Magdalena Wieczorek
+Senior Systems Engineer – Requirements & Integration
+Rzeszów, ul. Lwowska 9/14 | magda.wieczorek.se@gmail.com | Tel. 798 600 252 | Data ur.: 22.02.1995
+Profil
+Inżynier systemowy z 5-letnim doświadczeniem w branży lotniczej i
+automotive. Specjalizuję się w inżynierii wymagań (DOORS Next,
+Polarion), dekompozycji systemu i koordynacji integracji między
+zespołami. Bardzo dobra komunikacja techniczna, prowadzenie
+warsztatów z interesariuszami. Certyfikat IREB CPRE.
+Doświadczenie
+Senior Systems Engineer 08/2023 – obecnie
+AeroSys Rzeszów sp. z o.o. (Dolina Lotnicza)
+zarządzanie wymaganiami systemowymi i dekompozycja do
+podsystemów (DOORS NG)
+koordynacja integracji podsystemów elektrycznych i awioniki
+prowadzenie przeglądów wymagań z klientem, matryce weryfikacji
+mentoring 2 młodszych inżynierów
+Systems Engineer 09/2021 – 07/2023
+MotoTech Engineering Services, Kraków (projekty dla OEM)
+wymagania funkcji komfortu i oświetlenia w Polarion ALM
+koordynacja testów integracyjnych z dostawcami
+Junior Requirements Engineer 10/2020 – 08/2021
+MotoTech Engineering Services
+analiza specyfikacji klienta, ReqIF
+Kompetencje
+Wymagania: IBM Doors Next, Polarion ALM,
+Req IF, INCOSE Guide to Writing
+Requirements
+Modelowanie: SysML (Enterprise Architekt,
+Capella – podstawy), diagramy kontekstu i
+interfejsów
+Procesy: V-model, DO-178C/DO-254 –
+znajomość, ASPICE – podstawy, Agile/Scrum
+Komunikacja: prowadzenie warsztatów,
+prezentacje dla klienta, raportowanie do
+kierownictwa
+Wykształcenie
+Mechatronika, mgr inż. 2018 – 2020
+Politechnika Rzeszowska
+specjalność: Systemy pokładowe statków
+powietrznych
+Lotnictwo i Kosmonautyka,
+inż.
+Politechnika Rzeszowska
+2014 – 2018
+Języki
+angielski – C1 (codzienna praca z klientem)
+hiszpański – B1
+Certyfikaty
+IREB CPRE Foundation Level (2022)
+PSM I – Professional Scrum Master (2023)
+Prawo jazdy kat. B
+Inne
+Praca stacjonarna/hybrydowa w Rzeszowie
+Oczekiwania: 17 500 zł brutto
+Dostępność: 1 miesiąc wypowiedzenia
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu
+Europejskiego i Rady (UE) 2016/679 (RODO).

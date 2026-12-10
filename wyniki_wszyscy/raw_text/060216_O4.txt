@@ -1,0 +1,19 @@
+NOTATKA ZE WSTĘPNEJ ROZMOWY TECHNICZNO-REKRUTACYJNEJ (HR & TECH SCREENING)
+Kandydat: Rafał Michalski
+Podsumowanie wywiadu kompetencyjnego i logistycznego
+Podczas rozmowy weryfikacyjnej kandydat potwierdził 5-letnie doświadczenie w obszarze zapewnienia
+jakości (QA) i testów funkcjonalnych ISO 26262 w branży motoryzacyjnej. Jednocześnie ustalono, że
+kandydat nie posiada dotychczasowego stażu przy robotach mobilnych ani autonomicznych, a jego
+znajomość ekosystemu ROS 2 ogranicza się do podstawowego uruchamiania gotowych środowisk
+testowych.
+Kandydat przedstawił ważne uprawnienia elektryczne SEP G1 do 1 kV, aktualne zaświadczenie BHP oraz
+potwierdzenie ukończenia kursu pierwszej pomocy. Nie posiada natomiast przeszkolenia z norm
+kosmicznych ECSS, które jest elementem preferowanym dla roli lidera zapewnienia jakości w projekcie
+łazika.
+W kwestiach organizacyjnych Rafał Michalski zadeklarował dostępność na poziomie 30 godzin
+tygodniowo w ramach umowy B2B (stawka 110 PLN netto/h) oraz obecność w laboratorium do 4 dni w
+tygodniu. Zaznaczył, że preferuje pracę w ustalonych godzinach dziennych w siedzibie zespołu i nie jest
+zainteresowany delegacjami terenowymi w sezonie zimowym.
+Sporządziła: Karolina Mazurek, Senior Technical Recruiter (2026-11-23)
+Notatka rekrutacyjna (Neutralna)
+Page 1 of 1

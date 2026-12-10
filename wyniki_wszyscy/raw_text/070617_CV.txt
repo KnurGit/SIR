@@ -1,0 +1,24 @@
+Aleksandra Kamińska
+Inżynier MLOps
+614 715 816 | a.kaminska@mlops.pl
+Aleksandra Kamińska
+• Stanowisko: Inżynier MLOps
+• Kontakt: 614 715 816 / +48 614-715-816 / a.kaminska@mlops.pl
+DOŚWIADCZENIE
+• DataPipeline Sp. z o.o. — Inżynier MLOps (od 2020)
+• wdrożenie 15 modeli ML w produkcji
+• skrócenie czasu deploymentu z 2h do 5min
+WYKSZTAŁCENIE
+• UWr
+• mgr, Automatyka i Robotyka
+KOMPETENCJE
+• Doker — poziom ekspercki
+• Docker / Doker, Kubernetes / K8s
+• Python, C++, Git, Docker, Linux
+DODATKOWE
+• Prawo jazdy kat. B
+• Gotowość do wyjazdów
+W dokumentacji stosuję zamiennie oznaczenia: Docker / Doker, Kubernetes / K8s.
+W projektach inżynierskich zwracam uwagę nie tylko na wynik, ale i na proces, który do niego prowadzi.
+Zależy mi, aby projekty były dowożone terminowo i z odpowiednią jakością, dlatego dbam o planowanie.
+Kontakt dodatkowy: 614 715 816 / +48 614-715-816. Daty: 03.2021, marzec 2021, 2021-03.

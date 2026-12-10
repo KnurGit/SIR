@@ -1,0 +1,20 @@
+Opinia trenera – kurs „Functional Safety for Machinery – ISO 13849 & IEC
+62061”
+Wrocław, 2026.11.01
+Pani Agnieszka Lewandowska była uczestniczką 4-dniowego szkolenia z
+bezpieczeństwa funkcjonalnego maszyn, które prowadziłem w czerwcu 2023 r. w
+ramach programu przygotowującego do egzaminu certyfikacyjnego. W grupie
+liczącej 14 osób była jedną z bardziej aktywnych uczestniczek, dzieliła się
+doświadczeniem z oceny ryzyka w zakładach automotive.
+W ćwiczeniach praktycznych z wyznaczania wymaganego poziomu PLr i obliczeń
+MTTFd radziła sobie dobrze; nieco słabiej z zagadnieniami dotyczącymi
+oprogramowania związanego z bezpieczeństwem (wymagania dla SRESW/SRASW),
+co jest typowe dla osób bez doświadczenia programistycznego. W dyskusjach
+prezentowała zdecydowane stanowisko i nie zawsze była otwarta na inne
+interpretacje norm.
+Zgodnie z zasadami programu nie mogę udzielać informacji o wynikach egzaminu –
+status certyfikatu można zweryfikować w publicznym rejestrze jednostki
+certyfikującej na podstawie numeru certyfikatu. Niniejsza opinia dotyczy wyłącznie
+przebiegu szkolenia.
+inż. Henryk Wróblewski
+trener Functional Safety

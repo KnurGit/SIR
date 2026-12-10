@@ -1,0 +1,35 @@
+Marcin Jankowski
+609 375 128 · marcin.jankowski.perception@exampel.com · Poznań
+Projekt NAVIGATOR – zespół R&D pojazdu autonomicznego
+Dział rekrutacji
+20.10.2026
+LIST MOTYWACYJNY – Inżynier percepcji (CV/ML)
+Szanowni Członkowie Zespołu Rekrutacyjnego,
+Zwracam się z prośbą o rozważenie mojej kandydatury na stanowisko: Inżynier percepcji (CV/ML) w
+zespole projektowym pracującym nad platformą lądowego pojazdu autonomicznego. Przez ostatnie
+lata budowałem systemy percepcji dla ciężarówek jeżdżących po autostradach. Pojazd terenowy to
+inne wyzwanie: brak oznakowania, roślinność, pył. Chciałbym przenieść swoje doświadczenie z
+detekcji 3D i fuzji czujników do zespołu, który dopiero buduje stos percepcji, i pomóc uniknąć
+błędów które sam kiedyś popełniłem.
+Obecnie pracuję w ramach własnej działalności na stanowisku: Konsultant percepcji (B2B).
+Odpowiadam tam przede wszystkim za doradzanie startupom w zakresie doboru czujników oraz
+przygotowywanie prototypów detekcji 3D. Wcześniej, w AutoVision Systems S.A., odpowiadałem za
+rozwijanie algorytmów detekcji obiektów 3D na chmurach punktów. Najważniejszym projektem była
+detekcja obiektów 3D dla autonomicznej ciężarówki. Mój zespół wdrożył model oparty na
+PointPillars działający z częstotliwością 25 Hz na komputerze Jetson AGX, a ja odpowiadałem za
+optymalizację przetwarzania wstępnego w CUDA, która przyspieszyła cały potok trzykrotnie. Projekt
+prowadziłem do połowy 2024 roku.
+Pracuję w C++17 i CUDA, prototypy przygotowuję w Pythonie z biblioteką PyTorch. Znam bibliotekę
+Point Cloud Library oraz Open3D, a fuzję kamera–lidar–radar realizowałem zarówno na poziomie
+wczesnym, jak i późnym. Od kilku lat korzystam z ROS 2. Zależy mi na tym, aby rozwiązania, nad
+którymi pracuję, były dobrze udokumentowane i zrozumiałe dla całego zespołu, a nie tylko dla
+autora.
+Jako konsultant mogę elastycznie ułożyć grafik i rozpocząć pracę w ciągu dwóch tygodni. Preferuję
+tryb hybrydowy.
+Lubię pracę, w której efekt widać w realnym świecie – na torze, a nie tylko w symulacji. Jednocześnie
+wiem, jak ważne są testy w symulacji i dyscyplina w zarządzaniu wersjami, zanim cokolwiek trafi na
+pojazd.
+Będę wdzięczny za możliwość rozmowy, podczas której chętnie opowiem szerzej o swoich
+projektach. Dziękuję za poświęcony czas.
+Łączę pozdrowienia
+Marcin Jankowski

@@ -1,0 +1,57 @@
+europass
+Curriculum vitae
+INFORMACJE OSOBISTE
+Imię i nazwisko Tomasz Czarnecki
+Adres Rzeszów, ul. Podwisłocze
+Telefon 728 61 90 44
+E-mail t.czarnecki@example.com
+Data urodzenia 1995-08-09
+Narodowość polska
+STANOWISKO / CEL
+ZAWODOWY
+Senior DevOps Engineer z 6-letnim doświadczeniem w sektorze fintech.
+Odpowiadam za infrastrukturę chmurową, automatyzację wdrożeń i
+niezawodność systemów 24/7. Szukam projektu z zakresu robotyki, w którym
+wykorzystam doświadczenie w budowie niezawodnej infrastruktury.
+DOŚWIADCZENIE
+ZAWODOWE
+10.2019 – obecnie DevOps Engineer → Senior DevOps Engineer (od 2022), Team
+Lead (od 2024)
+PayNova Fintech S.A.
+▪ infrastruktura AWS (EKS, RDS, S3) zarządzana w Terraform
+▪ pipeline'y CI/CD w GitLab CI dla 40+ mikroserwisów
+▪ monitoring i alerting (Prometheus, Grafana, PagerDuty), dyżury on-call
+▪ kierowanie zespołem 4 inżynierów, mentoring juniorów
+07.2017 – 09.2017 Praktykant – administrator systemów
+Urząd Miasta
+▪ administracja serwerami Linux
+WYKSZTAŁCENIE I
+SZKOLENIA
+2018 – 2019 Informatyka, studia II stopnia – Inżynieria oprogramowania
+Politechnika Rzeszowska
+magister inżynier
+2014 – 2018 Informatyka, studia I stopnia
+Politechnika Rzeszowska
+inżynier
+UMIEJĘTNOŚCI
+OSOBISTE
+Języki obce angielski – C1
+niemiecki – A2
+Umiejętności techniczne Linuks (RHEL, Ubuntu) – RHCSA – ekspercki
+Docker, Kubernetes (EKS) – ekspercki
+Terraform, Ansible – ekspercki
+GitLab CI, Jenkins – ekspercki
+AWS – ekspercki
+Python, Bash – zaawansowany
+Go – średniozaawansowany
+ROS – brak doświadczenia
+C++ – podstawowy
+Projekty Migracja do Kubernetes: przeniesienie 40 usług na EKS, skrócenie czasu
+wdrożenia z 2 h do 10 min
+Platforma self-service: szablony Terraform/Helm dla zespołów
+deweloperskich
+Uprawnienia Red Hat Certified System Administrator (RHCSA)
+AWS Certified Solutions Architect – Associate
+Prawo jazdy kat. B
+Informacje dodatkowe Doświadczenie w zarządzaniu zespołem i mentoringu
+Dostępność: ok. 8 h tygodniowo, zdalnie, wieczorami w tygodniu

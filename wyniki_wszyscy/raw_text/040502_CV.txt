@@ -1,0 +1,67 @@
+Aleksandra
+Nowicka
+Informatyka, III rok · algorytmy
+grafowe · Python
+KONTAKT
+Kraków
+512-889-301
+ola.nowicka@example.pl
+linkedin.com/in/aleksandra-nowic
+ka-dev
+UMIEJĘTNOŚCI
+Python
+●●●●○
+ROS2 – biegle
+Algorytmy grafowe (Dijkstra, A*)
+●●●●○
+C++
+●●○○○
+Git / GitHub
+●●●●○
+Linuks
+●●●○○
+Docker
+●●●○○
+pytest
+●●●●○
+LaTeX
+●●●●○
+JĘZYKI
+Angielski: C1 (Cambridge
+Advanced – CAE, 2022)
+Niemiecki: brak
+CERTYFIKATY
+Cambridge English: Advanced
+(CAE), 2022
+O mnie
+Studentka informatyki z zamiłowaniem do algorytmów grafowych i
+optymalizacji. Chcę wykorzystać swoją wiedzę z algorytmiki w robotyce
+mobilnej – szczególnie w planowaniu ścieżki. Dokładna, dobrze zorganizowana,
+lubię pracę z testami i dokumentacją.
+Doświadczenie
+członkini sekcji software
+Studenckie Koło Robotyki „Kinematyka” · listopad 2025 – teraz
+› implementacja algorytmu RRT w Pythonie do symulacji robota klasy
+differential drive
+› pisanie testów jednostkowych (pytest) dla modułu planowania
+Korepetytorka
+praca własna · 02.2025-06.2025
+› matematyka i informatyka dla licealistów
+Edukacja
+Informatyka (inż.), Wydział Informatyki
+Akademia Górniczo-Hutnicza w Krakowie · 2023 – nadal
+średnia: 4.58; stypendium rektora 2024/25
+Liceum Ogólnokształcące nr V, profil mat-fiz-inf
+Kraków · 2019 - 2023
+finalistka Olimpiady Informatycznej Juniorów
+Projekty
+Wizualizator algorytmów grafowych — aplikacja webowa (Python + Flask)
+pokazująca krok po kroku Dijkstrę, A* i BFS; projekt open source, 40+ gwiazdek
+Planer RRT dla robota w 2D — projekt zaliczeniowy z przedmiotu Sztuczna
+inteligencja
+Bot do Advent of Code — automatyczne pobieranie zadań i testowanie
+rozwiązań
+Dodatkowo
+› Preferuję pracę hybrydową, ok. 10h/tyg.
+› Nie posiadam prawa jazdy
+› Hobby: łamigłówki logiczne, gra na pianinie

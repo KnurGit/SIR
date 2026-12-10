@@ -1,0 +1,16 @@
+ElektroMech Podkarpacie sp. z o.o.
+Krasne 152c, 36-007 Krasne
+O P I N I A
+31.10.2026
+Pan Kamil Duda pracuje w naszym dziale elektroniki od grudnia 2024 roku jako młodszy elektronik. Od
+pierwszych tygodni wyróżnia się zaangażowaniem i chęcią nauki. Bardzo szybko przejął samodzielne
+prowadzenie mniejszych projektów sterowników oświetlenia LED – od schematu, przez projekt płytki, po
+uruchomienie prototypu.
+Kamil jest dokładny i sumienny, jego projekty przechodzą przez przegląd z niewielką liczbą uwag. Bardzo
+dobrze lutuje, także w drobnych obudowach SMD, i potrafi samodzielnie diagnozować usterki prototypów
+przy użyciu oscyloskopu. Jest koleżeński, chętnie pomaga innym i ma świetny kontakt z działem produkcji.
+Uważam, że Kamil ma duży potencjał i przy odpowiednim wsparciu w ciągu kilku lat stanie się bardzo
+dobrym inżynierem. Doceniam też jego inicjatywę – sam zaproponował uporządkowanie bibliotek
+komponentów w KiCadzie. Polecam go na stanowisko juniorskie w zespole projektowym.
+Sebastian Kluz
+Kierownik działu elektroniki

@@ -1,0 +1,14 @@
+Od: Szymon Pietrzak, kolega z zespołu w AutoNav
+Do: rekrutacja@zespol-projektowy.example.com
+Data: 12.11.26
+Temat: Opinia o Paweł Dąbrowski
+Dzień dobry,
+w odpowiedzi na prośbę o opinię przekazuję swoje uwagi dotyczące osoby: Paweł Dąbrowski.
+Paweł jest uzdolniony, ale w CV deklaruje poziom ekspercki w Pythonie, a w praktyce miał
+trudności z podstawami języka, pisał kod bez testów i nie rozumiał, jak działają generatory ani
+zarządzanie środowiskiem. Jego skrypty trzeba było wielokrotnie przepisywać. Często skupia się
+na tym, żeby model miał dobry wynik, bez dbałości o odtwarzalność eksperymentów, co
+stwarza problemy zespołowi. Potrafi się obrazić na uwagi z code review. Zaleciłbym mu
+spokojniejsze podejście do inżynierii oprogramowania.
+Pozdrawiam,
+Szymon Pietrzak, kolega z zespołu w AutoNav

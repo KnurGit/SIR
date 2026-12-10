@@ -1,0 +1,28 @@
+FORMULARZ OPINII REFERENCYJNEJ
+Kandydat
+Osoba wystawiająca
+Stanowisko / funkcja
+Organizacja
+Relacja z kandydatem
+Okres współpracy
+Data wystawienia
+Jakub Mazur
+Patryk Sobczak
+Senior Embedded Developer
+Podkarpackie Systemy Wbudowane sp. z o.o.
+mentor w zespole
+2024-03 – nadal
+13.VIII.2026
+Opis współpracy i obserwacje
+Zostałem poproszony o opinię na temat współpracy z kandydatem: Jakub Mazur. Odpowiadam szczerze,
+bo uważam, że rzetelna informacja zwrotna leży w interesie zarówno zespołu, jak i samej osoby ocenianej.
+Jakub jest chętny do pracy i dobrze radzi sobie z lutownicą i oscyloskopem, ale jego znajomość
+programowania nie odpowiada temu, co wpisał w CV. Deklaruje poziom ekspercki w C i C++, tymczasem w
+code review regularnie pojawiały się podstawowe błędy: zwracanie wskaźnika do zmiennej lokalnej, brak
+słowa volatile przy zmiennych współdzielonych z przerwaniem, mylenie referencji ze wskaźnikiem. O C++
+wie niewiele poza składnią klas – nie zna zasady RAII ani różnicy między kopiowaniem a przenoszeniem
+obiektów.
+Mam nadzieję, że te uwagi pomogą w rzetelnej ocenie. Warto zweryfikować w praktyce poziom, który Pan
+Jakub deklaruje w dokumentach aplikacyjnych, bo w mojej ocenie różni się on od tego, co obserwowałem
+w codziennej pracy.
+Podpis osoby wystawiającej: Patryk Sobczak

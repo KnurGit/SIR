@@ -1,0 +1,31 @@
+W firmie LogiBot Polska
+OPINIA
+02/10/2026
+W okresie od 11/2020 do marca 2024 r. Anna Kaczmarek pracowala pod moim nadzorem w
+firmie LogiBot Polska. Moja rola to: kierownik zespołu rozwoju robotyki. Poniżej przedstawiam
+swoje obserwacje dotyczące pracy w roli: Inżynier planowania ruchu i sterowania.
+Pod wzgledem technicznym Anna wyroznia sie znajomoscia takich obszarow jak Nav2,
+regulatory PID, MPC, co przelozylo sie na realne wyniki w projekcie „Regulacja predkosci
+napedu”, w ktorym wykonano: identyfikacja modelu, dobor nastaw PID i test na stanowisku z
+obciazeniem. Szczegolnie cenie to ze Anna z wlasnej inicjatywy prowadzi krotkie szkolenia dla
+zespolu. Rownie wazne jest to, ze spokojnie i systematycznie podchodzi do awarii i szybko
+znajduje przyczyne.
+Dzięki nastawom dobranym przez nią robot omijał przeszkody płynnie, bez zatrzymań, a czas
+przejazdu trasy testowej skrócił się o kilkanaście procent. Takie sytuacje pokazują że można na
+niej polegać, gdy stawka jest wysoka, a czas ograniczony
+Zakres zadań realizowanych w projekcie „Omijanie przeszkód dynamicznych” obejmował:
+strojenie lokalnego plannera w Navv2 i testy w symulacji z przeszkodami statycznymi oraz
+ruchomymi. Wszystko zostało oddane w terminie i bez istotnych uwag. W trakcie wspólpracy
+zauważyłam również że Anna dobrze reaguje na informację zwrotną i wprowadza poprawki od
+razu, co dobrze wpływa na atmosferę w zespole
+Gdybym miala wskazac obszar do rozwoju, byloby nim to, ze Anna zdarza sie jej pomijac
+szczegoly, przez co potrzebne byly poprawki, choc w ostatnim czasie widac wyrazna poprawe.
+Nie wplynelo to jednak na ogolna, bardzo wysoka ocene jej pracy, a doswiadczenie szacuje na
+okolo 4 lata.
+Z pelnym przekonaniem polecam ja na stanowisko: Inzynier planowania ruchu i sterowania w
+zespole projektowym zajmujacym sie autonomicznymi robotami mobilnymi. Jestem przekonana,
+ze ona szybko stanie sie wartosciowym czlonkiem kazdego zespolu. W razie pytan pozostaje do
+dyspozycji, tel. (48) 602509817
+mgr Elżbieta Nowicka
+kierownik zespołu rozwoju robotyki
+tel. (48) 602509817

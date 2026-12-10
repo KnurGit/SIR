@@ -1,0 +1,44 @@
+Magdalena Szewczyk
+Kierownik projektu technicznego
+magdalena.szewczyk@example.org · 513-000-102 · Wrocław
+O MNIE
+Przy projektach wdrozeniowych pracuje od 2019 roku, najpierw w automatyce pomiarow, teraz w software house.
+Planuje prace, pilnuje budzetu i terminow, rozmawiam z klientami i z zespolami technicznymi. Chce przejsc do
+projektow sprzetowo-programowych, w tym robotyki.
+PRACA ZAWODOWA
+Kierownik projektów 2022-04 – do dziś
+Vistula Software House, Wrocław
+• Prowadzenie 3 równoległych projektów wdrożeniowych (zespoły 5–9 osób), scrum i Kanban w Jira.
+• Harmonogramy w MS-Project i raporty dla klienta co dwa tygodnie średnie opóźnienie sprintów poniżej 8%.
+• Negocjacje zakresu i zmian z klientami z branrzy produkcyjnej.
+• Zbieranie wymagań od klienta , diagramy SysML do specyfikacji (Enterprise Architect) i śledzenie wymagań w Jria.
+Asystent kierownika projektu 09.2019 – 03.2022
+MetroLogic Sp. z o.o., Wrocław
+• Wsparcie projektów automatyzacji pomiarów: dokumentacja, zamuwienia, koordynacja dostaw.
+• Listy zadań i cotygodniowe spotkania statusowe z zespołem.
+EDUKACJA
+Politechnika Wrocławska
+Zarządzanie i inżynieria produkcji, studia II stopnia (mgr inż.)
+Politechnika Wrocławska
+Zarządzanie i inżynieria produkcji, studia I stopnia (inż.)
+10.2017 – 06.2019
+10.2014 – 06.2017
+PROJEKTY WŁASNE
+Wdrożenie systemu MES w zakładzie mleczarskim
+Kierownik projektu po stronie dostawcy: 9 miesięcy, zespół 7 osób, uruchomienie na 3 liniach bez zatrzymania
+produkcji.
+Scrum, Jira, MS Project
+KOMPETENCJE
+Zarządzanie
+Scrum, Kanban, Jira, MS Project, budżetowanie, ryzyka, SysML (Enterprise Architect)
+Techniczne
+podstawy Pythona, SQL, Exel (tabele przestawne), Git (podstawy)
+KURSY I UPRAWNIENIA
+• PRINCE2 Foundation, 2021
+• Professional Scrum Master I, 2022
+ZNAJOMOŚĆ JĘZYKÓW
+• Angielski: B2
+• Hiszpański: A2
+HOBBY
+Bieganie, planszówki.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji (RODO).

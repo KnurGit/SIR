@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+Piotr Wasilewski <piotr.wasilewski@example.com>
+rekrutacja@kestrel-dynamics.example.com
+3 listopada 2026
+Re: Prośba o opinię – Ewelina Jabłońska
+Dzień dobry,
+zgodnie z prośbą przesyłam opinię o Ewelinie Jabłońskiej. Pracujemy razem od jej
+przyjścia do NordAGV, ja po stronie rozwoju oprogramowania, ona po stronie testów.
+Ewelina jest bardzo skrupulatna w wykonywaniu testów i raportowaniu. Natomiast w
+projektowaniu scenariuszy – które w CV określa jako swoją najmocniejszą stronę – widzę
+wyraźne braki. Większość jej scenariuszy to kopie szablonów z poprzednich projektów z
+podmienionymi parametrami. Rzadko uwzględnia przypadki brzegowe, takie jak
+jednoczesne zdarzenia czy degradacja czujników, i zwykle trzeba je dopisywać po stronie
+deweloperów. „Biblioteka” scenariuszy ISO, o której mówi, jest na razie w bardzo
+wczesnej fazie.
+Zauważyłem też, że pod presją terminów Ewelina bywa nerwowa i przestaje dzielić się
+informacjami o postępie. To dobry wykonawca testów, ale nie projektant strategii
+walidacji.
+Pozdrawiam,
+Piotr Wasilewski
+--
+Piotr Wasilewski
+Senior Robotics Developer, NordAGV

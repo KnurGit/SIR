@@ -1,0 +1,15 @@
+Opinia techniczna — zespół R&D; Baltic Robotics Lab
+Autor: mgr inż. Karolina Woźniak (Starszy Programista ROS)
+OCENA WSPÓŁPRACY PROJEKTOWEJ
+Pracowałam w zespole prowadzonym przez Tomasza przez ponad rok i niestety muszę bardzo krytycznie
+ocenić jego kompetencje jako lidera technicznego. Wbrew deklaracjom o stuprocentowej terminowości,
+żaden z trzech projektów prowadzonych pod jego kierownictwem nie został dostarczony w pierwotnie
+założonym terminie. Tomasz ma ogromny problem z zarządzaniem czasem oraz realną estymacją
+pracochłonności zadań inżynieryjnych.
+Zamiast planować kamienie milowe z wyprzedzeniem, przez większość sprintu skupiał się na ogólnikowych
+prezentacjach, a na kilka dni przed oddaniem prototypu wpadał w wyraźną panikę. W sytuacjach
+stresowych tracił zimną krew, podejmował chaotyczne decyzje i próbował przerzucać odpowiedzialność za
+własne niedopatrzenia na programistów oraz elektroników. Brakuje mu również dyscypliny w prowadzeniu
+dokumentacji i rzetelności przy weryfikacji wymagań.
+mgr inż. Karolina Woźniak
+Starszy Inżynier Oprogramowania ROS

@@ -1,0 +1,49 @@
+Norbert Zając
+Inżynier Safety / ISO 26262
+Kraków | ur. 1996 | kandydat14@example.com | tel. 000 040 214
+Języki: polski: ojczysty; angielski: B2; niemiecki: B1
+01. Znajomość narzędzi
+HARA, FMEA, FTA. Python 3/5, C++ 2/5, ROS 2 2/5, Linux 3/5
+embedded 2/5
+sterowanie 3/5
+percepcja, SLAM i fuzja 2/5. Narzędzia używane w projektach: FMEEA. CAD: brak, poziom 1/5
+PCB: brak. Metody safety: HARA, FMEA, FTA.
+02. Przykład analizy
+W projekcie Kontrolowany Stop przygotowałem macierz scenariuszy zatrzymania demonstratora.
+Zestawiłem wejścia operatora, sygnały diagnostyczne i oczekiwane reakcje. Po próbie znaleziono
+przypadek, w którym komunikat na panelu pozostawał nieaktualny mimo zmiany stanu urządzenia.
+03. Projekty i zatrudnienie
+01/2020 - teraz | Rejestr Ryzyka | mid. Utrzymuję rejestr zagrożeń i sprawdzam kompletność
+dowodów. Wcześniej wykonywałem testy urządzeń przemysłowych oraz dokumentowałem odchylenia
+od specyfikacji.
+2019.03 - 12/2019 | Test Kryterium | poprzedni etap praktyki zawodowej. Zadania pomocnicze przy
+dokumentacji i uruchomieniach. Łączny staż obejmuje także wcześniejsze stanowiska: 6 lat, w tym 2 w
+robotyce.
+04. Edukacja formalna
+AGH w Krakowie | magister inżynier, automatyka i robotyka | 2015-2020. Studia ukończone; średnia
+4.1. Praca magisterska z diagnostyki układów napędowych. Ukończone szkolenie wewnętrzne z ISO
+26262 oraz kurs projektowania przypadków testowych.
+05. Cel aplikacji
+Chcę rozwinąć doświadczenie w analizie bezpieczeństwa przez współpracę z konstruktorami i
+programistami. Wnoszę uporządkowane prowadzenie rejestrów oraz gotowość do zadawania pytań o
+przypadki, które nie pojawiają się w zwykłej demonstracji. Sumienność: 5/5; zadania zamykam dopiero
+po sprawdzeniu dowodu wykonania.
+06. Uprawnienia i szkolenia
+ISO 26262: szkolenie wewnętrzne; ISTQB Foundation; IPC-A-610: nie. Prawo jazdy: B; SEP: brak; UAV:
+brak; aktualny kurs pierwszej pomocy: tak.
+07. Dostępność i mobilność
+Preferowana współpraca: umowa o pracę; oczekiwania 14500 PLN brutto miesięcznie. Wymiar 1/1;
+model hybrydowy. Dostępność od 01.12.2026, okres wypowiedzenia 2 tygodnie. Wyjazdy krajowe: do
+4 dni w miesiącu. Relokacja: nie. Własny samochód: tak; ważny paszport: tak. Praca zmianowa: nie;
+dyżury weekendowe: nie; nadgodziny: okazjonalnie.
+08. Aktywność zawodowa
+Wdrożenia produkcyjne: 2; publikacje: 0; patenty: 0; open source: brak. Największy zespół: 7 osób.
+Domeny: automotive, robotyka przemysłowa. Doświadczenie poligonowe: tak. Portfolio:
+https://example.com/portfolio/040214.
+09. Deklarowane warunki
+Deklaracja warunków pracy: aktualne badania medycyny pracy; praca w terenie możliwa.
+Ograniczenia ruchowe: brak; prawidłowe rozróżnianie barw: tak. Choroba lokomocyjna: brak.
+Maksymalny dźwigany ciężar: 15 kg. Lęk wysokości: nie; klaustrofobia: nie; nadwrażliwość na hałas:
+nie. Dopuszczenie do pracy na wysokości: nie; alergie środowiskowe: brak deklarowanych.
+ID 040214 | CV | dane syntetyczne do ćwiczenia
+1

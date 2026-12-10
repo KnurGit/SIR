@@ -1,0 +1,21 @@
+2 października 2026
+Opinia o Annie Kowalskiej
+Pracuję z Anną Kowalską od 2020 roku, najpierw jako jej tech lead, potem jako
+kierowniczka zespołu percepcji w Helios Mobility. Piszę tę opinię na jej prośbę, bo
+odchodzi do projektu, w którym lokalizacja ma być częścią pojazdu, a nie osobnym
+pokazem.
+Anna dowozi rzeczy, które da się powtórzyć na placu. Przy Tor-4 to ona pilnowała
+spójności ram TF, kiedy jeden ze skanerów gubił synchronizację. Nie znikała w dyskusji
+o nazwach pakietów. Jak jazda się rozjeżdżała, przynosiła log i konkretną hipotezę, a
+nie ogólne „filtr nie działa”. Z mechanikami rozmawia spokojnie. Jak ktoś przesunął
+mocowanie, poprawiała model tego samego dnia, zamiast bronić starej kalibracji.
+Na pojeździe jest opanowana. Przy głośnym teście nie podnosi głosu i nie zrzuca
+winy na sąsiedni zespół, zanim sprawdzi własny węzeł. Młodszym tłumaczy rosbag tak,
+żeby dało się odtworzyć usterkę bez jej obecności. Angielski ma swobodny, review z
+dostawcą sensora prowadziła bez tłumacza.
+Rekomenduję ją do roli przy percepcji i nawigacji. Najlepiej pracuje tam, gdzie
+wynikem jest jazda, nie raport. Jeśli szukacie osoby, która dowiezie lokalizację na
+platformie terenowej i nie zgubi się na styku z mechaniką, Anna jest trafnym
+wyborem.
+dr inż. Helena Borkowska
+Kierowniczka zespołu percepcji, Helios Mobility

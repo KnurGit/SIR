@@ -1,0 +1,35 @@
+Kandydat: Oliwia Mazur
+Stanowisko: Inżynier percepcji i SLAM
+Data: 7 listopada 2026
+Dzień dobry,
+W odpowiedzi na ogłoszenie dotyczące naboru do zespołu projektowego budującego autonomicznego
+robota mobilnego (AMR) składam swoją aplikację na stanowisko: Inżynier percepcji i SALM. Jestem
+absolwentką kierunku Informatyka (Politechnika Poznańska) i obecnie pracuję jako inżynier w firmie LogiBot
+Polska. Chcę zeby robot naprawde wiedział gdzie jest, i dlatego percepcja oraz lokalizacja to dla mnie
+najciekawsza część robotyki mobilnej.
+Mam 3 lata doświadczenia zawodowego, zdobywanego między innymi w firmach Mobilna Fabryka Sp . z o.o.
+oraz LogiBot Polska. W ramach pracy zajmowałam się głównie mapowaniu, lokalizacji robota oraz
+przetwarzaniu danych z lidar i kamer. Dotychczas ukończyłam 3 projektów robotycznych, a w obszarze
+AMR/AGV mam podstawowe doszwiadczenie. Jako rolę alternatywną, w której rownież mogę pomóc
+zespołowi, wskazuję: Inżynier danych i symulacji
+Do najważniejszych osiągnięć zaliczam projekt „Rozpoznawanie znacznikow do dokowania”, w którym
+zrealizowałam następujący zakres: znaczniki Aruko do dokowania robota do stacji ładowania. Równie ważny
+był dla mnie projekt „Mapowanie hali magazynowej” – SLAN 2D z użyciem lidar i Cartographe oraz
+ewaluacja dryfu na trasie 300 m. W projekcie „Detekcja palet z kamery głębi” kierowałam zespolem i
+odpowiadałam za podział zadań oraz kontakt z klientem
+Na co dzień pracuję z następującymi narzędziami i technologiami: LiDAR, SLAM, OpenCV, Python, ROS2.
+Moją znajomość SLAM oceniam na poziomie eksperckim. Z formalnych kwalifikacji mogę wymienić:
+Szkolenie ROS 2 – ukończone (2021); Szkolenie z elektroniki i systemów wbudowanych – ukończone (2023);
+Uprawnienia elektryczne SEP – wygasły 2025
+Szybko uczę się nowych narzędzi i spokojnie przyjmuję zmiany priorytetów. Chętnie dzielę się wiedzą i
+prowadzę wewnętrzne warsztaty. Jestem też świadoma swoich ograniczeń: szacowanie czasu na zadania
+badawcze nadal bywa moją słabszą stroną. Cenię informację zwrotną i wprowadzam poprawki od razu.
+Mogę poświęcić na projekt 30 godzin tygodniowo, a do pracy mogę przystąpić od 16-02-27. Gotowość do
+wyjazdów na testy robota: tak. Jeśli chodzi o ograniczenia organizacyjne i zdrowotne, mam alergię na pyłki,
+więc testy na zewnątrz w maju i czerwcu wymagałyby dostosowania. Pozostałe warunki pracy w
+laboratorium i na prototypie są dla mnie w pełni akceptowalne.
+Dziękuję za rozważenie mojej kandydatury. Chętnie opowiem o swoich projektach podczas rozmowy
+kwalifikacyjnej. Pozostaję do dyspozycji pod numerem (48) 535523397 lub adresem
+mazurol@poczta.onet.pl.
+Oliwia Mazur
+(48) 535523397

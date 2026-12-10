@@ -1,0 +1,41 @@
+Alicja Nowak · Kraków
+alicja.nowak@example.com | +48 000 000 101
+LIST MOTYWACYJNY
+Aplikacja: Architektka systemów robotycznych | ROS 2 i platformy AMR
+Szanowni Państwo, zgłaszam kandydaturę na rolę architektki systemowej w zespole rozwijającym
+roboty mobilne AMR. Interesuje mnie nie tylko napisanie kolejnego węzła w ROS 2, lecz przede
+wszystkim zaprojektowanie platformy, w której nawigacja, mechatronika, sterowanie i interfejs
+operatorski mają jasno opisane odpowiedzialności. W pracy projektowej często obserwowałam, że
+największe opóźnienia powstają na granicy pomiędzy zespołami, a nie wewnątrz pojedynczego
+modułu. Dlatego szczególną wagę przywiązuję do kontraktów interfejsów, zasad wersjonowania
+komunikatów i czytelnych decyzji architektonicznych.
+W NordMotion Robotics prowadziłam prace architektoniczne nad platformą wykorzystywaną w
+fikcyjnych instalacjach magazynowych. Obejmowały one przeglądy komunikacji między
+komponentami, przygotowanie planu migracji do Robot Operating System 2 i uzgodnienie scenariuszy
+awaryjnych. Przy projekcie AMR Fleet Bridge opracowałam rozdział odpowiedzialności pomiędzy
+zarządcą floty a komputerem pokładowym. Zbudowany przeze mnie katalog decyzji projektowych
+pomagał zespołowi identyfikować wpływ zmian na diagnostykę, telemetrię oraz oprogramowanie
+mikrokontrolerów. Według mojego CV to właśnie ja samodzielnie zaprojektowałam całą migrację floty
+na ROS 2, od koncepcji po zatwierdzenie jej końcowej postaci.
+W poprzedniej pracy zetknęłam się zarówno z zespołem mechaniki, jak i osobami odpowiedzialnymi za
+wdrożenia. Dzięki temu rozumiem, że architektura, która wygląda elegancko na diagramie, może
+okazać się niewygodna w serwisie. Chętnie organizuję przeglądy z udziałem osób o różnych
+specjalizacjach i zapisuję kwestie sporne przed podjęciem decyzji. Nie traktuję testów integracyjnych
+jako dodatku na koniec harmonogramu. Dla mnie to etap, w którym weryfikujemy założenia o
+zachowaniu systemu w warunkach rzeczywistych: przy utracie łączności, wznowieniu zasilania czy
+chwilowym braku danych z czujników.
+Zależy mi na współpracy hybrydowej, jednak przy ważnych integracjach mogę pracować w
+laboratorium oraz jeździć do klientów. Mam doświadczenie w pracy z C plus plus, narzędziami
+symulacyjnymi oraz dokumentowaniem ograniczeń systemu. W praktyce najwazniejsze jest dla mnie
+to, żeby zespół wiedział, dlaczego podjął konkretną decyzję i jak ją odtworzyć po kilku miesiącach.
+Uważam też, że w projekcie R&D trzeba umieć powiedzieć 'nie wiem' i zaplanować pomiar zamiast
+ukrywać niepewność za ogólnikami.
+Jeśli dołączę do zespołu, najpierw przeanalizuję aktualną taksonomię funkcji i ryzyk, następnie
+zaproponuję mapę zależności oraz plan krótkich przeglądów technicznych. Chciałabym uczestniczyć w
+pracy od prototypu po kolejne wdrozenia, bo dopiero tam widać długofalową jakość decyzji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1
+architektonicznych. Dziękuję za rozpatrzenie mojej aplikacji i możliwość przedstawienia przykładów
+dokumentacji projektowej podczas rozmowy. Z poważaniem, Alicja Nowak.
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+2

@@ -1,0 +1,50 @@
+Wiktor Grabowski
+Senior HMI / HRI Developer – user-centered design
+dla robotyki
+Telefon: +48 530 662 017
+Email: wiktor.grabowski@hmi-studio.pl
+Miasto: Wrocław
+GitHub: github.com/wgrabowski-hmi
+PROFIL
+PRACA
+Projektant i developer interfejsów HMI dla robotów mobilnych i cobotów. Łączę
+projektowanie UX z implementacją: od wywiadów z użytkownikami i dziesiątek badań
+użyteczności po działający interfejs w Qt/QML i React, zintegrowany z ROS2. Wierzę w
+user-centered design – operator jest dla mnie zawsze na pierwszym miejscu.
+01.2022 – nadal Senior HMI Developer Odra Cobots S.A., Wrocław
+• Panel operatora cobota i robota AMR (Qt/QML, C++), komunikacja z ROS 2 przez
+rosbridge i rclpy.
+• Webowy dashboard floty (React, TypeScript, WebSockets) – używany przez ok. 20
+robotów u klientów.
+• Design system HMI: 120 komponentów, tryb dzienny/nocny, kolory statusów zgodne z
+IEC 60073.
+• Prowadzenie badań użyteczności z operatorami.
+2019 – 12.2021 Frontend Developer / UX SmartFactory Software, Wrocław
+• Interfejsy systemów MES i SCADA (Angular, D3.js).
+• Makiety i prototypy w Figmie dla klientów przemysłowych.
+EDUKACJA
+2017 – 2019 mgr inż. Informatyka, spec. Interakcja człowiek-komputer
+Politechnika Wrocławska
+2013 – 2017 inż. Informatyka
+Politechnika Wrocławska
+PROJEKTY
+2024 ros2-hmi-kit – Open-source zestaw komponentów QML do wizualizacji stanu robota
+(topic → widget).
+2023 Dashboard floty Odra Fleet – Mapa robotów na żywo, kolejka zadań, alarmy – React
++ rosbridge.
+2020 HMI dla linii pakującej – Panel dotykowy SCADA dla 3 zakładów spożywczych.
+TECHNOLOGIE
+HMI / UI Qt / QML
+React, TypeScript
+Figma
+UX research Badania użyteczności
+Wywiady z użytkownikami
+Robotyka ROS2 / rosbridge
+Python, rclpy
+C++
+Języki obce angielski: C1 niemiecki: A2
+Certyfikaty Qt Certified Developer (2021) | Prawo jazdy kat. B
+Praca hybrydowo, 3 dni w biurze
+Dostępność miesiąc wypowiedzenia
+Zainteresowania fotografia uliczna, gry niezależne, gitara
+Wyrażam zgodę na przetwarzanie moich danych osobowych w procesie rekrutacji (RODO).

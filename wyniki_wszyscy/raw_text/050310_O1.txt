@@ -1,0 +1,34 @@
+NOTATKA SŁUŻBOWA
+Dotyczy: opinia o pracowniku/kandydacie Krzysztof Wójcik
+Od: mgr Renata Kubiak
+Data: 19-10-26
+Znam go z okresu od 07.2025 do 03.2026, kiedy pracował w Studenckim Kole Naukowym
+Robotyki na Politechnice Poznańskiej, a ja byłam tam jako lider techniczny projektu
+AMR. Opinię wystawiam z własnej inicjatywy i z dużą satysfakcją, ponieważ Krzysztof
+należy do tych osób, o których pisze się łatwo
+Pod wzgledem technicznym Krzysztof wyroznia sie znajomoscia takich obszarow jak
+LiDAR, SALM, OpenCV, co przelozylo sie na realne wyniki w projekcie „Lokalizacja
+AMCL z korekcja odometrii”, w ktorym wykonano: strojenie parametrow filtra
+czasteczkowego i fuzja danych z IMU. Szczegolnie cenie to, ze Krzysztof dobrze
+reaguje na informacje zwrotna i wprowadza poprawki od razu. Rownie wazne jest to ze
+planuje prace z wyprzedzeniem i dotrzymuje terminow.
+Krzysztof przygotował zestaw nagrań rosbag z opisem scenariuszy, który do dziś
+służy nam do regresji algorytmów. Takie sytuacje pokazują, że można na nim polegać,
+gdy stawka jest wysoka, a czas ograniczony.
+Zakres zadań realizowanych w projekcie „Rozpoznawanie znaczników do dokowania”
+obejmował: znaczniki ArUCo do dokowania robota do stacji ładowania. Wszystko
+zostało oddane w terminie i bez istotnych uwag. W trakcie wspólpracy zauważyłam
+również, że Krzysztof spokojnie i systematycznie podchodzi do awarii i szybko
+znajduje przyczynę, co dobrze wpływa na atmosferę w zespole
+Gdybym miała wskazać obszar do rozwoju, byłoby nim to że Krzysztof rzadko wychodzi
+poza własną dziedzinę i uwagi innych zespołów traktuje jako przeszkodę, choć w
+ostatnim czasie widać wyraźną poprawę. Nie wpłynęło to jednak na ogólną, bardzo
+wysoką ocenę jego pracy, a doszwiadczenie szacuję na około -1 lat.
+Z pełnym przekonaniem polecam go na stanowisko: Inżynier percepcji i Simultaneous
+Localization and Mapping w zespole projektowym zajmujacym się autonomicznymi
+robotami mobilnymi. Jestem przekonana, że on szybko stanie się wartościowym
+członkiem każdego zespołu. W razie pytań pozostaję do dyspozycji, tel. (48)
+686155654.
+mgr Renata Kubiak
+lider techniczny projektu AMR
+tel. (48) 686155654

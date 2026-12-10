@@ -1,0 +1,32 @@
+NOTATKA SŁUŻBOWA
+Dotyczy: opinia o pracowniku/kandydacie Krzysztof Wójcik
+Od: dr hab. inż. Renata Ostrowska
+Data: 09.11.2026
+Opinia dotyczy osoby: Krzysztof Wójcik który w okresie od 2026-04 do dziś pracował
+w firmie Podkarpackie Centrum Automatyki. Moja rola w tamtym czasie: koordynator
+testów. Mam wyrobione zdanie o pracy tej osoby, choć nie wszystkie obszary
+obserwowałam w równym stopniu, dlatego proszę traktować ją jako opinię cząstkową.
+Zadania powierzone jemu w projekcie „Lokalizacja AMCL z korekcją odometrii”
+(strojenie parametrów filtra cząsteczkowego i fuzja danych z IMU) były wykonywane
+na poziomie zgodnym z oczekiwaniami. Nie były to jednak zadania wymagające
+rozwiązań wykraczających poza przyjęte standardy, więc trudno mi ocenic, jak on
+poradziłby sobie z problemem nietypowym.
+W dokumentach aplikacyjnych Krzysztof wskazuje, że kierowal projektem „Mapowanie
+hali magazynowej”. W mojej ocenie była to rola wykonawcy wybranych zadan, a decyzje
+organizacyjne podejmował kierownik projektu . Mogło tu dojść do nieporozumienia w
+nazewnictwie ról ale chciałam to wyraźnie zaznaczyć
+Do mocnych stron zaliczyłabym to że Krzysztof planuje pracę z wyprzedzeniem i
+dotrzymuje terminow. Z drugiej strony często oczekuje szczegółowych instrukcji i
+zwleka z samodzielnymi decyzjami. Na tle zespołu Krzysztof wyróżniał się raczej
+solidnością niż błyskotliwością, a wyniki były stabilne i przewidywalne.
+Łączny staż zawodowy tej osoby oceniam na 4 lata, choć w dokumentach może to
+wyglądać nieco inaczej . Wydaje mi się też, że Krzysztof sprawdza się lepiej w
+obszarze: Inżynier ROS 2 i oprogramowania niż w roli: Inżynier percepcji i SALM, co
+warto wziąć pod uwagę.
+Nie mam podstaw, by jednoznacznie polecić lub odradzić tę osobę. Wiele zależy od
+zespołu i zakresu obowiazkow: przy jasno określonych zadaniach Krzysztof sprawdzi
+się dobrze, przy większej autonomii potrzebny będzie nadzór. Opinię wystawiam
+09.11.2026 na prośbę zainteresowanego. Kontakt: (48) 695234492.
+dr hab. inż. Renata Ostrowska
+koordynator testów
+tel. (48) 695234492

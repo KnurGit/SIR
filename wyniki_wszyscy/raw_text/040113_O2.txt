@@ -1,0 +1,31 @@
+Terra Maszyny Sp. z o.o.
+ul. Zawilcowa 9, 20-468 Lublin
+Kamil Orłowski
+Inżynier elektronik (napędy i
+zasilanie)
+Lublin
+8 listopada 2026
+Opinia o współpracy z Łukaszem Michalskim
+Pracuję w Terra Maszyny od 2020 roku jako elektronik od zasilania
+i napędów robota polowego, więc z Łukaszem spotykamy się na
+styku mehaniki i elektryki prawie codziennie. Ramę znam z
+zewnątrz, napędy z bliska, i o tym piszę.
+Silniki w kołach i falowniki dobrał dostawca napędów, z którym
+podpisaliśmy umowę w 2021 roku. Dostał od nas masę robota,
+prędkości, nachylenia i cykl pracy, a po kilku tygodniach przysłał
+gotowy zestaw: silnik, przekładnia planetarna , falownik. Łukasz
+zaprojektował do tego mocowania, osłony i zabudowę w zwrotnicy, i
+to zrobił dobrze. Ale samego doboru napędu nie robił i z tego, co
+widziałem, nie bardzo rozumie, co dostawca policzył.
+Przyklad z prob w 2023 roku. Robot z pelnym zbiornikiem
+podjezdzal raz za razem pod skarpe na koncu pola i falowniki co
+kwadrans zrzucaly moc przez przegrzanie silnikow. Lukasz upieral
+sie, ze silnik ma 180 Nm, wiec zapas jest. Tyle ze 180 Nm to
+moment szczytowy na kilka sekund, a ciagly to niecale 80.
+Tłumaczyłem mu to przy karcie katalogowej i dopiero za trzecim
+razem przyjął, że to dwie różne liczby. Pół roku później sam dobierał
+silnik do szczotek w osprzęcie do pielenia, znowu wziął wartość
+szczytową i silnik grzał się po dziesięciu minutach.
+Od tamtej pory karty katalogowe silników do osprzętu przeglądamy
+we dwóch zanim pójdzie zamówienie.
+Kamil Orłowski

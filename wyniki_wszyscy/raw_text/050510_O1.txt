@@ -1,0 +1,20 @@
+dr inż. Adam Nowicki
+promotor pracy magisterskiej, Politechnika Rzeszowska
+14.10.2023
+OPINIA
+dotyczy: Marcin Kowalczyk
+Opiniuję Pana Marcina Kowalczyka jako dyplomanta, którego pracę magisterską dotyczącą
+architektury oprogramowania mobilnej platformy w ROS 2 prowadziłem w latach 2022–2023. Od
+początku wyróżniał się samodzielnością oraz bardzo dobrą organizacją pracy. Regularnie
+przygotowywał raporty z postępów, a jego repozytorium było uporządkowane, opisane i objęte
+testami automatycznymi, co w pracach dyplomowych zdarza się rzadko.
+Wdrożył własny pakiet nodów odpowiedzialnych za odbiór danych z lidara i jednostki inercyjnej
+oraz za publikowanie odometrii, a następnie przeprowadził pomiary opóźnień komunikacji DDS
+przy różnych profilach QoS. Wnioski z tych pomiarów były rzetelne i poparte danymi. Pan Marcin
+bardzo dobrze zna język C++ w standardzie C++17, swobodnie posługuje się wzorcami
+projektowymi, a przy tym potrafi tłumaczyć swoje rozwiązania innym.
+Rekomenduję go do pracy w zespole budującym robota mobilnego, szczególnie na stanowisku
+odpowiedzialnym za warstwę programową. Jest punktualny, odpowiedzialny i chętnie dzieli się
+wiedzą z młodszymi studentami. Jedyną uwagą jest skłonność do zbyt długiego dopracowywania
+detali, ale w projekcie inżynierskim przekłada się to raczej na jakość niż na opóźnienia.
+— dr inż. Adam Nowicki

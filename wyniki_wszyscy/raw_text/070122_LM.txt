@@ -1,0 +1,34 @@
+Julia Kowalczyk
+Łódź
+721 004 588
+behance.net/juliakowalczyk-hri
+Zespół projektu R&D AMR
+Łódź, 5 XI 2026
+HRI / UX Designer – zgłoszenie
+Cześć! / Dzień dobry,
+piszę, bo bardzo chciałabym dołączyć do zespołu, który buduje nową platformę AMR, w roli Projektantki
+Interakcji Człowiek-Robot. Od trzech lat zajmuję się tym, jak ludzie odczytują zachowanie robotów
+mobilnych – czy rozumieją, dlaczego robot się zatrzymał, w którą stronę zaraz skręci i co powinni
+zrobić, gdy zgłasza błąd. To dla mnie najciekawszy obszar projektowania, bo dobry interfejs robota
+przekłada się bezpośrednio na bezpieczeństwo ludzi na hali.
+W Kinetica Robots zaprojektowałam panel HMI robota, aplikację do zarządzania flotą na tablet oraz cały
+„język” świateł i dźwięków, którymi robot komunikuje swoje stany. Zanim powstała pierwsza makieta,
+spędziłam kilkadziesiąt godzin w magazynach naszych klientów, obserwując operatorów na różnych
+zmianach. Okazało się, że połowa komunikatów, które wydawały się nam oczywiste, była dla nich
+niezrozumiała. Po przeprojektowaniu czas reakcji na zatrzymanie robota skrócił się o ponad jedną
+trzecią.
+Wcześniej projektowałam interfejsy urządzeń medycznych, gdzie każda decyzja projektowa musi
+być udokumentowana i przetestowana zgodnie z normą użyteczności IEC 62366. Ta dyscyplina
+bardzo przydaje mi się w robotyce – przygotowuję raporty z badań, które mogą trafić do dokumentacji
+bezpieczeństwa maszyny. Znam podstawy Pythona i Robot Operating System, więc samodzielnie
+buduję proste prototypy interfejsów podłączone do symulowanego robota i nie muszę czekać na zespół
+software.
+Jestem osobą otwartą, łatwo nawiązuję kontakt z operatorami i kierownikami zmian, co ułatwia mi
+prowadzenie wywiadów. Jestem gotowa jeździć do klientów nawet przez połowę czasu pracy, a w biurze
+mogę być trzy dni w tygodniu. Mogę zacząć od zaraz i rozważam przeprowadzkę, jeśli siedziba projektu
+będzie w innym mieście. Mam też dyplom z wzornictwa przemysłowego, więc rozumiem, jak forma
+obudowy wpływa na odbiór robota.
+Bardzo chętnie pokażę portfolio i opowiem o badaniach terenowych. Dziekuje i pozdrawiam!
+Do usłyszenia,
+Julia Kowalczyk
+0048 721 004 588

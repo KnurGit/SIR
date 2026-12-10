@@ -1,0 +1,20 @@
+Akademia Górniczo-Hutnicza, Katedra Robotyki i Mechatroniki
+Kraków, 15.10.2026
+Opinia o współpracy
+dotyczy: Joanna Piotrowska
+okres współpracy: 2023-02 – 2024-06
+Nie jest mi łatwo pisać krytycznie o osobie, z którą spędziłem wiele godzin przy jednym
+projekcie, ale wolę przedstawić pełny obraz niż laurkę. Opinia dotyczy: Joanna Piotrowska;
+moja rola we współpracy: kierownik wspólnego projektu badawczego.
+Współpracowaliśmy przy projekcie integracji sterownika z robotem mobilnym. Muszę
+zauważyć, że podczas projektu Joanna konsekwentnie unikała części związanej z ROS 2 – całą
+integrację przeprowadzili moi doktoranci, a ona sama na jednym ze spotkań przyznała, że nie
+pracowała wcześniej z tym środowiskiem. Zdziwiło mnie więc, że w CV deklaruje bardzo
+dobrą znajomość ROS. Jako architektka systemów AUTOSAR jest bez wątpienia
+kompetentna, ale miała tendencję do przenoszenia ciężkich procesów automotive do projektu
+badawczego, co spowalniało pracę.
+Podsumowując: Pani Joanna ma potencjał, ale na stanowisku wymagającym samodzielności i
+odpowiedzialności za bezpieczeństwo pojazdu rekomendowałbym ostrożność i dokładne
+sprawdzenie deklarowanych umiejętności podczas rozmowy technicznej.
+dr inż. Tomasz Pietruszka
+Kierownik projektu badawczego po stronie uczelni

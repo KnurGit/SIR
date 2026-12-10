@@ -1,0 +1,20 @@
+Mariusz Kęsik
+System Engineer (współpracownik)
+EuroDrive Systems Wrocław
+4 XI 2026
+Opinia o Kandydacie – Anna Kowalczyk
+Dzień dobry,
+współpracuję z Anną od dwóch lat jako inżynier systemowy. Chcę podzielić się swoją perspektywą.
+Ania bardzo dobrze prowadzi dokumentację i dba o porządek w Polarionie – tu nie mam żadnych
+zastrzeżeń. Natomiast w zakresie merytorycznym analiz bezpieczeństwa jej rola była dotąd raczej
+wspierająca. Warsztaty HARA moderuje nasza szefowa, a Ania głównie protokołuje i przenosi
+wyniki do narzędzia. Kilka razy, gdy pytałem ją o uzasadnienie klasyfikacji ASIL lub o wybór
+mechanizmów bezpieczeństwa, odsyłała mnie do przełożonej. FTA, z tego co wiem, samodzielnie
+nie robiła.
+Ania jest też bardzo ostrożna w podejmowaniu decyzji – woli dopisać kolejną uwagę do
+dokumentu niż zaproponować rozwiązanie. W projekcie, gdzie trzeba szybko oceniać ryzyko na
+poligonie, może to być problemem.
+Uważam, że to dobra kandydatka na stanowisko wspierające safety managera, ale nie na
+samodzielnego inżyniera odpowiedzialnego za koncepcję bezpieczeństwa całego pojazdu.
+Mariusz
+Mariusz Kęsik

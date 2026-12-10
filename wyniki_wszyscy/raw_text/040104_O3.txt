@@ -1,0 +1,31 @@
+Politechnika Rzeszowska
+im. Ignacego
+Łukasiewicza
+dr inż. Paweł Augustyn
+Adiunkt, Katedra Informatyki i
+Automatyki
+Rzeszów
+20 października 2026
+Opinia promotora o mgr inż. Karolinie Bielak
+Pani mgr inz. Karolina Bielak byla moja dyplomantka na studiach
+drugiego stopnia na kierunku informatyka, w specjalnosci sztuczna
+inteligencja. Prace magisterska obronila w lutym 2025 roku z ocena
+bardzo dobra. Znam ja rowniez z prowadzonych przeze mnie
+laboratoriow z robotyki mobilnej oraz z kola naukowego robotyki.
+Praca dotyczyła porównania planerów lokalnych w pakiecie
+Navigation2. Pani Bielak przygotowała środowisko w symulatorze
+Gazebo Sim i zestaw tras testowych, a następnie powtórzyła te same
+przejazdy na robocie TurtleBot 3 w naszym laboratorium. Różnice
+między symulacją a robotem starannie opisała i próbowała wyjaśnić,
+zamiast je pominąć. W pracach dyplomowych zdarza się to rzadko
+zwykle kończą się na symulacji.
+Bardzo dobże oceniam jej dokumentację. Repozytorium z pracy
+zawierało opis instalacji, parametry każdego eksperymentu i skrypty
+do odtworzenia wyników, dzięki czemu kolejny dyplomant mógł z
+niego korzystać bez mojej pomocy. Pani Bielak szybko się uczy:
+zaczynała, znając Nav2 tylko z kursu, a po trzech miesiącach sama
+wskazywała, które parametry kontrolera najbardziej wpływają na
+wyniki i dlaczego. Gdyby została na uczelni, zaproponowałbym jej
+prowadzenie ćwiczeń laboratoryjnych z Naw2 dla młodszych
+roczników, z jej repozytorium jako materiałem do zajęć.
+dr inż. Paweł Augustyn

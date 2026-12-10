@@ -1,0 +1,16 @@
+Opinia o: Krzysztof Mazur
+Paulina Wilczek
+młodszy inżynier, Mobilne Systemy Autonomiczne S.A.
+04/11/2026
+Krzysztof był moim mentorem przez pierwsze pół roku w firmie i niestety nie wspominam tej
+współpracy dobrze. Jako mentor często bywał nieobecny: spotkania przesuwał lub odwoływał, a
+gdy już się odbywały, skupiał się na swoich sprawach. Moje pytania dotyczące konfiguracji Nav2
+zbywał ogólnikami, a gdy prosiłam o pomoc przy lokalizacji, odsyłał do dokumentacji.
+W terenie nigdy nie widziałam go przy testach dłuższych niż jeden dzień. Gdy wyjeżdżaliśmy z
+robotem na zewnątrz, zostawał w laboratorium i prowadził zdalne wsparcie, tłumacząc, że nie
+może chodzić po nierównym podłożu. Deklaracje o gotowości do pracy w terenie w każdych
+warunkach wydają mi się więc nieprawdziwe.
+Przeglądy kodu prowadzi chaotycznie i nie zawsze uzasadnia swoje uwagi. Jego techniczna
+wiedza jest duża, ale sposób jej przekazywania pozostawia wiele do życzenia. W moim odczuciu
+mógłby być cenny jako konsultant, lecz nie jako osoba odpowiedzialna za testy terenowe i
+prowadzenie młodszych współpracowników.

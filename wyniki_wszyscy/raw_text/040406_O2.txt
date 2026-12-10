@@ -1,0 +1,15 @@
+Od: Wojciech Trela, współpracownik, SafeMach
+Do: rekrutacja@zespol-projektowy.example.com
+Data: 2026-11-12
+Temat: Opinia o Magdalena Lewandowska
+Dzień dobry,
+w odpowiedzi na prośbę o opinię przekazuję swoje uwagi dotyczące osoby: Magdalena
+Lewandowska.
+Magdalena jest pracowita, lecz w CV deklaruje wieloletnie doświadczenie w FMEA, podczas gdy
+w praktyce nie potrafiła samodzielnie przeprowadzić analizy FMEA i zawsze potrzebowała wzoru
+gotowego dokumentu. Jej rekomendacje czasami były zbyt ogólne i musiały być uzupełniane
+przez innych. Wolę, gdy ktoś jasno mówi, czego nie wie, a ona ma skłonność do zapewniania,
+że wszystko jest pod kontrolą. W kwestiach norm motoryzacyjnych jest dopiero na początku
+drogi, więc nie powierzałbym jej samodzielnie odpowiedzialności za Safety Case.
+Pozdrawiam,
+Wojciech Trela, współpracownik, SafeMach

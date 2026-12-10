@@ -1,0 +1,50 @@
+Ewelina Michalska
+Łódź
+e.michalska@o2.pl
+572-357-299
+Łódź, 28-10-26
+Zespół Projektowy AMR
+Komisja rekrutacyjna
+Dotyczy: aplikacja na stanowisko – Inżynier bezpieczeństwa
+funkcjonalnego
+Witam serdecznie,
+Uważam, że autonomiczny robot jest tyle wart, ile jest bezpieczny dla ludzi wokół
+niego, i właśnie to chcę zapewniać. Właśnie dlatego z dużym zainteresowaniem
+przeczytałam ogłoszenie o naborze do zespołu projektowego budującego
+autonomicznego robota mobilnego i postanowiłam zaaplikować na stanowisko:
+Inżynier bezpieczeństwa funkcjonalnego. Jestem absolwentką kierunku Inżynieria
+bezpieczeństwa (Akademia Górniczo-Hutnicza) i obecnie pracuję jako starszy
+inżynier w firmie Mielec Robotics
+Mam 9 lat doświadczenia zawodowego, zdobywanego między innymi w firmach
+AutoMove Systems oraz Mielec Robotics. W ramach pracy zajmowałam się głównie
+analizie zagrożeń, specyfikowaniu wymagań bezpieczenstwa i weryfikacji środków
+ochronnych. Dotychczas ukończyłam 11 projektów robotycznych, a w obszarze
+AMR/AGV mam podstawowe doświadczenie. Jako rolę alternatywną, w której
+rownież mogę pomóc zespołowi, wskazuję: Inżynier integracji i testów.
+Na co dzień pracuję z następującymi narzędziami i technologiami: FEMA, HAZOP,
+ISSO 13849, IEC 61508, ISSO 3691-4 dla AGV. Moją znajomość norm ISO 13849
+oceniam na poziomie eksperckim. Z formalnych kwalifikacji moge wymienić:
+Uprawnienia elektryczne SEP – wygasły 2023; Szkolenie BHP – ukończone (2026);
+Certyfikat ISTQB Foundation – w trakcie.
+Do najważniejszych osiągnięć zaliczam projekt „Procedury testów w strefie
+wspólpracy”, w którym zrealizowałam następujący zakres: opracowanie instrukcji
+testów z udziałem ludzi wraz z oceną ryzyka . Równie ważny był dla mnie projekt
+„Macierz śladowalności wymagan” – powiązanie wymagan z testami i dowodami w
+narzędziu do zarządzania wymaganiami. W projekcie „Weryfikacja układu E-stop”
+kierowałam zespołem i odpowiadałam za podział zadań oraz kontakt z klientem.
+Lubię pracę na styku dyscyplin i ustalanie interfejsów razem z mechanikami oraz
+elektronikami. Zależy mi na tym, by opisywać swoje rozwiązania w sposób
+zrozumiały dla pozostałych członków zespołu. Jestem też świadoma swoich
+ograniczeń: szacowanie czasu na zadania badawcze nadal bywa moją słabszą
+stroną. W sytuacjach awaryjnych staram się zachować spokój i szukać przyczyny
+krok po kroku.
+Mogę poświęcić na projekt 30 godzin tygodniowo, a do pracy mogę przystąpić od
+30.11.2026. Gotowość do wyjazdow na testy robota: tak. Jeśli chodzi o ograniczenia
+organizacyjne i zdrowotne, nie mogę uczestniczyć w testach terenowych w
+weekendy. Pozostałe warunki pracy w laboratorium i na prototypie są dla mnie w
+pełni akceptowalne.
+Dziękuję za rozważenie mojej kandydatury. Chętnie opowiem o swoich projektach
+podczas rozmowy kwalifikacyjnej. Pozostaję do dyspozycji pod numerem
+572-357-299 lub adresem e.michalska@o2.pl.
+Z poważaniem,
+Ewelina Michalska

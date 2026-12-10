@@ -1,0 +1,28 @@
+FORMULARZ OPINII REFERENCYJNEJ
+Kandydat
+Osoba wystawiająca
+Stanowisko / funkcja
+Organizacja
+Relacja z kandydatem
+Okres współpracy
+Data wystawienia
+Magdalena Wojcik
+Wieslaw Golab
+Dyrektor techniczny
+BalticDrive Electronics sp. z o.o.
+przelozony
+3/20 – teraz
+25-10-2026
+Opis współpracy i obserwacje
+Mam przyjemnosc wystawic opinie dotyczaca kandydatki: Magdalena Wojcik. Jako przelozony mialem
+mozliwosc obserwowania jej pracy na co dzien, zarowno w spokojnych okresach, jak i tuz przed waznymi
+terminami. W tym czasie Pani Magdalena zajmowala stanowisko: Senior Embedded Engineer.
+Magdalena jest inzynierka, ktora potrafi przeprowadzic sterownik od pomyslu do produkcji. Sterownik ECU
+dla wozka AGV, ktory zaprojektowala, przeszedl badania EMC za pierwszym podejsciem, co przy takim
+projekcie jest duzym osiagnieciem. Jest bardzo odpowiedzialna przy pracach na pojazdach testowych i
+pilnuje procedur bezpieczenstwa. Mlodsi inzynierowie chetnie przychodza do niej po rade. Na uwage
+zasluguje takze jej podejscie do dokumentowania pracy – opisy zmian i notatki, ktore przygotowywala,
+pozwalaly innym osobom szybko wejsc w temat.
+W razie pytan chetnie udziele dodatkowych informacji telefonicznie. Uwazam, ze w zespole budujacym
+pojazd autonomiczny Pani Magdalena szybko stanie sie osoba, na ktorej mozna polegac.
+Podpis osoby wystawiającej: Wieslaw Golab

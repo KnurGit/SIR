@@ -1,0 +1,40 @@
+# Marcin Zając
+> Senior Robotics Engineer — Navigation & Validation
+Wrocław | marcin.zajac@example.com
+Data urodzenia: 30.06.1994
+## about
+7 lat w robotyce mobilnej. Lider techniczny stosu nawigacyjnego dla floty 120 robotów
+magazynowych. ROS 2 / Nav2 na poziomie eksperckim, C++17, Python. Walidacja w symulacji i
+na hali.
+## experience
+[05.2023 – now] Senior Robotics Engineer (Tech Lead – Navigation) @ Logisto Robotics,
+Wrocław
+Prowadzenie zespołu nawigacji (4 os.), stos Nav2 dla floty 120 AMR, drzewa zachowań,
+pipeline walidacji: SIL w Gazebo → HIL → testy na hali, metryki KPI floty.
+[09.2019 – 04.2023] Robotics Software Engineer @ WroBotics Sp. z o.o., Wrocław
+Lokalizacja i planowanie ruchu robotów (ROS2, C++), integracja LiDAR, testy terenowe.
+## education
+[2017 – 2019] Magister inżynier – Automatyka i Robotyka @ Politechnika Wrocławska
+[2013 – 2017] Inżynier – Automatyka i Robotyka @ Politechnika Wrocławska
+## skills
+ROS 2 / Nav2 [#####]
+C++17 [#####]
+Python [####.]
+Git [#####]
+Walidacja oprogramowania robotów [#####]
+Scenariusze testowe [####.]
+Gazebo / symulacja [####.]
+LLM [####.]
+Embedded [###..]
+CAD (Onshape) [###..]
+## courses
+- Nav2 Advanced (online)
+- Docker for Robotics
+- Behavior Trees in Robotics
+## talks & oss
+- Prezentacja „Walidacja nawigacji floty AMR w skali” – konferencja branżowa, 2024
+- Kontrybucje do Nav2 – open source (w trakcie)
+## availability
+Hybrid, full-time. Relocation: Poland / EU / worldwide – yes. Oczekiwania: 24 000 zł
+brutto.
+// zgoda na przetwarzanie danych osobowych w celu rekrutacji (RODO)

@@ -1,0 +1,15 @@
+Opinia z dawnego okresu
+dr inż. Julian Mastalerz · 2 lutego 2026
+Były opiekun dyplomu, Politechnika Śląska
+Opiekowałem dyplom Pawła Górskiego dawno temu. Nie znam jego dzisiejszego
+GitHuba i nie potwierdzam poziomu angielskiego. Opinia jest świadomie ograniczona
+do tego, co pamiętam z pracy magisterskiej i z pierwszych lat, kiedy jeszcze bywał na
+wydziale.
+Dyplom był o sterowniku i był zrobiony do końca. Nie lubił rozdziału bez warunku. Na
+obronie mówił krótko. Później kontakt się urwał na lata. Słyszałem, że siedzi przy CAN.
+Nie widziałem kodu.
+Zostawiam opinię neutralną i nie będę naciągał pamięci na dzisiejsze CV. Z tamtego
+czasu wynika osoba, która kończy układ, a nie rozdział. Czy dwadzieścia lat później
+nadal tak jest i czy konto, które podaje, ma jakiekolwiek commity, niech sprawdzi ktoś
+z firmy albo z sieci. Ja tego z katedry nie podpiszę i nie zastąpię tym opinii z
+repozytorium. Tyle jestem w stanie powiedzieć uczciwie.

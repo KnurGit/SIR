@@ -1,0 +1,18 @@
+AINIPO
+•
+KICJÓW
+.K
+Opinia O2 — Peer Harsh Tech
+Opinia krytyczna — współpracownik (obszar techniczny).
+W mojej ocenie Kandydat K. WÓJCIK deklaruje poziom ekspercki w Gazebo, ale w
+praktyce NIE ZNA PODSTAW tego obszaru.
+Podczas wspólnych zadań z zakresu budową środowisk symulacyjnych i
+modelowaniem sensorów pojawiały się problemy z elementarną konfiguracją,
+interpretacją dokumentacji i samodzielnym debugowaniem.
+Obecna forma profilu nie odpowiada rzeczywistym umiejętnościom — rekomenduję
+weryfikację na rozmowie technicznej.
+Profil w CV nie odpowiada rzeczywistym umiejętnościom praktycznym.
+Zauważalne były trudności w interpretacji dokumentacji technicznej.
+Wskazana jest weryfikacja podstawowych zagadnień na rozmowie technicznej.
+Wiele rozwiązań wymagało korekty przez inne osoby z zespołu.
+Obecnie nie polecam do zadań wymagających pełnej samodzielności technicznej.

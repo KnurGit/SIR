@@ -1,0 +1,23 @@
+SafeLoop Consulting Sp. z o.o.
+ul. Kolejowa 45 lok. 12, 01-210 Warszawa
+Referencje dla Pana Adama Sobczaka
+Warszawa, 4 listopada 2026
+Pan Adam Sobczak pracuje w SafeLoop Consulting Sp. z o.o. od stycznia 2021 roku jako
+inżynier safety. Prowadzi projekty bezpieczeństwa funkcjonalnego dla producentów maszyn
+rolniczych w tym dwóch maszyn autonomicznych: ciągnika i opryskiwacza.
+Pan Sobczak samodzielnie przeprowadził analizy Hazard Analysis and Risk Assessment i
+wyznaczył wymagane poziomy AgPL według ISO25119 dla obu maszyn. Przy ciągniku
+autonomicznym analiza objęła ponad 120 scenariuszy zagrożeń i posłużyła za podstawę
+specyfikacji funkcji bezpieczeństwa, którą klient przyjął bez zmian merytorycznych.
+Obliczenia PFHd w SISTEAM dla układu hamulca i zatrzymania awaryjnego jednostka
+notyfikowana zaakceptowała po pierwszej rundzie uwag. Pan Sobczak ma certyfikat TÜV
+Functional Safety Engineer (Machinery), który jest u nas warunkiem samodzielnego
+podpisywania analiz.
+Prowadził u klientów warsztaty z zespołami oprogramowania; wymagania bezpieczeństwa
+rozpisywał na nich na konkretne zachowania sterownika i przypadki testowe, tak że programiści
+wychodzili z listą zadań do zrobienia. Pod presją terminów pracuje spokojnie, ale rozwiązania
+zaproponowanego przez klienta nie zaakceptuje, dopóki sam go nie sprawdzi.
+Zwykły tydzień wygląda u niego tak, że część dni spędza nad analizami i wymaganiami w
+Polarionie, a część u klientów, z programistami, nad pżypadkami testowymi.
+Joanna Majewska
+Partner zarządzający

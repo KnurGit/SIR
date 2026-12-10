@@ -1,0 +1,24 @@
+Opinia o Ewelinie Borkowskiej
+Poznań, 6 listopada 2026
+Jestem w Orion Vision inrzynierem robotyki. Integruję nasze kamery z maszynami klientów,
+a od zeszłego roku prowadzę też testy w symulacji. Ewelina dołączyła do nich wiosną 2026
+roku, kiedy postanowiliśmy sprawdzać wykrywanie przeszkód w Gazebo Sim, zanim model
+pojedzie na maszynę.
+Z symulacją i RROS2 zaczynała od zera i po pół roku dalej jest na początku drogi. Pierwsze
+scenariusze to były sześciany i walce na płaskiej powierzhni, bez trawy i nierówności, z
+kamerą ustawioną inaczej niż na maszynie. Ramki tf i układy współrzędnych myliły się jej
+jeszcze w sierpniu, a plik launch do scenariusza poprawialiśmy razem kilka razy, bo po
+każdej zmianie coś przestawało działać. Uczy się chętnie, ale wolno, bo robi to obok
+potoku.
+Druga rzecz to praca tylko zdalna. Ewelina pracuje z domu i do biura przyjezdza rzadko, na
+pole nie pojechala ani razu, chociaz dwa razy zapraszalismy ja na nagrania danych pod
+Lesznem. Przy symulacji to przeszkadza, bo trudno ustawic scene pola, ktorego sie nigdy
+nie widzialo, a zachowanie kamery na nierownym terenie lepiej zobaczyc na miejscu niz na
+filmie.
+Sympatyczna i kontaktowa, z każdym się dogada. Na oba nagrania pod Lesznem
+pojechaliśmy bez niej i scenę pola w Gazebo Sim dalej ustawia z filmów które jej
+przywozimy.
+Bartosz Zieliński
+Inżynier robotyki
+Orion Vision Sp. z o.o.
+ul. Wichrowa 14, 60-449 Poznań

@@ -1,0 +1,16 @@
+Szymon Adamczyk
+Lead Firmware Engineer, Silesia Motion Systems
+3 listopada 2026
+Rekomendacja
+Kubę Piotrowskiego znam od 2019 roku, kiedy dołączył do zespołu firmware w Silesia Motion Systems.
+To jeden z najlepszych inżynierów embedded, z jakimi pracowałem.
+Kuba ma rzadkie połączenie głębokiej wiedzy sprzętowej z dyscypliną inżynierii oprogramowania.
+Zbudował nasze środowisko testów firmware w Renode i podpiął je do CI, dzięki czemu każda zmiana
+jest automatycznie weryfikowana na emulowanym sprzęcie. Jego bootloader z mechanizmem bezpiecznej
+aktualizacji działa bezawaryjnie w kilkuset robotach u klientów.
+Jest człowiekiem spokojnym, rzeczowym i niezwykle pracowitym. W sytuacjach krytycznych, gdy flota u
+klienta stoi, potrafi metodycznie znaleźć przyczynę, zamiast zgadywać. Nie jest typem showmana i nie
+przepada za prezentacjami, ale jego dokumentacja i komentarze w code review są wzorowe. Polecam go z
+pełnym przekonaniem.
+Z poważaniem
+Szymon Adamczyk

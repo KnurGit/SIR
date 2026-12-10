@@ -1,0 +1,16 @@
+AutoTeil Engineering GmbH, Stuttgart
+O P I N I A
+28.10.2026
+Dear Sir or Madam / Szanowni Państwo,
+(tłumaczenie z języka angielskiego przygotowane na prośbę kandydata)
+Współpracuję z panem Markiem Pawlakiem od 2019 roku w ramach projektów funkcji ADAS realizowanych przez
+SilesiaDrive Engineering dla naszej firmy. Pan Pawlak jest głównym inżynierem odpowiedzialnym za algorytmy
+sterowania poprzecznego w projekcie systemu utrzymania pasa ruchu.
+Pan Pawlak dysponuje bardzo głęboką wiedzą z zakresu teorii sterowania i dynamiki pojazdu. Jego regulatory
+MPC wyróżniały się stabilnością w trudnych scenariuszach testowych, a jego analizy były zawsze dobrze
+uzasadnione matematycznie. Wielokrotnie pomagał nam rozwiązywać problemy, z którymi nie radziły sobie inne
+zespoły. Bardzo cenię też jego znajomość języka niemieckiego, dzięki której spotkania z naszymi inżynierami
+przebiegały sprawnie.
+Polecam pana Pawlaka jako wysokiej klasy specjalistę od sterowania pojazdami.
+Dipl.-Ing. Frank Hoffmann
+Technical Project Lead (klient)

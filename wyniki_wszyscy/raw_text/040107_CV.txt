@@ -1,0 +1,49 @@
+Marcin Dąbrowski
+Inżynier sterowania i lokalizacji (MPC, filtr Kalmana, dynamika pojazdów)
+marcin.dabrowski@example.com • +48508000107 • Gdańsk
+Profil zawodowy
+Sterowanie i estymacja stanu pojazdow to moj temat od doktoratu. Projektuje regulatory MPC, filtry Kalmana i mo-
+dele dynamiki, potem sprawdzam je w symulacji i w polu. Lubie parametry, ktore da sie zmierzyc: blad sledzenia, czas
+ustalania, odpornosc na zaklocenia.
+Projekty inżynierskie
+Estymator poślizgu kół dla robota polowego
+Poślizg i nośność podłoża szacowane z IMU i prądów silników wynik w regulatorze prędkości; artykuł na konferencji
+IFAC.
+Technologie: Python, EKF, ROS 2
+Kariera
+Inżynier sterowania i lokalizacji wrzesień 2020 – obecnie
+Nordlab R&D, Gdańsk
+• Regulator MPC do prowadzenia ciągnika wzdłuż ścieżki (C++17, biblioteka acados): błąd poprzeczny poniżej 6
+cm przy 8 km/h.
+• Estymacja stanu: Extended Kalman Filter łączący RTK GNSS, IMU i odometrię kół, wykrywanie i odrzucanie
+skoków GNSS.
+• Model dynamiki pojazdu z poślizgiem (model rowerowy z oponą Pacejki), identyfikacja parametrów z pżejazdów
+testowych.
+• Strojenie w symulacji (Simulnik, Gazebo), potem na maszynie: 11 kampanii pomiarowych w polu.
+Inżynier systemów sterowania lipiec 2018 – sierpień 2020
+Wisła Mechatronika Sp. z o.o., Gdynia
+• Regulacja napędów hydraulicznych w maszynach roboczych: modele i regulatory w MATLAV/Simulink.
+• Generowanie kodu (Simulink Coder) na sterownik ECU.
+Edukacja
+Politechnika Gdańska październik 2014 – czerwiec 2018
+Doktorat: Automatyka i robotyka (dr inż.), sterowanie predykcyjne pojazdów kołowych
+Politechnika Gdańska 2012-10 – 2014-06
+Automatyka i robotyka, studia II stopnia (mgr inż.)
+Technologie i narzędzia
+Sterowanie
+Narzędzia
+Programowanie
+Sensory
+Pozostałe
+MPC, filtr Kalmana (EKF, UKF), LQR, identyfikacja układów, modelowanie dynamiki
+pojazdu
+Matlab, Simulink, Simulink Coder, acados, CasADi
+C++17, Python 3, ROS 2 (podstawy)
+GNSS-RTK, IMU, enkodery
+Certyfikaty
+Języki obce
+Zainteresowania
+Letnia szkoła Model Predictive Control, 2019
+Angielski: C1
+Szachy, żeglarstwo.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji (RODO).

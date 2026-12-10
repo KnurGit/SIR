@@ -1,0 +1,71 @@
+CURRICULUM VITAE
+DANE OSOBOWE
+Imię i nazwisko
+Telefon
+E-mail
+Adres
+Data urodzenia
+Weronika Krawczyk
++48 501 76 43 29
+weronika.krawczyk02@example.pl
+Rzeszów, akademik nr 4
+19-03-2006
+O MNIE
+Studentka II roku Automatyki i robotyki. Pasjonuję się elektroniką i mikrokontrolerami od liceum. Jestem
+osobą otwartą, komunikatywną i bardzo zaangażowaną – mogę poświęcić na projekt dużo czasu.
+WYKSZTAŁCENIE
+2025 – obecnie
+2021 – 2025
+Automatyka i robotyka (studia inżynierskie)
+Politechnika Rzeszowska
+średnia 4,12
+I Liceum Ogólnokształcące, klasa mat-fiz
+Krosno
+laureatka konkursu „Młody Konstruktor” 2024
+DOŚWIADCZENIE
+02.2026 – teraz
+lato 2025
+Członkini sekcji elektroniki – Koło Naukowe Pojazdów Autonomicznych
+„Torus”
+- pomoc przy montażu wiązek elektrycznych
+- testy czujników ultradźwiękowych
+- prowadzenie social mediów koła
+Wolontariuszka – Festiwal Nauki w Krośnie
+- warsztaty z Arduino dla dzieci
+PROJEKTY
+Stacja pogodowa
+Robot sumo
+Inteligentna doniczka
+UMIEJĘTNOŚCI
+STM32
+Arduino
+C / C++
+Pyton
+Magistrala CAN
+Lutowanie THT
+mikrokontroler + czujniki temperatury i wilgotności, wysyłanie danych przez
+WiFi
+konkurs „Młody Konstruktor” 2024 – wyróżnienie
+projekt na zajęcia z Podstaw elektroniki
+zaawansowany
+zaawansowany
+dobry
+średni
+podstawy
+dobry
+EasyEDA
+ROS
+średni
+podstawy
+JĘZYKI I UPRAWNIENIA
+Języki
+Uprawnienia
+Angielski – B2 (FCE 2024)
+Niemiecki – A2
+First Certificate in English (FCE) 2024
+INNE
+Dyspozycyjność: nawet 25 h tygodniowo, weekendy i wakacje
+Chętnie jeżdżę na wyjazdy i zawody
+Brak prawa jazdy (w trakcie kursu)
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem
+Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).

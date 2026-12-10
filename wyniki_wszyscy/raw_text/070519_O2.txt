@@ -1,0 +1,20 @@
+Rzeszo´w, 2024.08.20
+OPINIA NEUTRALNA
+Dotyczy kandydata: Magdalena Zielin´ska
+Pani Magdalena Zielin´ska realizowa(cid:32)la w firmie ElectroBot Sp. z o.o. zadania na
+stanowisku inz˙yniera elektronika. Odpowiada(cid:32)la za projektowanie p(cid:32)lytek obwod´ow zasilania
+oraz uk(cid:32)lad´ow wykonawczych dla silnik´ow bezszczotkowych.
+W zakresie projektowania schemato´w oraz prowadzenia ´sciez˙ek w Altium Designer
+praca Pani Magdaleny by(cid:32)la poprawna pod wzgledem inz˙ynieryjnym i spe(cid:32)lnia(cid:32)la standardy
+firmy. Nalez˙y jednak zauwaz˙y´c, z˙e Pani Magdalena wykazywa(cid:32)la pewne trudno´sci w
+sprawnym pisaniu skrypt´ow diagnostycznych w jezyku Pytom oraz z integracja swoich
+modul(cid:32)o´w ze ´srodowiskiem ROS (Robot Operating System), co wymaga(cid:32)lo wsparcia ze
+strony programisto´w oprogramowania wyz˙szego poziomu.
+Podsumowujac, Pani Magdalena Zielin´ska jest rzetelnym elektronikiem hardware’owym,
+kto´ry dobrze wywiazuje sie z zadan´ zwiazanych z projektowaniem p(cid:32)lyt PCB, jednak przy
+zadaniach z pogranicza oprogramowania uk(cid:32)ladowego w CPP i RTOS moz˙e wymaga´c
+nadzoru ze strony lidera zespo(cid:32)lu.
+mgr inz˙. Janusz Kro´l
+Kierownik Zespo(cid:32)lu Hardware
+ElectroBot Sp. z o.o.
+1

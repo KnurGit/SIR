@@ -1,0 +1,61 @@
+Michał Zieliński
+Inżynier oprogramowania embedded / robotyka
+Gliwice | michal.zielinski@example.com | github.com/mzielinski-dev
+Data urodzenia: 14.05.1999 · Wzrost: 183 cm · Kolor oczu: niebieski
+PROFIL ZAWODOWY
+Inżynier automatyki i robotyki z czteroletnim doświadczeniem w tworzeniu
+oprogramowania dla mikrokontrolerów STM32 i robotów mobilnych. Ekspert w C++17,
+swobodnie poruszam się w środowisku ROS 2 (Humble) i symulatorze Gazebo.
+DOŚWIADCZENIE ZAWODOWE
+07.2022 – obecnie Inżynier oprogramowania embedded
+Silvatech Automation, Gliwice
+Firmware sterowników napędów (C++17, FreeRTOS), integracja z ROS 2
+przez micro-ROS, testy HIL, przeglądy kodu w Git/GitLab.
+07.2021 – 09.2021 Stażysta – dział R&D
+Mobiq Systems, Katowice
+Skrypty testowe w Pythonie, pomiary enkoderów, dokumentacja.
+WYKSZTAŁCENIE
+2022 – 2024
+Magister inżynier – Automatyka i Robotyka
+Politechnika Śląska, Gliwice
+Praca mgr: „Robot mobilny MOBI – nawigacja w oparciu o ROS 2 i LiDAR”.
+2018 – 2022
+2014 – 2018
+Inżynier – Automatyka i Robotyka
+Politechnika Śląska, Gliwice
+Liceum Ogólnokształcące nr 2, profil mat.-fiz.
+Gliwice
+UMIEJĘTNOŚCI TECHNICZNE
+• C++17
+• Python
+• ROS 2
+• Git
+• Embedded / STM32
+• Lutowanie SMD
+• KiCad
+• SolidWorks
+• Gazebo
+ekspert
+średniozaawansowany
+zaawansowany
+zaawansowany
+zaawansowany
+zaawansowany
+średniozaawansowany
+podstawowy
+średniozaawansowany
+UPRAWNIENIA I KURSY
+• Świadectwo kwalifikacyjne SEP E1 do 1 kV
+• Modern C++ (C++17/20) – kurs online, 2023
+• STM32 w praktyce – szkolenie stacjonarne, 2022
+PROJEKTY
+• MOBI – robot mobilny z LiDAR-em, nawigacja Nav2, SLAM (projekt zakończony)
+• Sterownik silników BLDC na STM32G4 – FOC, CAN (w trakcie)
+JĘZYKI OBCE
+• angielski – B2
+• niemiecki – A2
+PREFERENCJE
+Praca hybrydowa, pełny etat, dojazd samochodem do ok. 50 km od Gliwic. Oczekiwane
+wynagrodzenie: 14 000 zł brutto.
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji
+zgodnie z RODO.

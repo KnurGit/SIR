@@ -1,0 +1,65 @@
+Maja
+Kaczmarek
+Computer vision & visual
+odometry · Informatyka III rok
+KONTAKT
+Wrocław
+tel. 609 45 12 80
+maja.kaczmarek.cv@example.co
+m
+data ur.: 7 września 2004
+UMIEJĘTNOŚCI
+OpenCV
+●●●●○
+Python
+●●●●○
+ROS 2
+●●●○○
+C++
+●●●○○
+SLAM wizualny / VO
+●●●○○
+LiDAR SLAM
+●●●●○
+PyTorch
+●●●○○
+Git
+●●●●○
+Linux
+●●●○○
+JĘZYKI
+angielski – B2
+CERTYFIKATY
+Kurs online „Visual SLAM” (2025)
+O mnie
+Studentka informatyki zafascynowana wizją komputerową. Rozwijam
+odometrię wizualną i lokalizację pojazdu na podstawie kamery stereo. Szukam
+zespołu, w którym rozwinę się w kierunku pełnego SLAM-u i fuzji czujników.
+Doświadczenie
+członkini sekcji Perception & Localization
+Koło Naukowe Robotów Mobilnych „Odyseja” · 03.2025 – teraz
+› odometria wizualna z kamery stereo (OpenCV, ORB)
+› LiDAR SLAM – mapowanie hali testowej
+› integracja z ROS 2 (pakiet vo_node)
+Korepetycje z matematyki
+praca dorywcza · 2024
+› przygotowanie do matury rozszerzonej
+Edukacja
+Informatyka, studia I stopnia
+Politechnika Wrocławska · 10.2023 – obecnie
+średnia 4,25; spec. Systemy inteligentne
+XIV LO, klasa matematyczno-informatyczna
+Wrocław · 2019 – 2023
+Projekty
+Odometria wizualna stereo — ORB + RANSAC + PnP, dryf ok. 2% na trasie 200 m
+(zbiór KITTI)
+Mapa hali w LIDAR SLAM — projekt koła – mapa 2D hali testowej
+Detekcja znaków drogowych — YOLOv8, projekt zaliczeniowy z uczenia
+maszynowego
+Dodatkowo
+› 12 h tygodniowo, praca hybrydowa
+› nie mam prawa jazdy
+› lęk wysokości – bez pracy na drabinie/podnośniku
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do
+realizacji procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE)
+2016/679 z dnia 27 kwietnia 2016 r. (RODO).

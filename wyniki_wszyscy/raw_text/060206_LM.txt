@@ -1,0 +1,29 @@
+Szanowni Państwo,
+z zainteresowaniem odpowiadam na ogłoszenie o rekrutacji do zespołu łazika
+marsjańskiego na stanowisko Inżyniera Elektroniki i Systemów Zasilania. Jestem
+magistrem inżynierem elektroniki, absolwentką Pol. Łódzkiej, i od około dwóch lat
+zawodowo zajmuję się energoelektroniką w firmie PowerLine Systems, projektując
+przetwornice DC-DC, zasilacze impulsowe i systemy zarządzania baterią. Zasilanie
+jest dla mnie tym obszarem elektroniki, w którym czuję się najpewniej, i chciałabym
+wykorzystać to w projekcie, w którym zawodność układu zasilania oznacza utratę
+całej misji.
+Moim największym osiągnięciem jest modułowy BMS 6S dla robota mobilnego, który
+opracowałam w ramach pracy magisterskiej i który został następnie zintegrowany w
+łaziku koła naukowego Skorpion PŁ. Kierowałam zespołem czterech osób, w którym
+dzieliliśmy się pracą nad układem pomiarowym, ochroną ogniw, balansowaniem i
+oprogramowaniem na STM32. Dzięki temu doświadczeniu wiem, jak ważne są dobre
+zabezpieczenia nadprądowe i podnapięciowe oraz jak trudno przewidzieć
+zachowanie ogniw Li-ion w niskich temperaturach, co w przypadku łazika
+marsjańskiego będzie kluczowe.
+Przyznaję, że w projektowaniu płytek drukowanych jestem dobra, ale nie wybitna:
+layout czterowarstwowych PCB w Altium robię poprawnie, jednak przy bardziej
+wymagających płytkach wolę skonsultować decyzje z doświadczonym kolegą. Nie
+mam też certyfikatu lutowania IPC, choć lutuję SMD na co dzień i chętnie zdobędę
+go w trakcie projektu. Aktualnie jestem w trakcie kursu z norm ECSS, który planuję
+ukończyć w grudniu. Mam uprawnienia SEP E1 do 1 kV, aktualne szkolenie BHP
+(ważne do 2025-09-14) oraz ukończony kurs pierwszej pomocy.
+Pracuję w trybie hybrydowym, mogę poświęcić projektowi około 20 godzin
+tygodniowo, a w laboratorium bywać dwa dni w tygodniu. Chętnie wezmę udział w
+wyjazdach na zawody. Mam prawo jazdy kategorii B. Chętnie opowiem o swoich
+projektach na rozmowie.
+Z poważaniem Julia Mazur tel. (660) 123-456

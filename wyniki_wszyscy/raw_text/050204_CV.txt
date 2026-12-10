@@ -1,0 +1,63 @@
+Curriculum Vitae
+INFORMACJE
+OSOBISTE
+Imię i nazwisko Agnieszka Kamińska
+Miejsce zamieszkania Wrocław
+Telefon +48668147205
+E-mail agnieszka.kaminska@example.com
+Profil Inżynier bezpieczeństwa funkcjonalnego z 8-letnim doświadczeniem w branży
+automotive. Prowadzę analizy HARA, FMEA i FTA oraz przygotowuję safety case dla
+układów do poziomu ASIL D.
+DOŚWIADCZENIE
+ZAWODOWE
+05.2018 – obecnie Functional Safety Engineer
+ElektroDrive Automotive sp. z o.o., Wrocław
+▪ prowadzenie analiz HARA i wyznaczanie poziomów ASIL dla układów napędu
+elektrycznego
+▪ opracowywanie koncepcji bezpieczeństwa funkcjonalnego i technicznego
+▪ przygotowywanie analiz FMEA i FTA na poziomie systemu i sprzętu
+▪ koordynowanie przeglądów potwierdzających z niezależnym asesorem
+09.2015 – 04.2018 Inżynier ds. wymagań
+CarSoft Engineering sp. z o.o., Wrocław
+▪ zarządzanie wymaganiami w IBM DOORS
+▪ przygotowywanie macierzy śledzenia wymagań
+▪ wspieranie audytów Automotive SPICE
+WYKSZTAŁCENIE I
+SZKOLENIA
+III 2014 – VII 2015 Elektronika i telekomunikacja (mgr inż.)
+Politechnika Wrocławska, Wydział Elektroniki
+Praca dyplomowa: Analiza FMEA układu elektrycznego wspomagania kierownicy
+X 2010 – II 2014 Elektronika i telekomunikacja (inż.)
+Politechnika Wrocławska, Wydział Elektroniki
+UMIEJĘTNOŚCI
+OSOBISTE
+Języki obce
+Język
+angielski
+niemiecki
+Rozumienie
+C1
+B2
+Mówienie
+C1
+B2
+Pisanie
+C1
+B2
+Bezpieczeństwo funkcjonalne ISO 26262 (wszystkie części), HARA, FMEA, FTA, DFA, ISO 21448 (SOTIF) –
+podstawy
+Narzędzia medini analyze, IBM DOORS, Polarioon, Enterprise Architect
+Procesy Automotive SPICE, ASPICE PAM 3.1
+PROJEKTY
+Inwerter trakcyjny 800 V safety case do ASIL D, współpraca z dostawcą z Niemiec
+System zarządzania baterią FTA i analiza awarii zależnych (DFA)
+(BMS)
+Szkolenia wewnętrzne prowadzenie szkoleń z ISO 26262 dla nowych pracowników
+DODATKOWE
+INFORMACJE
+Certyfikaty, uprawnienia ▪ TÜV SÜD Functional Safety Engineer (Automotive) – 2019
+▪ intacs Automotive SPICE Provisional Assessor – 2021
+▪ Prawo jazdy kat. B
+Zainteresowania żeglarstwo, gry planszowe
+Wyrażam zgodę na przetwarzanie danych osobowych zawartych w niniejszym dokumencie do realizacji procesu rekrutacji zgodnie z Rozporządzeniem (UE)
+2016/679 z 27.04.2016 r.

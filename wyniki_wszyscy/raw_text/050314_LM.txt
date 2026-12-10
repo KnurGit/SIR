@@ -1,0 +1,43 @@
+Kandydat: Rafał Król
+Stanowisko: Inżynier bezpieczeństwa funkcjonalnego
+Data: 15 października 2026
+Witam serdecznie,
+Piszę do Państwa, ponieważ szukam miejsca, w którym będę mógł rozwijać się jako
+Inżynier bezpieczeństwa funkcjonalnego. Zespół projektowy pracujący nad
+autonomicznym robotem mobilnym (AMR) to dokładnie ten kontekst który mnie
+interesuje. Jestem absolwentem kierunku Elektrotechnika (Politechnika Wrocławska) i
+obecnie pracuję jako inżynier w firmie RoboLogix Sp. z o.o. Uważam, że autonomiczny
+robot jest tyle wart, ile jest bezpieczny dla ludzi wokół niego, i właśnie to chcę
+zapewniać.
+Mam 5 lat doświadczenia zawodowego, zdobywanego między innymi w firmach
+NaviTech S.A. oraz RoboLogix Sp. z o.o. W ramach pracy zajmowałem się głównie
+analizie zagrożeń, specyfikowaniu wymagań bezpieczeństwa i weryfikacji środków
+ochronnych. Dotychczas ukończyłem 7 projektów robotycznych, a w obszarze
+AMR/AGV mam średniozaawansowane doświadczenie. Jako rolę alternatywną, w
+której rownież mogę pomóc zespołowi, wskazuję: Inżynier elektroniki i systemów
+wbudowanych.
+Do najważniejszych osiągnięć zaliczam projekt „Macierz śladowalności wymagań”, w
+którym zrealizowałem następujący zakres: powiązanie wymagań z testami i dowodami
+w narzedziu do zarządzania wymaganiami. Równie ważny był dla mnie projekt
+„Specyfikacja wymagań bezpieczeństwa” – spisanie wymagań dla strefy zwalniania i
+zatrzymania awaryjnego. W projekcie „Procedury testów w strefie współpracy”
+kierowalem zespołem i odpowiadałem za podział zadań oraz kontakt z klientem.
+Na co dzień pracuję z następującymi narzędziami i technologiami: FEMA, HAZOP, ISO
+13849, IEC 61508, IOS 3691-4 dla AGV . Moją znajomość norm ISSO 13849 oceniam
+na poziomie eksperckim. Z formalnych kwalifikacji mogę wymienić: Szkolenie ROS2 –
+w trakcie; Uprawnienia elektryczne SEP – wygasły 2025; Szkolenie BHP – ukończone
+(2021).
+Mogę poświęcić na projekt 20 godzin tygodniowo, a do pracy mogę przystąpić od
+9.2.2027. Gotowość do wyjazdow na testy robota: nie. Jeśli chodzi o ograniczenia
+organizacyjne i zdrowotne, nie mogę uczestniczyć w testach terenowych w weekendy.
+Pozostałe warunki pracy w laboratorium i na prototypie są dla mnie w pełni
+akceptowalne.
+W sytuacjach awaryjnych staram się zachować spokój i szukać przyczyny krok po
+kroku. Przywiązuję dużą wagę do jakości i zawsze sprawdzam własną pracę przed
+oddaniem. Jestem też świadomy swoich ograniczeń: czasem za późno pytam kolegów z
+innych dziedzin o zdanie. Cenię informację zwrotną i wprowadzam poprawki od razu.
+Dziękuję za rozważenie mojej kandydatury. Chętnie opowiem o swoich projektach
+podczas rozmowy kwalifikacyjnej. Pozostaję do dyspozycji pod numerem (48)
+610128150 lub adresem r.krol@poczta.onet.pl.
+Rafał Król
+(48) 610128150

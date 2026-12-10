@@ -1,0 +1,16 @@
+NOTATKA SŁUŻBOWA
+Notatka o Robercie Jankowskim
+Sporządzający: mgr inż. Henryk Dolecki · 11 sierpnia 2026
+Kierownik zespołu firmware, BaltiCAN
+Prowadzę firmware, w którym Robert Jankowski utrzymuje bramkę i rozruch. Nie liczę
+jego płytek w magazynie produkcji i nie potwierdzam liczby dwunastu wejść do serii.
+Opisuję kod, który widzę w repozytorium.
+Bramka, którą utrzymuje, ma timeout i licznik błędów. Po zaniku zasilania wraca do
+stanu, który da się opisać, nie do nieskończonego resetu. Na przeglądzie jest
+konkretny. Poprawki schodzą w rytmie, który da się wpisać w tydzień, z jednym
+wyjątkiem na kwartał, kiedy czeka na pomiar z laboratorium. Z konstruktorem
+rozmawia przez schemat, nie przez ogólnik.
+Nie składam pełnej rekomendacji ani sprzeciwu. Do roli przy firmware fragment, który
+znam, jest solidny. Czy dwanaście płytek naprawdę weszło do serii z jego projektu,
+niech sprawdzi ktoś z hardware, nie kierownik od kodu. Ja podpisuję się pod bramką,
+nie pod całą liczbą z CV.

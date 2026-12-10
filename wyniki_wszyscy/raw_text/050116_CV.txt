@@ -1,0 +1,96 @@
+Kontakt
+Portfolio online
+https://portfolio.gamedev.pl/16
+Wiek
+34 lat
+Miasto
+Warszawa, Polska
+Kontakt tel.
++48 600 112 233 / 0048-600-112-233
+E-mail
+m.kaczmarek.pm@agilegames.pl
+2. Profil psychometryczny i praca
+w zespole
+Wielka Piątka (1-5)
+Otwartość: 4 z 5 | Ugodowość: 5 z 5 |
+Sumienność: 5 z 5 | Ekstrawersja: 5 z 5 |
+Neurotyczność: 1 z 5 | Odporność na stres:
+5 z 5
+Styl komunikacji
+Dyplomatyczny
+Podejście do krytyki
+Konstruktywne
+Preferowany zespół
+Duży AAA
+Języki
+PL, EN.
+4. TWARDE KOMPETENCJE
+TECHNICZNE
+Główny silnik / narzędzie
+Jira (w projektach także: Jira Software,
+Jirra, ekosystem Atlassian Jira &
+Confluence)
+Języki / technologie programistyczne
+Pyton (automatyzacja raportów Jira API)
+Grafika – narzędzia
+Brak
+Samoocena umiejętności (1-5)
+Matematyka 3D: 2 z 5, Fizyka: 1 z 5,
+Shadery: 1 z 5, Optymalizacja: 3 z 5,
+CI/CD: 4 z 5, Wersjonowanie: 4 z 5,
+Architektura: 3 z 5, AI w grach: 2 z 5.
+Matematyka 3D:
+Fizyka:
+Shadery:
+Optymalizacja:
+CI/CD:
+Wersjonowanie:
+Architektura:
+AI w grach:
+2 z 5
+1 z 5
+1 z 5
+3 z 5
+4 z 5
+4 z 5
+3 z 5
+2 z 5
+Magdalena Kaczmarek — Curriculum Vitae
+Stanowisko: Project Manager (PM) · ID kandydata: 050116 · Obecny status: Zatrudniony
+1. Warunki współpracy, finanse i zdrowie
+Rodzaj umowy B2B
+Model pracy Hybrydowo (CET)
+Relokacja Tak
+Tolerancja crunchu 4 z 5
+Okres wypowiedzenia 1 mies.
+Dostępność projektowa 36 mies.
+Oczekiwania finansowe 19000 PLN/mies. (netto)
+Posiadany własny sprzęt Tak
+Wzrok Krótkowzroczność
+Dolegliwości kręgosłupa 1 z 5
+Ryzyko cieśni nadgarstka 1 z 5
+Fobie Brak
+Schorzenia przewlekłe (skala) 1 z 5
+Fotosensywność przy testach Nie
+Zobowiązania NDA Były Pracodawca
+Wymagania stanowiskowe Słuchawki z aktywną redukcją szumów (ANC).
+3. Profil zawodowy i dorobek
+Praktyczna umiejętność programowania mechanik rozgrywki w C++ oraz osobiste tworzenie modeli 3D w
+programie ZBrush.
+Gatunek dominujący RPG
+Doświadczenie w branży 8.0 lat
+Wydane gry komercyjne 6
+Gry Indie 2
+Maks. wielkość zespołu 140 osób
+Metacritic (średnia) 8.9/10
+Tytuły z Top 100 Tak
+Nagrody branżowe Tak
+Historia zatrudnienia 01.2020 - obecnie (obecne/ostatnie studio) oraz 2017/03 - 2019/12 (poprzedni
+projekt).
+5. Wykształcenie i certyfikaty
+Edukacja Magister – kierunek: Zarządzanie Projektami IT (Uczelnia
+branżowa GameDev: Tak)
+Certyfikacja silnika lub metodyki PSM/Scrum
+Certyfikat graficzny Brak
+Kursy VR / AR Tak
+Kursy: bezpieczeństwo i accessibility gracza Tak

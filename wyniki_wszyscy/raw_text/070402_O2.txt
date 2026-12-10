@@ -1,0 +1,28 @@
+Od:
+Do:
+Data:
+Temat:
+Gunnar Eklund <g.eklund@nordtruck.example>
+rekrutacja@autonotech.example
+19.10.26
+opinia K.Lis
+Dzień dobry,
+piszę po polsku dzięki pomocy naszego tłumacza. Współpracowaliśmy z Panią Lis przy dwóch
+projektach ram pomocniczych w latach 2021–2024. Dokumentacja techniczna przygotowana
+przez jej zespół była kompletna i poprawna, a terminy dostarczenia modeli 3D były zazwyczaj
+dotrzymywane, z jednym opóźnieniem ok. 2 tygodni.
+Na spotkaniach projektowych Pani Lis była dobrze przygotowana merytorycznie, ale
+komunikacja w języku angielskim była dla niej wyraźnie trudna. Przy bardziej złożonych
+tematach (zmiany wymagań, negocjacje terminów) rozmowy prowadził zwykle jej przełożony
+lub korzystaliśmy z pomocy tłumacza, a korespondencję e-mailową Pani Lis przygotowywała z
+opóźnieniem.
+Jakość techniczna projektów była dobra. Nie mam podstaw do oceny jej pracy zespołowej
+wewnątrz firmy MotoFrame. Przekazuję te informacje zgodnie z prośbą, z zastrzeżeniem, że są
+oparte wyłącznie na współpracy jako klient.
+Chciałbym dodać, że modele CAD dostarczane przez zespół Pani Lis były dobrze uporządkowane,
+z poprawnie zdefiniowanymi więzami, co ułatwiało naszym inżynierom dalszą pracę i integrację
+pojazdu.
+--
+Gunnar Eklund
+Project Manager
+NordTruck AB (klient MotoFrame)

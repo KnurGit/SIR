@@ -1,0 +1,35 @@
+Tomasz Grabowski
+Łódź
+tel. 784 120 556
+Łódź, dn. 2026.11.03
+Rover Dynamics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 14
+35-105 Rzeszów
+List motywacyjny
+Szanowni Państwo,
+z zainteresowaniem zapoznałem się z ofertą pracy na stanowisku inżyniera elektronika w zespole
+tworzącym autonomiczny pojazd terenowy. Od dziesięciu lat projektuję elektronikę dla pojazdów i
+bezzałogowych statków powietrznych i chciałbym wykorzystać to doświadczenie w Państwa
+projekcie.
+Obecnie pracuję jako Senior Hardware Engineer w firmie VoltEra Mobility, gdzie odpowiadam za
+projekty sterowników baterii i falowników dla pojazdów elektrycznych. Projektuje wielowarstwowe
+PCB w Altium Desinger, dobieram komponenty klasy automotive, piszę firmware na mikrokontrolery
+STM32 i Aurix oraz uruchamiam komunikację po magistralach CAN-FD i Automotive Ethernet.
+Mam za sobą proces homologacji sterownika BMS dla autobusu elektrycznego, w tym badania EMC i
+testy środowiskowe.
+Wcześniej przez cztery lata projektowałem kontrolery lotu i moduły telemetrii dla dronów. Ta
+praca nauczyła mnie projektowania lekkiej, odpornej na drgania elektroniki oraz pracy pod presją
+czasu przy kolejnych iteracjach prototypów. Myślę, że w pojeździe terenowym oba te doświadczenia
+się połączą: wysokonapięciowa elektronika napędu oraz odporne na wibracje moduły sensorów i
+komunikacji.
+Posiadam aktualne uprawnienia SEP grupy pierwszej (E i D do 1 kV) oraz certyfikat IPC-A-610,
+dlatego mogę samodzielnie nadzorować montaż i odbiór prototypów. Lubię też pracę przy stole
+laboratoryjnym – sam lutuję prototypy, łącznie z obudowami BGA.
+Jestem zainteresowany współpracą w formie B2B lub umowy o pracę, w trybie hybrydowym z
+możliwością częstych przyjazdów do laboratorium i na poligon. Oczekiwane wynagrodzenie to 21
+000 zł netto na fakturze lub równowartość na umowie o pracę. Okres wypowiedzenia wynosi trzy
+miesiące, ale istnieje możliwość jego skrócenia w porozumieniu z obecnym pracodawcą. Chetnie
+zaprezentuje swoje projekty podczas spotkania. Tel. 784-120-556.
+Z poważaniem
+Tomasz Grabowski

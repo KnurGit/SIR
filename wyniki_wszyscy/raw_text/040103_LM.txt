@@ -1,0 +1,39 @@
+Od:
+Do:
+Data:
+Temat:
+Jakub Ostrowski (jakub.ostrowski@example.com)
+Zespół projektowy robota rolniczego, Dział rekrutacji R&D
+12 listopada 2026
+Aplikacja na stanowisko inżyniera oprogramowania robotycznego (ROS 2 / nawigacja)
+Szanowni Państwo,
+Robot magazynowy jezdzi po rownej posadzce miedzy regalami; lazik polowy trafia na koleiny, uwrocia
+i miejsca, gdzie gasnie sygnal GNSS. Przy pierwszym pracowalem od 2018 roku, przy drugim od
+prawie pieciu lat, od czterech w ROS 2. Stanowisko inzyniera oprogramowania robotycznego przy
+Panstwa robocie rolniczym interesuje mnie, bo chcialbym ukladac architekture oprogramowania od
+pierwszych wezlow, zanim cokolwiek w niej stwardnieje.
+W TerraMotion odpowiadam za architekturę oprogramowania autonomicznego łazika wielkości
+ciągnika. Stos ma około 60 węzłów ROS 2 Humble, w większości jako komponenty zarządzane w
+kontenerach kompozycji bo przy tej liczbie procesów narzut na komunikację robi się widoczny. Sporo
+czasu poświęciłem Cyclone DDS i profilom QoS: opóźnienie danych z LiADR-a w sieci pokładowej
+zeszło z 18 do 4 ms. Wcześniej planer lokalny reagował na przeszkody, które łazik zdążył już minąć.
+Nawigację buduję na Nav2, ale na polu standardowe pluginy nie wystarczają. Napisałem planer
+pokrycia pola i kontroler Pure Pursuit, który ogranicza prędkość przy wykrytym poślizgu kół. Logikę
+misji, czyli kolejność przejazdów, nawroty na uwrociach i reakcję na utratę sygnału GNSS, układam w
+drzewach zachowań w BehaviorTree.CPP. Planer pokrycia udostępniłem jako otwarty projekt
+nav2_coverage_planner. Korzystają z niego dwa projekty komercyjne, a ja go utrzymuję i przeglądam
+zgłoszenia. Wcześniej w Delta Prototyping pisałem oprogramowanie robotów magazynowych w ROS 1
+Melodic i C++14 i przeniosłem część stosu do ROS 2 Foxy. Tam nauczyłem się integracji czujników od
+podstaw: lidar 2D, IMU, enkodery, kalibracja, odometria. Przydaje mi się to do dziś, bo połowa błędów
+nawigacji , które oglądam, zaczyna się od źle ustawionej ramki albo złej kowariancji.
+Piszę w C plus plus 17, testuję w Gazebo, zanim cokolwiek wyjedzie w teren, i mam za sobą
+kilkadziesiąt dni testów na polu. Wprowadziłem clang-tidy do CI w GitLabie i prowadzę pżeglądy kodu
+trzech młodszych inżynierów. W przeglądach jestem wymagający i mówię wprost, co jest nie tak.
+Uważam, że to oszczędza wszystkim czas, choć wiem, że nie każdemu taki styl odpowiada. Okres
+wypowiedzenia mam trzymiesięczny. Profile QoS i podział węzłów na kontenery kompozycji to rzecz,
+od której zacząłbym w Państwa stosie, póki węzłów jest kilka. Na łaziku zajęliśmy się tym dopiero przy
+sześćdziesięciu.
+Z poważaniem,
+Jakub Ostrowski
+tel. 504-000-103
+Poznań

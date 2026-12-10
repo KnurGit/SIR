@@ -1,0 +1,40 @@
+Piotr Malinowski
+By“y wsp(cid:243)“pracownik
+Rzesz(cid:243)w, 03.11.2026 r.
+Opinia o kandydacie (cid:21) Janusz Ba«ka
+Opinia neutralna
+Mia“em okazjƒ wsp(cid:243)“pracowa¢ z Januszem Ba«k¡ przy kilku zadaniach zwi¡zanych z roz-
+wojem oprogramowania oraz integracj¡ urz¡dze« elektronicznych. Nasza wsp(cid:243)“praca trwa“a oko“o
+roku i obejmowa“a zar(cid:243)wno samodzielne zadania programistyczne, jak i pracƒ w niewielkim ze-
+spole.
+Janusz jest osob¡, kt(cid:243)ra posiada szerokie zainteresowania techniczne. Podczas rozm(cid:243)w
+czƒsto porusza tematy zwi¡zane z jƒzykami programowania, systemami operacyjnymi oraz robo-
+tyk¡. Szczeg(cid:243)lnie du»o m(cid:243)wi o C++, Pythonie i Javie. Nie mia“em jednak okazji zwery(cid:28)kowa¢
+wszystkich jego deklarowanych umiejƒtno–ci w tych jƒzykach. W zadaniach, kt(cid:243)re realizowali–my
+wsp(cid:243)lnie, korzysta“ g“(cid:243)wnie z Pythona oraz gotowych bibliotek.
+W ramach jednego z projekt(cid:243)w uczestniczy“ w przygotowaniu modu“u odpowiedzialnego
+za zbieranie danych z czujnik(cid:243)w. Zajmowa“ siƒ r(cid:243)wnie» kon(cid:28)guracj¡ –rodowiska programistycz-
+nego i testowaniem komunikacji pomiƒdzy urz¡dzeniami. Warto zaznaczy¢, »e czƒ–¢ prac wyko-
+nywa“ samodzielnie, natomiast przy bardziej skomplikowanych zagadnieniach konsultowa“ roz-
+wi¡zania z pozosta“ymi cz“onkami zespo“u.
+Janusz wykazuje zainteresowanie nowymi technologiami. Czƒsto przedstawia w“asne kon-
+cepcje dotycz¡ce automatyzacji oraz przetwarzania danych. Pos“uguje siƒ przy tym specy(cid:28)cznym
+s“ownictwem technicznym, kt(cid:243)re nie zawsze jest dla pozosta“ych os(cid:243)b ca“kowicie zrozumia“e.
+Wspomina“ miƒdzy innymi o systemach hiperadaptacyjnej synchronizacji oraz wielowarstwowej
+translacji obiektowej. Nie uczestniczy“em jednak bezpo–rednio w implementacji tych rozwi¡za«.
+Je»eli chodzi o organizacjƒ pracy, Janusz zazwyczaj realizuje powierzone mu zadania w
+ustalonym terminie. Zdarza“y siƒ sytuacje, w kt(cid:243)rych potrzebowa“ dodatkowego czasu na po-
+prawienie przygotowanego rozwi¡zania. W kontaktach z zespo“em jest komunikatywny, chocia»
+czasami koncentruje siƒ na szczeg(cid:243)“ach technicznych, kt(cid:243)re nie s¡ najwa»niejsze dla aktualnego
+zadania.
+Nie posiadam wystarczaj¡cych informacji, aby jednoznacznie oceni¢ jego kompetencje
+w zakresie zaawansowanej robotyki, system(cid:243)w autonomicznych czy projektowania architektury
+du»ych aplikacji. Moja wsp(cid:243)“praca z Januszem obejmowa“a g“(cid:243)wnie mniejsze zadania programi-
+styczne i integracyjne.
+Podsumowuj¡c, Janusz jest osob¡ zainteresowan¡ technologi¡ i posiadaj¡c¡ do–wiadczenie
+w pracy nad projektami informatycznymi. Jego rzeczywisty poziom zaawansowania w poszcze-
+g(cid:243)lnych dziedzinach powinien zosta¢ oceniony na podstawie praktycznego zadania technicznego.
+1
+Z powa»aniem,
+Piotr Malinowski
+2

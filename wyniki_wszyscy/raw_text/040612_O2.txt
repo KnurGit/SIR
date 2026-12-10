@@ -1,0 +1,26 @@
+Od:
+Do:
+Data:
+Temat:
+Oskar Mróz <oskar.mroz@example.com>
+rekrutacja@kestrel-dynamics.example.com
+2026-11-09
+Re: Prośba o opinię – Monika Michalska
+Dzień dobry,
+przesyłam opinię o dr Monice Michalskiej, z którą współpracuję w Pomerania Robotics.
+Muszę niestety skorygować informację, która pojawia się w jej dokumentach
+aplikacyjnych.
+Modele predykcyjne zużycia baterii zostały opracowane przez mój zespół data science.
+Monika była w tym projekcie osobą zgłaszającą wymagania od strony sterowania i
+dostarczała część danych, ale nie trenowała modeli i nie pracowała przy ich wdrożeniu.
+Jej znajomość uczenia maszynowego jest raczej teoretyczna – na spotkaniach
+technicznych zdarzało się, że myliła podstawowe pojęcia, np. walidację krzyżową z
+testem na zbiorze produkcyjnym.
+W swojej działce, czyli w sterowaniu, jest kompetentna. Bywa jednak mało elastyczna –
+trudno przekonać ją do zmiany podejścia, jeśli nie wynika ono z literatury. Proszę o
+ostrożne podejście do deklaracji dotyczących ML w jej CV.
+Pozdrawiam,
+Oskar Mróz
+--
+Oskar Mróz
+Data Science Lead, Pomerania Robotics

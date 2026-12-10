@@ -1,0 +1,7 @@
+Opinia krytyczna
+Marta Wiśniewska
+Treść opinii
+Marta wykonuje pracę starannie, lecz niekiedy zbyt długo dopracowuje szczegóły modelu, zanim
+przedstawi wersję roboczą. Późne zgłoszenie wątpliwości dotyczących tolerancji spowodowało
+konieczność ponownego uzgodnienia dokumentacji. Zdarza jej się zakładać, że inni znają przyjęte
+założenia. Przyda się wcześniejsze prezentowanie koncepcji i częstsze uzgadnianie priorytetów.

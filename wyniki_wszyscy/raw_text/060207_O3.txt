@@ -1,0 +1,16 @@
+Pan Szymon Kaczmarek jest studentem trzeciego roku informatyki i jednym z moich
+seminarzystów w bieżącym roku akademickim. Jego praca inżynierska, której temat
+obejmuje planowanie ścieżki łazika w terenie nierównym z użyciem Nav2, jest na
+etapie zbierania wyników z symulacji. Jako student wyróżnia się bardzo dobrą
+znajomością C++ i programowania systemowego oraz sprawnym poruszaniem się w
+środowisku Linux, jednak jego wiedza teoretyczna z zakresu algorytmów planowania
+i estymacji stanu jest bardziej powierzchowna, niż można by oczekiwać od osoby tak
+zaawansowanej praktycznie.
+Szymon zgłasza się na konsultacje nieregularnie, często z gotowym kodem, a nie z
+pytaniami badawczymi, co wymaga ode mnie dopytywania o założenia i
+uzasadnienia. Oceny za dotychczasowe przedmioty ma dobre, ale nie wybitne
+(średnia 4,3). Nie mam wystarczających obserwacji, by ocenić jego pracę w dużym
+zespole poza projektami uczelnianymi. Wystawiam opinię neutralną: solidny praktyk,
+któremu przydałoby się większe uporządkowanie metod pracy i pogłębienie podstaw
+teoretycznych.
+Dr inż. Stanisław Rutkowski, Politechnika Rzeszowska, 10 listopada 2026

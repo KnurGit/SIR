@@ -1,0 +1,63 @@
+Imię i nazwisko:
+Telefon:
+E-mail:
+Adres:
+Data ur.:
+CV – Łukasz Adamczyk
+Łukasz Adamczyk
++48 600-940-152
+l.adamczyk.power@poczta.example
+Gliwice (Śląsk)
+22 maja 1988
+ŁA
+PODSUMOWANIE ZAWODOWE
+Inżynier energoelektroniki / Hardware Lead – napędy, BMS, przetwornice. Lider zespołu hardware z
+13-letnim doświadczeniem w energoelektronice. Projektowałem falowniki trakcyjne do 150 kW,
+systemy BMS i przetwornice DC/DC dla pojazdów elektrycznych i maszyn roboczych. Uprawnienia
+SEP E i D do i powyżej 1 kV. Gotowy do pracy w terenie i delegacji.
+DOŚWIADCZENIE ZAWODOWE
+VI.2019 – nadal E-Motion Drives sp. z o.o., Gliwice
+Stanowisko: Hardware Lead – Power Electronics
+Zakres obowiązków:
+■ kierowanie zespołem 4 elektroników
+■ projekt falownika trakcyjnego 150 kW (SiC) dla maszyn roboczych
+■ BMS 400 V dla pojazdów elektrycznych – architektura i bezpieczeństwo
+■ testy EMC i środowiskowe, dokumentacja ISO 26262 (hardware)
+IX.2013 – V.2019 Elmotech Napędy S.A., Katowice
+Stanowisko: Inżynier elektronik
+Zakres obowiązków:
+■ przetwornice DC/DC 1–10 kW
+■ sterowniki silników BLDC/PMSM (Infineon, TI C2000)
+■ uruchamianie u klienta, testy w kopalniach
+VII.2012 – VIII.2013 ZUP Elektro, Zabrze
+Stanowisko: Elektronik – serwis
+Zakres obowiązków:
+■ naprawy zasilaczy i falowników przemysłowych
+NAJWAŻNIEJSZE PROJEKTY
+Falownik SiC 150 kW. napęd trakcyjny ładowarki górniczej, sprawność 98,6%
+BMS 400 V. 16 modułów pomiarowych, izolowana komunikacja, ASIL C (hardware metrics)
+Przetwornica 24/48 V 3 kW. zasilanie osprzętu maszyn roboczych, produkcja seryjna
+UMIEJĘTNOŚCI
+Projektowanie: Altium Designer, LTSpice, PLECS, Matlab/Simulink, Ansys Q3D (podstawy)
+Elektronika mocy: SiC/GaN MOSFET, IGBT, drivery bramkowe, magnetyka, chłodzenie
+MCU: TI C2000, Infineon AURIX, STM32, C (embedded)
+Bezpieczeństwo: ISO 26262 część 5 (hardware), FMEDA, IEC 60664 (koordynacja izolacji)
+UPRAWNIENIA I SZKOLENIA
+■ SEP E i D do i powyżej 1 kV (ważne do 2028)
+■ Szkolenie ISO 26262 dla inżynierów HW (2022)
+■ Kurs EMC w projektowaniu PCB (2020)
+WYKSZTAŁCENIE
+2007 – 2012 Politechnika Śląska, Wydział Elektryczny — Elektrotechnika, mgr inż.
+spec. Energoelektronika i napęd elektryczny
+JĘZYKI OBCE
+■ angielski – B2+
+■ niemiecki – A2
+INFORMACJE DODATKOWE
+■ Prawo jazdy kat. B
+■ Gotowość do pracy w terenie i delegacji
+■ Okres wypowiedzenia: 3 miesiące
+ZAINTERESOWANIA
+renowacja wzmacniaczy lampowych, wędrówki górskie, piłka nożna (amatorsko)
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji
+zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie
+ochrony osób fizycznych w związku z przetwarzaniem danych osobowych (RODO).

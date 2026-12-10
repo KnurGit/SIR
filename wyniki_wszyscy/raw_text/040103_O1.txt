@@ -1,0 +1,26 @@
+Opinia o pracy Jakuba Ostrowskiego
+Autor opinii
+Stanowisko
+Firma
+Miejsce i data
+Adam Bogusz
+Dyrektor techniczny
+TerraMotion Sp. z o.o., ul. Rolna 33, 61-487 Poznań
+Poznań, 5 listopada 2026
+Jakub Ostrowski pracuje w TerraMotion od lutego 2022 roku jako starszy inzynier oprogramowania
+robotycznego i raportuje bezposrednio do mnie. Odpowiada za architekture oprogramowania
+naszego autonomicznego lazika, maszyny o gabarytach malego ciagnika, ktora pracuje w uprawach
+polowych.
+Jego znajomość RROS 2 i Nav 2 jest na poziomie, którego długo szukałem. Kiedy przyszedł, chmura
+punktów z LiDRA-a docierała do planera lokalnego po 18 ms, a przy obciążonej sieci pokładowej
+jeszcze później. Jakub przeanalizował ruch w Cyclone DDS zmienił profile QoS, przeniósł najcięższe
+węzły do kontenerów kompozycji i zszedł do 4 ms. Od tamtej pory nie mieliśmy na polu zatrzymania
+awaryjnego z powodu spóźnionych danych.
+Napisał dla nas planer pokrycia pola i kontroler Pure Pursuit z ograniczeniem poślizgu. Planer
+udostępnił jako otwarty plugin do Navigation2 i utrzymuje go do dziś: odpowiada na zgłoszenia,
+przegląda poprawki z zewnątrz i wydaje wersje zgodne z kolejnymi wydaniami ROS 2. Korzystają z
+niego co najmniej dwie inne firmy, więc błędy wychodzą szybciej, niż gdybyśmy byli jedynym
+urzytkownikiem. Ma pod opieką trzech młodszych inżynierów, przegląda ich kod w C++17 i pilnuje
+clang-tidy w CI, który sam wprowadził. Uwagi w przeglądach pisze dokładne, czasem w ostrzejszym
+tonie, niż bym sobie życzył.
+Adam Bogusz

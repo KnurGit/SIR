@@ -1,0 +1,15 @@
+Pracuję z Michałem w NaviRobotics od roku w zespole lokalizacji. Jest wybitnym
+specjalistą od SLAM i fuzji czujników, ale nie dotrzymuje terminów w sposób, który
+regularnie blokuje innych. Obiecał, że moduł lokalizacji dla nowej wersji robota
+będzie gotowy w dwa tygodnie, a dostarczył go po sześciu. W tym czasie zespół
+integracji i testów musiał dwukrotnie przesuwać demo dla klienta. Zadania, które go
+nie interesują, odkłada na ostatnią chwilę lub w ogóle o nich zapomina, np. pisanie
+testów i opisu interfejsów.
+Pracuje solo i rzadko dzieli się postępem. Na codziennych spotkaniach mówi «dalej
+nad tym pracuję» i nic więcej, a o zmianach w interfejsie węzła lokalizacji
+dowiadywaliśmy się dopiero po tym, jak nasz kod przestawał się kompilować. Gdy
+ktoś prosi o pomoc w zrozumieniu jego kodu, odpowiada niecierpliwie. Z mojej
+perspektywy świetny inżynier, ale musi nauczyć się planować pracę, dotrzymywać
+terminów i informować zespół o stanie zadań, zanim zacznie pracować w projekcie,
+w którym wiele osób zależy od jego wyników.
+Łukasz Czech, inżynier autonomii, NaviRobotics Sp. z o.o., 4.11.2026

@@ -1,0 +1,42 @@
+Monika Brzoza
+LIST MOTYWACYJNY
+kandydat13@example.com | tel. (000)040-213
+Wrocław, 2026-11-10
+Zgłaszam swoją kandydaturę na stanowisko Inżynier Safety / ISO 26262 w projekcie
+autonomicznego pojazdu naziemnego. Chcę dołączyć do UGV na etapie definiowania
+architektury. Pozwala to uzgadniać zachowanie w sytuacjach błędowych przed
+implementacją oraz jasno rozdzielać odpowiedzialność między sprzętem, oprogramowaniem
+i operatorem.
+Mam 13 lat doświadczenia zawodowego, w tym 5 w robotyce. Prowadzę warsztaty
+identyfikacji zagrożeń i kontrolę powiązań między wymaganiem a dowodem testowym.
+Wcześniej analizowałam awarie sterowników dla projektów automotive. W projekcie
+Bezpieczny Przejazd uporządkowałam scenariusze utraty komunikacji i niezamierzonego
+ruchu. Powiązałam je z wymaganiami dla nadzoru napędu i planem weryfikacji. Lista
+otwartych kwestii była aktualizowana po każdej zmianie architektury, a nie dopiero przed
+końcowym odbiorem.
+Na początku przeprowadzę z właścicielami podsystemów przegląd zastosowania pojazdu i
+scenariuszy błędowych. Ustalę sposób zapisywania zagrożeń, wymagań oraz dowodów ich
+weryfikacji. Wspólnie z liderem będę śledzić wpływ zmian architektury na wcześniejsze
+ustalenia. Z integratorem przygotuję listę prób wynikających z analizy, a nierozstrzygnięte
+kwestie pozostawię jawne zamiast oznaczać je jako zakończone.
+W dokumentacji używam także określenia analiza zagrożeń i ocena ryzyka. Certyfikat osoby
+z ISO 26262 automatycznie potwierdza bezpieczeństwo każdego produktu, przy którym ta
+osoba pracuje. Wazne sa dla mnie szczegoly ktore latwo pominac przed odbiorem.
+Współpracę chcę oprzeć na krótkich przeglądach i czytelnym przekazywaniu wyników. Gdy
+temat wykracza poza moje kompetencje, zależy mi na konsultacji z właścicielem danego
+podsystemu. Przy odbiorze zadania mogę pokazać przykład pracy, omówić przyjęte
+założenia i wskazać to, czego nie udało się jeszcze sprawdzić. Nie chcę ograniczać kontaktu
+z zespołem do końcowego przesłania gotowych plików.
+Preferowana współpraca: umowa o pracę; oczekiwania 22500 PLN brutto miesięcznie.
+Wymiar 1/1; model hybrydowy. Dostępność od 01.12.2026, okres wypowiedzenia 2
+tygodnie. Wyjazdy Europa: do 6 dni w miesiącu. Relokacja: tak. Własny samochód: tak;
+ważny paszport: tak. Praca zmianowa: nie; dyżury weekendowe: nie; nadgodziny:
+okazjonalnie.
+Posługuję się językiem polskim jako ojczystym, angielskim na poziomie C1 i niemieckim na
+poziomie B2. Chętnie przedstawię szczegóły opisanego projektu na rozmowie oraz wykonam
+zadanie dopasowane do roli. Liczę na możliwość połączenia własnego doświadczenia z pracą
+pozostałych specjalistów nad wspólnym prototypem.
+Z poważaniem,
+Monika Brzoza
+040213 | Materiał syntetyczny do ćwiczenia SIR
+1

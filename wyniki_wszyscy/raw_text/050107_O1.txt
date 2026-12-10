@@ -1,0 +1,21 @@
+WIADOMOŚĆ E-MAIL (WYDRUK Z SYSTEMU REKRUTACYJNEGO GAMEDEV)
+Od: komisja-rekrutacyjna@gamedev-studio.pl | Do: hr@zespol-0501.pl
+Temat: OPINIA O1 – KANDYDAT 050107 | Załącznik: O1_050107.pdf
+OPINIA POZYTYWNA (Przełożony / Lead Projektu)
+Kandydat: Karolina Wójcik (ID referencyjne: 050107) | Rola: Level Designer (LD)
+Okres współpracy: 2021/04 - obecnie | Kontakt weryfikacyjny: +48 665 432 109
+Mam ogromną przyjemność wystawić bardzo pozytywną rekomendację dla specjalisty
+Karolina Wójcik, z którym współpracowałem przy produkcji wymagających tytułów z
+gatunku RPG w zespole liczącym do 90 osób. Kandydat wykazał się świetnym
+przygotowaniem kierunkowym (Magister – Architektura i Urbanistyka) oraz biegłością w
+obsłudze głównego narzędzia, jakim był UE5 (oraz silnik Epica). Jego umiejętności w
+obszarze technologii Blueprint, Python oraz znajomość architektury (3/5) i
+wersjonowania (4/5) wielokrotnie ratowały harmonogram sprintów. W codziennej
+komunikacji prezentuje styl wizualny, wyróżnia się wysoką kulturą osobistą i
+dostarcza zadania zgodnie z założeniami jakościowymi, co przełożyło się na wysokie
+oceny naszych gier (średnia 8.7/10 na Metacritic). Z pełnym przekonaniem polecam
+zatrudnienie tej osoby na stanowisku Level Designer.
+ZATWIERDZONO FORMALNIE
+Dział Audytu i HR GameDev
+Nr rej.: 0501/07/2026
+Sygnatura pliku: 050107_O1.pdf | Szablon graficzny: Cyber Terminal Mono | Liczba znaków: 1050

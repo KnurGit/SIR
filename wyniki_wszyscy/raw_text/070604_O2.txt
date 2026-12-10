@@ -1,0 +1,18 @@
+AINIPO
+•
+iksńileiZ
+rtoiP
+Opinia O2 — Peer Harsh Tech
+Opinia krytyczna — współpracownik (obszar techniczny).
+Z mojej perspektywy Kandydat Piotr Zieliński wyraźnie przecenia swoje umiejętności
+w STM32.
+Podczas wspólnych zadań z zakresu programowaniem mikrokontrolerów, systemami
+RTOS i debugowaniem na sprzęcie pojawiały się problemy z elementarną
+konfiguracją, interpretacją dokumentacji i samodzielnym debugowaniem.
+Obecna forma profilu nie odpowiada rzeczywistym umiejętnościom — rekomenduję
+weryfikację na rozmowie technicznej.
+Kandydatura wymaga poważnego zastanowienia przed ewentualnym zatrudnieniem.
+Obecnie nie polecam do zadań wymagających pełnej samodzielności technicznej.
+Zauważalne były trudności w interpretacji dokumentacji technicznej.
+Wskazana jest weryfikacja podstawowych zagadnień na rozmowie technicznej.
+Konieczne było wielokrotne tłumaczenie tych samych zagadnień.

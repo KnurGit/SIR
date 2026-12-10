@@ -1,0 +1,21 @@
+Piotr Gaweł
+członek zespołu ERC (software lead 2023/24)
+Koło Naukowe Robotyki Mobilnej PRz
+4 listopada 2026, 22:41
+Opinia o Kandydacie – Natalia Kubiak
+Cześć,
+dostałem prośbę o kilka zdań o Natalii z czasów zawodów. Napiszę szczerze, bo
+myślę, że to bardziej pomoże niż laurka.
+Natalia jest pracowita, ale w sezonie 2024 mieliśmy z nią sporo tarć. Często brała
+zadania, których nie była w stanie dowieźć na czas, i o problemach informowała
+dopiero w ostatniej chwili. Tuż przed finałem moduł nawigacji autonomicznej nie był
+gotowy i ostatecznie zadanie autonomiczne na zawodach przejechaliśmy w dużej
+części ręcznie – w CV wygląda to lepiej niż w rzeczywistości.
+Miała też tendencję do kopiowania konfiguracji z tutoriali bez zrozumienia
+parametrów, przez co łazik zachowywał się nieprzewidywalnie na zboczach. W C++
+praktycznie nie pisała, wszystkie węzły były w Pythonie, a kiedy trzeba było
+poprawić driver silników w C++, zawsze ktoś musiał jej pomóc.
+Nie chcę jej skreślać, bo od tamtego czasu mogła się dużo nauczyć, ale na
+stanowisko samodzielne bym jej jeszcze nie polecał.
+Piotr
+Piotr Gaweł

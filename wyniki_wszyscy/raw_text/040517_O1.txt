@@ -1,0 +1,20 @@
+PAYNOVA FINTECH S.A.
+Rzeszów, 22.10.2026
+Rekomendacja
+Pan Tomasz Czarnecki pracuje w PayNova Fintech od października 2019
+roku. W tym czasie przeszedł drogę od inżyniera DevOps do lidera zespołu i
+jest dziś jednym z filarów naszej infrastruktury. Pod jego kierunkiem
+przeprowadziliśmy migrację wszystkich usług do Kubernetesa, która skróciła
+czas wdrożenia z dwóch godzin do dziesięciu minut.
+Pan Tomasz ma ogromną wiedzę z zakresu systemów Linux, konteneryzacji i
+automatyzacji infrastruktury. W sytuacjach kryzysowych zachowuje pełen
+spokój i metodycznie prowadzi analizę incydentu. Jest bardzo samodzielny i
+odpowiedzialny – można mu powierzyć najbardziej krytyczne elementy
+systemu.
+Z przekonaniem polecam Pana Tomasza do każdego projektu, w którym
+potrzebna jest niezawodna, dobrze zaprojektowana infrastruktura.
+Pan Tomasz jest także autorem wewnętrznych standardów bezpieczeństwa
+infrastruktury, które obowiązują w całej firmie.
+Wojciech Banaś
+Head of Infrastructure
+PayNova Fintech S.A.

@@ -1,0 +1,37 @@
+Krzysztof Dąbrowski
+K.dabrowski@example.com
++48 600 918 344
+Do: Projekt NAVIGATOR – zespół R&D pojazdu autonomicznego
+Temat: Aplikacja – Architekt systemu / lider techniczny
+Data: 28-10-2026
+Dzień dobry,
+Piszę, ponieważ projekt pojazdu autonomicznego z czujnikami LiDAR, kamerami i
+sterownikiem bezpieczeństwa to dokładnie ten rodzaj pracy, w którym widzę swoje miejsce.
+Aplikuję na stanowisko: Architekt systemu / lider techniczny. Od piętnastu lat projektuję
+systemy dla robotów mobilnych – od pierwszych węzłów ROS w laboratorium, po architekturę
+pojazdu 6x6 z certyfikowanym sterownikiem bezpieczeństwa. Chciałbym objąć rolę architekta i
+lidera technicznego w Państwa projekcie, bo widzę w nim szansę na zbudowanie platformy od
+czystej kartki, z dobrze przemyślanymi interfejsami.
+Obecnie pracuję w PolDefence Robotics S.A. na stanowisku: Kierownik zespołu architektury
+systemów autonomicznych. Odpowiadam tam przede wszystkim za definiowanie architektury
+systemu autonomicznego pojazdu UGV oraz kierowanie zespołem inżynierów
+oprogramowania i sprzętu. Wcześniej, w Navi4Agri sp. z o.o., odpowiadałem za projektowanie
+oprogramowania nawigacji robota rolniczego. W projekcie UGV PATROL odpowiadałem za
+architekturę systemu i prowadziłem zespół 15 osób: programistów, elektroników i inżynierów
+testów. Rozdzieliliśmy funkcje krytyczne dla bezpieczeństwa od warstwy autonomii, co
+pozwoliło certyfikować sterownik bezpieczeństwa niezależnie od szybko zmieniającego się
+oprogramowania ROS 2.
+Biegle posługuję się C++ w nowoczesnym standardzie, Pythonem i narzędziami do
+modelowania SysML. Znam ekosystem ROS2 i middleware DDS od strony architektonicznej,
+w tym projektowanie profili QoS dla systemów rozproszonych. Mam przeszkolenie z normy
+ISO 26262.
+Mogę rozpocząć współpracę po trzymiesięcznym okresie wypowiedzenia. Jestem gotów
+prowadzić zespół stacjonarnie i uczestniczyć w kluczowych kampaniach testowych.
+Cenię pracę w interdyscyplinarnym zespole, w którym mechanik, elektronik i programista
+rozumieją wzajemne ograniczenia. W projekcie pojazdu autonomicznego decyzje dotyczące
+jednego podzespołu szybko wpływają na pozostałe, dlatego zależy mi na jasnych interfejsach i
+regularnej komunikacji.
+Chętnie spotkam się na rozmowie technicznej lub wykonam zadanie rekrutacyjne. Dziękuję za
+uwagę i pozostaję do dyspozycji.
+Z poważaniem
+Krzysztof Dąbrowski

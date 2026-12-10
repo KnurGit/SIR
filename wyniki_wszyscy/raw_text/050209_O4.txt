@@ -1,0 +1,20 @@
+RoboSoft Rzeszów sp. z o.o.
+Dział Kadr i Płac
+Rzeszów, 17.VIII.2026
+OPINIA O PRACOWNIKU
+RoboSoft Rzeszów sp. z o.o. potwierdza, że Aleksandra Kozłowska jest zatrudniona
+w naszej firmie w okresie od 04.2025 do chwili obecnej na stanowisku: Junior ROS
+Developer, na podstawie umowy o pracę w wymiarze 3/4 etatu.
+Do zakresu obowiązków pracownika należy w szczególności:
+– konfigurowanie stosu nawigacji Nav2 dla robotów inspekcyjnych;
+– przygotowywanie symulacji w Gazebo i Ignition;
+– pisanie węzłów w Pythonie do obsługi misji.
+W okresie zatrudnienia Pani Aleksandra uczestniczyła w obowiązkowych
+szkoleniach z zakresu bezpieczeństwa i higieny pracy oraz ochrony informacji.
+Przełożeni nie zgłaszali zastrzeżeń do przestrzegania regulaminu pracy, a wnioski
+urlopowe składane były zgodnie z obowiązującymi procedurami.
+Opinię wydano na prośbę pracownika w celu przedłożenia jej w procesie
+rekrutacyjnym. Opinia nie stanowi świadectwa pracy i obejmuje wyłącznie
+informacje o przebiegu zatrudnienia oraz zakresie obowiązków.
+Sylwia Nowicka
+Specjalistka ds. HR

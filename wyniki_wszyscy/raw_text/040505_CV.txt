@@ -1,0 +1,68 @@
+CURRICULUM VITAE
+DANE OSOBOWE
+Imię i nazwisko
+Tel
+Mail
+Miasto
+Wiek
+Kacper Lis
+698 112 554
+kacper.lis.elektronika@example.pl
+Rzeszów
+22 lata
+O MNIE
+Student elektroniki, interesuję się sterowaniem silnikami i robotyką. Szukam miejsca gdzie mogę rozwijać
+umiejętności w praktyce.
+WYKSZTAŁCENIE
+2023-obecnie
+2019-2023
+Elektronika i telekomunikacja – inż.
+Politechnika Rzeszowska
+Technikum nr 2 – technik elektronik
+Rzeszów
+DOŚWIADCZENIE
+2024 - teraz
+wakacje 2023
+członek sekcji Elektronika – Koło Naukowe Robotyki Mobilnej „Ślimak”
+- projekt sterownika silnika BLDC na STM32
+- regulator PID prędkości i położenia
+- lutowanie i uruchamianie płytek PCB
+Pomocnik elektryka – firma rodzinna
+- instalacje elektryczne w domach jednorodzinnych
+PROJEKTY
+Sterownik BLDC z
+regulatorem PID
+Robot balansujący
+Ładowarka
+akumulatorów Li-Ion
+STM32F4, enkoder, kaskadowy PID
+IMU MPU6050, filtr komplementarny, regulator PID – projekt na zaliczenie
+projekt PCB w KiCad
+UMIEJĘTNOŚCI
+Język C (mikrokontrolery) dobry
+STM32 / HAL
+Regulatory PID, LQR
+C++
+Pythn
+KiCad
+Magistrala CAN
+dobry
+dobry
+średni
+podstawy
+dobry
+średni
+ROS
+brak
+JĘZYKI I UPRAWNIENIA
+Języki
+Uprawnienia
+Angielski – komunikatywny (B1)
+Uprawnienia SEP do 1kV – E (2023)
+Prawo jazdy kat. B
+INNE
+Bardzo dobra praca w zespole, komunikatywność
+Mogę pracować ok. 20 godz. tygodniowo, weekendy też
+Nie pracuję na wysokości (lęk wysokości)
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem
+Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).

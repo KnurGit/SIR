@@ -1,0 +1,16 @@
+NOTATKA SŁUŻBOWA
+Informacja o współpracy projektowej
+Sporządzający: Hanna Lisiecka · 6 października 2026
+Kierowniczka projektu Tor-4, Helios Mobility
+Prowadziłam projekt Tor-4, w którym Anna Kowalska odpowiadała za lokalizację. Znam jej pracę z
+raportów, jazd i spotkań, nie z review kodu. Dlatego nie potwierdzam ani nie podważam wpisu o
+samodzielności w CPP.
+W zakresie, który widziałam, dowoziła kolejne wersje lokalizacji w rytmie dwutygodniowym. Raz w
+kwartale termin jazdy demonstracyjnej przesunęła o kilka dni, zwykle po zmianie mocowania sensora, nie po
+cichym zniknięciu. Na statusie mówi krótko. Jak nie wie, mówi że nie wie, i wraca z logiem, a nie z obietnicą.
+Z zespołem mechaniki nie miała otwartego konfliktu. Były tarcia o to, kto aktualizuje model po przesunięciu
+LiDAR-u, i zwykle kończyły się poprawką modelu, nie eskalacją. Relokacji nie testowaliśmy. Sama
+deklarowała, że może wyjechać, ale w Heliosie wyjazdy były krótkie i nie na tym opierałam plan.
+Nie składam rekomendacji ani odrzucenia. Do roli przy lokalizacji na pojeździe ma realny fragment
+doświadczenia. Decyzja, czy ten fragment wystarcza, zależy od tego, jak mocno potrzebujecie osoby od razu
+samodzielnej w całym stosie, a tego z mojej pozycji nie rozstrzygnę.

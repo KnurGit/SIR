@@ -1,0 +1,25 @@
+Od:
+Do:
+Data:
+Temat:
+Beata Lewczuk <b.lewczuk@autosafe.example>
+rekrutacja@autonotech.example
+21-10-2026
+Opinia - T. Grabowski
+Dzień dobry,
+jako kierownik programu, w którym Tomasz pełnił rolę safety managera, przekazuję swoją opinię.
+Merytorycznie Tomasz zna normę bardzo dobrze, nikt nie zarzuca mu braku wiedzy. Problemem jest
+sposób pracy z zespołem i z harmonogramem.
+Tomasz ma tendencję do blokowania decyzji do momentu, gdy każdy szczegół jest dla niego idealny,
+co w naszym projekcie przesunęło dwa kamienie milowe o kilka tygodni. Kontakt z nim bywa trudny –
+na spotkaniach potrafi być bardzo krytyczny wobec młodszych inżynierów, kilka osób prosiło o
+przeniesienie do innego zespołu. Ponadto konsekwentnie odmawiał wyjazdów do klienta w
+Niemczech i na tor testowy, argumentując, że jego praca jest 'dokumentacyjna', więc audyty u klienta
+prowadził jego zastępca.
+Analizę HARA dla hamulca postojowego faktycznie zatwierdzał, ale samą analizę przygotował zespół
+systemowy, a Tomasz pełnił funkcję recenzenta. Uważam, że lepiej odnajdzie się w roli eksperckiej,
+audytorskiej niż w zespole projektowym pracującym pod presją czasu.
+--
+Beata Lewczuk
+Program Manager
+AutoSafe Components Poland

@@ -1,0 +1,35 @@
+Grzegorz Wojciechowski
+Functional Safety Manager | ISO 26262 | ASIL D
+Rover Dynamics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 14
+35-105 Rzeszów
+Kraków, 2 listopada 2026
+Adres: 31-526 Kraków, ul. Grzegórzecka 77
+Telefon: +48 501 090 412
+Szanowni Państwo,
+z zainteresowaniem przeczytałem ogłoszenie o naborze do zespołu budującego autonomiczny pojazd
+terenowy i chciałbym zgłosić swoją kandydaturę na stanowisko inżyniera bezpieczeństwa funkcjonalnego.
+Od trzynastu lat zawodowo zajmuję się bezpieczeństwem funkcjonalnym w branży motoryzacyjnej, a pojazd
+autonomiczny to projekt, w którym dobrze zaprojektowana koncepcja bezpieczeństwa ma kluczowe
+znaczenie już od pierwszego dnia.
+Obecnie jako niezależny konsultant prowadzę dla dostawców Tier-1 projekty zgodne z normą ISO 26262 – w
+tym kompletny Safety Case dla elektrycznego układu kierowniczego o poziomie ASIL D. Moderuję warsztaty
+analizy zagrożeń i oceny ryzyka (HARA), definiuję cele bezpieczeństwa, przeprowadzam przeglądy analiz
+FMEA i FTA oraz analizy zależnych awarii. Wcześniej przez siedem lat pracowałem w BrakeTech
+Automotive, gdzie kierowałem zespołem sześciu inżynierów bezpieczeństwa odpowiedzialnych za układy
+ABS i ESC.
+Wiem z doswiadczenia że w zespołach badawczo rozwojowych bezpieczenstwo bywa postrzegane jako
+hamulec. Moim celem jest takie wprowadzenie procesu bezpieczeństwa, aby był on proporcjonalny do etapu
+projektu: na etapie prototypu – rzetelna analiza HARA, jasne cele bezpieczeństwa i lekka, ale spójna
+dokumentacja, a dopiero w miarę dojrzewania systemu pełna formalizacja i traceability wymagań w
+Polarionie lub DORS. Dla pojazdu autonomicznego uwzględniłbym też normę ISO 21448 (SOTIF), która
+dotyczy ograniczeń percepcji – a to w terenie problem kluczowy.
+Posiadam certyfikat TÜV Functional Safety Expert oraz doświadczenie jako asesor ASPICE. Bardzo
+przywiązuję wagę do dokumentacji – uważam, że bez niej nie da się udowodnić bezpieczeństwa systemu, a
+jedynie w nie wierzyć.
+Preferuję współpracę w formie B2B, w modelu hybrydowym, z obecnością w Rzeszowie przez kilka dni w
+miesiącu. Moje oczekiwania finansowe to 210 zł netto za godzinę, przy pełnym zaangażowaniu ok. 33 tys. zł
+netto miesięcznie. Mogę rozpocząć współpracę od stycznia 2027 r. Telefon: 501-090-412.
+Z poważaniem,
+Grzegorz Wojciechowski

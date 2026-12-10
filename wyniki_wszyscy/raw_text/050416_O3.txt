@@ -1,0 +1,21 @@
+Od
+Rola
+Data
+Temat
+inż. Patryk Lasek
+Tester HIL, BaltiCAN
+2026-05-03
+Opinia ze stanowiska HIL
+Odpalam u nas stanowisko, na którym ląduje firmware Roberta Jankowskiego.
+Widzę, czy obraz wstaje i czy licznik błędów żyje. Nie widzę, która
+płytka poszła do serii pod czyim nazwiskiem.
+Obraz, który dostaję, zwykle wstaje. Jak nie wstaje, opis błędu jest na
+tyle konkretny, że nie szukam zgadywanką. Raz na jakiś czas paczka
+przychodzi bez listy zmian i wtedy tracę godzinę. Jak dopytam, lista
+przychodzi. Nie jest to wzorcowy proces. Jest to proces, z którym da się
+pracować.
+Nie potwierdzam dwunastu płytek i nie zaprzeczam im, bo to nie mój
+rejestr. Zostawiam opinię pośrodku: do współpracy HIL–firmware jest
+przewidywalny. Do oceny, czy projekt płytki jest jego, czy po poprawkach
+kogoś innego, niech wypowie się hardware. Ja widzę binarkę, nie laminat,
+i nie będę udawał, że z binarki wynika autorstwo schematu.

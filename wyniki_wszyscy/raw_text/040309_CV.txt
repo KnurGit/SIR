@@ -1,0 +1,54 @@
+Bartosz Zieliński
+Computer Vision / Deep Learning Engineer
+Warszawa (Mokotów) / bartosz.zielinski.ai@gmail.com / +48 (22) 400 18 92 · 791 004 553 / github.com/bzielinski-cv
+PRO FI L
+E XP E R IE N CE
+E D U C AT I O N
+T E C H _ S TA C K
+PROJ EC TS
+Inżynier CV/DL z 4,5-letnim doświadczeniem komercyjnym. Detekcja obiektów 3D z
+chmur punktów i obrazów, optymalizacja inferencji na NVIDIA Jetson (TensorRT,
+INT8). Autor 3 publikacji naukowych. Finalista European Rover Challenge. Angielski
+C1, gotowość do pracy w terenie.
+06/2022 – now
+Computer Vision Engineer — DriveSense Technologies, Warszawa
+detekcja i śledzenie obiektów 3D (PointPillars, CenterPoint) dla autonomicznych
+wózków lotniskowych
+kwantyzacja INT8 i deploy na Jetson Orin – 3× przyspieszenie inferencji
+symulacje w CARLA, generowanie scenariuszy testowych
+integracja z ROS 2 (węzły percepcji w C++ i Pythonie)
+02/2021 – 05/2022
+Junior ML Engineer — Pixel Analytics sp. z o.o., Warszawa
+klasyfikacja i segmentacja obrazów przemysłowych (TensorFlow, Keras)
+API inferencji w FastAPI, Docker
+2021 – 2023
+Sztuczna Inteligencja, mgr inż. — Politechnika Warszawska, Wydział Elektroniki i
+Technik Informacyjnych
+praca: "Detekcja przeszkód w chmurach punktów z wykorzystaniem sieci
+grafowych"
+2017 – 2021
+Informatyka, inż. — Politechnika Warszawska
+członek koła naukowego robotyki (ERC 2019, 2020)
+dl · PyTorch, Pytroch Lightning, TensorRT, ONNX, mmdetection3d
+cv · OpenCV, Open3D, PCL, YOLOv8, kalibracja kamera-LiDAR
+lang · Python (zaawansowany), C++17 (dobry), CUDA (podstawy), SQL
+robotics · ROS2 Humble, rosbag2, Fuzja sensorów (EKF), SLAM – LIO-SAM
+tools · Docker, Git, MLflow, Weights & Biases, CARLA, Linux
+Publikacje — 3 artykuły: ICRA Workshop 2023, Sensors (MDPI) 2024, preprint arXiv
+2025
+ERC 2020 – finał — moduł wizyjny łazika (detekcja znaczników ArUco, nawigacja do
+celu)
+Terrain Traversability — projekt open-source: ocena przejezdności terenu z
+obrazów RGB-D
+CE RTS
+L A N G U AGE S
+OT HE R
+Deep Learning Specialization (Coursera, 2020)
+prawo jazdy kat. B
+operator BSP – A1/A3
+angielski – C1 (IELTS 7.5)
+niemiecki – A2
+praca hybrydowa / gotowość do relokacji
+available from: 15.01.2027
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem
+Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO).

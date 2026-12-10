@@ -1,0 +1,74 @@
+Julia Kowalczyk
+Senior UX / HRI Designer – interfejsy dla robotów
+przemysłowych
++48 721 004 588 ❖
+julia.kowalczyk.ux@mailbox-pl.com ❖
+behance.net/juliakowalczyk-hri ❖
+Łódź ❖
+Projektuję interfejsy, dzięki którym operatorzy rozumieją, co robi robot i dlaczego. Od kilku lat zajmuję się
+HRI w robotyce mobilnej: panele HMI, aplikacje tabletowe do zarządzania flotą, sygnalizacja świetlna i
+dźwiękowa robotów. Przeprowadziłam badania z ponad 200 operatorami magazynów. Pracuję w Figmie,
+prototypuję w Python + ROS2 i nie boję się pracy na hali produkcyjnej.
+■ DOŚWIADCZENIE
+11.2023 – teraz UX / HRI Designer
+Kinetica Robots | Łódź
+➤ Projekt panelu HMI robota AMR (ekran 7") i aplikacji tabletowej do zarządzania flotą.
+➤ Język świateł i dźwięków robota (stany: jazda, blokada, błąd, ładowanie) – testy z
+operatorami.
+➤ Badania terenowe w 4 magazynach: wywiady kontekstowe, shadowing, testy A/B
+komunikatów.
+➤ Współpraca z zespołem software przy wdrożeniu UI w Qt/QML.
+2021 – 10.2023 Product Designer
+Medisoft Interactive | Warszawa (zdalnie)
+➤ Interfejsy urządzeń medycznych (pompy infuzyjne, monitory) – zgodność z IEC
+62366.
+➤ Testy użyteczności z personelem medycznym, raporty dla działu regulacyjnego.
+07/2020 – 09/2020 Stażystka UX
+Studio Forma | Łódź
+➤ Makiety aplikacji mobilnych, research desk.
+■ EDUKACJA
+2019 – 2021
+2015 – 2019
+Magister – Wzornictwo, spec. projektowanie interakcji
+Akademia Sztuk Pięknych im. Strzemińskiego w Łodzi
+Dyplom: „Komunikacja intencji robota mobilnego wobec pieszych w hali magazynowej”.
+Licencjat – Wzornictwo przemysłowe
+ASP w Łodzi
+■ PROJEKTY
+2024
+2023
+2021
+LightSpeak – język świetlny robota
+Zestaw 9 sygnałów LED + dźwięk; skrócił czas reakcji operatorów na zatrzymanie robota o 35%
+w teście z 40 osobami.
+Fleet Tablet UI
+Aplikacja do przydzielania zadań robotom – od wywiadów po design system w Figmie (180
+komponentów).
+Robot – pieszy (dyplom)
+Prototyp projekcji intencji ruchu na posadzkę; model 3D obudowy w Fusion 360.
+■ UMIEJĘTNOŚCI TECHNICZNE
+Projektowanie SUS / NASA-TLX ......................................... 4/5
+Figma, design systems .................................. 5/5
+Technika
+Prototypowanie HMI .................................... 5/5
+Python .................................................. 4/5
+ProtoPie ................................................. 4/5
+ROS2 (prototypy) ....................................... 3/5
+Badania Qt QML ................................................. 2/5
+Testy użyteczności ...................................... 5/5 Fusion360 ............................................... 3/5
+Wywiady kontekstowe ................................. 5/5
+■ INNE
+Języki
+Certyfikaty
+Publikacje
+Praca
+Dostępność
+Po godzinach
+angielski (C1), hiszpański (B2)
+NN/g UX Certification (2022) · Prawo jazdy kat. B
+J. Kowalczyk, „Light signalling of AMR intent – a field study”, HRI 2025 Late-Breaking
+Reports.
+hybrydowa / możliwa relokacja
+od zaraz
+ceramika, taniec współczesny, podcasty o designie
+Wyrażam zgodę na przetwarzanie danych osobowych zawartych w CV na potrzeby rekrutacji (RODO).

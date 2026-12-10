@@ -1,0 +1,10 @@
+Opinia krytyczna – Aleksandra
+Wójcik
+Treść opinii
+Aleksandra jest odpowiedzialna, jednak w okresach
+dużego obciążenia skupia się na zadaniach technicznych
+kosztem informowania zespołu o postępach. Niektóre
+opisy zmian wymagały doprecyzowania. Warto rozwijać
+praktykę z narzędziami spoza jej specjalizacji. Zalecam
+częstsze raportowanie statusu, wcześniejsze zgłaszanie
+ryzyk i ujednolicenie opisów testów.

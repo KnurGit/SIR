@@ -1,0 +1,21 @@
+Politechnika Krakowska
+Opinia promotora pracy inżynierskiej
+Kraków, 4 listopada 2026
+Pani Weronika Zając przygotowała pod moim kierunkiem pracę inżynierską pt. „Projekt
+chwytaka do robota mobilnego z elementami wytwarzanymi przyrostowo” , obronioną w czerwcu
+2025 roku na Wydziale Mechanicznym Politechniki Krakowskiej. Praca otrzymała ocenę dobrą
+plus.
+Zakres pracy obejmował wybór koncepcji chwytaka spośród trzech wariantów, model w
+SolidWroks i Fusion 360, obliczenia wytrzymałościowe palców i korpusu oraz wykonanie
+prototypu metodą druku 3D.
+Autorka wydrukowała dwa warianty palców, w technologii FDM i SLS, i porównała je w próbie
+zginania na stanowisku w laboratorium katedry. Obliczenia przeprowadziła analitycznie i
+numerycznie z zestawieniem obu wyników.
+Na konsultacje przychodziła regularnie, zwykle z kilkoma nowymi pomysłami, z których część
+wykraczała poza zakres pracy i w porozumieniu ze mną została odłożona. Rozdział obliczeniowy
+był dwukrotnie poprawiany w zakresie przyjętych wspułczynników bezpieczeństwa i opisu
+warunków brzegowych. Część eksperymentalną wykonała samodzielnie, w godzinach
+udostępnionych dyplomantom.
+Poza praca dyplomowa prowadzilam Pania Zajac na zajeciach z podstaw konstrukcji maszyn.
+dr hab. inż. Maria Piasecka
+Profesor uczelni, Wydział Mechaniczny

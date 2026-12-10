@@ -1,0 +1,16 @@
+Bartosz Lis pracował w Poznan Robotics od listopada 2019 do czerwca 2023 roku
+jako programista robotyki, a od 2021 roku na stanowisku Senior Robotics Software
+Engineer. Jest jednym z najlepszych inżynierów, z jakimi miałem okazję
+współpracować. Zaprojektował architekturę podsystemu nawigacji dla naszej floty
+wózków AGV, zoptymalizował konfigurację DDS, co zmniejszyło opóźnienia
+komunikacji o około 40%, oraz wielokrotnie ratował wdrożenia u klientów,
+diagnozując problemy w terenie w ciągu godzin zamiast dni. Jego kod jest czytelny,
+dobrze przetestowany i zawsze kończył się zielonym pipeline'em.
+Bartosz pełnił też rolę mentora dla juniorów: prowadził code review i sesje
+architektoniczne, a kilku inżynierów, z którymi pracował, awansowało dzięki jego
+wsparciu. Jest samodzielny, spokojny w sytuacjach kryzysowych i niezwykle rzetelny
+w ocenie ryzyka. Odszedł od nas z powodów osobistych (preferował pracę zdalną
+dla zagranicznego klienta). Z pełnym przekonaniem polecam go na stanowisko
+inżyniera oprogramowania pokładowego, szczególnie w roli eksperta ustalającego
+architekturę systemu.
+Maciej Szczepański, Head of Engineering, Poznan Robotics Sp. z o.o., 15.10.2026

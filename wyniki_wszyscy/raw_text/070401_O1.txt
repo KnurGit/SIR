@@ -1,0 +1,26 @@
+Od:
+Krzysztof Malec <k.malec@logibot.example>
+Do:
+rekrutacja@autonotech.example
+Data:
+18/10/2026
+Temat: Re: prośba o referencje - M. Wroblewski
+Dzień dobry,
+potwierdzam, że Michał Wróblewski pracuje w moim zespole od marca 2022 r. na
+stanowisku Robotics Software Engineer. Zajmuje się głównie konfiguracją i
+strojeniem stosu Nav2, integracją sensorów oraz utrzymaniem symulacji w Gazebo.
+Zadania realizuje w terminach, choć przy większych zadaniach zdarza mu się
+niedoszacować czasu o kilka dni.
+Jego mocną stroną jest znajomość ekosystemu ROS 2 i narzędzi wokół niego –
+launch files, parametry, diagnostyka, Docker, CI. Bardziej złożone fragmenty w C++
+(pluginy kontrolera, optymalizacja) przechodzą zazwyczaj kilka rund code review z
+udziałem starszych kolegów. Michał przyjmuje uwagi spokojnie i je wdraża.
+W zespole jest lubiany, uczestniczy w spotkaniach, ale rzadko sam zabiera głos przy
+dyskusjach architektonicznych. Wyjazdy do klientów odbywał 2–3 razy w roku. Nie
+mam zastrzeżeń co do jego punktualności ani dyscypliny pracy. Nie jestem w stanie
+ocenić jego kompetencji w zakresie bezpieczeństwa funkcjonalnego, bo w naszych
+projektach nie stosujemy ISO 26262.
+--
+Krzysztof Malec
+Team Leader, Navigation Team
+LogiBot Systems sp. z o.o.

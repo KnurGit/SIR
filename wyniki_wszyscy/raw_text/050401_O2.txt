@@ -1,0 +1,18 @@
+Uwagi do opisu kompetencji Anny Kowalskiej
+inż. Krzysztof Maj · 2026-09-28
+Programista nawigacji, Helios Mobility
+Jestem w tym samym zespole co Anna od trzech lat i czytałem jej CV, zanim je wysłała. Muszę
+napisać wprost, bo opis języka się nie zgadza z tym, co widzę w repozytorium.
+W CV jest zdanie, że oddaje kod produkcyjny bez wsparcia seniora i że C++17 ma na 5/5. Tak nie
+było. Anna nie zna podstaw C plus plus: myli referencję ze wskaźnikiem, a czas życia obiektu przy
+callbacku DDS kończy się u niej awarią, którą potem zamyka ktoś inny. Przez ostatni rok co
+najmniej kilka jej zmian weszło do gałęzi dopiero po mojej poprawce. Nie chodzi o styl. Chodzi o
+podstawy, bez których ten kod nie powinien być nazywany samodzielnym.
+Narzędzia w Pytom, o których pisze, uruchamiają się na jej laptopie i często na niczym innym.
+Ścieżki ma wpisane na sztywno, a opis w README nie wystarcza, żeby drugi komputer doszedł do
+tego samego wykresu. Przy Tor-4 mapa i jazda były prawdziwe, tego nie odbieram. Nie wolno
+jednak przenosić tego wyniku na poziom języka.
+Nie blokuję jej odejścia. Proszę tylko, żeby ocena CPP nie opierała się na tym jednym zdaniu z
+CV. Do roli, w której C plus plus jest codziennością bez seniora obok, nie mam podstawy jej
+rekomendować. Jak trzeba to skonfrontować, numer, z którego do niej dzwonię przy awarii, mam
+zapisany jako 48501334221.

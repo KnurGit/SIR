@@ -1,0 +1,41 @@
+Od:
+Do:
+Temat:
+Data:
+Dawid Sobczak <d.sobczak@o2.pl>
+rekrutacja-amr@projekt.edu.pl
+Aplikacja – Inżynier integracji i testów
+12.11.2026
+Witam serdecznie,
+W odpowiedzi na ogłoszenie dotyczące naboru do zespołu projektowego budującego autonomicznego robota
+mobilnego (AMR) składam swoją aplikację na stanowisko: Inżynier integracji i testów. Jestem absolwentem
+kierunku Mechatronika (Politechnika Warszawska) i obecnie pracuję jako inżynier w firmie Warehouse
+Dynamics S.A. Lubię moment, w którym osobno działające moduły zaczynają razem jeździć, i chętnie biorę
+odpowiedzaleność za doprowadzenie do tego.
+Mam 4 lata doswiadczenia zawodowego, zdobywanego miedzy innymi w firmach Aerotronik Sp. z o.o. oraz
+Warehouse Dynamics S.A. W ramach pracy zajmowalem sie glownie integracji sprzetu z oprogramowaniem,
+testach modulow i testach poligonowych robota. Dotychczas ukonczylem 5 projektow robotycznych, a w
+obszarze AMR/AGV mam sredniozaawansowane doswiadczenie. Jako role alternatywna, w ktorej rowniez
+moge pomoc zespolowi, wskazuje: Inzynier elektroniki i systemow wbudowanych
+Do najważniejszych osiągnięć zaliczam projekt „Procedura odbioru robota”, w ktorym zrealizowałem
+następujący zakres: ustalenie kryteriów akceptacji i protokołu odbioru dla klienta. Równie ważny był dla mnie
+projekt „Stanowisko HIL do testów sterownika” – budowa stanowiska z symulacją czujników i automatycznym
+wykonywaniem scenariuszy. W projekcie „Automatyczne testy regresji w pyetst” kierowałem zespołem i
+odpowiadałem za podział zadań oraz kontakt z klientem.
+Na co dzień pracuję z następującymi narzędziami i technologiami: testy integracyjne, testy poligonowe, Linuxx,
+Python, pytes. Moją znajomość Linux oceniam na poziomie eksperckim. Z formalnych kwalifikacji mogę
+wymienić: Szkolenie Robot Operating System 2 – ukończone (2025); Uprawnienia elektryczne SEP E1 do 1 kV –
+ważne do 2027; Szkolenie BHP – ukończone (2025).
+Szybko uczę się nowych narzędzi i spokojnie przyjmuję zmiany priorytetów. Mam sporą samodzielność i
+potrafię doprowadzić zadanie do konca bez stałego nadzoru. Jestem też świadomy swoich ograniczeń: czasem
+za późno pytam kolegów z innych dziedzin o zdanie. W sytuacjach awaryjnych staram się zachować spokój i
+szukać przyczyny krok po kroku.
+Moge poswiecic na projekt 16 godzin tygodniowo, a do pracy moge przystapic od 22.12.2026. Gotowosc do
+wyjazdow na testy robota: tak. Jesli chodzi o ograniczenia organizacyjne i zdrowotne, potrzebuje jednego dnia
+pracy zdalnej w tygodniu. Pozostale warunki pracy w laboratorium i na prototypie sa dla mnie w pelni
+akceptowalne.
+Dziekuje za rozwazenie mojej kandydatury . Chetnie opowiem o swoich projektach podczas rozmowy
+kwalifikacyjnej. Pozostaje do dyspozycji pod numerem tel. 792 512 725 lub adresem d.sobczak@o2.pl.
+Pozdrawiam,
+Dawid Sobczak
+tel. tel. 792 512 725

@@ -1,0 +1,45 @@
+Leon Sikora
+Inżynier Percepcji i Wizji Maszynowej
+Łódź | ur. 2000 | kandydat12@example.com | tel. 000 040 212
+Języki: polski: ojczysty; angielski: B2; niemiecki: brak
+UKOŃCZONE STUDIA
+Politechnika Łódzka | magister inżynier, informatyka | 2019-2025. Studia ukończone; średnia 4.5. Praca
+magisterska dotyczyła rozpoznawania przejezdnego obszaru. Doświadczenie zawodowe zdobywałem w
+niepełnym wymiarze równolegle ze studiami.
+MOJA ŚCIEŻKA
+Chcę przejść od eksperymentów na filmach do pracy z zespołem budującym pojazd. Potrzebuję jasnych
+kryteriów jakości oraz informacji, jakie błędy modelu najbardziej przeszkadzają podczas planowania
+ruchu. Python: poziom zaawansowany 4/5, samodzielne przygotowanie treningu.
+PROJEKT ML
+W prototypie TrawnikNet porównałem segmentację podłoża na dwóch rozdzielczościach obrazu.
+Zmierzyłem czas inferencji i wskazałem klasy, które traciły jakość po zmniejszeniu wejścia. Projekt
+działał na zapisanych filmach; testy w ruchu były dopiero planowane.
+TECHNOLOGIE, KTÓRYCH UŻYWAM
+Python 4/5; percepcja i wizja 4/5; fuzja 3/5; C++ 2/5; ROS 2 2/5; Linux 3/5; SLAM 2/5; sterowanie i
+embedded 1/5. Narzędzia używane w projektach: NummPy. CAD: brak, poziom 1/5. PCB: brak. Metody
+safety: brak.
+DOŚWIADCZENIE I PRAKTYKI
+styczeń 2023 - nadal | Piksel Drogi | junior. Przygotowuję zbiory danych, skrypty treningowe i raporty
+jakości. Pierwsze zadania obejmowały ręczną kontrolę etykiet oraz analizę brakujących klas.
+2022.03 - 12/2022 | Laboratorium Obrazu | poprzedni etap praktyki zawodowej. Zadania pomocnicze
+przy dokumentacji i uruchomieniach. Łączny staż obejmuje także wcześniejsze stanowiska: 3 lat, w tym
+2 w robotyce.
+KURSY DODATKOWE
+Brak certyfikatów ISO 26262, ISTQB i IPC-A-610. Prawo jazdy: brak; SEP: brak; UAV: brak; aktualny kurs
+pierwszej pomocy: nie.
+DZIAŁALNOŚĆ
+Wdrożenia produkcyjne: 0; publikacje: 1; patenty: 0; open source: okazjonalny. Największy zespół: 4
+osób. Domeny: logistyka / AMR, rolnictwo precyzyjne. Doświadczenie poligonowe: nie. Portfolio:
+https://example.com/portfolio/040212.
+KIEDY MOGĘ PRACOWAĆ
+Preferowana współpraca: umowa o pracę; oczekiwania 11000 PLN brutto miesięcznie. Wymiar 3/4;
+model zdalny. Dostępność od 01.12.2026, okres wypowiedzenia 2 tygodnie. Wyjazdy krajowe: do 2 dni
+w miesiącu. Relokacja: nie. Własny samochód: nie; ważny paszport: tak. Praca zmianowa: nie; dyżury
+weekendowe: nie; nadgodziny: okazjonalnie.
+WARUNKI UDZIAŁU W PROJEKCIE
+Deklaracja warunków pracy: aktualne badania medycyny pracy; praca w terenie możliwa. Ograniczenia
+ruchowe: brak; prawidłowe rozróżnianie barw: tak. Choroba lokomocyjna: lekka. Maksymalny dźwigany
+ciężar: 15 kg. Lęk wysokości: tak; klaustrofobia: nie; nadwrażliwość na hałas: tak. Dopuszczenie do
+pracy na wysokości: nie; alergie środowiskowe: brak deklarowanych.
+ID 040212 | CV | dane syntetyczne do ćwiczenia
+1

@@ -1,0 +1,22 @@
+Od: Agnieszka Dziedzic <agnieszka.dziedzic@autonomiasystems.example>
+Do: rekrutacja@navigator-projekt.example
+Data: 1.VIII.2026
+Temat: Opinia – Piotr Szymanski
+Dzień dobry,
+Ponizsza opinia dotyczy wspolpracy z: Piotr Szymanski. Wystepowalam w roli: kierowniczka
+zespolu, dlatego moje obserwacje dotycza glownie organizacji pracy, terminowosci i
+komunikacji, a w mniejszym stopniu szczegolow technicznych.
+Piotr pracuje w naszym zespole od dwoch lat na stanowisku mlodszego inzyniera. Zrealizowal
+modul planowania manewru zmiany pasa oraz zestaw 50 scenariuszy symulacyjnych w CARLA.
+Jego zadania sa zwykle dostarczane w terminie, choc wymagaja kilku iteracji przegladu kodu.
+Bierze udzial w cotygodniowych spotkaniach przegladowych i w testach na torze
+organizowanych raz na kwartal. W okresie wspolpracy nie odnotowano naruszen zasad
+bezpieczenstwa informacji ani procedur obowiazujacych w organizacji. Komunikacja odbywala
+sie glownie przez firmowy komunikator i cotygodniowe spotkania statusowe; odpowiedzi na
+wiadomosci przychodzily zwykle tego samego dnia.
+Opinia nie zawiera rekomendacji ani jej braku; w razie potrzeby moge potwierdzic powyzsze
+informacje w rozmowie telefonicznej.
+Pozdrawiam,
+Agnieszka Dziedzic
+Kierowniczka zespolu planowania ruchu | AutoNomia Systems sp. z o.o.
+Okres współpracy: 9/24 – teraz

@@ -1,0 +1,64 @@
+Anna
+Wiśniewska
+Junior ML Engineer | AI w
+robotyce
+KONTAKT
+Wrocław
+anna.wisniewska@example.c
+om
+portfolio:
+anna-w.example.com
+DANE
+Data urodzenia: 02.09.2002
+UMIEJĘTNOŚCI
+Python3 ●●●●●
+PyTorch / ML ●●●●○
+LLM / prompt
+●●●●●
+engineering
+JavaScript ●●●○○
+Git ●●●●○
+ROS2 ●●○○○
+Webots ●●●○○
+Figma / GIMP ●●●○○
+KURSY
+› Deep Learning
+Specialization – online, 2024
+› Prompt Engineering for
+Developers – 2025
+ZAINTERESOWANIA
+wspinaczka, rower, design
+interfejsów
+Profil
+Absolwentka informatyki stosowanej, pasjonatka uczenia maszynowego i
+modeli językowych. Łączę AI z robotyką – w pracy inżynierskiej
+zbudowałam głosowy interfejs LLM do sterowania ramieniem robota w
+ROS2. Szukam pracy w trybie w pełni zdalnym.
+Doświadczenie
+Junior ML Engineer
+Datalis Sp. z o.o., Wrocław | 10.2024 – obecnie
+Modele klasyfikacji obrazów (PyTorch), pipeline'y danych, integracja LLM
+przez API, dashboardy w JavaScript.
+Praktyka studencka
+Koło naukowe Robotyki PWr | 02.2024 – 06.2024
+Przygotowanie zbiorów danych i symulacji w Webots.
+Wykształcenie
+Inżynier – Informatyka stosowana
+Politechnika Wrocławska | 2021 – 2025
+Praca inż.: „Asystent głosowy do sterowania ramieniem robota z
+wykorzystaniem LLM” (obrona: 02.2025).
+XIV Liceum Ogólnokształcące
+Wrocław | 2017 – 2021
+Profil matematyczno-informatyczny.
+Publikacje
+▪ „LLM jako interfejs głosowy manipulatora edukacyjnego”, konferencja
+studencka, 2025
+Projekty
+▪ Asystent głosowy do sterowania ramieniem robota – Whisper + LLM + ROS2
+(zakończony)
+▪ Klasyfikator obiektów dla robota sortującego – YOLO, zbiory własne (w
+trakcie)
+Dostępność
+Pełny etat, wyłącznie praca zdalna, elastyczne godziny. Oczekiwania: 9
+500 zł brutto.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu rekrutacji (RODO).

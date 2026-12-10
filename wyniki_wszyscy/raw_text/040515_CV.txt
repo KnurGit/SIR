@@ -1,0 +1,71 @@
+CURRICULUM VITAE
+DANE OSOBOWE
+Imię i nazwisko
+Tel.
+Email
+Miejscowość
+Rok urodzenia
+Szymon Baran
+0 517 230 664
+szymon.baran.drony@example.pl
+Przemyśl
+2003
+O MNIE
+Student elektroniki (niestacjonarne) i pasjonat dronów. Zajmuję się nawigacją GNSS, IMU i fuzją danych
+w autopilotach. Chcę przenieść to doświadczenie na pojazdy naziemne.
+WYKSZTAŁCENIE
+2022-obecnie
+2018-2022
+Elektronika – studia niestacjonarne I stopnia
+Politechnika Rzeszowska
+Technikum Elektryczne
+Przemyśl
+technik elektryk, SEP
+DOŚWIADCZENIE
+2023 - teraz
+2022 - teraz
+Członek koła – Koło Naukowe Bezzałogowych Statków Powietrznych
+„Jastrząb”
+- konfiguracja autopilota PX4 / ArduPilot
+- fuzja GPS + IMU (EKF2) – strojenie parametrów
+- starty w zawodach dronów: 3 starty, 2. miejsce w konkurencji nawigacyjnej
+2024
+Elektryk (umowa zlecenie, weekendy) – Usługi Elektryczne „Prąd-Max”
+- instalacje elektryczne
+PROJEKTY
+Dron z nawigacją RTK
+Logger IMU na STM32
+GNSS RTK + IMU, dokładność pozycji ok. 2 cm
+zapis danych z MPU9250 na kartę SD, 500 Hz
+UMIEJĘTNOŚCI
+Fuzja sensorów GPS/IMU dobry
+(EKF)
+PX4, ArduPilot
+GNSS RTK
+C++
+Pyhton
+STM32
+ROS2/ROS 2
+bardzo dobry
+dobry
+średni
+średni
+średni
+podstawy
+Linux
+Robot Operating System
+– Mavros
+średni
+podstawy
+JĘZYKI I UPRAWNIENIA
+Języki
+Uprawnienia
+Angielski – średniozaawansowany
+Świadectwo kwalifikacyjne SEP E do 1kV
+Świadectwo kwalifikacji operatora drona UAVO (kat. A1/A3)
+INNE
+Dostępność: weekendy, ok. 8h tyg.
+Praca hybrydowa
+Brak prawa jazdy
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem
+Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).

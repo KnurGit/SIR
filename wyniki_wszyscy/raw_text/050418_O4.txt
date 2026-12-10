@@ -1,0 +1,15 @@
+Sprostowanie w sprawie GitHuba i angielskiego
+2026-10-01
+Prosiłam Pawła Górskiego o review i o link do kodu, o którym mówi, że jest publiczny. CV i konto
+nie mówią tego samego.
+GitHub ma jedno forkniecie z 2019. Własnych commitów, które dałoby się pokazać jako wkład,
+nie ma. Review w zespole odmawia, jeśli zmiana nie jest jego. Zdanie o aktywnym Open Source i
+o aktualnym koncie jest nieprawdziwe. Druga sprawa: angielski B2 z CV nie znajduje pokrycia. W
+komentarzach zostawia tylko polski, a na callu, na który kiedyś wszedł, rozmowa wróciła do
+polskiego po kilku zdaniach. Nie robię z tego zakazu pracy. Robię z tego zakaz czytania tego
+akapitu CV jako faktu.
+Jego watchdog i CAN, z tego co widzę w naszym repozytorium, są używalne. Tego nie skreślam.
+Skreślam ozdobę o społeczności i o języku. Do roli przy rejestrze można z nim rozmawiać. Do roli,
+która ma żyć na GitHubie i na angielskim callu, nie na podstawie tego opisu.
+inż. Hanna Sroka
+Inżynierka, która prosiła o review, Ferryt

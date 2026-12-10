@@ -1,0 +1,83 @@
+Mariusz B¡k
+Mariusz B¡k
+Programista system(cid:243)w robota
+Krak(cid:243)w
+Telefon: +48 501 234 876 E-mail: mariusz.bak.dev@mail.pl
+LinkedIn: linkedin.com/in/mariusz-bak-dev
+Curriculum vitae
+Pro(cid:28)l zawodowy
+Programista system(cid:243)w robotycznych z ponad dziesiƒcioletnim do–wiadczeniem w tworzeniu opro-
+gramowania dla robot(cid:243)w mobilnych i manipulator(cid:243)w. Specjalizujƒ siƒ w C++, Pythonie oraz
+systemie ROS 2 (Robot Operating System). Pracujƒ g“(cid:243)wnie z systemami Linux i komputerami
+wbudowanymi. Najlepiej odnajdujƒ siƒ w zadaniach wymagaj¡cych samodzielno–ci i praktycznego
+podej–cia do problemu. W pracy zespo“owej regularnie uczestniczƒ w spotkaniach projektowych i
+dbam o bie»¡c¡ komunikacjƒ z pozosta“ymi cz“onkami zespo“u.
+Do–wiadczenie zawodowe
+Senior Robotics Software Engineer
+RoboTech Solutions, Krak(cid:243)w
+2021 (cid:21) obecnie
+(cid:136)
+Rozw(cid:243)j oprogramowania steruj¡cego robotami mobilnymi.
+(cid:136)
+Implementacja modu“(cid:243)w w C++17 (CPP) oraz Pythonie.
+(cid:136)
+Tworzenie wƒz“(cid:243)w ROS2 / Robot Operating System i komunikacji miƒdzy nimi.
+(cid:136)
+Integracja czujnik(cid:243)w LiDAR, kamer, enkoder(cid:243)w i sterownik(cid:243)w napƒd(cid:243)w.
+(cid:136)
+Optymalizacja dzia“ania algorytm(cid:243)w na komputerach wbudowanych.
+(cid:136)
+Utrzymywanie dokumentacji technicznej i udzia“ w spotkaniach zespo“u.
+Programista C++
+Automatix Robotics, Katowice
+(cid:136)
+Tworzenie oprogramowania dla system(cid:243)w automatyki i robot(cid:243)w.
+(cid:136)
+Implementacja sterownik(cid:243)w komunikacyjnych CAN, UART oraz SPI.
+(cid:136)
+Integracja urz¡dze« z systemami Linuks.
+2017-2021
+Programista system(cid:243)w wbudowanych
+TechControl, Gliwice
+03.2014 (cid:21) 12.2016
+(cid:136)
+Programowanie mikrokontroler(cid:243)w i testowanie modu“(cid:243)w steruj¡cych.
+(cid:136)
+Przygotowywanie prostych narzƒdzi diagnostycznych w Pythoon.
+Wykszta“cenie
+Politechnika (cid:145)l¡ska
+Informatyka, specjalno–¢ systemy wbudowane
+1
+2010(cid:21)2014
+Mariusz B¡k
+Umiejƒtno–ci
+(cid:136)
+C++ / C plus plus (cid:21) zaawansowany
+(cid:136)
+Python (cid:21) dobry
+(cid:136)
+ROS 2 / RROS2 (cid:21) zaawansowany
+(cid:136)
+Linux (cid:21) zaawansowany
+(cid:136)
+Git, CMake, Docker
+(cid:136)
+OpenCV, Eigen
+(cid:136)
+CAN, UART, SPI, I2C
+(cid:136)
+Debugowanie, optymalizacja i integracja oprogramowania
+Curriculum vitae
+Wybrane projekty
+System sterowania robotem mobilnym
+Rozw(cid:243)j oprogramowania odpowiedzialnego za komunikacjƒ z czujnikami, lokalizacjƒ oraz wykony-
+wanie polece« ruchu.
+Modu“ komunikacji z manipulatorem
+Implementacja warstwy komunikacyjnej i obs“ugi polece« steruj¡cych w –rodowisku ROS 2.
+System diagnostyczny
+Narzƒdzie do zbierania informacji o stanie urz¡dze« i wykrywania b“ƒd(cid:243)w komunikacji.
+Informacje dodatkowe
+Jƒzyk angielski (cid:21) B2. Prawo jazdy kategorii B. Preferowana forma pracy: zdalna lub hybrydowa.
+Telefon kontaktowy (dane z wcze–niejszego pro(cid:28)lu): 501-234-867.
+Wyra»am zgodƒ na przetwarzanie moich danych osobowych na potrzeby procesu rekrutacji.
+2

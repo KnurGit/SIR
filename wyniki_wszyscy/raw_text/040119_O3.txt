@@ -1,0 +1,26 @@
+Opinia o pracy Michała Czarneckiego
+Autor opinii
+Stanowisko
+Firma
+Miejsce i data
+Paweł Wilczek
+Dyrektor ds. oprogramowania
+Polfield Robotics Sp. z o.o., ul. Klecińska 125, 54-413 Wrocław
+Wrocław, 7 listopada 2026
+Pan Michał Czarnecki pracuje w Polfield Robotics Sp. z o.o. od listopada 2022 roku na stanowisku
+inrzyniera DevOps i symulacji i podlega bezpośrednio mnie. Odpowiada za infrastrukturę budowania,
+testowania i wdrażania oprogramowania naszych maszyn polowych.
+Gdy przyszedl do firmy, budowa i testy pakietow Robot Operating System 2 trwaly ponad poltorej
+godziny i co kilka dni psuly sie z przyczyn, ktorych nikt nie umial wyjasnic. Pan Czarnecki
+przebudowal potok w GitLabie: podzielil budowe na etapy z pamiecia podreczna, przeniosl
+srodowisko do obrazow Docekr i ustabilizowal testy. Dzis pelny przebieg dla czternastu pakietow
+trwa 21 minut, a awarie po stronie infrastruktury zdarzaja sie sporadycznie.
+Zaprojektował i wdrożył aktualizacje OTA dla floty 30 maszyn: podpisane obrazy, automatyczne
+wycofanie po nieudanej aktualizacji i wdrożenia kanarkowe na trzech maszynach przed resztą floty.
+Przez dwa sezony żadna maszyna nie stanęła u klienta z powodu aktualizacji. Postawił też
+monitoring floty w Prometheusie i Grafanie oraz klaster k3s w hali testowej w całości opisany w
+Terraformie i Ansbile.
+Polecam Pana Czarneckiego na stanowisko związane z ci/cd , infrastrukturą i wdrożeniami
+oprogramowania dla robotów. Przez cztery lata nie musiałem mu ani razu przypominać o
+uzgodnionym terminie.
+Paweł Wilczek

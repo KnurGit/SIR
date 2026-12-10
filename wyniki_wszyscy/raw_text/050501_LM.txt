@@ -1,0 +1,37 @@
+Jakub Wiśniewski
+Wrocław · tel. 601-234-517 · jakub.wisniewski.dev@gmail.com
+Wrocław, 9 listopada 2026 r.
+Dotyczy: aplikacji na stanowisko Inżyniera ROS 2 / Software w zespole projektowym robota
+mobilnego
+Szanowni Państwo,
+z dużym zainteresowaniem przeczytałem ogłoszenie dotyczące budowy zespołu, który ma
+zaprojektować i zbudować autonomicznego robota mobilnego. Od ponad pięciu lat zajmuję się
+dokładnie tym, czego szukacie – projektowaniem architektury oprogramowania robotów w
+oparciu o ROS2, integracją sterowników czujników oraz diagnostyką systemów pracujących 24
+godziny na dobę w środowisku magazynowym.
+W firmie NaviBots odpowiadam za oprogramowanie robota AMR NB-300. Zaprojektowałem
+podział systemu na około czterdzieści węzłów, dobrałem profile QoS dla komunikacji DDS i
+wprowadziłem mechanizm diagnostyki, dzięki któremu czas wykrycia awarii czujnika skrócił się z
+kilku godzin do kilku sekund. Na co dzień piszę w C plus plus (standard 17, miejscami 20) oraz w
+Pythonie, a środowisko uruchomieniowe przygotowuję w kontenerach Docker. Pracuję na
+Linuksie od czasów studiów i dobrze czuję się w debugowaniu problemów na styku sprzętu i
+oprogramowania – od zgubionych ramek z LiDAR-u po problemy z synchronizacją czasu.
+Moja rola w obecnym zespole to również koordynacja pracy innych programistów: prowadzę
+code review, ustalam standardy kodu i pomagam młodszym kolegom wejść w świat Robot
+Operating System. Uważam, że dobre oprogramowanie robota to nie tylko wydajne algorytmy, ale
+przede wszystkim czytelna architektura, testy i dokumentacja, które pozwalają pracować nad nim
+całemu zespołowi – mechanikom, elektronikom i osobom od sterowania.
+Państwa projekt przyciąga mnie tym, że obejmuje cały cykl życia robota: od koncepcji podwozia
+przez elektronikę po testy terenowe. W dotychczasowej pracy robot był już zbudowany, a ja
+„tylko” rozwijałem jego oprogramowanie. Chciałbym mieć wpływ na decyzje architektoniczne od
+samego początku, np. na wybór komputera pokładowego, magistrali komunikacyjnych i sposobu
+integracji z mikrokontrolerami (micro-ROS). Mam też doświadczenie z kołem naukowym, gdzie
+budowaliśmy robota „Dziobak” od zera, więc wiem, jak wygląda praca z prototypem, który
+jeszcze nie do końca działa.
+Jestem dostępny od stycznia 2027 roku, preferuję tryb hybrydowy z obecnością w laboratorium
+3 dni w tygodniu, mogę również brać udział w wyjazdach na testy terenowe (do tygodnia).
+Posiadam prawo jazdy kategorii B.
+Będę wdzięczny za możliwość rozmowy, podczas której chętnie opowiem więcej o moich
+projektach oraz pokażę kod z repozytorium ros2_lidar_health.
+Z wyrazami szacunku
+Jakub Wiśniewski

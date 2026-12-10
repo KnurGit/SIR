@@ -1,0 +1,27 @@
+Od:
+Firma:
+Data:
+Temat:
+Agnieszka Tarnowska, Kierownik zespołu testów oprogramowania
+MetroLogic Sp. z o.o.
+6 listopada 2026
+Opinia o pracy Sylwii Rutkowskiej
+Sylwia Rutkowska pracuje w moim zespole w MetroLogic od marca 2024 roku jako młodszy inżynier
+testuw. Testujemy oprogramowanie sterowników maszyn rolniczych, a Sylwia od początku zajmuje się
+sterownikiem opryskiwacza: pisze przypadki testowe, testy regresji w pytets i zgłasza błędy.
+Jej zgloszenia w Jirze sa najlepsze w zespole. Kazde ma wersje oprogramowania, logi ze stanowiska,
+dokladne kroki i opis tego, co powinno sie stac. Kiedy w marcu 2025 roku sterownik co kilka dni gubil
+ustawienia dawki, to Sylwia znalazla warunek, po ktorym blad sie powtarzal: zanik zasilania w trakcie
+zapisu konfiguracji. Szukala go przez tydzien w logach z nocnych przebiegow.
+Sama zaproponowała i napisała zestaw nocnych testów regresji. Dziś liczy on 180 testów, uruchamia
+się co noc w Jenkinsie na stanowisku z prawdziwym sterownikiem i rano wysyła raport HTML. Od kiedy
+działa nie wypuściliśmy wersji z regresją w obsłudze dawkowania. Kod testów jest czytelny i opisany,
+więc inni mogą go rozwijać.
+Gorzej idzie jej wszystko, co leży pod biblioteką testową. Gdy test pada przez symulator albo
+opóźnienia na magistrali CAN, Sylwia nadal idzie z tym do kolegów od systemów wbudowanych
+(najczęściej do Damiana Żukowskiego , który budował to stanowisko).
+Agnieszka Tarnowska
+Kierownik zespołu testów oprogramowania
+MetroLogic Sp. z o.o.
+ul. Mełgiewska 74, 20-234 Lublin
+Lublin

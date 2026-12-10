@@ -1,0 +1,36 @@
+AS
+KONTAKT
+agnieszka.szymanska@example.com
+500 202 118
+Rzeszów
+UMIEJĘTNOŚCI
+Testy HIL – dobry
+LabVIEW, Pyton
+Jirra, Confluence
+CAN, UART, SPI
+ROS 2 – podstawowy
+DODATKOWO
+Angielski: C1
+Prawo jazdy kat. B
+Agnieszka Szymańska
+Inżynier Integracji i Testów Poligonowych
+Inżynier testów systemów wbudowanych i pojazdów. Prowadziłam testy HIL i testy
+terenowe prototypów platform bezzałogowych.
+DOŚWIADCZENIE
+2020 – 2023
+Inżynier testów HIL, Aero Systems Rzeszów
+Automatyzacja testów w LabVIEW
+Raporty w Jira i Confluence
+2023 – obecnie
+Inżynier integracji, Terrain Robotics
+Testy poligonowe platformy 6x6
+Kalibracja czujników i strojenie regulatorów
+Koordynacja zespołu 4 techników
+WYKSZTAŁCENIE
+2015–2020
+Politechnika Rzeszowska, Mechatronika, mgr inż.
+PROJEKTY
+Platforma 6x6
+Przygotowanie 30 scenariuszy testowych, 12 wyjazdów.
+Automatyzacja testów HIL
+Redukcja czasu testów o 40%.

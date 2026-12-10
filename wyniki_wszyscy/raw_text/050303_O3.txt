@@ -1,0 +1,34 @@
+Od:
+Do:
+Temat:
+Data:
+mgr inż. Wojciech Rutkowski <w.rutkowski@firma-robotyka.pl>
+rekrutacja-amr@projekt.edu.pl
+Opinia o kandydacie: Marcin Zalewski
+8.10.2026
+Dzień dobry,
+Opinia dotyczy osoby: Marcin Zalewski który w okresie od 2025-04 do lutego 2026 r. pracował w Studenckim
+Kole Naukowym Robotyki na Akademii Górniczo-Hutniczej. Moja rola w tamtym czasie: kolega z sąsiedniego
+zespołu. Mam wyrobione zdanie o pracy tej osoby, choć nie wszystkie obszary obserwowałem w równym
+stopniu, dla tego proszę traktować ją jako opinię cząstkową.
+Zadania powierzone jemu w projekcie „Most ROS 2 – PLC” (integracja robota ze sterownikiem PLC przez OPC
+UA wraz z diagnostyka polaczenia) byly wykonywane na poziomie zgodnym z oczekiwaniami. Nie byly to
+jednak zadania wymagajace rozwiazan wykraczajacych poza przyjete standardy, wiec trudno mi ocenic, jak on
+poradzilby sobie z problemem nietypowym.
+W dokumentach aplikacyjnych Marcin wskazuje, że kierował projektem „Węzły sterujące platformą AMR”. W
+mojej ocenie była to rola wykonawcy wybranych zadań, a decyzje organizacyjne podejmował kierownik
+projektu. Mogło tu dojść do nieporozumienia w nazewnictwie ról, ale chciałem to wyraźnie zaznaczyć.
+Do mocnych stron zaliczyłbym to, że Marcin z własnej inicjatywy prowadzi krótkie szkolenia dla zespołu. Z
+drugiej strony w sytuacjach awaryjnych działa chaotycznie i zmienia wiele rzeczy naraz. Przy realizacji zadań
+Marcin trzymał się ustalonego harmonogramu, ale rzadko wychodził z własnymi pomysłami ponad to, co
+zapisano w specyfikacji.
+Łączny staż zawodowy tej osoby oceniam na 4 lata, choć w dokumentach może to wyglądać nieco inaczej.
+Wydaje mi się też, że Marcin sprawdza się lepiej w obszarze: Inżynier percepcji i Simultaneous Localization and
+Mapping niż w roli: Inżynier ROS 2 i oprogramowania, co warto wziąć pod uwagę.
+Nie mam podstaw, by jednoznacznie polecic lub odradzic te osobe. Wiele zalezy od zespolu i zakresu
+obowiazkow: przy jasno okreslonych zadaniach Marcin sprawdzi sie dobrze, przy wiekszej autonomii
+potrzebny bedzie nadzor. Opinie wystawiam 8.10.2026 na prosbe zainteresowanego. Kontakt: 663 26 62 13
+Pozdrawiam,
+mgr inż. Wojciech Rutkowski
+kolega z sąsiedniego zespołu
+tel. 663 26 62 13

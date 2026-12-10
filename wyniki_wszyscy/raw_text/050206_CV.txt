@@ -1,0 +1,40 @@
+Jakub Mazur
+jakub.mazur99@example.pl
+790-233-616
+Rzeszów
+Młodszy programista systemów wbudowanych. Piszę firmware na mikrokontrolery STM32 z FreeRTOS i
+komunikacją CAN. Chcę rozwijać się w kierunku automotive.
+Zatrudnienie
+Junior Embedded Developer, Podkarpackie Systemy Wbudowane sp. z o.o., Rzeszów
+– pisanie firmware'u dla sterowników STM32 z FreeRTOS
+– implementowanie sterowników peryferiów (SPI, I2C, CAN)
+– przygotowywanie testów jednostkowych w Unity i Ceedling
+– uczestniczenie w uruchamianiu prototypów płytek
+Stażysta – dział prototypów, MicroTech Lab sp. z o.o., Rzeszów
+– testowanie płytek prototypowych
+– lutowanie elementów SMD i wykonywanie pomiarów oscyloskopem
+03.2024 – obecnie
+07.2023 – 09.2023
+Edukacja
+Politechnika Rzeszowska, Wydział Elektrotechniki i Informatyki — Elektronika i
+telekomunikacja (studia II stopnia, niestacjonarne) (w trakcie)
+marzec 2024 – w trakcie
+Politechnika Rzeszowska, Wydział Elektrotechniki i Informatyki — Elektronika i październik 2020 – luty 2024
+telekomunikacja (inż.)
+Praca dyplomowa: Sterownik silnika BLDC z komunikacją CAN na mikrokontrolerze STM32
+Projekty i osiągnięcia
+1. Sterownik BLDC (praca inżynierska) – sterowanie FOC na STM32G4, komunikacja CAN 500 kbit/s
+2. SKN AutoMate – elektronika łazika: BMS i dystrybucja zasilania
+3. Logger CAN – ESP32 z zapisem ramek na kartę SD (projekt własny)
+Umiejętności
+Programowanie: C (ekspert); C++ (ekspert); Python (skrypty)
+Embedded: STM32 (HAL, LL); FreeRTOS; CAN, SPI, I2C, UART
+Elektronika: KiCad; Altum Designer (podstawy); oscyloskop, analizator stanów logicznych
+Języki
+angielski – B2
+Certyfikaty, uprawnienia
+Kurs Embedded Rust (online, 2024); Prawo jazdy kat. B; SEP – w trakcie przygotowań do egzaminu
+Zainteresowania
+elektronika retro, gry komputerowe
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem
+Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).

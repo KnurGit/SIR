@@ -1,0 +1,16 @@
+Opinia o członku koła
+Rzeszów, 27.10.2026
+Pan Szymon Baran działa w kole naukowym bezzałogowych statków powietrznych od
+2023 roku. Odpowiada przede wszystkim za konfigurację autopilotów i nawigację
+naszych dronów. Wykazuje się bardzo dobrą znajomością oprogramowania PX4 i
+ArduPilot oraz zagadnień związanych z nawigacją satelitarną RTK.
+Pan Szymon jest osobą życzliwą i chętną do pomocy. Pomimo studiów w trybie
+niestacjonarnym i pracy zawodowej regularnie pojawia się na spotkaniach
+weekendowych koła i bierze udział w lotach testowych. Dobrze komunikuje się z
+członkami zespołu i chętnie dzieli się swoją wiedzą z młodszymi kolegami.
+Zbudowany przez niego dron z nawigacją RTK jest wykorzystywany w kole do testów
+precyzyjnego lądowania. Uważam, że Pan Szymon może wnieść cenną wiedzę o
+nawigacji GNSS i fuzji danych do zespołu zajmującego się lokalizacją pojazdu
+autonomicznego. Polecam go jako zaangażowanego członka zespołu.
+mgr inż. Paweł Dybka
+opiekun Koła Naukowego BSP „Jastrząb”

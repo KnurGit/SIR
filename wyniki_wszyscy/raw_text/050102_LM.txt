@@ -1,0 +1,42 @@
+Miejscowość: Kraków, Polska | Data złożenia: maj
+LIST MOTYWACYJNY – ŁUKASZ NOWAKOWSKI (050102)
+Zwracam się z uprzejmą prośbą o rozpatrzenie mojej aplikacji na stanowisko Gameplay
+Programmer (GP) w Państwa zespole projektowym realizującym nowe produkcje z segmentu
+gier wideo. Nazywam się Łukasz Nowakowski, mam 27 lat i na co dzień mieszkam w
+lokalizacji Kraków, Polska (kontakt telefoniczny: 502 998 112 lub alternatywnie
+(+48)502-998-112, e-mail: lukasz.nowakowski.gp@outlook.com). Jako specjalista
+posiadający 3.5 lat udokumentowanego doświadczenia komercyjnego w branży GameDev
+(aktualny status zawodowy: Freelancer), z ogromnym entuzjazmem śledzę rozwój Państwa
+studia i chciałbym wnieść do zespołu zarówno moje twarde kompetencje
+inżynieryjno-projektowe, jak i praktyczną wiedzę zdobytą przy tworzeniu 2 tytułów
+komercyjnych oraz 8 mniejszych projektów niezależnych i game jamowych.
+Moje wykształcenie (Inżynier, kierunek: Informatyka i Ekonometria, uczelnia
+profilowana pod GameDev: Tak) pozwoliło mi zbudować solidny fundament teoretyczny, w
+tym znajomość matematyki 3D na poziomie 4/5 oraz fizyki symulacyjnej na poziomie 4/5.
+W codziennej pracy moim głównym środowiskiem jest Unity (w dokumentacji projektowej
+często określany przeze mnie zamiennie jako Untiy 3D, silnik Unity, Unity Engine 2022
+LTS). Biegle wykorzystuję technologie takie jak C-sharp, CPP, HLSL / ShaderGraph oraz
+narzędzia wspierające (Blender). Szczególną wagę przywiązuję do architektury systemów
+(ocena własna 4/5), optymalizacji wydajności (4/5), kontroli wersji Git/Perforcee
+(4/5) oraz procesów CI/CD (3/5). Ponadto w swoim CV szczegółowo opisuję mój kluczowy
+atut: Zaawansowane programowanie niskopoziomowych shaderów HLSL (5/5) oraz pełna
+automatyzacja CI/CD w Jenkinsie.
+Moj dominujacy gatunek gier to Platformowka, a najwiekszy zespol, w ktorym mialem
+okazje pracowac, liczyl 18 osob (srednia ocen naszych gier na portalu Metacritic
+wyniosla 7.8/10). W pracy zespolowej preferuje styl komunikacji okreslany jako
+analityczny, a moje podejscie do krytyki i feedbacku jest zawsze konstruktywne.
+Najlepiej odnajduje sie w strukturze typu Sredni AA. Pod wzgledem psychometrycznym
+moja otwartosc na nowe doswiadczenia oceniam na 4/5, sumiennosc procesowa na 4/5,
+ugodowosc na 4/5, natomiast tolerancje na stres i presje czasu na 3/5.
+Odnosząc się do kwestii organizacyjnych, higieny pracy oraz warunków zatrudnienia:
+interesuje mnie współpraca w oparciu o formę B2B w trybie zdalnie (moja strefa
+czasowa to CET, gotowość do relokacji: Nie). Moje oczekiwania finansowe kształtują
+się na poziomie 13000.00 PLN netto miesięcznie, okres wypowiedzenia wynosi 0 mies., a
+deklarowana dostępność projektowa to minimum 12 miesięcy. Moja akceptacja nadgodzin
+(tzw. crunchu) w okresach przedpremierowych wynosi 3/5. Informuję również o moich
+uwarunkowaniach ergonomicznych i zdrowotnych: wada wzroku – Brak, dolegliwości
+kręgosłupa – 2/5, ryzyko cieśni nadgarstka – 2/5, fobie specyficzne – Wysokości,
+wymagania stanowiskowe: Biurko regulowane elektrycznie (stand-up desk). Jestem
+przekonany, że moje zaangażowanie pozwoli na terminowe dowiezienie najwyższej jakości
+gry. Z poważaniem, Łukasz Nowakowski.
+Sygnatura pliku: 050102_LM.pdf | Szablon graficzny: Cyber Terminal Mono | Liczba znaków: 3084

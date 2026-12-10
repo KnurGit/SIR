@@ -1,0 +1,21 @@
+CloudRobotics sp. z o.o.
+Dział Kadr i Płac
+Lublin, 2026-09-25
+OPINIA O PRACOWNIKU
+CloudRobotics sp. z o.o. potwierdza, że Bartosz Michalski jest zatrudniony w naszej firmie w okresie od
+01/2021 do chwili obecnej na stanowisku: ROS Developer, na podstawie umowy o pracę w pełnym
+wymiarze czasu pracy.
+Do zakresu obowiązków pracownika należy w szczególności:
+– tworzenie węzłów ROS 2 w C++ i Pythonie dla robotów sprzątających;
+– przygotowywanie symulacji w Gazebo;
+– utrzymywanie potoków CI/CD z testami w kontenerach;
+– integrowanie czujników ultradźwiękowych i kamer głębi.
+W okresie zatrudnienia Pan Bartosz uczestniczył w obowiązkowych szkoleniach z zakresu
+bezpieczeństwa i higieny pracy oraz ochrony informacji. Przełożeni nie zgłaszali zastrzeżeń do
+przestrzegania regulaminu pracy, a wnioski urlopowe składane były zgodnie z obowiązującymi
+procedurami.
+Opinię wydano na prośbę pracownika w celu przedłożenia jej w procesie rekrutacyjnym. Opinia nie
+stanowi świadectwa pracy i obejmuje wyłącznie informacje o przebiegu zatrudnienia oraz zakresie
+obowiązków.
+Agata Sowa
+Specjalistka ds. kadr

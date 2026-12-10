@@ -1,0 +1,16 @@
+Paulina Stec
+HR Specialist
+Software House IT-Rzeszów sp. z o.o.
+30-10-2026
+POTWIERDZENIE ODBYCIA STAŻU
+Potwierdzamy, że Pani Oliwia Kaczmarek odbyła w naszej firmie płatny staż w dziale AI w okresie
+od 1 lipca 2024 r. do 30 września 2024 r. w wymiarze pełnego etatu.
+W ramach stażu pani Oliwia uczestniczyła w projekcie systemu wizyjnego do wykrywania braku
+kasków ochronnych na placach budowy. Jej zadania obejmowały przygotowanie i etykietowanie
+zbioru zdjęć, trenowanie modelu YOLOv8 według przygotowanej przez zespół konfiguracji oraz
+przygotowanie raportu z wynikami. Opiekun stażu ocenił jej pracę jako dobrą i podkreślił
+staranność przy przygotowaniu danych.
+Po zakończeniu stażu nie zaproponowano umowy o pracę ze względu na zakończenie projektu.
+Firma nie wystawia rekomendacji dotyczących kompetencji technicznych stażystów poza
+informacjami zawartymi powyżej. Dokument wydano na prośbę zainteresowanej.
+Paulina Stec

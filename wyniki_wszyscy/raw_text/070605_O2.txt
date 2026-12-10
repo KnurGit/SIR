@@ -1,0 +1,16 @@
+Opinia O2 — Peer Harsh Tech
+Kandydat: Katarzyna lewandowska | Stanowisko: Inżynier AI i Computer Vision
+Ocena ogólna:
+Opinia krytyczna — współpracownik (obszar techniczny).
+Z mojej perspektywy Kandydatka Katarzyna lewandowska wyraźnie przecenia swoje umiejętności w
+OpenCV.
+Zakres uczeniem modeli, przetwarzaniem obrazów i analizą danych sensorycznych wymagał stałego
+wsparcia ze strony innych osób — łącznie z wyjaśnianiem rzeczy elementarnych.
+Obecna forma profilu nie odpowiada rzeczywistym umiejętnościom — rekomenduję weryfikację na
+rozmowie technicznej.
+Profil w CV nie odpowiada rzeczywistym umiejętnościom praktycznym.
+Wskazana jest weryfikacja podstawowych zagadnień na rozmowie technicznej.
+Zauważalne były trudności w interpretacji dokumentacji technicznej.
+Wiele rozwiązań wymagało korekty przez inne osoby z zespołu.
+Kandydatura wymaga poważnego zastanowienia przed ewentualnym zatrudnieniem.
+Obecnie nie polecam do zadań wymagających pełnej samodzielności technicznej.

@@ -1,0 +1,35 @@
+Od:
+Tomasz Błaszczyk <tomasz.blaszczyk@example.com>
+Do:
+Zespół projektowy robota mobilnego, Grupa 05 / Zespół 05
+Data:
+Rzeszów, 11.11.2026
+Temat: Kandydatura – konstruktor mechanik
+Szanowni Państwo,
+piszę w odpowiedzi na ogłoszenie o naborze do zespołu, który projektuje i buduje
+autonomicznego robota mobilnego. Aplikuję na stanowisko konstruktora mechanika, ponieważ
+konstrukcja podwozi, mocowań i obudów to obszar, w którym czuję się najpewniej i w którym
+mam już konkretne osiągnięcia.
+Moja droga zawodowa zaczęła się w technikum mechanicznym, gdzie nauczyłem się pracy na
+obrabiarkach i czytania rysunków technicznych. Potem skończyłem mechatronikę na Politechnice
+Rzeszowskiej, a w kole naukowym zaprojektowałem zawieszenie łazika w układzie rocker-bogie.
+Obecnie w firmie MechaForm projektuję ramy aluminiowe i podwozia robotów mobilnych, głównie
+w SolidWorks, który jest moim podstawowym narzędziem od około czterech lat. Zdobyłem też
+certyfikat CSWP, co dla mnie jest potwierdzeniem, że potrafię tworzyć złożone modele i złożenia
+zgodnie z dobrymi praktykami.
+Uważam, że dobry konstruktor musi rozumieć obróbkę, dlatego sam często pracuję w warsztacie.
+Drukuję prototypy na drukarce 3D, sprawdzam pasowania, a po złożeniu wprowadzam poprawki
+do dokumentacji. Dzięki temu rysunki, które oddaję do produkcji, rzadko wracają z pytaniami.
+Przy projektowaniu zwracam uwagę na masę, sztywność i serwisowalność, bo robot terenowy ma
+być nie tylko wytrzymały ale także łatwy w naprawie na miejscu testów.
+W zespole chciałbym przejąć odpowiedzialność za mechanikę robota od pierwszej koncepcji aż
+do wykonania prototypu: dobór napędów i kół, projekt ramy, mocowania czujników i baterii oraz
+dokumentację. Chętnie będę współpracował z elektronikami i programistami, żeby interfejsy
+mechaniczne, takie jak otwory montażowe, kable czy chłodzenie, były uzgodnione na początku, a
+nie na końcu projektu. Jestem dokładny cierpliwy i nie boje sie brudnej roboty w warsztacie.
+Wiem, że dobra współpraca wymaga rozmowy i otwartości na uwagi, dlatego chętnie konsultuję
+rozwiązania z innymi, zanim trafią do produkcji.
+Dziękuję za rozważenie mojej kandydatury. Jestem do dyspozycji pod numerem 503 000 103 oraz
+mailowo: tomasz.blaszczyk@example.com.
+Z poważaniem
+Tomasz Błaszczyk

@@ -1,0 +1,32 @@
+Bartosz Wójcik
+Łódź · bartosz.wojcik@example.pl
+LIST MOTYWACYJNY
+Łódź, 30 października 2026 r.
+Szanowni Państwo,
+z zainteresowaniem zapoznałem się z ofertą pracy na stanowisku inżyniera ds.
+oprogramowania i walidacji robotów mobilnych w zespole AURA. Po latach spędzonych przy
+robotach przemysłowych chciałbym w pełni poświęcić się robotyce mobilnej, która – jestem
+o tym przekonany – zdominuje logistykę w najbliższej dekadzie.
+Od 2012 roku pracuję w firmie Polrobotec, gdzie kieruję działem wdrożeń. W tym czasie mój
+zespół uruchomił ponad 40 cel zrobotyzowanych w Polsce i za granicą, głównie w branży
+motoryzacyjnej i AGD. Odpowiadam za cały cykl: od koncepcji layoutu, przez symulację
+offline, programowanie robotów, aż po odbiory FAT i SAT u klienta. To właśnie przy
+odbiorach nauczyłem się, że walidacja to nie formalność, lecz najważniejszy etap projektu –
+klient płaci za to, że system działa w każdych warunkach, a nie tylko na pokazie.
+Od kilku lat realizujemy także projekty integracji robotów AMR z liniami produkcyjnymi.
+Programuję w środowisku Robot Operating System, piszę aplikacje operatorskie w CSharp i
+przygotowuję scenariusze testów odbiorczych dla flot robotów mobilnych. Ta część pracy
+daje mi najwięcej satysfakcji i chciałbym ją rozwijać.
+Jako kierownik jestem cierpliwy i wyważony. Stawiam na jasną komunikację, delegowanie
+odpowiedzialności i rozwój ludzi. Dobrze radzę sobie z presją czasu – wdrożenia z natury
+odbywają się pod presją klienta. Mam też doświadczenie w prowadzeniu prezentacji dla
+zarządów i szkoleń dla operatorów.
+Mam świadomość, że przejście z roli kierownika do roli inżyniera w zespole projektowym to
+duża zmiana. Podejmuję ją świadomie – chcę znów pracować bliżej techniki, a
+doświadczenie w zarządzaniu projektami i kontakcie z klientem wykorzystać do tego, by
+walidacja w zespole AURA uwzględniała realne warunki eksploatacji robotów.
+Szukam pracy stacjonarnej w pełnym wymiarze godzin, nie mam problemu z wyjazdami
+służbowymi. Moje oczekiwania finansowe wynoszą 21 000 zł brutto. Będę wdzięczny za
+zaproszenie na rozmowę.
+Z poważaniem
+Bartosz Wójcik

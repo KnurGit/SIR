@@ -1,0 +1,49 @@
+Curriculum Vitae
+format zgodny z Europass
+ORCID: 0000-0002-0000-0005
+Google Scholar: T. Kowalczyk
+INFORMACJE OSOBISTE
+Imię / Nazwisko dr inż. Tomasz Kowalczyk
+Adres ul. Bronowicka 51/14, 30-084 Kraków, Polska
+Telefon (+48) 694 117 302
+E-mail t.kowalczyk@student.agh.edu.pl / tkowalczyk.control@gmail.com
+Obywatelstwo / data ur. polskie / 11.11.1997
+PREFEROWANE INŻYNIER STEROWANIA (CONTROL ENGINEER)
+STANOWISKO
+DOŚWIADCZENIE
+ZAWODOWE
+X.2023 → obecnie Asystent badawczy / doktorant, Katedra Automatyki i Robotyki, AGH Kraków
+Projekt NCN „Predykcyjne sterowanie robotami mobilnymi w terenie
+nieustrukturyzowanym”: modele dynamiki robota kołowego, regulatory MPC i LQR,
+estymacja stanu (EKF / Extended Kalman Filter), walidacja na platformie Husky (4 lata
+praktyki z robotami mobilnymi). Prowadzenie zajęć laboratoryjnych z Teorii Sterowania
+(60 h/rok).
+2022-03-01 – 2023-09-30 Inżynier ds. algorytmów sterowania (umowa zlecenie), DriveTech Solutions, Kraków
+Strojenie regulatorów PDI dla napędów, modele w MATALB/Simulnik, generacja kodu.
+lato 2021 Staż, Instytut Lotnictwa – symulacje dynamiki drona (Simulink).
+WYKSZTAŁCENIE
+2023 – (2027) Szkoła Doktorska AGH, dyscyplina: automatyka, elektronika, elektrotechnika i
+technologie kosmiczne
+2021 – 2023 mgr inż. Automatyka i Robotyka, AGH, spec. Robotyka – ocena bardzo dobra
+2017/2018 – 2020/2021 inż. Automatyka i Robotyka, AGH
+UMIEJĘTNOŚCI
+TECHNICZNE
+Sterowanie regulator PID / sterownik PID, LQR, sterowanie predykcyjne (MPC, NMPC), sterowanie
+ślizgowe, analiza stabilności (Lapunow, Nyquist), identyfikacja systemów
+Estymacja filtr Kalmana, EKF, UKF, fuzja IMU + odometria
+Narzędzia MATLAB/Simulink – ekspert; Julia (ModelingToolkit, JuMP) – bardzo dobry; Pyton
+(NumPy, CasADi, acados) – dobry; CXX / C plus plus – bardzo dobry; Modelica – dobry;
+R.O.S. – podstawowy; LaTeX
+Sprzęt Clearpath Husky, TurtleBot3, dSPACE MicroAutoBox (podstawy)
+PUBLIKACJE (WYBRANE)
+1. Kowalczyk T., Nowicki R., „NMPC for skid-steer mobile robots on deformable terrain”,
+Archives of Control Sciences, 2025.
+2. Kowalczyk T., „Tuning of LQR controllers using Bayesian optimization”, KKA 2024,
+Kraków.
+3. Kowalczyk T., Malec P., „Extended Kalman filter for wheel slip estimation”, MMAR 2025.
+JĘZYKI
+polski – ojczysty; angielski – C1 (IELTS 7.5, 2022); hiszpański – A2
+INNE
+prawo jazdy kat. B (brak samochodu); dostępność: ok. 20 h/tydzień do zakończenia
+doktoratu, od 2027 pełny etat; preferowana praca hybrydowa / zdalna
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu rekrutacji (RODO).

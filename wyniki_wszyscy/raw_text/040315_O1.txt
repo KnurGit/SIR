@@ -1,0 +1,18 @@
+Od: ppłk rez. inż. Stanisław Gierula
+Do: rekrutacja@roverdynamics.pl
+Data: 30.10.2026
+Temat: Re: prośba o opinię – Lukasz Mazur
+Pan Łukasz Mazur jest zatrudniony w Dziale Badań DefTech Vehicles od marca 2022 roku na stanowisku
+inżyniera testów i walidacji. Od samego początku wyróżnia się zaangażowaniem i bardzo dobrym
+przygotowaniem do pracy w warunkach poligonowych.
+Pan Łukasz uczestniczył w kluczowej kampanii walidacyjnej sterownika napędu naszego pojazdu 4x4, spędzając
+na poligonie kilkaset godzin w zróżnicowanych warunkach atmosferycznych. Zawsze był gotowy do wyjazdu,
+nawet w krótkim terminie, a w sytuacjach awaryjnych zachowywał spokój i działał metodycznie. Jego
+automatyzacja testów symulacyjnych pozwoliła znacząco skrócić czas testów regresyjnych przed każdym
+wydaniem oprogramowania.
+Pan Łukasz jest osobą koleżeńską, odporną na stres i bardzo dyspozycyjną. Posiada uprawnienia do kierowania
+pojazdami ciężarowymi, co jest dla nas dużym ułatwieniem logistycznym. Polecam go na stanowisko inżyniera
+testów i integracji.
+--
+ppłk rez. inż. Stanisław Gierula
+Kierownik Działu Badań, DefTech Vehicles sp. z o.o.

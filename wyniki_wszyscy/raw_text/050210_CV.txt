@@ -1,0 +1,62 @@
+Curriculum Vitae
+INFORMACJE
+OSOBISTE
+Imię i nazwisko Marcin Jankowski
+Miejsce zamieszkania Poznań
+Telefon 609-375-128
+E-mail marcin.jankowski.perception@example.com
+Profil Inżynier percepcji z 10-letnim doświadczeniem w przetwarzaniu chmur punktów i fuzji
+czujników. Do 2024 roku prowadziłem zespół percepcji 3D w AutoVision Systems.
+DOŚWIADCZENIE
+ZAWODOWE
+6/24 – teraz Konsultant percepcji (B2B)
+Działalność gospodarcza – konsulting percepcji, Poznań
+▪ doradzanie startupom w zakresie doboru czujników
+▪ przygotowywanie prototypów detekcji 3D
+2/19 – 5/24 Senior Perception Engineer / Team Lead
+AutoVision Systems S.A., Poznań
+▪ rozwijanie algorytmów detekcji obiektów 3D na chmurach punktów
+▪ optymalizowanie przetwarzania w CUDA
+▪ prowadzenie zespołu trzech inżynierów percepcji
+▪ integrowanie fuzji kamera–LiDAR–radar
+7/16 – 1/19 Programista C++
+PointCloud Labs sp. z o.o., Poznań
+▪ implementowanie filtrów i rejestracji chmur punktów w PCL
+▪ przygotowywanie narzędzi do kalibracji czujników
+WYKSZTAŁCENIE I
+SZKOLENIA
+03/2015 – 06/2016 Informatyka (mgr inż.)
+Politechnika Poznańska, Wydział Informatyki i Telekomunikacji
+Praca dyplomowa: Segmentacja chmur punktów LiDAR w czasie rzeczywistym na GPU
+10/2011 – 02/2015 Informatyka (inż.)
+Politechnika Poznańska, Wydział Informatyki i Telekomunikacji
+UMIEJĘTNOŚCI
+OSOBISTE
+Języki obce
+Język
+angielski
+niemiecki
+Rozumienie
+C1
+B1
+Mówienie
+C1
+B1
+Pisanie
+C1
+B1
+Percepcja detekcja 3D (PointPillars, CenterPoint), fuzja sensorów, PCL, Open3D, śledzenie
+obiektów (EKF, UKF)
+Programowanie C++ (C++17), CUDA (ekspert), Python, PyTorch
+Narzędzia ROS 2, TensorRT, Dokcer
+PROJEKTY
+Detekcja 3D dla autonomicznej PointPillars, 25 Hz na Jetson AGX
+ciężarówki
+Kalibracja kamera–LiDAR narzędzie open source, ok. 300 gwiazdek na GitHubie
+Fuzja z radarem śledzenie obiektów filtrem Kalmana
+DODATKOWE
+INFORMACJE
+Certyfikaty, uprawnienia ▪ Prawo jazdy kat. B
+Zainteresowania szachy, rower górski
+Wyrażam zgodę na przetwarzanie danych osobowych zawartych w niniejszym dokumencie do realizacji procesu rekrutacji zgodnie z Rozporządzeniem (UE)
+2016/679 z 27.04.2016 r.

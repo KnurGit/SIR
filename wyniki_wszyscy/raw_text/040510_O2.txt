@@ -1,0 +1,21 @@
+opinia Zosia M.
+Od:
+Do:
+Data:
+Temat:
+Bartłomiej Fus (lider działu Control, „Lublin Autonomous”)
+rekrutacja-zespol@example.com
+2026-10-28 20:47
+opinia Zosia M.
+Dzień dobry,
+proszono mnie o opinię o Zosi. CI w CARLA zrobiła świetnie, ale mam poważne zastrzeżenia co do modelu
+bolidu w Gazebo, z którego korzystał mój dział. Zosia przedstawia się jako ekspertka od Gazebo, a model
+przez większą część sezonu był bezużyteczny do testów sterowania – symulacja regularnie się wysypywała,
+pojazd potrafił „odlecieć” po najechaniu na krawężnik, a masy i momenty bezwładności w pliku URDF były
+przepisane z przykładu i w ogóle nie odpowiadały naszemu pojazdowi.
+Kiedy zgłaszaliśmy problemy, Zosia odpowiadała, że to wina regulatora, a nie modelu. Dopiero gdy sami
+przeliczyliśmy parametry i poprawiliśmy SDF, symulacja zaczęła się zgadzać z pomiarami. Mam wrażenie,
+że nie rozumie, jak silnik fizyki w Gazebo traktuje kontakty i tarcie.
+Doceniam jej pracę nad narzędziami, ale do roli, w której symulacja ma wiernie odwzorowywać dynamikę
+pojazdu, brakuje jej wiedzy fizycznej i otwartości na krytykę.
+Bartek

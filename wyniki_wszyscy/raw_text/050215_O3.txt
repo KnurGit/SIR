@@ -1,0 +1,22 @@
+Od: Agnieszka Lipka <agnieszka.lipka@marinecontrolsystems.example>
+Do: rekrutacja@navigator-projekt.example
+Data: 4 października 2026 r.
+Temat: Opinia – Magdalena Wójcik
+Dzień dobry,
+Poniższa opinia dotyczy współpracy z: Magdalena Wójcik. Występowałam w roli: kierowniczka
+projektu, dlatego moje obserwacje dotyczą głównie organizacji pracy, terminowości i
+komunikacji, a w mniejszym stopniu szczegółów technicznych.
+Magdalena pracowała w zespole oprogramowania sterowników automatyki okrętowej.
+Realizowała zadania związane z implementacją protokołów komunikacyjnych CANopen i
+Modbus. Brała udział w trzech próbach morskich, z których każda trwała od tygodnia do dwóch
+tygodni. Dokumentacja jej modułów była kompletna. Z firmy odeszła w związku ze zmianą
+branży. W okresie współpracy nie odnotowano naruszeń zasad bezpieczeństwa informacji ani
+procedur obowiązujących w organizacji. Komunikacja odbywała się głównie przez firmowy
+komunikator i cotygodniowe spotkania statusowe; odpowiedzi na wiadomości przychodziły
+zwykle tego samego dnia.
+Opinia nie zawiera rekomendacji ani jej braku; w razie potrzeby mogę potwierdzić powyższe
+informacje w rozmowie telefonicznej.
+Pozdrawiam,
+Agnieszka Lipka
+Kierowniczka projektu | Marine Control Systems sp. z o.o.
+Okres współpracy: styczeń 2017 – luty 2020

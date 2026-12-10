@@ -1,0 +1,39 @@
+Pawe“ Nowicki
+Programista system(cid:243)w embedded
+Krak(cid:243)w, 03.11.2026 r.
+Opinia o Zbigniewie Brzƒczyszykiewiczu
+Opinia neutralna
+Zbigniewa Brzƒczyszykiewicza pozna“em podczas realizacji projektu studenckiego, kt(cid:243)rego
+celem by“o przygotowanie niewielkiego urz¡dzenia pomiarowego. Wsp(cid:243)lnie pracowali–my nad
+integracj¡ czƒ–ci elektronicznej z oprogramowaniem mikrokontrolera. Nasza wsp(cid:243)“praca trwa“a
+kilka miesiƒcy i pozwoli“a mi pozna¢ jego spos(cid:243)b organizacji pracy oraz podej–cie do zagadnie«
+technicznych.
+Zbigniew jest osob¡ spokojn¡ i uporz¡dkowan¡. Zwykle przed rozpoczƒciem pracy stara siƒ
+ustali¢, jakie elementy bƒd¡ potrzebne i w jaki spos(cid:243)b nale»y przeprowadzi¢ kolejne etapy re-
+alizacji zadania. Czƒsto przygotowuje w“asne notatki oraz listy kontrolne. Nie jest osob¡, kt(cid:243)ra
+rozpoczyna kilka rzeczy jednocze–nie bez wcze–niejszego okre–lenia ich priorytet(cid:243)w.
+W naszym projekcie zajmowa“ siƒ przede wszystkim elektronik¡. Przygotowywa“ schematy
+po“¡cze«, dobiera“ komponenty i wykonywa“ pomiary. Korzysta“ z mikrokontrolera STM32 oraz
+podstawowych interfejs(cid:243)w komunikacyjnych. Ja odpowiada“em g“(cid:243)wnie za czƒ–¢ programistyczn¡,
+dlatego nie mogƒ dok“adnie oceni¢ wszystkich jego kompetencji w zakresie projektowania uk“ad(cid:243)w
+elektronicznych.
+Warto podkre–li¢, »e Zbigniew przywi¡zywa“ du»¡ wagƒ do dokumentacji. Zdarza“o siƒ, »e
+przygotowywa“ zestawienie po“¡cze« nawet wtedy, gdy pozosta“ym cz“onkom zespo“u wydawa“o
+siƒ to zbƒdne. Z perspektywy czasu by“o to jednak przydatne podczas diagnozowania problem(cid:243)w
+z komunikacj¡ miƒdzy modu“ami.
+Je»eli chodzi o komunikacjƒ, wsp(cid:243)“praca przebiega“a bez wiƒkszych trudno–ci. Zbigniew jest
+osob¡ kulturaln¡, nie narzuca innym swoich rozwi¡za« i potra(cid:28) przyj¡¢ krytyczne uwagi. Czasami
+potrzebuje wiƒcej czasu na podjƒcie decyzji, szczeg(cid:243)lnie gdy problem dotyczy bezpiecze«stwa
+uk“adu lub mo»liwo–ci uszkodzenia podzespo“(cid:243)w.
+Nie mia“em okazji sprawdzi¢ jego umiejƒtno–ci w zakresie zaawansowanych algorytm(cid:243)w stero-
+wania, projektowania du»ych system(cid:243)w elektronicznych ani pracy z rozbudowanymi platformami
+robotycznymi. Moja ocena dotyczy przede wszystkim wsp(cid:243)“pracy przy mniejszym projekcie po-
+miarowym.
+Podsumowuj¡c, Zbigniew jest solidnym i dobrze zorganizowanym wsp(cid:243)“pracownikiem. Po-
+siada praktyczne do–wiadczenie w elektronice oraz podstawach system(cid:243)w embedded. Uwa»am,
+»e mo»e dobrze odnale„¢ siƒ w zespole projektowym, szczeg(cid:243)lnie przy zadaniach wymagaj¡cych
+dok“adno–ci i systematycznego dzia“ania. Jego dalsze kompetencje powinny zosta¢ zwery(cid:28)kowane
+na podstawie zakresu obowi¡zk(cid:243)w przewidzianych na konkretnym stanowisku.
+Z powa»aniem,
+Pawe“ Nowicki
+1

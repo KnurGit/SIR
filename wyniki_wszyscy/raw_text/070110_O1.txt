@@ -1,0 +1,30 @@
+OPINIA / REFERENCJE ZAWODOWE
+Ocena współpracy przy wdrożeniu
+Osoba oceniana: Jakub Rutkowski
+Autor opinii: Krzysztof Wrona, przełożona / przełożony projektu (fikcyjnie)
+Znam Jakub Rutkowski z pracy przy projekcie „Niskoprofilowe podwozie AMR” w firmie ServoPath
+Engineering, gdzie byłem osobą odpowiedzialną za ocenę rezultatów zespołu. Mieliśmy styczność
+przede wszystkim z tematami dotyczącymi SolidWorks, Creo, kinematyka napędów, dobór łożysk i
+analiza tolerancji wykonawczych. W szczególności mogę potwierdzić, że szybko przechodzi od
+problemu montażowego do konkretnych zmian rysunków i tolerancji. W trakcie wspólnych przeglądów
+zwracał uwagę na możliwość odtworzenia wyniku testu, a pytania o niejasności zapisywał jako osobne
+zadania. Takie postępowanie pomagało uniknąć nieporozumień pomiędzy osobami mającymi inne
+obowiązki techniczne.
+Ważnym przykładem jest zadanie polegające na tym, aby przeprojektowanie osadzenia modułów
+jezdnych dla ograniczonej wysokości prześwitu pod regałem. Dzięki zaangażowaniu kandydata lub
+kandydatki zlikwidował drgania obudowy po zmianie punktów mocowania i sekwencji montażu. Z mojej
+perspektywy był to rezultat cierpliwej pracy, a nie pojedynczego efektownego pomysłu. Doceniam
+zdolność do powracania do wcześniejszych założeń po pojawieniu się nowych danych i gotowość
+wyjaśnienia zespołowi, skąd wynikała konkretna zmiana. Takie zachowanie jest szczególnie pomocne w
+robotyce, w której mechanika, software i eksploatacja spotykają się przy jednym urządzeniu.
+Oceniam tę kandydaturę pozytywnie w zakresie czynności, które mogłem lub mogłam bezpośrednio
+obserwować. Nie oznacza to automatycznie potwierdzenia wszystkich twierdzeń z dokumentów
+aplikacyjnych; szczegółowy zakres odpowiedzialności warto standardowo zweryfikować w rozmowie i
+w repozytorium projektu. Gdybym ponownie kompletował zespół do podobnych zadań, chętnie
+rozważyłbym współpracę z Jakub Rutkowski. Za szczególnie przydatne uważam doświadczenie
+związane z „Przegląd bezpieczeństwa osłon”, gdzie również ważne były testy, dokumentacja i
+współpraca z pozostałymi specjalizacjami.
+Krzysztof Wrona, przełożona / przełożony projektu (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

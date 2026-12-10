@@ -1,0 +1,12 @@
+OPINIA O KANDYDACIE
+Dotyczy: Rafał Duszkiewicz
+Data: 12/11/2026
+Pan Rafał był moim dyplomantem w roku 2020. Wyróżniał się bardzo dobrą organizacją pracy
+oraz dużą biegłością w ROS 2. Jego symulacja łazika w Gazebo posłużyła następnie jako materiał
+dydaktyczny na zajęciach z robotyki mobilnej. W trakcie pracy dyplomowej samodzielnie
+rozwiązywał problemy, z którymi inni dyplomanci zwracali się do mnie, i chętnie dzielił się
+wiedzą z kolegami. Jego komunikacja jest rzeczowa, a terminy zawsze dotrzymywane. Jako
+promotor jestem przekonany, że poradzi sobie na stanowisku wymagającym samodzielności i
+dbałości o jakość kodu.
+Z poważaniem,
+dr hab. inż. Krzysztof Wilk, promotor

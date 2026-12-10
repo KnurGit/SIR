@@ -1,0 +1,17 @@
+AgroAutonomy sp. z o.o.
+ul. Rolna 4, 61-000 Poznań
+Poznań, 20.10.2026 r.
+OPINIA O PRACOWNIKU
+Pan Bartosz Zieliński pracuje w dziale walidacji AgroAutonomy od kwietnia 2023 roku. W tym czasie stał
+się jednym z najważniejszych członków zespołu testowego i osobą, bez której trudno wyobrazić sobie
+kampanię testową w polu.
+Bartosz jest bardzo dobrze zorganizowany: przygotowuje plany testów, dba o procedury bezpieczeństwa,
+a po każdym dniu testowym dostarcza raport z analizą logów. Zbudowane przez niego stanowisko HIL
+znacząco zmniejszyło liczbę błędów wykrywanych dopiero na pojeździe. Ma świetny kontakt z
+programistami i potrafi rzeczowo opisać problem tak, że od razu wiadomo, gdzie szukać przyczyny.
+Jest odporny na trudne warunki – testy w deszczu, upale czy o świcie nie stanowią dla niego problemu.
+Wykazuje dużą inicjatywę, sam zaproponował i zbudował mobilne stanowisko pomiarowe w przyczepie.
+Z pełnym przekonaniem polecam Pana Zielińskiego na stanowisko związane z integracją i testami
+pojazdów autonomicznych. Jego odejście będzie dla nas dużą stratą.
+Marta Sobczak
+Kierownik działu walidacji

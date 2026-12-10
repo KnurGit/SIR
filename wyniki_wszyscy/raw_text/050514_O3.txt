@@ -1,0 +1,23 @@
+Formularz opinii o kandydacie
+Kandydat
+Autor opinii
+Stanowisko / relacja
+Data wystawienia
+Piotr Zawadzki
+mgr inż. Dariusz Kowal
+kierownik działu, Dynamix Control Sp. z o.o.
+2021-08-30
+Treść opinii:
+Piotr odbywał u nas staż jako inżynier sterowania w latach 2019–2021. Mogę ocenić go z perspektywy
+pracodawcy, który obserwował go przez dwa lata przy zadaniach inżynierskich. Plusem są duże zdolności
+analityczne: szybko rozumiał strukturę układów regulacji i potrafił zaproponować poprawki do strojenia
+regulatorów serwonapędów. Stworzył też kilka skryptów w Matlabie, które przyspieszyły generowanie
+kodu.
+Minusem było tempo i zaangażowanie w kwestie praktyczne. Przy uruchamianiu na stanowisku
+testowym wolał spędzać czas na analizie niż na pomiarach, co czasami frustrowało techników. Mówiąc
+wprost, był zawsze bardziej teoretykiem niż praktykiem. Nie sprawiał kłopotów organizacyjnych, ale i nie
+przejmował inicjatywy poza własnym zakresem.
+Trudno mi jednoznacznie określić, czy sprawdziłby się w dynamicznym zespole projektowym. W
+zadaniach o jasno zdefiniowanym celu, takich jak synteza regulatora i raport ze strojenia, byłby bardzo
+dobrym wykonawcą. W zadaniach wymagających samodzielnego uruchamiania sprzętu potrzebowałby
+wsparcia osoby o wyższych umiejętnościach praktycznych.

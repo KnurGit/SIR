@@ -1,0 +1,24 @@
+Kraków, 31 października 2026
+Opinia o współpracy przy projekcie rosbuild-ci
+Michała znam wyłącznie z projektu rosbuild-ci, który utrzymuje na GitHubie. Nigdy nie
+pracowaliśmy w jednej firmie, widzieliśmy się raz, na konferencji w 2024 roku. Od po‐
+czątku 2023 roku jestem jednym z kilku stałych kontrybutorów, bo w Tessera Robotics
+budujemy na tych akcjah CI dla około dwudziestu pakietów.
+Jak to wygląda w praktyce: Michał przegląda pull requesty w dwa, trzy dni , w weeken‐
+dy szybciej niż w tygodniu. Komentarze pisze krótkie i konkretne, często z linkiem do
+logu z przebiegu.
+Do kazdej zmiany wymaga testow i wpisu w changelogu, wiec czesc zewnetrznych PR-
+ow lezy dlugo, bo autorzy tego nie dopisuja. Dwa moje PR-y odrzucil, raz z uzasadnie‐
+niem, ze rozwiazanie jest zbyt specyficzne dla naszej firmy, i zaproponowal, jak zrobic
+to przez parametr.
+Wydania wychodzą mniej więcej co kwartał. Większe zmiany, na przykład nowy me‐
+chanizm pamięci podręcznej w 2024 roku, Michał najpierw opisuje w zgłoszeniu do
+dyskusji i czeka tydzień lub dwa na uwagi. W wątkach o problemach z konkretnymi
+dystrybucjami RROS2 odpowiada od strony kontenerów i budowania, pytania o same
+pakiety zwykle przekazuje innym.
+Opisuję tylko współpracę w projekcie open source. O jego pracy w Polfield Robotics
+wiem tyle ile sam opowiadał.
+Tessera Robotics Sp. z o.o.
+ul. Rzemieślnicza 7, 30-363 Kraków
+Jakub Tokarski
+Inżynier oprogramowania

@@ -1,0 +1,40 @@
+Karolina Nowak
+karolina.nowak.cv@exampel.com
+512-309-774
+Do: Projekt NAVIGATOR – zespół R&D pojazdu autonomicznego
+Temat: Aplikacja – Inżynier percepcji (CV/ML)
+Data: 2026-10-30
+Dzień dobry,
+Piszę, ponieważ projekt pojazdu autonomicznego z czujnikami LiDAR, kamerami
+i sterownikiem bezpieczeństwa to dokładnie ten rodzaj pracy, w którym widzę
+swoje miejsce. Aplikuję na stanowisko: Inżynier percepcji (CV/ML). Percepcja to
+element, który w pojeździe autonomicznym najbardziej bezpośrednio przekłada
+się na bezpieczeństwo – jeśli system nie zauważy pieszego, żaden planer nie
+naprawi tego błędu. Od czasu pracy magisterskiej zajmuję się wykrywaniem
+obiektów w trudnych warunkach i chciałabym rozwijać to w projekcie, w którym
+model trafia na prawdziwy pojazd, a nie tylko do raportu.
+Obecnie pracuję w AutoVision Systems S.A. na stanowisku: Computer Vision
+Engineer. Odpowiadam tam przede wszystkim za trenowanie i optymalizowanie
+modeli detekcji obiektów (YOLOv8, RT-DETR) oraz przygotowywanie potoków
+anotacji i walidacji zbiorów danych. Wcześniej, w Laboratorium Percepcji
+Maszynowej PW, odpowiadałam za przygotowywanie zbioru danych
+termowizyjnych. W AutoVision przygotowałam potok, który z modelu
+wytrenowanego w PyTorchu tworzy silnik TensorRT dla Jetsona Orin. Po
+kwantyzacji INT8 czas inferencji spadł z 41 do 18 ms przy spadku mAP o niecały
+punkt procentowy, co pozwoliło uruchomić detekcję w 30 klatkach na sekundę.
+Pracuję głównie w Pythonie i frameworku Torch, a do przetwarzania obrazu
+używam biblioteki Open CV. Mam doświadczenie z fuzją danych z kamery i
+LIDAR-u na poziomie późnej fuzji (late fusion), a także z przygotowaniem
+zbiorów danych w CVAT. Swobodnie posługuję się językiem angielskim –
+wszystkie raporty dla klientów przygotowuję w tym języku.
+Obecnie pracuję zdalnie, ale jestem gotowa przeprowadzić się do miasta w
+którym znajduje się zaplecze projektu. Napewno odnajdę się też przy zbieraniu
+danych na torze, także w nocy, bo to warunki, które najbardziej mnie interesują.
+Cenię pracę w interdyscyplinarnym zespole, w którym mechanik, elektronik i
+programista rozumieją wzajemne ograniczenia. W projekcie pojazdu
+autonomicznego decyzje dotyczące jednego podzespołu szybko wpływają na
+pozostałe, dlatego zależy mi na jasnych interfejsach i regularnej komunikacji.
+Chętnie spotkam się na rozmowie technicznej lub wykonam zadanie
+rekrutacyjne. Dziękuję za uwagę i pozostaję do dyspozycji.
+Z poważaniem
+Karolina Nowak

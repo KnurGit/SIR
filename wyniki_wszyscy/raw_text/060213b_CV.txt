@@ -1,0 +1,87 @@
+MZ
+Maja Zielińska
+Specjalistka ds. Autonomii i Nawigacji Mobilnej (SLAM / ROS 2)
+ona/jej
+Dostępna od: 2026-12-01 (28 h/tyg.)
+Hybrydowo / Lab
+Kontakt i Formalności
+E-mail:
+maja.zielinska.nav@pw.edu.pl
+Tel.: +48 512-890-341
+Lokalizacja: Warszawa, PL
+Status: Obywatelka PL (pełne prawo
+pracy)
+Forma: Umowa zlecenie / Staż
+Oczekiwania: 45 PLN/h brutto
+Data aplikacji: 23.11.2026
+Prawo jazdy: kat. B
+Wyjazdy: Krajowe i zagraniczne
+(TAK)
+Wykształcenie
+Dyżury / nadgodziny: TAK
+Politechnika Warszawska
+Wydział MEiL
+Kierunek: Automatyka i Robotyka
+Poziom: Inżynierskie (w trakcie)
+Status studenta: Aktywny (4. rok)
+Planowane ukończenie: 2027-06-30
+Uprawnienia i Szkolenia
+• Szkolenie BHP (PW): ukończone
+10/2025 (ważne do 2027-10-15)
+• Kurs pierwszej pomocy PCK:
+ukończony 2024.09 (bezterminowy)
+• Normy kosmiczne ECSS:
+nieukończone (planowane)
+• Uprawnienia SEP / spawanie /
+certyfikat lutowania: brak
+Warunki Pracy i Zdrowie
+• Praca w terenie / poligon: TAK (5/5)
+• Praca w laboratorium: TAK (3
+dni/tyg.)
+• Wysokie temp. (pustynia): 5/5
+• Niskie temp. (mróz): 4/5
+• Tolerancja hałasu i wibracji: 4/5
+• Praca w izolacji / koncentracja: 4/5
+• Ograniczona przestrzeń: NIE
+(łagodna klaustrofobia — brak prac
+wewnątrz ciasnych komór/kanałów)
+Profil Inżynieryjny
+Inżynierka robotyki mobilnej z 2,5-letnim stażem w projektach badawczych i
+1,5-rocznym doświadczeniem w autonomii łazików planetarnych (4
+zrealizowane projekty). Specjalizuję się w algorytmach SLAM 3D, fuzji
+sensorycznej IMU/LiDAAR oraz planowaniu ścieżek w terenie
+nieustrukturyzowanym.
+Doświadczenie i Projekty Robotyczne
+Liderka Sekcji Autonomii — Koło Naukowe Robotyków PW (Łazik „Sirius II”)
+wrzesień 2023 r. – obecnie | Portfolio: github.com/mzielinska-nav/sirius-nav2
+• Projekt i wdrożenie potoku RTAB-Map oraz Cartographer w Robot Operating System 2 (ROOS2 Humble).
+• Ekspercka implementacja węzłów nawigacyjnych w C++17 (poziom 5/5) i Pytom (4/5) z wykorzystaniem EKF.
+• Zawody University Rover Challenge (URC 2025, Utah) — 4. miejsce w konkurencji Autonomous Navigation.
+• Zawody European Rover Challenge (ERC 2024, Kraków) — 2. miejsce w klasyfikacji generalnej.
+Młodsza Inżynierka Symulacji i Perception — Instytut Maszyn Mobilnych (Staż)
+2024-06 – 2025-02 | Portfolio: github.com/mzielinska-nav/terrain-planner
+• Budowa fotorealistycznych środowisk testowych dla robotów mobilnych w symulatorze Gazeebo Ignition.
+• Integracja kamer głębi Intel RealSense i czujników IMU na platformie Linux Ubuntu (4/5).
+• Udział w testach środowiskowych (zapylenie, wibracje, nachylenie 35°) oraz detekcja przeszkód w OpenCV.
+Kompetencje Inżynieryjne (Skala 1–5)
+SLAM i lokalizacja: 5/5
+Nawigacja autonomiczna: 5/5
+C++17 / CPP (ekspert): 5/5
+ROS / ROS 2: 5/5
+Python: 4/5
+Linux / Bash: 4/5
+Symulacja Gazebo: 4/5
+Computer Vision (OpenCV): 3/5
+Integracja sensorów/MCU: 3/5
+ML / Detekcja obiektów: 3/5
+Diagnostyka i testy: 3/5
+Integracja podsystemów: 3/5
+CAD 3D (Fusion): 2/5
+Elektronika / PCB: 1/5
+Styl Pracy i Psychometria
+• Wysoka zdolność rozwiązywania problemów pod presją czasu (5/5) oraz
+odporność na stres (4/5).
+• Otwartość na naukę nowych algorytmów (5/5) i elastyczność podczas testów
+terenowych (4/5).
+• Praca interdyscyplinarna w zespole 15-osobowym (4/5);
+Curriculum Vitae | Maja Zielińska • Strona 1

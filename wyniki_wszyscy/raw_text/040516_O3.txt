@@ -1,0 +1,22 @@
+Cloudwise Sp. z o.o.
+Dotyczy:
+Wystawił(a):
+Funkcja:
+OPINIA ZE STAŻU
+Patrycja Wieczorek
+Karolina Sęk
+Engineering Manager, opiekunka stażu
+Warszawa, 10.01.2025
+Pani Patrycja Wieczorek odbyła staż na stanowisku Junior DevOps Engineer w okresie od lipca
+do grudnia 2024 roku w wymiarze 30 godzin tygodniowo. Pracowała w zespole platformowym
+przy utrzymaniu klastrów Kubernetes, automatyzacji infrastruktury w Terraformie oraz
+konfiguracji monitoringu.
+Stażystka realizowała zadania poprawnie, szybko przyswajała nowe narzędzia i była dobrze
+przygotowana z zakresu systemu Linux i konteneryzacji. W początkowym okresie
+potrzebowała wsparcia przy pracy z infrastrukturą produkcyjną i zasadami zarządzania
+zmianą. Dokumentację prowadziła starannie.
+Po zakończeniu stażu zaproponowaliśmy przedłużenie współpracy w niepełnym wymiarze, z
+którego stażystka zrezygnowała ze względu na rozpoczęcie studiów II stopnia. Ocena ogólna
+stażu: dobra plus.
+......................................................
+Karolina Sęk

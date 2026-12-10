@@ -1,0 +1,42 @@
+Rafał Kubiak Inżynier oprogramowania wbudowanego (C, RTOS, CAN)
+rafal.kubiak@example.com, tel. 0048 510 000 109, Łódź
+PROFIL
+Programuję sterowniki maszyn i pojazdów w C: SMT32, FreeRTOS, CAN/J1939, bootloadery.
+Trzymam się MISRA, debuguję oscyloskopem i analizatorem logicznym, nie tylko w IDE. Od
+2023 roku pracuję przy ciągniku autonomicznym.
+DOŚWIADCZENIE
+sty 2023 – obecnie Starszy programista embedded, Orion Fabryka Maszyn S.A., Łódź
+• Oprogramowanie sterownika zaworów hydraulicznych w ciągniku autonomicznym:
+STM32H7 FreeRTOS, pętla sterowania 1 kHz.
+• Stos CAN/J1939 i diagnostyka, bootloader z aktualizacją po CAN (podpis firmware).
+• Zgodność z MISRA C:2012 (PC-lint), pżeglądy kodu, testy jednostkowe Unity/CMock w CI.
+7/2020 - 12/2022 Programista embedded, Sanbridge Engineering, Łódź
+• Oprogramowanie czujnikow przemyslowych (nRF52, Zephyr RTOS), komunikacja BLE
+i Modbus.
+• Testery produkcyjne w Pythonie.
+WYKSZTAŁCENIE
+paź 2018 – cze 2020 Politechnika Łódzka
+Elektronika i telekomunikacja, studia II stopnia (mgr inż.)
+październik 2014 – Politechnika Łódzka
+czerwiec 2018 Elektronika i telekomunikacja, studia I stopnia (inż.)
+PROJEKTY
+Bootloader CAN z podpisem firmware
+Aktualizacja oprogramowania sterowników ciągnika po CAN z weryfikacją podpisu (ECDSA)
+i powrotem do poprzedniej wersji po nieudanym starcie.
+STM 32, CAN, C
+UMIEJĘTNOŚCI
+Języki
+Platformy
+Protokoły
+Narzędzia
+CERTYFIKATY
+C, C++14, python 3 (narzędzia), assembler ARM (czytanie)
+STM 32 (F4, H7), nRF52, FreeRTOS, Zephyr
+CAN, J1939, ISOBUS (podstawy), UART, SPI, I2C, Modbus RTU
+Git, Jenkis, oscyloskop, analizator logiczny, PC-lint, Unity/CMock
+Szkolenie MISRA C:2012, 2022
+JĘZYKI
+Angielski: B2
+ZAINTERESOWANIA
+Budowa syntezatorów analogowych, siatkówka plażowa.
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji (RODO).

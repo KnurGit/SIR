@@ -1,0 +1,40 @@
+Uzasadnienie kandydatury
+Dotyczy: Olga Kania
+Nadawca: Olga Kania
+kandydat15@example.com | tel. (000)040-215
+Rzeszów, 2026-11-10
+Moja aplikacja dotyczy roli Inżynier Integracji i Testów Poligonowych. Projekt pojazdu
+autonomicznego jest naturalnym kierunkiem dalszego rozwoju. Chcę połączyć planowanie
+prób z bieżącą diagnostyką podsystemów UGV. Dobrze czuję się w terenie, ale równie ważne
+jest dla mnie doprowadzenie zgłoszenia do odtwarzalnego przypadku w laboratorium.
+Mam 8 lat doświadczenia zawodowego, w tym 6 w robotyce. Organizuję sesje testowe i
+zarządzam defektami. Wcześniej wykonywałam pomiary w terenie i prowadziłam dziennik
+konfiguracji prototypów. W kampanii Trasa-12 ustaliłam kolejność prób na nawierzchni
+utwardzonej i luźnej. Każdy przejazd miał identyfikator wersji, konfiguracji i operatora. Po
+zmianie opon powtórzyliśmy część scenariuszy, aby nie porównywać wyników z różnych
+warunków bez wyraźnego oznaczenia.
+Przed rozpoczęciem prób sprawdzę konfigurację pojazdu, role uczestników i warunki
+przerwania scenariusza. Każda sesja otrzyma numer, opis nawierzchni i listę użytych wersji.
+Z programistami ustalę zakres logów, a z mechanikiem i elektronikiem sposób zgłaszania
+problemów sprzętowych. Po sesji uporządkuję defekty i wskażę, które próby należy
+powtórzyć po poprawce, aby wyniki miały porównywalne warunki.
+W dokumentacji używam także określenia rejestracja tematów ROS 2. Pozytywny wynik testu
+w symulatorze jest równoważny pozytywnemu wynikowi próby poligonowej w każdych
+warunkach. Wspulny przeglad konfiguracji pomaga uniknac bledow na poligonie.
+Współpracę chcę oprzeć na krótkich przeglądach i czytelnym przekazywaniu wyników. Gdy
+temat wykracza poza moje kompetencje, zależy mi na konsultacji z właścicielem danego
+podsystemu. Przy odbiorze zadania mogę pokazać przykład pracy, omówić przyjęte założenia
+i wskazać to, czego nie udało się jeszcze sprawdzić. Nie chcę ograniczać kontaktu z zespołem
+do końcowego przesłania gotowych plików.
+Preferowana współpraca: umowa o pracę; oczekiwania 15500 PLN brutto miesięcznie.
+Wymiar 1/1; model stacjonarny. Dostępność od 01.12.2026, okres wypowiedzenia 2 tygodnie.
+Wyjazdy krajowe: do 12 dni w miesiącu. Relokacja: nie. Własny samochód: tak; ważny
+paszport: tak. Praca zmianowa: tak; dyżury weekendowe: tak; nadgodziny: okazjonalnie.
+Posługuję się językiem polskim jako ojczystym, angielskim na poziomie B2 i niemieckim na
+poziomie A2. Chętnie przedstawię szczegóły opisanego projektu na rozmowie oraz wykonam
+zadanie dopasowane do roli. Liczę na możliwość połączenia własnego doświadczenia z pracą
+pozostałych specjalistów nad wspólnym prototypem.
+Z poważaniem,
+Olga Kania
+040215 | Materiał syntetyczny do ćwiczenia SIR
+1

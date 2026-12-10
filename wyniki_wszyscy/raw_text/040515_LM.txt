@@ -1,0 +1,32 @@
+Szymon Baran
+Tel.: 0 517 230 664
+Email: szymon.baran.drony@example.pl
+Rok urodzenia: 2003
+Przemyśl 2 listopad 2026
+List motywacyjny
+Szanowni Państwo
+zwracam się z prośbą o przyjęcie mnie do zespołu na stanowisko Inżyniera lokalizacji i
+mapowania. Jestem studentem czwartego roku elektroniki w trybie niestacjonarnym, a od 2023
+roku działam w kole naukowym, które buduje drony autonomiczne. Tam zajmuje się przede
+wszystkim nawigacją – konfiguracją autopilota, strojeniem filtru EKF2 który łączy dane z GPS,
+IMU i barometru oraz nawigacją RTK. W 2024 roku zdobyliśmy 2. miejsce w konkurencji
+nawigacyjnej na zawodach dronów.
+Uważam że lokalizacja drona i pojazdu naziemnego mają ze sobą bardzo dużo wspólnego. W
+obu przypadkach trzeba połączyć dane z kilku czujników o różnej dokładności i częstotliwości,
+poradzić sobie z utratą sygnału GNSS i dryftem IMU. Zbudowałem drona z nawigacją RTK,
+który utrzymuje pozycje z dokładnością ok. 2 cm, oraz logger danych z IMU na STM32. Wiem
+jednak, że w pojeździe naziemnym ważną rolę pełni SLAM z LiDAR-u i kamer, którego
+jeszcze nie znam i bardzo chciałbym się go nauczyć.
+Programuje w C++ i Pythonie, znam podstawy ROS 2 z pracy z Mavros. Mam uprawnienia
+SEP do 1 kV, mogę więc pomóc też przy instalacji elektrycznej. Moją zaletą jest otwartość i to,
+że łatwo nawiązuję kontakt z ludźmi.
+Musze zaznaczyć kilka ograniczeń: studiuje zaocznie i pracuje w tygodniu, więc mogę
+poświęcić projektowi ok. 8 godzin, głównie w weekendy, choć w część weekendów pracuje też
+jako elektryk. Ze względów zdrowotnych nie mogę dźwigać ciężkich rzeczy ani pracować w
+nocy, co może być problemem przy testach nocnych. Nie mam prawa jazdy, ale na zawody
+mogę dojechać z zespołem.
+Mieszkam w Przemyślu, więc na spotkania na miejscu będę przyjeżdżał pociągiem, a część
+pracy mogę wykonywać zdalnie, np. analizę logów i strojenie filtrów na nagranych danych.
+Dziękuję za uwagę, tel. 517230664.
+Z poważaniem
+Szymon Baran

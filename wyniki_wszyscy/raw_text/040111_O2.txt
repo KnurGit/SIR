@@ -1,0 +1,24 @@
+BioPower Cells Sp. z o.o.
+ul. Lipnicka 27, 43-300 Bielsko-Biała
+Bielsko-Biała, 3 listopada 2026
+Opinia o pracy Pana Krzysztofa Maciejewskiego
+Pan Krzysztof Maciejewski jest zatrudniony w BioPower Cells Sp. z o.o. od maja
+2019 roku na stanowisku starszego inżyniera elektronika i wchodzi w skład mojego ze‐
+społu. Odpowiada za część sprzętową pakietów bateryjnych w tym pakietu 48 V / 10
+kWh dla producenta robota polowego, oraz za ich wiązki i złącza.
+Pan Maciejewski zaprojektował topologię pakietu 14S, układ ruwnoważenia
+ogniw, zabezpieczenia nadprądowe i termiczne oraz obwód wyłącznika awaryjnego.
+Dobrał układ AFE i zaprojektował płytkę pomiarową Battery Management System. Pa‐
+kiet przeszedł u klienta dwa sezony prób polowych bez żadnego zdarzenia termicznego.
+Przy pierwszej serii wiązek opracował procedurę próby zalewania i wibracji, która wy‐
+kryła wadę uszczelek u dostawcy złączy, zanim wiązki trafiły na maszyny. Procedura
+obowiązuje dziś dla wszystkich naszych wiązek IP67 i IP69K.
+Posiada uprawnienia SEP do 1 kV w grupie E i D i pełni u nas funkcję osoby do‐
+zoru na stanowisku testowym pakietów. Dokumentuje pomiary, także termowizyjne, i
+nie przekazuje projektu dalej bez kompletu wyników. Ta dokładność czasem wydłuża
+przegląd o kilka dni, ale nie pamiętam, żeby któraś z jego płytek wróciła z produkcji z
+powodu błędu projektowego.
+Rekomenduję Pana Krzysztofa Maciejewskiego na stanowisko inżyniera odpo‐
+wiedzialnego za zasilanie i pakiety bateryjne w maszynach mobilnych.
+Jerzy Pilarski
+Dyrektor ds. rozwoju produktu

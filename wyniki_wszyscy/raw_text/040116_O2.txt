@@ -1,0 +1,21 @@
+Carpathia Systems Sp. z o.o.
+ul. Konduktorska 21, 40-155 Katowice
+Opinia o współpracy z Joanną Kalinowską
+Katowice, 3 listopada 2026
+Z Joanną pracuję od września 2025 roku. Ja prowadzę próby polowe robota w Carpathia Systems,
+ona pisze wymagania bezpieczeństwa dla modułu napędu, więc widzimy się przy każdej zmianie
+dotyczącej zatrzymania awaryjnego , prędkości albo strefy ochronnej.
+Widać, że przyszła z motoryzacji i w polu jeszcze nie pracowała. Pierwsza wersja wymagań zakła‐
+dała równy, suchy grunt i operatora, który cały czas widzi maszynę. U nas robot jedzie po koleinach,
+po skłonie, w mokrej trawie, a operator stoi czasem trzysta metrów dalej z pilotem.
+Drogę hamowania trzeba było przeliczyć po pierwszych próbach na pochyłości, bo na zboczu wy‐
+szła prawie dwa razy dłuższa niż w założeniach. Dane i nagrania z tych prób Joanna dostała ode
+mnie ale na sam poligon przyjechała do tej pory raz, na pół dnia.
+Druga sprawa to normy maszynowe. W rozmowach dalej mysli kategoriami ASIL i zdarza sie jej
+przenosic je wprost na poziomy PL. O kategoriach architektury z EN ISO 13849 albo o tym, czego
+ISO25119 wymaga od maszyn rolniczych, mowi ostroznie i czesto odsyla do starszego kolegi. Uczy
+sie, chodzi na szkolenia, tylko ze projekt idzie szybciej niz ta nauka.
+Pracuje się z nią dobrze i odpisuje szybko. Wymagań dla jazdy po skłonie, od kiedy pżeliczyliśmy
+drogę hamowania, do dziś nie zamknęliśmy (ostatnia wersja w Polarionie dalej ma status roboczy).
+Grzegorz Tomala
+Kierownik prób polowych

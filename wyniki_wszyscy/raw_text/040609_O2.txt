@@ -1,0 +1,24 @@
+Od:
+Do:
+Data:
+Temat:
+Dominik Czarnecki <dominik.czarnecki@example.com>
+rekrutacja@kestrel-dynamics.example.com
+05.11.2026
+Re: Prośba o opinię – Jakub Piotrowski
+Cześć,
+skoro proszono mnie o opinię o Jakubie, to napiszę wprost, bo w kilku sprawach mam
+inne zdanie niż reszta zespołu.
+Jakub dużo mówi o Rust, ale w produkcji praktycznie go u nas nie ma. Cały firmware,
+który trafia do klientów, jest napisany w C i C plus plus, a Rust to od trzech lat
+„eksperymentalna gałąź”, która nigdy nie została scalona. Opis „produkcyjny firmware w
+Rust od 4 lat” jest nieprawdziwy – to hobby Jakuba i jego projekt open source.
+Ma też tendencję do przeprojektowywania działających modułów zamiast dowożenia
+nowych funkcji. W zeszłym roku przez dwa miesiące przepisywał sterownik CAN, który
+działał poprawnie, co opóźniło wydanie. Merytorycznie zna się na rzeczy, ale priorytety
+ustala według tego, co go interesuje, a nie według potrzeb projektu. Przy samodzielnym
+stanowisku wymagałby ścisłego nadzoru nad harmonogramem.
+Dominik
+--
+Dominik Czarnecki
+Embedded Engineer, Silesia Motion Systems

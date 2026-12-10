@@ -1,0 +1,21 @@
+OPINIA #2 • KRYTYCZNA
+Ocena Architekta Oprogramowania (Code Review & Jakość)
+Autor opinii: Tomasz Wójcik — Główny Architekt Oprogramowania w projekcie łazika „Sirius II”
+Kandydat: Maja Zielińska | Charakter opinii: KRYTYCZNA (Współpracownik techniczny)
+Data wystawienia: 2026-11-19
+Chociaz bardzo cenie zaangazowanie Mai podczas wyjazdow na zawody, jako glowny architekt
+oprogramowania musze zwrocic uwage na powazne rozbieznosci miedzy jej deklaracjami a rzeczywista
+jakoscia kodu. Maja czesto okresla swoja znajomosc C++17 jako ekspercka, tymczasem w praktyce pisze w
+C plus plus dokladnie tak, jak w Pythonie — bez zrozumienia zarzadzania pamiecia, semantyki przenoszenia
+czy wielowatkowosci. W dwoch naszych wezlach w ROS 2 musialem po niej przepisac polowe kodu, bo
+wycieki pamieci zawieszaly komputer pokladowy po 20 minutach jazdy.
+Drugim duzym problemem jest jej podejscie do higieny inzynierskiej i dokumentacji. Maja traktuje pisanie
+testow jednostkowych oraz standardow zblizonych do norm ECSS jako zbedna biurokracje. Czesto wrzuca
+poprawki bezposrednio na glowna galaz repozytorium tuz przed testami, nie opisujac zmian ani nie
+aktualizujac plikow konfiguracyjnych, przez co reszta zespolu traci godziny na szukanie przyczyny regresji w
+symulatorze.
+Podsumowujac: Maja ma swietne pomysly algorytmiczne na poziomie prototypu, ale wymaga scislego
+nadzoru przy tworzeniu produkcyjnego kodu w CPP oraz egzekwowania dyscypliny projektowej.
+Tomasz Wójcik
+Lead Software & ROS 2 Architect — Projekt Sirius II
+OPINIA #2 • KRYTYCZNA | Kandydat • Strona 1

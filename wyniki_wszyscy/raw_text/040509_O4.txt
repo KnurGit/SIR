@@ -1,0 +1,17 @@
+Opinia
+2026.10.24
+Damiana znam z lokalnej społeczności programistów embedded – dwukrotnie
+występował u nas z prelekcją o magistrali CAN FD i testach HIL. Prezentacje były
+merytorycznie bardzo mocne, choć dość hermetyczne dla mniej doświadczonej części
+publiczności – sporo osób po wykładzie mówiło, że było za szybko.
+W rozmowach kuluarowych Damian chętnie odpowiada na konkretne pytania
+techniczne, ale nie jest typem osoby, która sama wychodzi do ludzi. Ostatnio rzadziej
+bywa na spotkaniach na żywo, częściej udziela się online na naszym forum, gdzie jego
+odpowiedzi są zawsze rzeczowe i dokładne.
+Nie pracowałem z nim bezpośrednio w projekcie, więc trudno mi ocenić jego pracę
+zespołową. Jako ekspert techniczny jest moim zdaniem bardzo kompetentny.
+Myślę, że jako konsultant techniczny w projekcie studenckim mógłby wnieść dużo
+wiedzy, o ile ktoś po stronie zespołu będzie „tłumaczył” jego uwagi na język zrozumiały
+dla mniej doświadczonych osób.
+Łukasz Grabiec
+organizator meetupu Embedded Silesia

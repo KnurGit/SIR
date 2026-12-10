@@ -1,0 +1,29 @@
+LogiBot Systems S.A.
+ul. Logistyczna 8, 55-040 Bielany
+Wrocławskie
+www.logibot-systems.pl
+Wrocław, 20 października 2026 r.
+REFERENCJE
+Z przyjemnością rekomenduję Panią Martę Dąbrowską-Lis, która od maja 2023 r. pracuje
+w moim zespole na stanowisku Embedded Software Engineer. W tym czasie odpowiadała za
+oprogramowanie sterowników napędów oraz modułu BMS w robotach AMR z rodziny LB-600, a
+ja – jako jej bezpośredni przełożony – miałem okazję obserwować jej pracę na co dzień.
+Pani Marta jest bardzo mocnym specjalistą w zakresie mikrokontrolerów STM32 i systemu
+FreeRTOS. To ona przeprojektowała obsługę magistrali CAN w sterowniku napędu, dzięki czemu
+liczba utraconych ramek przy pełnym obciążeniu spadła praktycznie do zera. Bardzo dobrze
+radzi sobie także z diagnostyką sieci EtherCAT i z analizą problemów sprzętowych – potrafi
+wytrwale pracować z oscyloskopem, aż znajdzie źródło usterki. Jej dokumentacja techniczna
+jest wzorowa: każda zmiana firmware ma opis, wyniki testów i odnośnik do zgłoszenia.
+Pani Marta brała udział w uruchomieniu 12 robotów u trzech naszych klientów i wykazała
+się przy tym dużą samodzielnością w integracji obwodów bezpieczeństwa, którą prowadziła
+wspólnie z naszym działem Safety. Doceniam też to, że prowadzi własne stanowisko prototypowe
+– kilka pilnych poprawek płytek przygotowała w domowym laboratorium w ciągu jednego
+weekendu.
+Obszarem do rozwoju jest prezentowanie wyników przed klientem i szerszym zespołem –
+Pani Marta czuje się pewniej przy sprzęcie niż na spotkaniach. Nie zmienia to mojej bardzo
+wysokiej oceny jej kompetencji technicznych. Z pełnym przekonaniem polecam ją na stanowisko
+inżyniera elektroniki wbudowanej.
+Paweł Grzelak
+Kierownik Zespołu Elektroniki i Napędów
+tel. +48 71 300 45 12
+p.grzelak@logibot-systems.pl

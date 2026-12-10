@@ -1,0 +1,25 @@
+Od:
+Do:
+Data:
+Temat:
+Marta Zawadzka <m.zawadzka@evdrive.example>
+rekrutacja@autonotech.example
+21.10.2026
+Opinia - A. Sikora (projekt BMS)
+Dzień dobry,
+Pan Andrzej Sikora pracował w moim projekcie systemu zarządzania baterią jako konsultant zewnętrzny
+przez około 10 miesięcy w latach 2022–2023. Przekazuję opinię na prośbę rekrutera.
+Pan Andrzej ma ogromną wiedzę z zakresu analiz niezawodnościowych i bardzo dobrze przygotowuje
+dokumentację. Natomiast jego znajomość ISO 26262 była w tym czasie głównie teoretyczna – często
+przenosił pojęcia i podejście z norm kolejowych, np. stosując klasyfikację SIL zamiast ASIL i pomijając
+wymagane analizy specyficzne dla motoryzacji, jak metryki sprzętowe.
+Analizę HARA w projekcie przygotował nasz wewnętrzny zespół, Pan Sikora wykonywał FMEA dla
+wybranych podzespołów. Był to jedyny projekt ISO 26262, w którym, o ile wiem, uczestniczył w pełnym
+zakresie.
+Miał trudności z dostosowaniem się do tempa projektu automotive – oczekiwał pełnej specyfikacji przed
+rozpoczęciem analiz, co w naszym cyklu iteracyjnym nie jest możliwe.
+Podsumowując: cenny specjalista RAMS, ale w automotive wymagałby wdrożenia i wsparcia.
+--
+Marta Zawadzka
+Functional Safety Manager
+EVDrive Poland (klient EngiPartners)

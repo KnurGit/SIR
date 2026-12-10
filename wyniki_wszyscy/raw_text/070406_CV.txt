@@ -1,0 +1,64 @@
+Imię i nazwisko:
+Data urodzenia:
+Adres:
+Telefon:
+E-mail:
+CURRICULUM VITAE
+Robert Kamiński
+12 marca 1981
+ul. Słoneczna 17, 32-020 Wieliczka
+0048 507 300 118
+robert.kaminski81@poczta.example
+RK
+CEL ZAWODOWY
+Kierownik techniczny projektów R&D (robotyka, automotive). Doświadczony menedżer techniczny
+z 20-letnim stażem w branży inżynieryjnej. Zarządzałem zespołami do 25 inżynierów w projektach
+R&D o budżecie do 12 mln zł. Łączę wiedzę techniczną (mechatronika, systemy sterowania) z
+kompetencjami miękkimi – komunikacja, rozwiązywanie konfliktów, budowanie zespołu.
+Certyfikowany PMP i Scrum Master.
+DOŚWIADCZENIE ZAWODOWE
+02.2019 - obecnie MechaTron Solutions S.A., Kraków
+Stanowisko: Kierownik Projektów R&D
+Zakres obowiązków:
+• kierowanie projektem autonomicznego wózka transportowego dla przemysłu (budżet 12 mln zł)
+• zarządzanie zespołem 25 inżynierów (mechanika, elektronika, software)
+• współpraca z klientami i partnerami naukowymi, rozliczanie projektów NCBR
+• wdrożenie metodyki hybrydowej (Scrum + Stage-Gate)
+2012 - 01.2019 Automatyka Przemysłowa INTERMECH, Katowice
+Stanowisko: Kierownik zespołu automatyki
+Zakres obowiązków:
+• prowadzenie projektów linii montażowych dla automotive
+• zespół 8 osób
+2005 - 2012 INTERMECH, Katowice
+Stanowisko: Inżynier automatyk / programista PLC
+Zakres obowiązków:
+• programowanie PLC Siemens S7, Simatic Step7, wizualizacje WinCC
+• uruchomienia u klientów
+WYKSZTAŁCENIE
+2000 - 2005 Akademia Górniczo-Hutnicza w Krakowie — Automatyka i Robotyka, mgr inż.
+2016 - 2017 Studia podyplomowe – Zarządzanie projektami — Szkoła Główna Handlowa
+KLUCZOWE PROJEKTY
+AutoCart. autonomiczny wózek transportowy, od koncepcji do pilotażu u klienta (2020-2024)
+Linia montażowa pasów bezpieczeństwa. kierownik techniczny, wdrożenie w 14 miesięcy
+UMIEJĘTNOŚCI
+Zarządzanie: PMP, Scrum, Stage-Gate, MS Project, Jira, Confluence, zarządzanie ryzykiem
+Technika: automatyka przemysłowa, PLC, podstawy ROS i C++, systemy wizyjne
+Miękkie: przywództwo, negocjacje, rozwiązywanie konfliktów, mentoring
+JĘZYKI OBCE
+• angielski – biegły (C1)
+• niemiecki – komunikatywny (B1)
+CERTYFIKATY I KURSY
+• PMP (PMI) – 2017
+• Professional Scrum Master I – 2019
+• PRINCE2 Foundation – 2015
+INNE
+• prawo jazdy kat. B
+• dyspozycyjność, gotowość do wyjazdów
+REFERENCJE
+• Referencje dostępne na życzenie.
+ZAINTERESOWANIA
+historia techniki, koszykówka (trener drużyny młodzieżowej), gotowanie
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z
+Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych
+w związku z przetwarzaniem danych osobowych (RODO).
+Robert Kamiński

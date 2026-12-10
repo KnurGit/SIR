@@ -1,0 +1,41 @@
+Michał Wróblewski
+ul. Kasztanowa 8/14, 53-125 Wrocław
+tel. 601-234-567
+m.wroblewski.dev@poczta.example
+AutonoTech Robotics sp. z o.o.
+Dział Rekrutacji
+ul. Przemysłowa 12
+30-701 Kraków
+Wrocław, 2026-10-21
+Dotyczy: stanowiska Inżynier ROS – projekt TERRA-X (ref. TX/ROS/2026)
+Szanowni Państwo,
+z duzym zainteresowaniem przeczytałem ogłoszenie dotyczące stanowiska Inżyniera ROS w
+zespole budującym autonomiczną platformę terenową TERRA-X. Od ponad pięciu lat zajmuję się
+oprogramowaniem robotów mobilnych i od dawna marzę o projekcie w którym robot nie jeździ po
+równej posadzce magazynu, tylko radzi sobie z błotem, nierównym terenem i zmienną pogodą.
+Obecnie w firmie LogiBot Systems odpowiadam za stos nawigacyjny Nav2 dla floty czterdziestu
+robotów AMR. Przeprowadziłem migrację systemu z ROS1 na Robot Operating System 2,
+napisałem własne pluginy kontrolera w CPP i zbudowałem symulację magazynu w Gazebo, dzięki
+której testy regresyjne trwają o 60% krócej. Wiem, jak ważna jest powtarzalność testów i
+diagnostyka – dlatego stworzyłem otwartoźródłowy pakiet robot_health_monitor, z którego
+korzystają dziś także inne zespoły.
+Bliska jest mi również tematyka terenowa. W kole naukowym na Politechnice Wrocławskiej
+rozwijałem autonomiczną nawigację łazika 'Hermes', z którym dotarliśmy do finału European Rover
+Challenge. Moja praca magisterska dotyczyła fuzji danych z LiDARu i IMU w lokalizacji robota
+terenowego, wiec problemy takie jak poślizg kół, drgania czy utrata sygnału GNSS znam nie tylko z
+literatury.
+Projekt TERRA-X przyciąga mnie z jeszcze jednego powodu – nacisku na bezpieczeństwo
+funkcjonalne. Chciałbym nauczyć się projektować oprogramowanie ROS2 tak, aby dało się je
+przeprowadzić przez proces zgodny z ISO 26262, i współpracować z inżynierami Safety już od etapu
+architektury. Uważam, że programista robotyki powinien rozumieć, skąd biorą się wymagania
+bezpieczeństwa, a nie tylko je odhaczać.
+Jestem osobą samodzielną, ale dobrze czuję się w zespole interdyscyplinarnym; na co dzień
+współpracuję z elektronikami i mechanikami. Jestem gotowy do wyjazdów na poligon testowy i
+pracy w terenie. Mój okres wypowiedzenia wynosi miesiąc, więc mógłbym dołączyć do zespołu już
+od początku przyszłego kwartału.
+Będę wdzięczny za możliwość rozmowy, podczas której chętnie opowiem więcej o swoich
+projektach i pokażę kod, z którego jestem dumny.
+W załączeniu przesyłam CV oraz link do repozytorium z wybranymi pakietami ROS 2, w tym z
+kodem symulatora i pakietu diagnostycznego.
+Z wyrazami szacunku
+Michał Wróblewski

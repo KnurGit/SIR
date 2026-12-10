@@ -1,0 +1,25 @@
+OPINIA / REFERENCJE ZAWODOWE
+Uwagi krytyczne po projekcie migracji
+Osoba oceniana: Alicja Nowak
+Autor opinii: Paweł Czerwiński, współpracownik zespołu migracyjnego
+Pracowałem z Alicją przy przejściu części usług naszej floty na ROS 2. Nie zgadzam się z informacją
+pojawiającą się w jej CV, według której samodzielnie zaprojektowała migrację całej floty. Kluczową
+architekturę przejścia opracował zespół infrastruktury, a Alicja zajmowała się przede wszystkim
+dokumentacją i przygotowaniem przeglądów. Był to istotny wkład organizacyjny, lecz nie oznacza
+jednoosobowego autorstwa rozwiązania. Kilkukrotnie sugerowałem skorygowanie takiego
+sformułowania, bo podczas rekrutacji może ono prowadzić do błędnej oceny kompetencji.
+W trudniejszych dyskusjach o opóźnieniach komunikacji zdarzało się, że Alicja opierała się na ogólnych
+założeniach zamiast dostarczyć pomiar. Kiedy proponowano zmianę struktury węzłów, potrzebowała
+dodatkowego czasu na zapoznanie się z konsekwencjami wykonawczymi. W mojej ocenie szybciej
+odnalazłaby się w funkcji osoby wspierającej decyzje projektowe niż w roli jedynej autorki kluczowych
+elementów architektury. Uważam, że warto szczegółowo zweryfikować praktyczne umiejętności na
+żywym systemie.
+Nie twierdzę, że nie zna ROS 2 ani że źle przygotowuje dokumenty. Moja negatywna ocena dotyczy
+przede wszystkim sposobu przedstawiania zakresu odpowiedzialności i skłonności do deklarowania
+większego wpływu na projekt, niż widziałem w codziennej pracy. Proponuję podczas rozmowy poprosić
+o konkretny przykład decyzji technicznej wraz z wynikami testów i nazwą osoby zatwierdzającej
+rozwiązanie.
+Paweł Czerwiński, współpracownik zespołu migracyjnego
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

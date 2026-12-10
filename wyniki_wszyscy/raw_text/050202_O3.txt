@@ -1,0 +1,27 @@
+AutoVision Systems S.A.
+OPINIA
+Dotyczy
+Wystawiający
+Relacja
+Okres współpracy
+Data
+Karolina Nowak
+Monika Lis, Product Owner
+Product Owner projektu
+3/23 – 9/26
+26/08/26
+Na prośbę kandydatki przekazuję informacje o przebiegu współpracy. Karolina Nowak uczestniczyła w
+pracach zespołu na stanowisku: Computer Vision Engineer. Poniżej opisuję obserwacje z tego okresu w
+sposób możliwie obiektywny.
+Karolina realizowała zadania związane z modelem detekcji dla systemu monitorowania martwego pola.
+Przekazywane przez nią estymacje były zwykle trafne; w ciągu ośmiu kwartałów projekt przesunął dwa
+kamienie milowe, w obu przypadkach z powodu opóźnień w dostawie danych od klienta.
+Dokumentowała eksperymenty w Weights & Biases w sposób umożliwiający ich odtworzenie. W
+spotkaniach planistycznych uczestniczyła regularnie, jednak rzadko zabierała głos w dyskusji o
+priorytetach. W okresie współpracy nie odnotowano naruszeń zasad bezpieczeństwa informacji ani
+procedur obowiązujących w organizacji.
+Nie mam zastrzeżeń formalnych do przebiegu współpracy. Ocenę przydatności na konkretnym
+stanowisku pozostawiam zespołowi rekrutacyjnemu.
+Monika Lis
+Product Owner
+AutoVision Systems S.A. | dokument wygenerowany na potrzeby procesu rekrutacyjnego

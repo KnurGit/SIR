@@ -1,0 +1,40 @@
+Od:
+Do:
+Temat:
+Data:
+Bartosz Pawlak <pawlakba@interia.pl>
+rekrutacja-amr@projekt.edu.pl
+Aplikacja – Inżynier planowania ruchu i sterowania
+7.10.2026
+Dzień dobry,
+W odpowiedzi na ogłoszenie dotyczące naboru do zespołu projektowego budującego autonomicznego robota
+mobilnego (AMR) składam swoją aplikację na stanowisko: Inżynier planowania ruchu i sterowania. Jestem
+absolwentem kierunku Informatyka (Politechnika Wrocławska) i obecnie pracuję jako inżynier w firmie
+Aerotronik Sp. z o.o. Interesuje mnie moment, w którym algorytm zamienia się w płynny, przewidywalny ruch
+robota, szczególnie wśród przeszkód.
+Mam 4 lata doświadczenia zawodowego, zdobywanego między innymi w firmach Carbonix Engineering oraz
+Aerotronik Sp. z o.o. W ramach pracy zajmowałem się głównie omijaniu przeszkód, nawigacji oraz regulacji
+napędu robota. Dotychczas ukończyłem 6 projektów robotycznych, a w obszarze AMR/AGV mam podstawowe
+doświadczenie. Jako rolę alternatywną, w której również mogę pomoc zespołowi, wskazuję: Inżynier percepcji
+i SLAM.
+Do najważniejszych osiągnięć zaliczam projekt „Planer globalny dla wąskich korytarzy”, w ktorym
+zrealizowałem następujący zakres: modyfikacja kosztów mapy i ścieżek, skrócenie czasu przejazdu o 15%.
+Równie ważny był dla mnie projekt „Sterowanie predykcyjne MPC” – implementacja prostego MPC dla
+pojazdu różnicowego w Python i C+. W projekcie „Omijanie przeszkód dynamicznych” kierowałem zespołem i
+odpowiadałem za podział zadań oraz kontakt z klientem.
+Na co dzień pracuję z następującymi narzędziami i technologiami: Navv2, regulatory PDI, MPC, C++, Matlba.
+Moją znajomość regulatorów PIDD oceniam na poziomie eksperckim. Z formalnych kwalifikacji mogę
+wymienić: Szkolenie ROS2 – ukończone (2024); Szkolenie BHP – ukończone (2026)
+Przywiązuję duza wagę do jakości i zawsze sprawdzam własną pracę przed oddaniem. Zależy mi na tym, by
+opisywać swoje rozwiązania w sposób zrozumiały dla pozostałych członków zespołu. Jestem też świadomy
+swoich ograniczeń: pod presją czasu zdarza mi się zmieniać kilka rzeczy naraz. Chętnie dzielę się wiedzą i
+prowadzę wewnętrzne warsztaty.
+Mogę poświęcić na projekt 24 godzin tygodniowo, a do pracy mogę przystąpić od 14/01/2027. Gotowość do
+wyjazdów na testy robota: nie. Jesli chodzi o ograniczenia organizacyjne i zdrowotne, wymagam stanowiska z
+ergonomicznym fotelem i drugim monitorem. Pozostałe warunki pracy w laboratorium i na prototypie są dla
+mnie w pełni akceptowalne.
+Dziękuję za rozważenie mojej kandydatury. Chętnie opowiem o swoich projektach podczas rozmowy
+kwalifikacyjnej. Pozostaję do dyspozycji pod numerem (48) 594588149 lub adresem pawlakba@interia.pl
+Pozdrawiam,
+Bartosz Pawlak
+tel. (48) 594588149

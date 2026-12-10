@@ -1,0 +1,32 @@
+Od
+Do
+Data
+Temat
+Robert Jankowski <robert.jankowski@baltican.pl>
+Zespół projektowy platformy autonomicznej
+Bydgoszcz, 4 lutego 2026
+Aplikacja — inżynier systemów wbudowanych
+Szanowni Państwo,
+ubiegam się o rolę inżyniera systemów wbudowanych. W BaltiCAN od 2017-02-01 robię firmware i
+płytki, które mają wstać po zaniku zasilania i powiedzieć diagnostyce, co się stało. Nie szukam roli od
+samej prezentacji architektury. Szukam magistrali i rozruchu.
+Z zespołem ROS stykam się tam, gdzie kończy się ramka, a zaczyna węzeł. W umowie ich stos
+nazywa się Robot Operating System. Mój kod jest w C++17. W repozytorium podpisuję go CPP, a w
+mailu do konstruktora zostawiam C plus plus, żeby nie dostać zwrotu z pytaniem, czy to na pewno
+ten język. Schematy rysuję w Alitum. Na jednej serii naklejka mówi CAnn-FD, a w notatce
+warsztatowej mikrokontroler jest zapisany jako STM3 2. Obraz narzędzi stoi na Linuxx. W CV jest
+liczba, którą chcę pokazać na rozmowie: 12 płytek PCB mojego projektu weszło do produkcji seryjnej.
+Pierwsza z nich jest z lutego 2017.
+Bramka CAN-FD, którą utrzymuję, tłumaczy ramki między domenami, liczy błędy i nie udaje, że
+timeout jest czyimś innym problemem. Płyta zasilania ma sekwencję i odcięcie. SEP do 1 kV mam.
+Angielski B2 wystarcza do noty aplikacyjnej i do krótkiego calla. Na poligon jadę, kiedy trzeba wpiąć
+wiązkę, nie kiedy trzeba prowadzić kampanię przez tydzień.
+Jestem zatrudniony, wypowiedzenie 60 dni. Oczekuję 22–26 tys. zł brutto, UoP, pełny etat. Relokacja
+jest możliwa, paszport ważny, prawo jazdy kategorii B mam. Pięć lat w automotive i dziewięć od
+dyplomu to nie jest staż, na którym uczę się, czym jest watchdog. Uczę się nadal, czym jest
+konkretny pojazd.
+Napewno nie będę miękki przy błędzie magistrali. Chcę wogole zostać przy firmware i przy płytce,
+która ma numer i właściciela. Przy plytki, o których piszę, i przy jakosci obwodow proszę sprawdzić
+mnie na schemacie, nie na renderze. Numer bez spacji: 48605778231.
+Z poważaniem
+Robert Jankowski

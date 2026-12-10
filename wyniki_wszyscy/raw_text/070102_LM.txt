@@ -1,0 +1,35 @@
+Bartosz Malinowski · Wrocław
+bartosz.malinowski@example.com | +48 000-000-202
+LIST MOTYWACYJNY
+Aplikacja: Inżynier nawigacji i percepcji | SLAM, Nav2, Python
+Dzień dobry, chciałbym aplikować na stanowisko inżyniera nawigacji i AI w zespole rozwijającym
+autonomiczne roboty mobilne. Najbardziej interesują mnie sytuacje, w których algorytm na
+komputerze działa poprawnie, a na fizycznym robocie zaczyna zachowywać się inaczej. Taki rozdźwięk
+zmusza do precyzyjnego stawiania hipotez: czy problem wynika z mapy, opóźnienia pomiaru, kalibracji
+LiDAR, czy z konfiguracji planisty? Właśnie przy takich zadaniach potrafię pracować konsekwentnie i
+dokumentować wnioski w sposób użyteczny dla całego zespołu.
+W RouteSeed Labs byłem zaangażowany w dostosowywanie SLAM i Navigation2 do tras
+magazynowych. Uczyłem się na danych pochodzących z przejazdów testowych i porównywałem
+zachowanie planisty w kilku układach przeszkód. W projekcie AisleMap odpowiadałem za dobór
+metryk jakości lokalizacji i przygotowanie zestawu testowego. W dokumentacji zawodowej wskazuję,
+że samodzielnie odpowiadałem za wdrożenie modułu lokalizacji na sześciu robotach; w tej roli
+szczególnie ceniłem możliwość oglądania efektów pracy poza symulatorem.
+Programowanie w Pythonie traktuję jako narzędzie do eksperymentów, przetwarzania danych i
+automatyzacji testów. Budowałem skrypty wyciągające informacje z logów, porównujące przebiegi i
+oznaczające sytuacje, w których robot podejmował nietypowe decyzje. Znam również ROS, czyli Robot
+Operating System, oraz jego nowsze zastosowania w środowisku ROS2. Dobrze rozumiem ideę
+wiadomości, usług i akcji. Jednocześnie nie uważam, że sam napisany kod jest dowodem jakości: liczy
+się powtarzalny wynik, opis warunków testu i wiedza o ograniczeniach metody.
+Jestem otwarty na pracę hybrydową i wizyty w laboratorium, jeżeli wymagają tego eksperymenty.
+Lubię komunikować się z zespołem mechatroniki, ponieważ nawet niewielka zmiana montażu sensora
+może wpływać na porównywalność wyników. Kiedy pojawia się problem, staram się najpierw
+odtworzyć go na krótkim scenariuszu, a potem dobrać sposób diagnostyki. W mojej poprzedniej pracy
+testowalem rozwiązania dla ruchu w ciasnych korytarzach i przygotowałem narzędzie RouteReplay,
+które pozwala porównywać kilka konfiguracji bez ręcznego przeglądania wszystkich zapisów.
+Szukam projektu, w którym będę mógł rozwijać nawigacje mobilną oraz kompetencje w obszarze
+computer vision. Nie obiecuję, że każdy problem uda się rozwiązać wyłącznie lepszym modelem AI:
+czasami bardziej efektywny jest dokładniejszy pomiar, odpowiedni eksperyment lub zmiana sposobu
+reprezentowania danych. Chciałbym wnieść do zespołu umiejętność szybkiego prototypowania oraz
+ostrożność w interpretowaniu wyników. Z wyrazami szacunku, Bartosz Malinowski.
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

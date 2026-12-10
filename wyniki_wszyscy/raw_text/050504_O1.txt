@@ -1,0 +1,20 @@
+B A LT I C E M B E D D E D S Y S T E M S
+Al. Zwycięstwa 96, 81-451 Gdynia
+Gdynia, 6 listopada 2026 r.
+Rekomendacja – Paulina Dąbrowska
+Z przyjemnością rekomenduję Paulinę Dąbrowską, z którą pracuję od marca 2022 r. Jako Tech
+Lead zespołu firmware byłem jej bezpośrednim przełożonym technicznym.
+Paulina jest jedną z najsolidniejszych inżynierek, z jakimi współpracowałem. Jej firmware dla
+sterowników BLDC jest czytelny, przetestowany i dobrze udokumentowany. Samodzielnie
+zaimplementowała sterowanie FOC dla nowej rodziny sterowników, a także bootloader
+aktualizowany przez CAN, który działa dziś w kilku tysiącach urządzeń u klientów. Doskonale zna
+mikrokontrolery STM32, potrafi czytać noty katalogowe i errata, a w razie problemów sięga po
+oscyloskop zamiast zgadywać.
+Cenię jej dokładność i odpowiedzialność – jeśli coś obiecuje, to dowozi. Wprowadziła w zespole
+testy Hardware-in-the-Loop, co znacząco zmniejszyło liczbę błędów wychodzących do klientów.
+Dobrze komunikuje się z działem sprzętowym i z klientami, choć na dużych spotkaniach bywa
+małomówna.
+Uważam, że Paulina sprawdzi się znakomicie w roli inżyniera systemów wbudowanych w
+zespole budującym robota. Polecam ją bez zastrzeżeń.
+Bartosz Kaczmarek
+Tech Lead Firmware, Baltic Embedded Systems

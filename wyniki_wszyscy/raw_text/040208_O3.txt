@@ -1,0 +1,27 @@
+Joanna Sroka
+koordynatorka odbiorów
+Informacja o zakresie prac
+Katowice, 10 listopada 2026 r.
+Zespół projektowy UGV
+Potwierdzenie zakresu współpracy z osobą: Hubert Sowa. Sprawdzałam schematy
+zasilania oraz listy elementów. Hubert odpowiadał za część cyfrową, a dobór przetwornicy
+konsultował z drugim elektronikiem. Nie oceniałam kodu źródłowego systemu
+operacyjnego. Moja perspektywa obejmuje tylko zadania, w których uczestniczyły obie
+strony; nie jest to całościowa rekomendacja zawodowa.
+Kandydat opisuje projekt następująco: „Dla modułu Brama-CAN zbudowałem
+buforowanie komunikatów i pomiar obciążenia magistrali. Testy obejmowały opóźnione
+odpowiedzi oraz odłączanie wybranych urządzeń. Wprowadziłem rozdzielenie danych
+pomiarowych od komunikatów diagnostycznych, co uprościło analizę logów z pojazdu.”.
+Materiały omawialiśmy w zespole, a końcowe ustalenia zapisywano w dokumentacji etapu.
+Nie wszystkie elementy były wykonywane samodzielnie przez jedną osobę i z tego powodu
+rozdzielam udział w projekcie od odpowiedzialności za cały rezultat.
+W dokumentach roboczych pojawiały się określenia FreeRTOS oraz system czasu
+rzeczywistego. Przy porównywaniu zapisów należy ustalić, czy odnoszą się do tej samej
+umiejętności i tej samej wersji narzędzia. Sama nazwa nie określa poziomu
+samodzielności. Nie weryfikuję w tej opinii certyfikatów, wszystkich wcześniejszych
+stanowisk ani pełnej listy umiejętności z CV. W obszarach, których nie obserwowano, nie
+przypisuję ani oceny pozytywnej, ani negatywnej.
+Joanna Sroka
+koordynatorka odbiorów
+040208 | Materiał syntetyczny do ćwiczenia SIR
+1

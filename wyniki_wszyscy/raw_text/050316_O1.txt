@@ -1,0 +1,41 @@
+Od:
+Do:
+Temat:
+Data:
+dr hab. inż. Agata Kubiak <a.kubiak@firma-robotyka.pl>
+rekrutacja-amr@projekt.edu.pl
+Opinia o kandydacie: Magdalena Wrona
+05-10-26
+Dzień dobry,
+Znam ją z okresu od 11.2021 do października 2023 r., kiedy pracowała na Akademii
+Górniczo-Hutniczej, a ja byłam tam jako opiekun Studenckiego Koła Naukowego
+Robotyki. Opinię wystawiam z wlasnej inicjatywy i z dużą satysfakcją, ponieważ
+Magdalena nalezy do tych osób, o których pisze się łatwo.
+Pod względem technicznym Magdalena wyróżnia się znajomością takich obszarów jak
+testy integracyjne, testy poligonowe, Linxu, co przełożyło się na realne wyniki w
+projekcie „Automatyczne testy regresji w pytest”, w którym wykonano: zestaw testów
+węzłów RROS2 uruchamianych po każdej zmianie w repozytorium. Szczególnie cenię to,
+że Magdalena z własnej inicjatywy prowadzi krótkie szkolenia dla zespołu. Równie
+ważne jest to, że spokojnie i systematycznie podchodzi do awarii i szybko znajduje
+przyczynę
+Gdy robot nie startował po integracji napędu, Magdalena metodycznie wykluczyła
+kolejne warstwy i znalazła źle zakonczona magistralę CAN. Takie sytuacje pokazują, że
+można na niej polegać, gdy stawka jest wysoka, a czas ograniczony.
+Zakres zadań realizowanych w projekcie „Integracja napędu i oprogramowania”
+obejmował: uruchomienie komunikacji CAN między sterownikiem a komputerem
+pokładowym oraz diagnostyka błędów . Wszystko zostało oddane w terminie i bez
+istotnych uwag. W trakcie współpracy zauważyłam również, że Magdalena bardzo
+czytelnie opisuje rozwiązania techniczne, a jej notatki z przeglądów można traktowac
+jak dokumentację, co dobrze wpływa na atmosferę w zespole.
+Gdybym miala wskazac obszar do rozwoju, byloby nim to, ze Magdalena z trudem znosi
+zmiany planu i potrzebuje czasu na przestawienie sie, choc w ostatnim czasie widac
+wyrazna poprawe. Nie wplynelo to jednakrze na ogolna, bardzo wysoka ocene jej pracy,
+a doszwiadczenie szacuje na okolo 5 lat
+Z pełnym przekonaniem polecam ją na stanowisko: Inżynier integracji i testów w
+zespole projektowym zajmującym się autonomicznymi robotami mobilnymi. Jestem
+przekonana że ona szybko stanie sie wartościowym członkiem kazdego zespołu. W razie
+pytań pozostaję do dyspozycji, tel. (48) 649904137.
+Pozdrawiam,
+dr hab. inż. Agata Kubiak
+opiekun Studenckiego Koła Naukowego Robotyki
+tel. (48) 649904137

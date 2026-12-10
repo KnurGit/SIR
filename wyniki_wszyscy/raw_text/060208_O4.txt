@@ -1,0 +1,16 @@
+Byłem opiekunem projektu zespołowego z nawigacji robota TurtleBot3 w roku
+akademickim 2025/26, w którym uczestniczyła Natalia Pawlak. Projekt zakończył się
+oceną bardzo dobrą dla całej grupy, a część prac Natalii obejmowała analizę logów z
+testów nawigacji, wizualizację trajektorii robota oraz skrypty do automatycznego
+uruchamiania symulacji w Gazebo. Te zadania wykonała rzetelnie, a jej raporty były
+czytelne i dobrze opisane.
+Z perspektywy opiekuna nie jestem w stanie jednoznacznie ocenić jej wkładu w
+część programistyczną dotyczącą sterowania robotem, ponieważ dokumentacja
+podziału prac w zespole była niepełna, a poszczególne moduły były modyfikowane
+przez kilku członków grupy. Zauważyłem, że Natalia chętnie angażuje się w zadania
+związane z danymi, natomiast rzadziej zgłaszała się do trudniejszych zadań
+implementacyjnych. Nie mam wystarczających informacji, by ocenić jej pracę w
+środowisku zawodowym. Wystawiam opinię neutralną: sumienna studentka z
+mocnymi kompetencjami analitycznymi, której rozwój w programowaniu
+niskopoziomowym wymaga jeszcze czasu.
+Mgr inż. Ewa Marczak, opiekun projektu, Politechnika Śląska, 10 listopada 2026

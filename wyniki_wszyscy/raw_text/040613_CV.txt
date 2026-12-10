@@ -1,0 +1,42 @@
+Kamil Król
+Junior Python Developer
+Opole | kamil.krol@example.com
+Data urodzenia: 14.02.2003
+O MNIE
+Absolwent informatyki (licencjat), pasjonat AI i automatyzacji. Mam doświadczenie w testowaniu
+oprogramowania robotów w symulacji. Szukam pracy zdalnej na pół etatu, równolegle studiuję.
+DOŚWIADCZENIE
+03.2025 – 08.2025 Junior Python Developer (staż)
+OpolSoft, Opole
+Skrypty automatyzujące w Pyton, testy jednostkowe (pytest), proste API w FastAPI.
+WYKSZTAŁCENIE
+2025 – obecnie
+Informatyka, studia II stopnia (niestacjonarne)
+Uniwersytet Opolski
+2022 – 2025
+2018 – 2022
+Licencjat – Informatyka
+Uniwersytet Opolski
+Praca: bot edukacyjny z LLM.
+I Liceum Ogólnokształcące
+Opole
+UMIEJĘTNOŚCI
+• Python 3 – dobry (PCAP)
+• JavaScript – podstawy (React)
+• LLM / prompt engineering – dobry
+• Uczenie maszynowe – podstawy (scikit-learn)
+• Git – średnio
+• Docker – podstawy
+• ROS 2 – podstawy (kurs online)
+• Testowanie oprogramowania robotów w symulacji
+CERTYFIKATY I KURSY
+• PCAP – Certified Associate in Python Programming (2024)
+• Docker & Kubernetes – podstawy (2025)
+• ROS 2 – kurs wprowadzający (online, 2026)
+PROJEKTY
+• Bot Discord z LLM do nauki programowania – 300+ użytkowników (zakończony)
+• Symulator ruchu robota 2D w przeglądarce (w trakcie)
+DOSTĘPNOŚĆ
+1/2 etatu, praca zdalna, popołudnia. Nie mam samochodu. Mogę się przeprowadzić – także za granicę.
+Oczekiwania: 5000 zł brutto (1/2 etatu).
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z RODO.

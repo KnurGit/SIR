@@ -1,0 +1,40 @@
+Rahul Mehta
+Robotics Integration & Test Engineer
+Friedrichshain, 10245 Berlin, Germany
++49 1521 7734 210
+rahul.mehta.robotics@gmail.com
+github.com/rmehta-it
+Summary
+8+ years in robotics validation. Led field test campaigns of 40+ delivery robots in Berlin and
+Hamburg. Strong in ROS2 Hmble / ROS Noetic, Linix, CI pipelines, Hardware-in-the-Loop (HIL)
+benches and log analysis. Looking for a hybrid role in Poland (open to relocation to Wrocław or
+Poznań).
+Experience
+Oct 2021 – present Test & Integration Engineer, UrbanDeliv GmbH, Berlin
+sidewalk autonomous delivery robots
+Led field test campaigns of 40+ robots; defined test plans, KPIs and acceptance criteria.
+Built HIL test bench (CAN, motor controllers, sensors) – reduced regression time by 60%.
+Automated regression with launch_testing, pytset and rosbag2 replay in GitLab CI / Jenkis.
+HW/SW integration of new LiDAR and compute board (NVIDIA Orin).
+2019/09 – 2021/09 Robotics Software Intern → Working Student, Fraunhofer-affiliated lab, Berlin
+ROS-based test tools, data logging; part-time during master studies.
+Jun 2017 – Aug 2019 Robotics QA Engineer, Bangalore Robotics Labs Pvt. Ltd., India
+Testing of warehouse AGVs, writing test cases, bug triage in Jira.
+Basic embedded debugging (UART logs, CAN sniffing with PCAN).
+Education
+2019 – 2021 M.Sc. Autonomous Systems, Technische Universität Berlin. Thesis: “Scenario-based regression
+testing for ROS 2 navigation”.
+2013 – 2017 B.Tech Mechatronics Engineering, Vellore Institute of Technology, India (CGPA 8.1/10)
+Skills
+Robotics Robot Operating System (ROS1 Noetic, ROS 2 Foxy/Humble), Nav2 (testing), Ignition Gazebo,
+Foxglove Studio, rosbag2, PlotJuggler
+Software py3 (expert), Cxx – reading & debugging, Bash, Go (internal test tools), Robot Framework,
+Podman/Docker, GitHub Actions, Jenkins, pytest, launch_testing
+Hardware HIL benches, Vector CANoe/CANalyzer, CAN / CAN-FD, oscilloscope basics, multimeter, power
+supplies, sensor calibration
+OS GNU/Linux (Ubuntu, Debian), Yocto basics
+Languages
+English – C2 · Hindi, Gujarati – native · German – B1 · Polish – B1 (self-study)
+Other
+Driving licence (India, cat. LMV – valid internationally) · Available: 3 months notice · German
+residence permit (Blue Card) · 40 h/week · Field trips: yes, up to 2 weeks

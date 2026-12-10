@@ -1,0 +1,785 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/profil-inzyniera-nullable.json",
+  "title": "Profil kandydata inżynierskiego – System Inteligentnej Rekomendacji (wersja z null dla brakujących wartości)",
+  "description": "Drzewo cech: Kategoria -> Podkategoria L1 -> Cecha (L2) -> Dopuszczalne wartości. 7 kategorii, 49 cech.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "dane_podstawowe",
+    "wyksztalcenie_i_uprawnienia",
+    "twarde_kompetencje_techniczne",
+    "dyspozycyjnosc_i_mobilnosc",
+    "cechy_osobowosci_psychometria",
+    "ograniczenia_zdrowie_fobie",
+    "doswiadczenie_aplikacyjne_i_dorobek"
+  ],
+  "$defs": {
+    "skala_1_5": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+    },
+    "poziom_gotowosci": {
+      "type": "string",
+      "enum": [
+        "brak",
+        "okazjonalnie",
+        "czesto",
+        "stale"
+      ]
+    }
+  },
+  "properties": {
+    "dane_podstawowe": {
+      "type": "object",
+      "title": "Dane podstawowe",
+      "additionalProperties": false,
+      "required": [
+        "identyfikacja",
+        "kontakt",
+        "zatrudnienie"
+      ],
+      "properties": {
+        "identyfikacja": {
+          "type": "object",
+          "title": "Identyfikacja",
+          "additionalProperties": false,
+          "required": [
+            "imie_nazwisko",
+            "id_kandydata"
+          ],
+          "properties": {
+            "imie_nazwisko": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 3,
+              "maxLength": 100
+            },
+            "id_kandydata": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^K-[0-9]{4}$",
+              "description": "Format K-0001"
+            }
+          }
+        },
+        "kontakt": {
+          "type": "object",
+          "title": "Kontakt",
+          "additionalProperties": false,
+          "required": [
+            "email",
+            "telefon"
+          ],
+          "properties": {
+            "email": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "email"
+            },
+            "telefon": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^\\+?[0-9]{9,15}$"
+            }
+          }
+        },
+        "zatrudnienie": {
+          "type": "object",
+          "title": "Zatrudnienie",
+          "additionalProperties": false,
+          "required": [
+            "rola_docelowa",
+            "forma_zatrudnienia",
+            "oczekiwania_finansowe_pln_brutto"
+          ],
+          "properties": {
+            "rola_docelowa": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "inzynier_ros",
+                "konstruktor_mechanik",
+                "inzynier_safety_iso26262",
+                "inzynier_integracji_i_testow_poligonowych",
+                "inzynier_percepcji_ai",
+                "inzynier_elektronik_embedded",
+                null
+              ]
+            },
+            "forma_zatrudnienia": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "uop",
+                "b2b",
+                "umowa_zlecenie",
+                "staz",
+                null
+              ]
+            },
+            "oczekiwania_finansowe_pln_brutto": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100000
+            }
+          }
+        }
+      }
+    },
+    "wyksztalcenie_i_uprawnienia": {
+      "type": "object",
+      "title": "Wykształcenie i uprawnienia",
+      "additionalProperties": false,
+      "required": [
+        "wyksztalcenie",
+        "certyfikaty",
+        "uprawnienia"
+      ],
+      "properties": {
+        "wyksztalcenie": {
+          "type": "object",
+          "title": "Wykształcenie",
+          "additionalProperties": false,
+          "required": [
+            "poziom_wyksztalcenia",
+            "kierunek_studiow",
+            "jezyk_angielski_cefr"
+          ],
+          "properties": {
+            "poziom_wyksztalcenia": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "techniczne_srednie",
+                "inzynier",
+                "magister",
+                "doktor",
+                null
+              ]
+            },
+            "kierunek_studiow": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "automatyka_i_robotyka",
+                "mechatronika",
+                "informatyka",
+                "mechanika_i_budowa_maszyn",
+                "elektronika",
+                "inny",
+                null
+              ]
+            },
+            "jezyk_angielski_cefr": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "A1",
+                "A2",
+                "B1",
+                "B2",
+                "C1",
+                "C2",
+                null
+              ]
+            }
+          }
+        },
+        "certyfikaty": {
+          "type": "object",
+          "title": "Certyfikaty",
+          "additionalProperties": false,
+          "required": [
+            "certyfikat_iso26262",
+            "certyfikat_ros"
+          ],
+          "properties": {
+            "certyfikat_iso26262": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "brak",
+                "foundation",
+                "professional",
+                "expert",
+                null
+              ]
+            },
+            "certyfikat_ros": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          }
+        },
+        "uprawnienia": {
+          "type": "object",
+          "title": "Uprawnienia",
+          "additionalProperties": false,
+          "required": [
+            "uprawnienia_sep",
+            "prawo_jazdy_kat_b"
+          ],
+          "properties": {
+            "uprawnienia_sep": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "prawo_jazdy_kat_b": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "twarde_kompetencje_techniczne": {
+      "type": "object",
+      "title": "Twarde kompetencje techniczne",
+      "additionalProperties": false,
+      "required": [
+        "oprogramowanie",
+        "mechanika_i_elektronika",
+        "bezpieczenstwo_funkcjonalne"
+      ],
+      "properties": {
+        "oprogramowanie": {
+          "type": "object",
+          "title": "Oprogramowanie",
+          "additionalProperties": false,
+          "required": [
+            "ros2",
+            "cpp",
+            "python"
+          ],
+          "properties": {
+            "ros2": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5,
+              "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+            },
+            "cpp": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5,
+              "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+            },
+            "python": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5,
+              "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+            }
+          }
+        },
+        "mechanika_i_elektronika": {
+          "type": "object",
+          "title": "Mechanika i elektronika",
+          "additionalProperties": false,
+          "required": [
+            "cad_3d",
+            "mes_wytrzymalosc",
+            "systemy_wbudowane"
+          ],
+          "properties": {
+            "cad_3d": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5,
+              "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+            },
+            "mes_wytrzymalosc": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5,
+              "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+            },
+            "systemy_wbudowane": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5,
+              "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+            }
+          }
+        },
+        "bezpieczenstwo_funkcjonalne": {
+          "type": "object",
+          "title": "Bezpieczeństwo funkcjonalne",
+          "additionalProperties": false,
+          "required": [
+            "fmea_hara_iso26262"
+          ],
+          "properties": {
+            "fmea_hara_iso26262": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5,
+              "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+            }
+          }
+        }
+      }
+    },
+    "dyspozycyjnosc_i_mobilnosc": {
+      "type": "object",
+      "title": "Dyspozycyjność i mobilność",
+      "additionalProperties": false,
+      "required": [
+        "czas_pracy",
+        "mobilnosc"
+      ],
+      "properties": {
+        "czas_pracy": {
+          "type": "object",
+          "title": "Czas pracy",
+          "additionalProperties": false,
+          "required": [
+            "wymiar_etatu_h_tyg",
+            "okres_wypowiedzenia_dni",
+            "dostepnosc_od",
+            "praca_w_weekendy"
+          ],
+          "properties": {
+            "wymiar_etatu_h_tyg": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 4,
+              "maximum": 60
+            },
+            "okres_wypowiedzenia_dni": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 180
+            },
+            "dostepnosc_od": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date"
+            },
+            "praca_w_weekendy": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          }
+        },
+        "mobilnosc": {
+          "type": "object",
+          "title": "Mobilność",
+          "additionalProperties": false,
+          "required": [
+            "gotowosc_do_wyjazdow_poligonowych",
+            "maks_czas_w_podrozy_proc",
+            "tryb_pracy"
+          ],
+          "properties": {
+            "gotowosc_do_wyjazdow_poligonowych": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "brak",
+                "okazjonalnie",
+                "czesto",
+                "stale",
+                null
+              ]
+            },
+            "maks_czas_w_podrozy_proc": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "tryb_pracy": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "zdalny",
+                "hybrydowy",
+                "stacjonarny",
+                null
+              ]
+            }
+          }
+        }
+      }
+    },
+    "cechy_osobowosci_psychometria": {
+      "type": "object",
+      "title": "Cechy osobowości / psychometria",
+      "additionalProperties": false,
+      "required": [
+        "big_five",
+        "kompetencje_miekkie"
+      ],
+      "properties": {
+        "big_five": {
+          "type": "object",
+          "title": "Big Five",
+          "additionalProperties": false,
+          "required": [
+            "otwartosc",
+            "sumiennosc",
+            "ekstrawersja",
+            "ugodowosc",
+            "stabilnosc_emocjonalna"
+          ],
+          "properties": {
+            "otwartosc": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5,
+              "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+            },
+            "sumiennosc": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5,
+              "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+            },
+            "ekstrawersja": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5,
+              "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+            },
+            "ugodowosc": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5,
+              "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+            },
+            "stabilnosc_emocjonalna": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5,
+              "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+            }
+          }
+        },
+        "kompetencje_miekkie": {
+          "type": "object",
+          "title": "Kompetencje miękkie",
+          "additionalProperties": false,
+          "required": [
+            "praca_w_zespole",
+            "odpornosc_na_stres"
+          ],
+          "properties": {
+            "praca_w_zespole": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5,
+              "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+            },
+            "odpornosc_na_stres": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5,
+              "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+            }
+          }
+        }
+      }
+    },
+    "ograniczenia_zdrowie_fobie": {
+      "type": "object",
+      "title": "Ograniczenia, zdrowie, fobie",
+      "description": "Dane szczególnej kategorii (RODO art. 9) – wymagają zgody kandydata, wykorzystywane wyłącznie jako ograniczenia dopasowania.",
+      "additionalProperties": false,
+      "required": [
+        "zdrowie",
+        "fobie_i_tolerancje"
+      ],
+      "properties": {
+        "zdrowie": {
+          "type": "object",
+          "title": "Zdrowie",
+          "additionalProperties": false,
+          "required": [
+            "ograniczenia_fizyczne_teren",
+            "alergie_srodowiskowe",
+            "orzeczenie_medycyny_pracy",
+            "praca_nocna_przeciwwskazania"
+          ],
+          "properties": {
+            "ograniczenia_fizyczne_teren": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "brak",
+                "lekkie",
+                "istotne",
+                null
+              ]
+            },
+            "alergie_srodowiskowe": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "orzeczenie_medycyny_pracy": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "brak_przeciwwskazan",
+                "z_ograniczeniami",
+                "nieaktualne",
+                null
+              ]
+            },
+            "praca_nocna_przeciwwskazania": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          }
+        },
+        "fobie_i_tolerancje": {
+          "type": "object",
+          "title": "Fobie i tolerancje",
+          "additionalProperties": false,
+          "required": [
+            "akrofobia",
+            "klaustrofobia",
+            "tolerancja_halasu_wibracji"
+          ],
+          "properties": {
+            "akrofobia": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "description": "Lęk wysokości"
+            },
+            "klaustrofobia": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "description": "Lęk przestrzeni zamkniętych"
+            },
+            "tolerancja_halasu_wibracji": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "niska",
+                "srednia",
+                "wysoka",
+                null
+              ]
+            }
+          }
+        }
+      }
+    },
+    "doswiadczenie_aplikacyjne_i_dorobek": {
+      "type": "object",
+      "title": "Doświadczenie aplikacyjne i dorobek",
+      "additionalProperties": false,
+      "required": [
+        "projekty",
+        "testy_i_integracja",
+        "dorobek"
+      ],
+      "properties": {
+        "projekty": {
+          "type": "object",
+          "title": "Projekty",
+          "additionalProperties": false,
+          "required": [
+            "liczba_projektow_robotycznych",
+            "lata_w_robotyce_autonomicznej",
+            "doswiadczenie_safety_critical"
+          ],
+          "properties": {
+            "liczba_projektow_robotycznych": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "lata_w_robotyce_autonomicznej": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 50
+            },
+            "doswiadczenie_safety_critical": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "brak",
+                "akademickie",
+                "przemyslowe",
+                null
+              ]
+            }
+          }
+        },
+        "testy_i_integracja": {
+          "type": "object",
+          "title": "Testy i integracja",
+          "additionalProperties": false,
+          "required": [
+            "liczba_testow_poligonowych",
+            "doswiadczenie_integracji_sensorow"
+          ],
+          "properties": {
+            "liczba_testow_poligonowych": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "doswiadczenie_integracji_sensorow": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5,
+              "description": "1 = podstawowy/niski, 3 = samodzielny/średni, 5 = ekspert/wysoki"
+            }
+          }
+        },
+        "dorobek": {
+          "type": "object",
+          "title": "Dorobek",
+          "additionalProperties": false,
+          "required": [
+            "liczba_publikacji",
+            "konkursy_robotyczne"
+          ],
+          "properties": {
+            "liczba_publikacji": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 500
+            },
+            "konkursy_robotyczne": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "brak",
+                "uczestnik",
+                "finalista",
+                "zwyciezca",
+                null
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

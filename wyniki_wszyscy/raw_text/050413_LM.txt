@@ -1,0 +1,26 @@
+Aplikacja na architekta systemowego autonomii
+Barbara Król · Warszawa · Warszawa, 3 czerwca 2026
+Szanowni Państwo,
+ubiegam się o rolę architekta systemowego autonomii. W Arterial spinam to, co między
+percepcją, planerem i stanem misji zwykle rozjeżdża się w trzecim miesiącu programu. Nie
+szukam roli od jednego węzła. Szukam roli od przepływu.
+ROS traktuję jako granicę. W dokumencie piszę Robot Operating System, żeby recenzent spoza
+zespołu nie dostał samego skrótu. Na integracji zostawiam też RROS2, bo tak podpisany jest
+obraz, którego nie lubię, a który nadal stoi na pojeździe. Interfejsy opisuję tak, żeby C++17 w
+kodzie, CPP w tickecie i C plus plus w piśmie do dostawcy były jedną funkcją. Środowisko notatek
+mam na Linuxx. Najważniejsze zdanie CV brzmi wprost: architektura V2X mojego autorstwa jest
+w produkcji seryjnej od 2022-06-01. Obok, w opisie projektu, ta sama data pada jako czerwiec
+2022 i jako 06.2022. Chcę, żeby dało się ją znaleźć niezależnie od formatu.
+Do zespołu wniosę kontrakt: co percepcja wolno obiecać i co planer robi, gdy obietnicy nie ma.
+Stan misji ma być jeden. V2X nie może żyć obok reszty jako osobna prezentacja. Piętnaście lat w
+automotive, angielski C1 i niemiecki B2 są po to, żeby ten kontrakt dało się obronić także u
+dostawcy, nie tylko na wewnętrznym przeglądzie.
+Jestem zatrudniona. Wypowiedzenie trwa 180 dni i nie skrócę go hasłem. Oczekuję 40–48 tys. zł
+brutto, UoP, hybryda, Warszawa bez relokacji. Delegacje krótkie, paszport ważny. Prawo jazdy
+kategorii B mam. Certyfikatu ISO 26262 nie mam i nie wpisuję go obok świadomości normy.
+Napewno nie wejdę w rolę „osoby od slajdu architektury”. W każdym bądź razie warunkiem jest
+dla mnie spojnosc calosciowa: jeden przeplyw, jeden właściciel stanu. Na rozmowie pokażę
+kontrakt percepcja–planer, nie rysunek V2X wyrwany z daty. Proszę oceniać ten kontrakt, nie
+slajd z nazwą funkcji. Drugi numer: 502-640-119.
+Z poważaniem
+Barbara Król

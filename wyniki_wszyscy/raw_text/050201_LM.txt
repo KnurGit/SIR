@@ -1,0 +1,37 @@
+Tomasz Wiśniewski
+Kraków
+tel. 601 482 937
+tomasz_wisniewski@example.com
+Kraków, 22/10/26
+Zespół Rekrutacyjny
+Projekt NAVIGATOR – zespół R&D pojazdu
+autonomicznego
+Dotyczy: aplikacji na stanowisko Inżynier ROS
+Szanowni Państwo,
+Z dużym zainteresowaniem przeczytałem ogłoszenie o naborze do zespołu R&D budującego
+autonomiczny pojazd testowy i chciałbym zaaplikować na stanowisko: Inżynier ROS. Od ośmiu lat
+buduję nawigację dla robotów, które poruszają się po równej posadzce magazynu. Platforma lądowa
+jeżdżąca w terenie, z LiDAR-em i sterownikiem bezpieczeństwa, to dla mnie naturalny kolejny krok i
+dokładnie ten typ problemu, który chcę rozwiązywać przez najbliższe lata.
+Obecnie pracuję w RoboTerra sp. z o.o. na stanowisku: Senior ROS Engineer. Odpowiadam tam
+przede wszystkim za projektowanie architektury węzłów ROS 2 dla floty robotów magazynowych
+oraz wdrażanie lokalizacji opartej na slam_toolbox i robot_localization. Wcześniej, w SilesiaBots sp. z
+o.o., odpowiadałem za tworzenie sterowników czujników (Velodyne, Intel RealSense) w ROS. W
+RoboTerra odpowiadałem za przejście floty 40 robotów na Nav2 i nowy stos lokalizacji. Po migracji
+liczba zgubień pozycji spadła o ponad połowę, a czas wdrożenia nowej hali skrócił się z trzech tygodni
+do sześciu dni.
+Na co dzień piszę w CPP (głównie standard C++17) i Pyhtonie, korzystam z Robot Operating System w
+wersji 2 oraz z narzędzi takich jak Gazebo i RViz. Dobrze znam DDS i konfigurację QoS, co przy
+komunikacji w pojeździe z wieloma czujnikami ma kluczowe znaczenie. Zależy mi na tym, aby
+rozwiązania, nad którymi pracuję, były dobrze udokumentowane i zrozumiałe dla całego zespołu, a
+nie tylko dla autora.
+Mogę rozpocząć pracę od 1 grudnia, po zakończeniu okresu wypowiedzenia. Jestem gotów na
+wyjazdy na tor testowy, także kilkudniowe, i na testy w weekendy, jeśli harmonogram kampanii
+będzie tego wymagał.
+Dobrze odnajduję się w zespołach, w których obowiązuje przegląd kodu i dokumentowanie decyzji
+projektowych. Uważam, że w systemach krytycznych dla bezpieczeństwa to nie biurokracja, tylko
+warunek, żeby pojazd w ogóle mógł wyjechać na tor.
+Liczę na to, że moje doświadczenie okaże się przydatne w projekcie, i z przyjemnością przedstawię je
+szerzej podczas rozmowy.
+Z wyrazami szacunku
+Tomasz Wiśniewski

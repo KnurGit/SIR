@@ -1,0 +1,15 @@
+Koło Naukowe Robotyki Mobilnej, Politechnika Rzeszowska
+O P I N I A
+02.11.2026
+Pani Natalia Kubiak jest członkinią naszego koła od października 2022 roku. W tym czasie uczestniczyła w
+budowie dwóch kolejnych wersji łazika przygotowywanego na zawody European Rover Challenge.
+Odpowiadała głównie za oprogramowanie nawigacji autonomicznej.
+Warto doprecyzować jedną kwestię: oprogramowanie naszego łazika do sezonu 2024 włącznie było oparte
+na ROS 1 Noetic, a migrację do ROS 2 rozpoczęliśmy dopiero w 2025 roku i nadal jest ona w toku.
+Większość doświadczenia pani Natalii z zawodów dotyczy więc starszej wersji frameworka. Nav2
+testowała głównie w symulacji. Sformułowanie o „zaawansowanej” znajomości ROS 2 uznałbym za nieco
+na wyrost, choć pani Natalia uczy się szybko.
+Jest osobą punktualną, zorganizowaną i lubianą w zespole. Nie pełniła funkcji lidera, ale chętnie
+przejmowała zadania, których nikt nie chciał robić, np. przygotowanie raportów technicznych na zawody.
+mgr inż. Jakub Sowa
+opiekun koła naukowego

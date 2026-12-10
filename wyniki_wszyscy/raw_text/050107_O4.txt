@@ -1,0 +1,16 @@
+FORMULARZ OCENY KANDYDATA: OPINIA O4 – KANDYDAT 050107
+Kandydat: Karolina Wójcik | Kod: 050107 | Rola: Level Designer | Status weryfikacji: [X] ZAKOŃCZONO
+OPINIA NEUTRALNA (Zewnętrzny Audytor Projektowy)
+Kandydat: Karolina Wójcik (Identyfikator: 050107) | Stanowisko: Level Designer
+Raport końcowy z ewaluacji kompetencji twardych, ergonomii oraz dopasowania do warunków
+brzegowych zespołu tworzącego gry. W trakcie audytu zweryfikowano znajomość matematyki 3D
+(4/5), fizyki (3/5), tworzenia shaderów (3/5), optymalizacji (4/5), sztucznej inteligencji w grach (4/5)
+oraz potoków CI/CD (2/5). Kandydat posługuje się w dokumentacji niejednolitym nazewnictwem
+technologii, używając zamiennie terminów UE5, silnik Epica, Unrela Engine 5, Unreal Editor oraz
+Blueprinty (Visual Scripting), Pyton. W obszarze medycyny pracy i BHP odnotowano: wzrok – Brak,
+schorzenia przewlekłe – 1/5, fotosensywność/epilepsja przy testach migających obrazów
+(ograniczenia_wzrokowe_testy) – False, wymagania ergonomiczne: Tablet graficzny Wacom i duży
+monitor ultrawide. Wniosek końcowy: Profil mieści się w normach branżowych i może zostać
+rekomendowany do dalszego etapu rekrutacji pod warunkiem akceptacji widełek finansowych.
+Podpisano elektronicznie: Komisja Oceniająca
+Sygnatura pliku: 050107_O4.pdf | Szablon graficzny: Indie Amber Creative | Liczba znaków: 1051

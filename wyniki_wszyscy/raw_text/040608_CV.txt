@@ -1,0 +1,58 @@
+Natalia
+Krawczyk
+ML Research Engineer |
+Robot Perception & RL
+KONTAKT
+Warszawa
+n.krawczyk@example.com
+DANE
+Data urodzenia: 22.04.2000
+TECHNOLOGIE
+Uczenie
+maszynowe ●●●●●
+(PyTorch)
+Python ●●●●●
+R ●●●●○
+LLM ●●●●○
+ROS2 ●●●○○
+C++ ●●○○○
+Git ●●●●○
+Isaac Sim ●●●●○
+Inkscape / grafika
+●●●○○
+naukowa
+CERTYFIKATY
+› NVIDIA DLI – Fundamentals of
+Deep Learning
+› AWS Certified Machine Learning
+– Specialty
+Profil
+Inżynierka uczenia maszynowego specjalizująca się w percepcji 3D i uczeniu ze
+wzmocnieniem dla robotów. Doktorantka w Szkole Doktorskiej PW (doktorat
+wdrożeniowy). Szukam pracy w wymiarze 3/4 etatu.
+Doświadczenie
+ML Research Engineer (3/4 etatu)
+Vistula Robotics Lab, Warszawa | 03.2023 – obecnie
+Samodzielnie zaprojektowany i wytrenowany model detekcji palet z chmur punktów
+(PointNet++), eksperymenty RL w Isaac Sim, integracja modeli z ROS2, analiza
+statystyczna w R.
+Edukacja
+Szkoła Doktorska Nauk Technicznych
+Politechnika Warszawska | 2024 – obecnie
+Doktorat wdrożeniowy.
+Magister inżynier – Automatyka i Robotyka (specj. AI)
+Politechnika Warszawska | 2022 – 2024
+Obrona: 07.2024.
+Inżynier – Automatyka i Robotyka
+Politechnika Warszawska | 2019 – 2022
+Publikacje
+▪ 2 artykuły warsztatowe: ICRA 2025 workshop, IROS 2025 workshop
+Projekty
+▪ Detekcja palet z chmur punktów 3D – PointNet++ (zakończony)
+▪ RL w nawigacji robotów magazynowych – doktorat wdrożeniowy (w trakcie)
+Preferencje
+3/4 etatu, hybrydowo, dojazd do 10 km (hulajnoga/ZTM). Relokacja: tylko zagranica.
+Oczekiwania: 13 000 zł brutto za 3/4 etatu.
+Umiejętności miękkie
+kreatywność, analityczne myślenie; pracuję nad wystąpieniami publicznymi
+Wyrażam zgodę na przetwarzanie moich danych osobowych w celu rekrutacji (RODO).

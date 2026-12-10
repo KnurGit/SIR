@@ -1,0 +1,16 @@
+Opinia o: Agnieszka Wrońska
+Michał Ostrowski
+inżynier, współpracownik z AutoNav Systems
+2026/10/28
+Pracuję w jednym projekcie z Agnieszką od roku i muszę uczciwie napisać, że nasza współpraca
+nie układa się dobrze. Z tego, co widzę, nigdy nie kierowała żadnym zespołem; wszystkie zadania
+wykonuje samodzielnie i nie dzieli się wiedzą. Gdy prosiłem o objaśnienie fragmentu jej
+lokalizatora, odesłała mnie do kodu bez komentarzy, a dokumentacja modułu nie istnieje.
+Trudno jest z nią pracować pod presją czasu. Podczas ostatnich testów terenowych kilka razy
+zmieniała założenia bez uzgodnienia z resztą grupy, co skutkowało dublowaniem pracy. Na
+spotkaniach rzadko się odzywa, a potem wraca z uwagami po fakcie. Z obserwacji wynika też, że
+nie ma żadnych publikacji naukowych, choć w firmie mówiło się o tym inaczej.
+Technicznie nie neguję jej wiedzy o SLAM, ale jej kod w C++ jest nieczytelny i niedostatecznie
+przetestowany. Nie mogę polecić jej na stanowisko, w którym liczy się współpraca z innymi
+działami, szczególnie z mechanikami i elektronikami. Być może w roli indywidualnego badacza
+poradziłaby sobie lepiej niż w zespole projektowym.

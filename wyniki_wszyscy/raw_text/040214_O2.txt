@@ -1,0 +1,29 @@
+Opinia o przebiegu współpracy
+Norbert Zając
+Kraków, 10 listopada 2026 r.
+Sporządza: Marek Leśniak
+Osoba opiniowana: Norbert Zając. Przekazuję krytyczną opinię po współpracy przy
+zadaniach w Rejestr Ryzyka. Nie podważam wszystkich osiągnięć tej osoby, ale wskazuję
+rozbieżność ważną dla przypisania roli Inżynier Safety / ISO 26262. Norbert deklaruje
+sumienność 5/5 i zamykanie każdego zadania dopiero po sprawdzeniu dowodu. W trzech
+przeglądanych wpisach zaznaczył zakończenie testu mimo braku protokołu, a numery wersji
+uzupełnił po interwencji. W tym zadaniu sumienność oceniam na 2/5.
+W CV znajduje się deklaracja: „Sumienność: 5/5; zadania zamykam dopiero po sprawdzeniu
+dowodu wykonania.”. Moja ocena tego samego obszaru jest następująca: Sumienność w
+ocenianym zadaniu: 2/5; trzy wpisy zamknięto bez protokołów. Opis odnoszę do stanu na 10
+listopada 2026 r., czyli tej samej daty co aplikacja. Nie jest to porównanie z odległym
+etapem kariery ani skutkiem późniejszej zmiany wymagań. Rozbieżność ujawniła się
+podczas uzgadniania odpowiedzialności lub sprawdzania zadania, a nie w prywatnej
+rozmowie bez związku z projektem.
+Rozbieżność miała znaczenie przy rozdzielaniu odpowiedzialności, dlatego nie traktuję jej
+jako drobnej różnicy sformułowań. Oczekuję jednoznacznego wyjaśnienia, jaki zakres można
+powierzyć bez dodatkowego wsparcia. Do czasu wyjaśnienia nie potwierdzam wskazanej
+deklaracji z CV, nawet jeśli inne zadania zakończyły się poprawnie.
+W projekcie UGV taki punkt wymaga omówienia z osobą prowadzącą rekrutację techniczną.
+Inni autorzy mogą opisywać dobre rezultaty z pozostałych obszarów, ponieważ zakres ich
+obserwacji był inny. Moja opinia dotyczy wyłącznie opisanego zdarzenia i nie potwierdza
+deklaracji w tym konkretnym zakresie.
+Marek Leśniak
+współpracownik techniczny
+040214 | Materiał syntetyczny do ćwiczenia SIR
+1

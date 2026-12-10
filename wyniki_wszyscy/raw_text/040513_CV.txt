@@ -1,0 +1,63 @@
+Jakub Malinowski
+SLAM · fuzja sensorów · ROS 2
+Rzeszów / +48 666 902 115 / jakub.malinowski@example.com / ur. 22.01.2002 /
+github.com/jmalinowski-slam
+o m n i e
+Student II stopnia automatyki i robotyki (specjalność: robotyka mobilna). Od trzech lat zajmuję się
+lokalizacją i mapowaniem dla pojazdów autonomicznych: Simultaneous Localization and Mapping z
+LiDAR-u, fuzja IMU/GNSS/odometrii w rozszerzonym filtrze Kalmana, budowa map stożków na
+torze.
+d o ś w i a d c z e n i e
+2023 → teraz
+Kapitan zespołu (od 2025), wcześniej lider działu Localization — Koło
+Naukowe „Autonomia Racing”
+· EKF-SLAM na mapie stożków, integracja z LiDAR-em Ouster i kamerą
+· fuzja IMU + GNSS RTK + odometria kół (robot_localization)
+· koordynacja zespołu 24 osób, kontakt z partnerami
+07.2025 – 09.2025
+Stażysta – Localization — Geomatix Robotics
+· kalibracja LiDAR–IMU, testy Cartographer i KISS-ICP
+e d u k a c j a
+2025 →
+2021 → 2025
+Automatyka i robotyka, II stopień – Robotyka mobilna
+Politechnika Rzeszowska
+śr. 4,48
+Automatyka i robotyka, inżynier
+Politechnika Rzeszowska
+praca inż.: „Lokalizacja bolidu autonomicznego z wykorzystaniem EKF-SLAM
+na mapie stożków”
+p r o j e k t y
+EKF-SLAM dla bolidu
+błąd lokalizacji < 0,15 m na torze 400 m, 30 Hz
+Publikacja
+„Porównanie metod SLAM dla bolidu Formula Student Driverless” –
+konferencja studencka 2025
+Kalibrator LiDAR–kamera
+narzędzie open source w Pythonie, ROS2 Humble
+u m i e j ę t n o ś c i
+SLAM (EKF-SLAM, Cartographer, ORB-SLAM3)
+Filtr Kalmana / EKF / UKF
+ROS 2
+●●●●●
+●●●●○
+●●●●●
+Python
+C++ / CPP17
+Linuks
+PCL, Open3D
+Docker
+Git
+●●●●●
+●●●●○
+●●●●●
+●●●●○
+●●●○○
+●●●●○
+j ę z y k i · u p r a w n i e n i a · i n n e
+angielski – C1 (CAE 2021) · Certificate in Advanced English (CAE), 2021 · Prawo jazdy kat. B
+16 h/tydzień, weekendy i wyjazdy – tak
+W sesji ograniczona dostępność
+Mieszkam 4 km od warsztatu, mam auto
+Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z
+Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).

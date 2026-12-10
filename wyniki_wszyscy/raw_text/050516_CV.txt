@@ -1,0 +1,37 @@
+$ cat cv.md
+# Dawid Wójcik
+> Inżynier integracji i testów robotów mobilnych
+[dawid.wojcik@example.com] [+48 507 000 107] [Lublin] [github.com/dwojcik-tests]
+Inżynier integracji HW/SW i testów terenowych robotów mobilnych. Łączę elektronikę, mechanikę i
+oprogramowanie ROS 2 w działający system, prowadzę testy laboratoryjne i w terenie, analizuję logi i
+raportuję wyniki regresji.
+## doświadczenie
+------------------------------------------------------------------------------
+### FieldTest Robotics Sp. z o.o., Lublin — Inżynier integracji i testów
+@ 03/2021 – obecnie
+- integracja komputerów pokładowych, czujników i sterowników silników w robotach mobilnych
+- scenariusze testów regresyjnych i terenowych, raporty z testów
+- analiza logów (rosbag, journalctl), diagnostyka usterek na miejscu testów
+- testy HIL (hardware-in-the-loop / testy sprzętowe w pętli)
+### Serwis Robotyki Przemysłowej — technik
+@ 2019 – 2021
+- uruchamianie i serwis robotów, diagnostyka elektryczna i mechaniczna
+## wykształcenie
+------------------------------------------------------------------------------
+### Politechnika Lubelska — Mechatronika, inżynier (obrona 2022-06)
+@ 2018-2022
+### Technikum Elektroniczne w Lublinie — technik elektronik
+@ 2014–2018
+## umiejętności
+------------------------------------------------------------------------------
+* Systemy: Linux (Ubunut 20.04/22.04) – dobry, Bash, systemd
+* Robotyka: ROS 2 (Humble) – dobry (ROS2 / Robot Operating System), RViz, rosbag2, Gazebo
+* Programowanie: Python 3 – średnio zaawansowany, C++ – podstawowy
+* Testy: scenariusze testowe, testy regresyjne, HIL, raportowanie błędów (Jira)
+* Integracja HW/SW: CAN, UART, Ethernet, zasilanie, okablowanie, diagnostyka
+## dodatkowe
+------------------------------------------------------------------------------
+- Prawo jazdy kat. B (od 2016) – własny samochód
+- Gotowość do wyjazdów terenowych do 31 dni, praca w weekendy i wieczorami
+- Praca w terenie w każdych warunkach pogodowych
+- Angielski B1+

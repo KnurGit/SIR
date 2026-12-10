@@ -1,0 +1,24 @@
+Formularz referencyjny kandydata
+Kandydat
+Osoba wystawiająca
+Relacja z kandydatem
+Data
+Jakub Wisniewski
+dr inż. Krzysztof Malinowski, Katedra Cybernetyki i Robotyki,
+Politechnika Wrocławska
+promotor pracy magisterskiej (2020–2021), opiekun koła
+naukowego
+2026.11.02
+Ocena ogólna: Pana Jakuba znam z okresu studiów magisterskich. Pracę dyplomową dotyczącą
+rozproszonej architektury oprogramowania robota mobilnego w środowisku ROS 2 obronił na ocenę
+dobrą (4,0). Praca była poprawna, z solidną częścią implementacyjną, natomiast część analityczna i
+porównanie z innymi rozwiązaniami były dość powierzchowne, co zaznaczył recenzent.
+Mocne strony: praktyczne podejście, chęć szybkiego uruchomienia rozwiązania na rzeczywistym
+robocie, dobra znajomość systemu Linux i narzędzi ROS. W kole naukowym był jednym z kilku
+studentów, którzy uruchomili nawigację na robocie „Dziobak”.
+Obszary do rozwoju: w okresie studiów nie wykazywał szczególnego zainteresowania teorią
+(algorytmy, sterowanie, analiza złożoności). Zdarzało mu się oddawać sprawozdania po terminie. W
+pracach zespołowych chętnie zajmował się częścią programistyczną, mniej chętnie dokumentacją.
+Czy poleciłby Pan kandydata? Raczej tak – do roli programistycznej, przy założeniu, że w zespole
+będzie osoba dbająca o jakość kodu i dokumentacji. Nie mam aktualnej wiedzy o jego rozwoju
+zawodowym po 2021 roku, więc moja opinia dotyczy wyłącznie okresu studiów.

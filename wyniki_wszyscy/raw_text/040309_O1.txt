@@ -1,0 +1,19 @@
+Od: Michał Tarnowski
+Do: rekrutacja@roverdynamics.pl
+Data: 29.10.2026
+Temat: Re: prośba o opinię – Bartosz Zieliński
+Pan Bartosz Zieliński pracuje w DriveSense Technologies od czerwca 2022 roku jako inżynier
+wizji komputerowej w zespole autonomii. Jest jednym z najbardziej produktywnych inżynierów w
+naszym zespole percepcji.
+Bartosz był główną osobą odpowiedzialną za przeniesienie naszego stosu detekcji 3D na
+platformę NVIDIA Jetson Orin. Dzięki jego pracy nad kwantyzacją i optymalizacją modeli
+zmniejszyliśmy liczbę komputerów pokładowych w pojeździe z dwóch do jednego, co miało
+bezpośredni wpływ na koszt i pobór mocy całego systemu. Świetnie łączy wiedzę z zakresu
+uczenia głębokiego z praktycznymi umiejętnościami programistycznymi – jego kod w C++ i
+Pythonie jest czytelny, przetestowany i dobrze udokumentowany.
+Bartosz jest bardzo zaangażowany, regularnie uczestniczy w testach na lotnisku, także w nocy i
+przy złej pogodzie. Chętnie pomaga kolegom i prowadzi wewnętrzne prezentacje o nowościach
+w dziedzinie percepcji. Z przekonaniem polecam go na stanowisko inżyniera percepcji.
+--
+Michał Tarnowski
+Head of Autonomy, DriveSense Technologies sp. z o.o.

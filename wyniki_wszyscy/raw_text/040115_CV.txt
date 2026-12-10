@@ -1,0 +1,45 @@
+Adam Sobczak
+Inżynier bezpieczeństwa funkcjonalnego (ISO 13849, ISO 25119, HARA/FMEA)
+adam.sobczak@example.net, tel. (+48) 518000115, Warszawa
+PODSUMOWANIE ZAWODOWE
+Bezpieczenstwem maszyn zajmuje sie od 2014 roku, a od pieciu lat maszynami rolniczymi i autonomicznymi.
+Prowadze analizy HARA, FMEA/FMEDA i FTA, wyznaczam PL i AgPL, przygotowuje dokumentacje do oceny
+zgodnosci. Z programistami rozmawiam o wymaganiach, a nie o paragrafach.
+DOŚWIADCZENIE ZAWODOWE
+Inżynier safety (2021-01 – do dziś)
+SafeLoop Consulting Sp. z o.o., Warszawa
+• Analizy HARA i wyznaczanie poziomu AgPL wg ISO 25119 dla autonomicznego ciągnika i opryskiwacza.
+• FMEA/FMEDA i obliczenia PFHd w SISTEMA dla układów hamulca i zatrzymania awaryjnego (ISO 13849, PL d,
+kategoria 3).
+• Przegląd architektury bezpieczeństwa: niezależny kontroler safety, redundancja czujników strefy ochronne LiDAR.
+• Dokumentacja do oceny zgodności z jednostką notyfikowaną (Dyrektywa Maszynowa, rozpożądzenie 2023/1230).
+Inżynier bezpieczeństwa maszyn (Jul 2014 – Dec 2020)
+Sanbridge Engineering, Warszawa
+• Oceny ryzyka maszyn i linii zautomatyzowanych wg ISO 12100.
+• Walidacje funkcji bezpieczeństwa (PL, SIL), protokoły odbiorów.
+WYKSZTAŁCENIE I SZKOLENIA
+Politechnika Warszawska (2012-10 – 2014-06)
+Automatyka i robotyka, studia II stopnia (mgr inż.)
+Politechnika Warszawska (Oct 2008 – Jun 2012)
+Automatyka i robotyka, studia I stopnia (inż.)
+UMIEJĘTNOŚCI TECHNICZNE
+Analizy
+HARA, FMEA / FMEDA, FTA, STPA (podstawy), ocena ryzyka ISO 12100
+Normy
+ISO 13849, ISO25119, IEC 62061, ISO 18497, ISO26262 (podstawy)
+Narzędzia
+SISTEMA, Exel, Jira, Polarion (wymagania)
+WYBRANE REALIZACJE
+Safety case autonomicznego opryskiwacza
+Koncepcja bezpieczeństwa, HARA wg ISO 25119 i dokumentacja dla jednostki notyfikowanej.
+ISO 25119, SISTEMA, Polarion
+CERTYFIKATY I UPRAWNIENIA
+• TÜV Functional Safety Engineer (Machinery), 2019
+• Uprawnienia SEP do 1 kV, grupa E
+JĘZYKI OBCE
+• Angielski: C1
+• Niemiecki: B1
+ZAINTERESOWANIA
+Góry, gra na gitarze.
+Wyrażam zgodę na przetwarzanie moich danych osobowych zawartych w ofercie pracy dla potrzeb niezbędnych do realizacji procesu rekrutacji (zgodnie
+z rozporządzeniem (UE) 2016/679).

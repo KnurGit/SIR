@@ -1,0 +1,15 @@
+Katedra Informatyki i Automatyki, Politechnika Rzeszowska
+O P I N I A
+6 XI 2026
+Pani Natalia Kubiak zrealizowała pod moim kierunkiem pracę inżynierską pt. „System nawigacji łazika z
+wykorzystaniem Nav2”, obronioną w lutym 2025 r. z wynikiem bardzo dobrym. Praca miała charakter
+głównie implementacyjny i symulacyjny; testy na rzeczywistym łaziku przeprowadzono w ograniczonym
+zakresie z uwagi na dostępność sprzętu w kole naukowym.
+Dyplomantka pracowała systematycznie i konsultowała postępy zgodnie z harmonogramem. Część
+redakcyjna pracy wymagała kilku iteracji – pierwsze wersje zawierały sporo nieścisłości w opisie metod
+oraz niekonsekwentne nazewnictwo.
+Pani Kubiak jest obecnie studentką studiów II stopnia; uczestniczy w moim seminarium dyplomowym. Jej
+średnia ocen ze studiów I stopnia wynosiła 4,71, co plasuje ją w górnych 10% rocznika. Nie mam informacji
+o jej pracy poza uczelnią, dlatego moja opinia ogranicza się do działalności akademickiej.
+dr inż. Barbara Kot
+promotor pracy inżynierskiej

@@ -1,0 +1,27 @@
+OPINIA / REFERENCJE ZAWODOWE
+Ocena współpracy z perspektywy testów
+Osoba oceniana: Ewa Kaczmarek
+Autor opinii: Igor Niewiadomski, osoba odpowiedzialna za testy i dokumentację (fikcyjnie)
+Moja współpraca z Ewa Kaczmarek miała ograniczony zakres i dotyczyła głównie obszaru projektu
+„Tryb serwisowy tabletu”. Nie byłem bezpośrednim przełożonym tej osoby. Z dostępnych mi informacji
+wynika, że w omawianym czasie zakres prac obejmował projekt przebiegu diagnozowania usterki i
+zestawu ekranów możliwych do obsługi w rękawicach. W codziennych kontaktach uczestniczyłem w
+dwóch warsztatach i doceniłem moderację, ale nie widziałem samodzielnego opracowania prototypów.
+Wspominam ten kontekst, ponieważ ocena zdolności do pracy przy robotach AMR powinna rozróżniać
+kompetencje bezpośrednio obserwowane od informacji uzyskanych z drugiej ręki.
+Zasadniczo kontakt odbywał się przez krótkie przeglądy wyników, zadania w systemie zgłoszeń i
+wymianę informacji o zmianach. Zdarzały się momenty, kiedy brakowało danych do jednoznacznej
+oceny, lecz nie zawsze był to błąd pojedynczej osoby. Kandydatka potrafiła przedstawić założenia
+robocze i zaproponować późniejszą weryfikację. Nie mam jednak podstaw, by samodzielnie potwierdzić
+wszystkie deklaracje dotyczące Operator Console 2.0. Część zadań realizował cały zespół, a autorstwo
+poszczególnych decyzji należałoby sprawdzić w protokołach przeglądu.
+Moja końcowa opinia pozostaje neutralna. Dostrzegam przydatne doświadczenie w temacie Figma,
+badania terenowe, prototypowanie paneli HMI, komunikaty błędów i dostępność interfejsów, ale skala
+samodzielności wymaga dodatkowego potwierdzenia. W rozmowie rekrutacyjnej warto poprosić o
+omówienie konkretnego dokumentu oraz o wskazanie, jak kandydatka reagowała na krytyczne wyniki
+testów. Równocześnie nie należy wyciągać daleko idących wniosków z faktu, że nie uczestniczyłam w
+każdym etapie projektu.
+Igor Niewiadomski, osoba odpowiedzialna za testy i dokumentację (fikcyjnie)
+Opinia wygenerowana na potrzeby symulacji rekrutacji
+Dokument fikcyjny • materiał do laboratorium systemów inteligentnej rekomendacji
+1

@@ -1,0 +1,16 @@
+Opinia o: Karolina Szymańska
+inż. Zbigniew Pawlak
+starszy inżynier, ElektroNova Sp. z o.o.
+29/10/2026
+Pracowałem z Karoliną nad jednym z projektów sterowników. Niestety jej deklaracje dotyczące
+umiejętności nie pokrywają się z moimi obserwacjami. Karolina w CV podaje, że posiada
+uprawnienia SEP, ale w praktyce, gdy trzeba było podłączyć zasilanie laboratoryjne większej
+mocy, wycofywała się i prosiła o pomoc starszych kolegów. W firmie nikt nie widział jej świadectwa
+kwalifikacyjnego, a przy audycie BHP nie została wpisana na listę osób z uprawnieniami.
+Lutowanie elementów SMD to w jej wykonaniu kłopot: kilkukrotnie uszkodziła pady na płytkach
+prototypowych, a część układów trzeba było wymieniać po jej poprawkach. Zdarzało się, że
+wypuszczała płytki z błędami w schemacie, ponieważ pomijała fazę przeglądu z drugą osobą.
+Dokumentacja jest uboga, a pliki projektowe w Altium zawierają niezałączone biblioteki.
+Doceniam jej zaangażowanie i dobry kontakt z klientem, ale nie mogę polecić jej na stanowisko, w
+którym osoba odpowiada za bezpieczne uruchamianie układów zasilania robota. W stanowisku
+wspierającym, pod nadzorem doświadczonego elektronika, mogłaby się dalej rozwijać.

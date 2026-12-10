@@ -1,0 +1,29 @@
+W firmie NaviTech S.A.
+OPINIA
+02/11/2026
+Opinia dotyczy osoby: Agnieszka Kowalczyk która w okresie od 2023-11 do 07.2025 pracowała w firmie
+NaviTech S.A. Moja rola w tamtym czasie: koordynator testów. Mam wyrobione zdanie o pracy tej osoby,
+choć nie wszystkie obszary obserwowałam w równym stopniu, dlatego proszę traktować ją jako opinię
+cząstkową.
+Zadania powierzone jej w projekcie „Pipeline CI dla pakietów RROS2” (budowanie w Dokcer, testy gtest
+i pytes oraz automatyczne raporty pokrycia kodu) były wykonywane na poziomie zgodnym z
+oczekiwaniami. Nie były to jednakrze zadania wymagające rozwiązań wykraczających poza przyjęte
+standardy, więc trudno mi ocenić, jak ona poradzilaby sobie z problemem nietypowym.
+W dokumentach aplikacyjnych Agnieszka wskazuje że kierowała projektem „Węzły sterujące platformą
+AMR”. W mojej ocenie była to rola wykonawcy wybranych zadań, a decyzje organizacyjne podejmował
+kierownik projektu. Mogło tu dojść do nieporozumienia w nazewnictwie ról, ale chciałam to wyraźnie
+zaznaczyć.
+Do mocnych stron zaliczyłabym to że Agnieszka dobrze reaguje na informacje zwrotną i wprowadza
+poprawki od razu. Z drugiej strony często oczekuje szczegółowych instrukcji i zwleka z samodzielnymi
+decyzjami. Na tle zespołu Agnieszka wyróżniała się raczej solidnością niż błyskotliwością, a wyniki były
+stabilne i przewidywalne.
+Łączny staż zawodowy tej osoby oceniam na 5 lat, choć w dokumentach może to wyglądać nieco inaczej.
+Wydaje mi się też że Agnieszka sprawdza się lepiej w obszarze: Inżynier danych i symulacji niż w roli:
+Inżynier ROS 2 i oprogramowania co warto wziac pod uwagę.
+Nie mam podstaw, by jednoznacznie polecić lub odradzić tę osobę. Wiele zależy od zespołu i zakresu
+obowiązków: przy jasno określonych zadaniach Agnieszka sprawdzi sie dobrze, przy większej autonomii
+potrzebny będzie nadzór. Opinię wystawiam 02/11/2026 na prosbe zainteresowanej. Kontakt:
+516-849-673
+Aleksandra Orłowska
+koordynator testów
+tel. 516-849-673

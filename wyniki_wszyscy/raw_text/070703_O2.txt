@@ -1,0 +1,6 @@
+Opinia krytyczna – Piotr Nowak
+Treść opinii
+Piotr ma dobre przygotowanie praktyczne, jednak czasami koncentruje się na rozwiązaniu problemu
+technicznego, pomijając harmonogram. Nie zawsze informował odpowiednio wcześnie o ryzyku
+opóźnienia testów. Raporty techniczne bywają zwięzłe i wymagają dopisania warunków testu. Zalecam
+dokładniejsze opisywanie wyników oraz wcześniejsze sygnalizowanie przeszkod.

@@ -1,0 +1,17 @@
+FORMULARZ OCENY KANDYDATA: OPINIA O4 – KANDYDAT 050108
+Kandydat: Michał Krawczyk | Kod: 050108 | Rola: Level Designer | Status weryfikacji: [X] ZAKOŃCZONO
+OPINIA NEUTRALNA (Zewnętrzny Audytor Projektowy)
+Kandydat: Michał Krawczyk (Identyfikator: 050108) | Stanowisko: Level Designer
+Raport końcowy z ewaluacji kompetencji twardych, ergonomii oraz dopasowania do warunków
+brzegowych zespołu tworzącego gry. W trakcie audytu zweryfikowano znajomość matematyki 3D
+(4/5), fizyki (3/5), tworzenia shaderów (2/5), optymalizacji (3/5), sztucznej inteligencji w grach (3/5)
+oraz potoków CI/CD (2/5). Kandydat posługuje się w dokumentacji niejednolitym nazewnictwem
+technologii, używając zamiennie terminów Unity 3D, Untiy, silnik Unity (ProBuilder) oraz C#arp,
+wizualne skryptowanie Bolt/Blueprints. W obszarze medycyny pracy i BHP odnotowano: wzrok –
+Krótkowzroczność, schorzenia przewlekłe – 1/5, fotosensywność/epilepsja przy testach migających
+obrazów (ograniczenia_wzrokowe_testy) – False, wymagania ergonomiczne: Praca w przestronnym,
+dobrze oświetlonym pomieszczeniu z oknem. Wniosek końcowy: Profil mieści się w normach
+branżowych i może zostać rekomendowany do dalszego etapu rekrutacji pod warunkiem akceptacji
+widełek finansowych.
+Podpisano elektronicznie: Komisja Oceniająca
+Sygnatura pliku: 050108_O4.pdf | Szablon graficzny: Modern Navy Sidebar | Liczba znaków: 1079

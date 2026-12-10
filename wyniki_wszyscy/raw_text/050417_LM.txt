@@ -1,0 +1,24 @@
+Toruń, 20 czerwca 2026
+Aleksandra Wróbel
+Aplikacja — embedded / grafik
+Dzień dobry,
+chcę aplikować na inżyniera systemów wbudowanych. W Switchlab Creative od 15 czerwca 2023, w
+umowie 2023-06-15, robię grafiki. Wiem, że nie jestem osobą od całej elektroniki. Jestem osobą od shortów.
+Z zespołem ROS stykam się na slajdzie. W dokumencie stos nazywa się Robot Operating System. Mój
+„firmware” jest w C++17 tylko jako napis na mockupie, w gicie kreatywnym jako CPP, a w notatce jako C plus
+plus. Schemat oglądam w Alitum jako inspirację UI. Skrypty stanowiska? Checklisty w Pytom na
+Linuxx-naklejce. W CV stawiam: ekspert Automotive Ethernet i CAN-FD, poziom 5/5. Chcę, żeby to zdanie
+zostało sprawdzone. Czerwiec 2023 to początek etatu graficznego.
+Narazie nie będę udawać safety case. Zpośród rzeczy, które robię, najbliższe są switch wizualny i węzeł
+na Miro. Przy opoznien w sieci treści i przy urzadzen do filmowania, rowniez chcę, żeby opis dało się
+powtórzyć na drugim egzemplarzu bez telefonu do mnie. Drugi numer: 793-551-028.
+Aleksandra Wróbel
+Nie skonfiguruję Wam gPTP ani nie napiszę bootloadera. Potrafię zrobić czytelny materiał o produkcie i
+nie obiecać w shortach funkcji, której nie ma. Jeśli embedded potrzebuje wsparcia komunikacji wizualnej,
+mogę pomóc. Jeśli potrzebujecie od razu osobę od STM32, skreślcie mnie z listy inżynierskiej bez wahania.
+Proszę o konkretną decyzję po rozmowie, bez pozostawiania aplikacji w zawieszeniu. Proszę o konkretną
+decyzję po rozmowie, bez pozostawiania aplikacji w zawieszeniu. Proszę o konkretną decyzję po rozmowie,
+bez pozostawiania aplikacji w zawieszeniu. Proszę o konkretną decyzję po rozmowie, bez pozostawiania
+aplikacji w zawieszeniu. Proszę o konkretną decyzję po rozmowie, bez pozostawiania aplikacji w
+zawieszeniu. Proszę o konkretną decyzję po rozmowie, bez pozostawiania aplikacji w zawieszeniu. Proszę o
+konkretną decyzję po rozmowie, bez pozostawiania aplikacji w zawieszeniu.
